@@ -1,0 +1,337 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/WorldOccupyType.h"
+#include "unitysdk/miHoYo/HYG/Entities/NpcLockState.h"
+#include "unitysdk/miHoYo/HYG/BaseModule.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace HYGProtoTool { template <typename T1, typename T2> class ProtoDict_2; }
+namespace HYGProtoTool { template <typename T> class ProtoList_1; }
+namespace Proto { class AllGalaxyDataNotify; }
+namespace Proto { class ExchangeStarBeaconRsp; }
+namespace Proto { class Galaxy; }
+namespace Proto { class GalaxyData; }
+namespace Proto { class GalaxyDataNotify; }
+namespace Proto { class GalaxyNotify; }
+namespace Proto { class PlayerSyncData; }
+namespace Proto { class StellarSeaStarData; }
+namespace Proto { class StellarSeaStarDataNotify; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class Transform; }
+namespace miHoYo::HYG::Entities { class NPCLogicData; }
+namespace miHoYo::HYG::StarExplorePrepare { class StarExplorePrepareData; }
+
+#define B1906B04F618390C_A06D67346D5004B2_OFFSET UNITYSDK_OFFSET(0xCCE4B70)
+#define B1906B04F618390C_A1A94D74EC04BC09_OFFSET UNITYSDK_OFFSET(0xCCE4EE0)
+#define B1906B04F618390C_A3440A990E688F69_OFFSET UNITYSDK_OFFSET(0xCCE36D0)
+#define B1906B04F618390C_A4F3CC8730B3CE9E_OFFSET UNITYSDK_OFFSET(0xCCE5200)
+#define B1906B04F618390C_A5E2B79EF3D7229F_OFFSET UNITYSDK_OFFSET(0xCCE2010)
+#define B1906B04F618390C_A734A3A7DC14B2DD_OFFSET UNITYSDK_OFFSET(0xCCE3C90)
+#define B1906B04F618390C_A77F3208BACC3BB8_OFFSET UNITYSDK_OFFSET(0xCCE14C0)
+#define B1906B04F618390C_A7EB9F57423A485B_OFFSET UNITYSDK_OFFSET(0xCCE1B60)
+#define B1906B04F618390C_A8A95106B019AD9D_OFFSET UNITYSDK_OFFSET(0xCCE0B60)
+#define B1906B04F618390C_AB699C80D67F011D_OFFSET UNITYSDK_OFFSET(0xCCE0200)
+#define B1906B04F618390C_ADEE630DAD565E16_OFFSET UNITYSDK_OFFSET(0xCCE52B0)
+#define B1906B04F618390C_AF63718BB71A82AE_OFFSET UNITYSDK_OFFSET(0xCCE54C0)
+#define B1906B04F618390C_B0BAE52A0F19E1C0_OFFSET UNITYSDK_OFFSET(0xCCE0E00)
+#define B1906B04F618390C_B0DABB5823CEFAF3_OFFSET UNITYSDK_OFFSET(0xCCE17D0)
+#define B1906B04F618390C_B23620F1593B0639_OFFSET UNITYSDK_OFFSET(0xCCE1DF0)
+#define B1906B04F618390C_B3379F3D9767D673_OFFSET UNITYSDK_OFFSET(0xCCE0C10)
+#define B1906B04F618390C_B3C37280CC84CB8E_OFFSET UNITYSDK_OFFSET(0xCCE3020)
+#define B1906B04F618390C_B3F5649F905807A0_OFFSET UNITYSDK_OFFSET(0xCCE54B0)
+#define B1906B04F618390C_B4A4B68474EADA82_OFFSET UNITYSDK_OFFSET(0xCCE4230)
+#define B1906B04F618390C_B6283DE703C8D59E_OFFSET UNITYSDK_OFFSET(0xCCE2710)
+#define B1906B04F618390C_B78FD227C4E2E147_OFFSET UNITYSDK_OFFSET(0xCCE2CB0)
+#define B1906B04F618390C_B7FF4F2CADED1486_OFFSET UNITYSDK_OFFSET(0xCCE0AA0)
+#define B1906B04F618390C_BC1DC404F4BE446A_OFFSET UNITYSDK_OFFSET(0xCCE4E20)
+#define B1906B04F618390C_BD4407C28E012A87_OFFSET UNITYSDK_OFFSET(0xCCE3930)
+#define B1906B04F618390C_BEE13635EA2147C6_OFFSET UNITYSDK_OFFSET(0xCCE1200)
+#define B1906B04F618390C_BF4C42191418A9CC_OFFSET UNITYSDK_OFFSET(0xCCE30E0)
+#define B1906B04F618390C_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xCCE3BD0)
+#define B1906B04F618390C_E174CFD1411E0310_OFFSET UNITYSDK_OFFSET(0xCCE14B0)
+#define B1906B04F618390C_E3DFCCDB9ABAA251_OFFSET UNITYSDK_OFFSET(0xCCE4A10)
+#define B1906B04F618390C_E410723CCA37FCFC_OFFSET UNITYSDK_OFFSET(0xCCE2450)
+#define B1906B04F618390C_E781F30F005F077E_OFFSET UNITYSDK_OFFSET(0xCCE4720)
+#define B1906B04F618390C_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xCCE4180)
+#define B1906B04F618390C_E8B5F5603CA99DBA_OFFSET UNITYSDK_OFFSET(0xCCE0610)
+#define B1906B04F618390C_E99BDEC5AD744E7B_OFFSET UNITYSDK_OFFSET(0xCCE2E90)
+#define B1906B04F618390C_E9B35203BD56808D_OFFSET UNITYSDK_OFFSET(0xCCE3E10)
+#define B1906B04F618390C_EACF2B4A478F11D0_OFFSET UNITYSDK_OFFSET(0xCCE0890)
+#define B1906B04F618390C_EB16A43CEBB07FD7_OFFSET UNITYSDK_OFFSET(0xCCDFF40)
+#define B1906B04F618390C_EBCE58100865CDE5_OFFSET UNITYSDK_OFFSET(0xCCE4050)
+#define B1906B04F618390C_EDAF5130BA594F86_OFFSET UNITYSDK_OFFSET(0xCCE31C0)
+#define B1906B04F618390C_EF816B4E3F455848_OFFSET UNITYSDK_OFFSET(0xCCE0D40)
+#define B1906B04F618390C_EFDCFAC3A6E17559_OFFSET UNITYSDK_OFFSET(0xCCE5070)
+#define B1906B04F618390C_F0E465828890DF37_OFFSET UNITYSDK_OFFSET(0xCCE3880)
+#define B1906B04F618390C_F1BF293C76F3BFEE_OFFSET UNITYSDK_OFFSET(0xCCDFEA0)
+#define B1906B04F618390C_F20E40A366450744_OFFSET UNITYSDK_OFFSET(0xCCE2660)
+#define B1906B04F618390C_F433B3466B762EAC_OFFSET UNITYSDK_OFFSET(0xCCE2280)
+#define B1906B04F618390C_F69E27111BE78E06_OFFSET UNITYSDK_OFFSET(0xCCE1AB0)
+#define B1906B04F618390C_F7C04D63FEA11952_OFFSET UNITYSDK_OFFSET(0xCCE1ED0)
+#define B1906B04F618390C_F8BD0F10DCBF44B9_OFFSET UNITYSDK_OFFSET(0xCCE2F70)
+#define B1906B04F618390C_FB2D9B76A1E8A12B_OFFSET UNITYSDK_OFFSET(0xCCE1700)
+#define B1906B04F618390C__CTOR_OFFSET UNITYSDK_OFFSET(0xCCE1A00)
+
+inline static constexpr unsigned int B1906B04F618390C_TypeDefinitionIndex = 16020;
+
+class B1906B04F618390C : public ::miHoYo::HYG::BaseModule
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::Entities::NPCLogicData*>* E3930B667DC07E44; // 0x10
+	::miHoYo::HYG::StarExplorePrepare::StarExplorePrepareData* B93D3F0581505578; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F1BF293C76F3BFEE(::System::Int32 A36DA081A8D8D37C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + B1906B04F618390C_F1BF293C76F3BFEE_OFFSET))(this, A36DA081A8D8D37C);
+	}
+
+	::System::String* EB16A43CEBB07FD7(::System::UInt32 A798D77589A1327C, ::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::System::Boolean F07677617E37F474)
+	{
+		return ((::System::String*(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Boolean))((::PBYTE)hIl2Cpp + B1906B04F618390C_EB16A43CEBB07FD7_OFFSET))(this, A798D77589A1327C, AF78CCBDE604A425, F4C7D247EFCF8BA4, F07677617E37F474);
+	}
+
+	::System::String* E8B5F5603CA99DBA(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4)
+	{
+		return ((::System::String*(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + B1906B04F618390C_E8B5F5603CA99DBA_OFFSET))(this, AF78CCBDE604A425, F4C7D247EFCF8BA4);
+	}
+
+	::System::UInt32 EACF2B4A478F11D0()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_EACF2B4A478F11D0_OFFSET))(this);
+	}
+
+	::System::Void B7FF4F2CADED1486(::Proto::StellarSeaStarDataNotify* F91C11155DB8173A)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::StellarSeaStarDataNotify*))((::PBYTE)hIl2Cpp + B1906B04F618390C_B7FF4F2CADED1486_OFFSET))(this, F91C11155DB8173A);
+	}
+
+	::System::Void A8A95106B019AD9D()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_A8A95106B019AD9D_OFFSET))(this);
+	}
+
+	::Proto::StellarSeaStarData* B3379F3D9767D673()
+	{
+		return ((::Proto::StellarSeaStarData*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_B3379F3D9767D673_OFFSET))(this);
+	}
+
+	::System::Void EF816B4E3F455848(::Proto::ExchangeStarBeaconRsp* B211F7802949BF11)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::ExchangeStarBeaconRsp*))((::PBYTE)hIl2Cpp + B1906B04F618390C_EF816B4E3F455848_OFFSET))(this, B211F7802949BF11);
+	}
+
+	::System::Void B0BAE52A0F19E1C0(::System::Collections::Generic::List_1<::System::UInt32>* F484FAECECA510E8)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + B1906B04F618390C_B0BAE52A0F19E1C0_OFFSET))(this, F484FAECECA510E8);
+	}
+
+	::System::Void E174CFD1411E0310()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_E174CFD1411E0310_OFFSET))(this);
+	}
+
+	::System::Void A77F3208BACC3BB8(::System::Boolean B43ACA30C7AD4716)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + B1906B04F618390C_A77F3208BACC3BB8_OFFSET))(this, B43ACA30C7AD4716);
+	}
+
+	::System::Boolean FB2D9B76A1E8A12B(::System::UInt32 F91819856C862CCF)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_FB2D9B76A1E8A12B_OFFSET))(this, F91819856C862CCF);
+	}
+
+	::System::Boolean B0DABB5823CEFAF3(::System::UInt32 A798D77589A1327C, ::Proto::WorldOccupyType F001312809ED3B48)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::Proto::WorldOccupyType))((::PBYTE)hIl2Cpp + B1906B04F618390C_B0DABB5823CEFAF3_OFFSET))(this, A798D77589A1327C, F001312809ED3B48);
+	}
+
+	::System::Void BEE13635EA2147C6(::System::Collections::Generic::List_1<::System::UInt32>* F484FAECECA510E8, ::System::Action_1<::System::Boolean>* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + B1906B04F618390C_BEE13635EA2147C6_OFFSET))(this, F484FAECECA510E8, B3D271288425E9AB);
+	}
+
+	::HYGProtoTool::ProtoList_1<::Proto::GalaxyData*>* F69E27111BE78E06()
+	{
+		return ((::HYGProtoTool::ProtoList_1<::Proto::GalaxyData*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_F69E27111BE78E06_OFFSET))(this);
+	}
+
+	::System::UInt32 A7EB9F57423A485B()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_A7EB9F57423A485B_OFFSET))(this);
+	}
+
+	::System::String* B23620F1593B0639(::Proto::PlayerSyncData* AB86B43DFE29D347, ::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4)
+	{
+		return ((::System::String*(*)(::PVOID, ::Proto::PlayerSyncData*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + B1906B04F618390C_B23620F1593B0639_OFFSET))(this, AB86B43DFE29D347, AF78CCBDE604A425, F4C7D247EFCF8BA4);
+	}
+
+	::System::UInt32 F7C04D63FEA11952()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_F7C04D63FEA11952_OFFSET))(this);
+	}
+
+	::System::Boolean A5E2B79EF3D7229F(::System::UInt32 A798D77589A1327C, ::Proto::WorldOccupyType F001312809ED3B48)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::Proto::WorldOccupyType))((::PBYTE)hIl2Cpp + B1906B04F618390C_A5E2B79EF3D7229F_OFFSET))(this, A798D77589A1327C, F001312809ED3B48);
+	}
+
+	::System::UInt32 E410723CCA37FCFC()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_E410723CCA37FCFC_OFFSET))(this);
+	}
+
+	::HYGProtoTool::ProtoDict_2<::System::UInt32, ::Proto::Galaxy*>* F20E40A366450744()
+	{
+		return ((::HYGProtoTool::ProtoDict_2<::System::UInt32, ::Proto::Galaxy*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_F20E40A366450744_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::Entities::NPCLogicData*>* B6283DE703C8D59E()
+	{
+		return ((::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::Entities::NPCLogicData*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_B6283DE703C8D59E_OFFSET))(this);
+	}
+
+	::System::Boolean B78FD227C4E2E147(::System::String* FACD45542242DFC4)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + B1906B04F618390C_B78FD227C4E2E147_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void E99BDEC5AD744E7B(::UnityEngine::Transform* BC540AF61DCC47B7)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + B1906B04F618390C_E99BDEC5AD744E7B_OFFSET))(this, BC540AF61DCC47B7);
+	}
+
+	::System::UInt32 F8BD0F10DCBF44B9()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_F8BD0F10DCBF44B9_OFFSET))(this);
+	}
+
+	::System::Void B3C37280CC84CB8E(::Proto::AllGalaxyDataNotify* BBF42C0018CF2B9E)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::AllGalaxyDataNotify*))((::PBYTE)hIl2Cpp + B1906B04F618390C_B3C37280CC84CB8E_OFFSET))(this, BBF42C0018CF2B9E);
+	}
+
+	::System::Boolean F433B3466B762EAC(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_F433B3466B762EAC_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::System::Void EDAF5130BA594F86()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_EDAF5130BA594F86_OFFSET))(this);
+	}
+
+	::Proto::Galaxy* A3440A990E688F69(::System::UInt32 E80566C819E63608)
+	{
+		return ((::Proto::Galaxy*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_A3440A990E688F69_OFFSET))(this, E80566C819E63608);
+	}
+
+	::System::UInt32 F0E465828890DF37()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_F0E465828890DF37_OFFSET))(this);
+	}
+
+	::System::Void AB699C80D67F011D(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + B1906B04F618390C_AB699C80D67F011D_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::Void BD4407C28E012A87()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_BD4407C28E012A87_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Entities::NpcLockState A734A3A7DC14B2DD(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::miHoYo::HYG::Entities::NpcLockState(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_A734A3A7DC14B2DD_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::Proto::WorldOccupyType E9B35203BD56808D(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::Proto::WorldOccupyType(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_E9B35203BD56808D_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::Proto::StellarSeaStarData* EBCE58100865CDE5()
+	{
+		return ((::Proto::StellarSeaStarData*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_EBCE58100865CDE5_OFFSET))(this);
+	}
+
+	::System::Void E84542482F940AEF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_E84542482F940AEF_OFFSET))(this);
+	}
+
+	::System::Boolean E781F30F005F077E()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_E781F30F005F077E_OFFSET))(this);
+	}
+
+	::System::String* E3DFCCDB9ABAA251(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::System::String*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_E3DFCCDB9ABAA251_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::System::Void A06D67346D5004B2(::System::Boolean A44F5E162AE4ED5B, ::System::Collections::Generic::List_1<::System::UInt32>* AFCA2B5F9C995D1C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + B1906B04F618390C_A06D67346D5004B2_OFFSET))(this, A44F5E162AE4ED5B, AFCA2B5F9C995D1C);
+	}
+
+	::System::Void BC1DC404F4BE446A(::Proto::GalaxyNotify* EFFEF926E0F9F12A)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::GalaxyNotify*))((::PBYTE)hIl2Cpp + B1906B04F618390C_BC1DC404F4BE446A_OFFSET))(this, EFFEF926E0F9F12A);
+	}
+
+	::System::Boolean BF4C42191418A9CC()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_BF4C42191418A9CC_OFFSET))(this);
+	}
+
+	::System::Void B4A4B68474EADA82()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_B4A4B68474EADA82_OFFSET))(this);
+	}
+
+	::System::String* A1A94D74EC04BC09()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_A1A94D74EC04BC09_OFFSET))(this);
+	}
+
+	::System::Boolean EFDCFAC3A6E17559(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B1906B04F618390C_EFDCFAC3A6E17559_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt64>* A4F3CC8730B3CE9E()
+	{
+		return ((::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_A4F3CC8730B3CE9E_OFFSET))(this);
+	}
+
+	::System::Void ADEE630DAD565E16(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::String* EE7BAD7D08F5004D)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::String*))((::PBYTE)hIl2Cpp + B1906B04F618390C_ADEE630DAD565E16_OFFSET))(this, EE32B1CCBFAD5A5B, EE7BAD7D08F5004D);
+	}
+
+	::System::Void B3F5649F905807A0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1906B04F618390C_B3F5649F905807A0_OFFSET))(this);
+	}
+
+	::System::Void AF63718BB71A82AE(::Proto::GalaxyDataNotify* A7B7E2A22B5C4A0C)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::GalaxyDataNotify*))((::PBYTE)hIl2Cpp + B1906B04F618390C_AF63718BB71A82AE_OFFSET))(this, A7B7E2A22B5C4A0C);
+	}
+};

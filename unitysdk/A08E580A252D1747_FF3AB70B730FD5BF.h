@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FFD04D252464D9CC.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/VFXHandle.h"
+
+class A08E580A252D1747;
+
+#define A08E580A252D1747_FF3AB70B730FD5BF_F2AB197A3F4D5732_OFFSET UNITYSDK_OFFSET(0x8C8C720)
+#define A08E580A252D1747_FF3AB70B730FD5BF__CTOR_OFFSET UNITYSDK_OFFSET(0x8C8BA70)
+
+inline static constexpr unsigned int A08E580A252D1747_FF3AB70B730FD5BF_TypeDefinitionIndex = 20837;
+
+class A08E580A252D1747_FF3AB70B730FD5BF : public ::System::Object
+{
+public:
+	::FFD04D252464D9CC E139D0C7F0341987; // 0x10
+	::A08E580A252D1747* BC616BB28EA26010; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A08E580A252D1747_FF3AB70B730FD5BF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F2AB197A3F4D5732(::miHoYo::HYG::VFXHandle E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::VFXHandle))((::PBYTE)hIl2Cpp + A08E580A252D1747_FF3AB70B730FD5BF_F2AB197A3F4D5732_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

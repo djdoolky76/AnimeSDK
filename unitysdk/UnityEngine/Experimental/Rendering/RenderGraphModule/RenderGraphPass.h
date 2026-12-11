@@ -1,0 +1,243 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/RenderGraphModule/DepthAccess.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/RenderGraphModule/RendererListHandle.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/RenderGraphModule/ResourceHandle.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/RenderGraphModule/TextureHandle.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine::Rendering { class ProfilingSampler; }
+
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDRESOURCEREAD_OFFSET UNITYSDK_OFFSET(0x14CFC5C0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDRESOURCEWRITE_OFFSET UNITYSDK_OFFSET(0x14CFCB50)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDTRANSIENTRESOURCE_OFFSET UNITYSDK_OFFSET(0x14CFCC20)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ALLOWPASSCULLING_OFFSET UNITYSDK_OFFSET(0x14CFD030)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ALLOWRENDERERLISTCULLING_OFFSET UNITYSDK_OFFSET(0x14CFC5B0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_CLEAR_OFFSET UNITYSDK_OFFSET(0x14CFCD10)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ENABLEASYNCCOMPUTE_OFFSET UNITYSDK_OFFSET(0x14CFD0C0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GENERATEDEBUGDATA_OFFSET UNITYSDK_OFFSET(0x14CFD070)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ALLOWPASSCULLING_OFFSET UNITYSDK_OFFSET(0x14CFD0A0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ALLOWRENDERERLISTCULLING_OFFSET UNITYSDK_OFFSET(0x14CFC6A0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_COLORBUFFERMAXINDEX_OFFSET UNITYSDK_OFFSET(0x14CFC5A0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_COLORBUFFERS_OFFSET UNITYSDK_OFFSET(0x14CFCCF0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_CUSTOMSAMPLER_OFFSET UNITYSDK_OFFSET(0x14CFC690)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_DEPTHBUFFER_OFFSET UNITYSDK_OFFSET(0x14CFD0B0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ENABLEASYNCCOMPUTE_OFFSET UNITYSDK_OFFSET(0x14CFD0E0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_GENERATEDEBUGDATA_OFFSET UNITYSDK_OFFSET(0x14CFCD00)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x14CFCFE0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_NAME_OFFSET UNITYSDK_OFFSET(0x14CFD050)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_REFCOUNT_OFFSET UNITYSDK_OFFSET(0x14CFCFF0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SETCOLORBUFFER_OFFSET UNITYSDK_OFFSET(0x14CFD0F0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SETDEPTHBUFFER_OFFSET UNITYSDK_OFFSET(0x14CFCB10)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ALLOWPASSCULLING_OFFSET UNITYSDK_OFFSET(0x14CFD000)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ALLOWRENDERERLISTCULLING_OFFSET UNITYSDK_OFFSET(0x14CFD040)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_COLORBUFFERMAXINDEX_OFFSET UNITYSDK_OFFSET(0x14CFD020)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_COLORBUFFERS_OFFSET UNITYSDK_OFFSET(0x14CFD090)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_CUSTOMSAMPLER_OFFSET UNITYSDK_OFFSET(0x14CFD060)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_DEPTHBUFFER_OFFSET UNITYSDK_OFFSET(0x14CFCAF0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ENABLEASYNCCOMPUTE_OFFSET UNITYSDK_OFFSET(0x14CFD0D0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_GENERATEDEBUGDATA_OFFSET UNITYSDK_OFFSET(0x14CFCB00)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_INDEX_OFFSET UNITYSDK_OFFSET(0x14CFD010)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_NAME_OFFSET UNITYSDK_OFFSET(0x14CFC6B0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_REFCOUNT_OFFSET UNITYSDK_OFFSET(0x14CFD080)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_USERENDERERLIST_OFFSET UNITYSDK_OFFSET(0x14CFCA90)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x14CFC6C0)
+
+namespace UnityEngine::Experimental::Rendering::RenderGraphModule
+{
+	inline static constexpr unsigned int RenderGraphPass_TypeDefinitionIndex = 54502;
+
+	class RenderGraphPass : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Collections::Generic::List_1<::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle>*>* transientResourceList; // 0x10
+		::Il2CppArray<::System::Collections::Generic::List_1<::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle>*>* resourceReadLists; // 0x18
+		::Il2CppArray<::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle>* _colorBuffers_k__BackingField; // 0x20
+		::Il2CppArray<::System::Collections::Generic::List_1<::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle>*>* resourceWriteLists; // 0x28
+		::System::String* _name_k__BackingField; // 0x30
+		::System::Collections::Generic::List_1<::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle>* usedRendererListList; // 0x38
+		::UnityEngine::Rendering::ProfilingSampler* _customSampler_k__BackingField; // 0x40
+		::System::Int32 _colorBufferMaxIndex_k__BackingField; // 0x48
+		::System::Boolean _generateDebugData_k__BackingField; // 0x4C
+		::System::Boolean _enableAsyncCompute_k__BackingField; // 0x4D
+		::System::Boolean _allowPassCulling_k__BackingField; // 0x4E
+		::System::Boolean _allowRendererListCulling_k__BackingField; // 0x4F
+		::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle nativeDepth; // 0x50
+		::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle _depthBuffer_k__BackingField; // 0x58
+		::System::Int32 _index_k__BackingField; // 0x60
+		::System::Int32 _refCount_k__BackingField; // 0x64
+		::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle nativeColor; // 0x68
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 get_colorBufferMaxIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_COLORBUFFERMAXINDEX_OFFSET))(this);
+		}
+
+		::System::Void AllowRendererListCulling(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ALLOWRENDERERLISTCULLING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void AddResourceRead(::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle& F60224A0BF10C6B4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle&))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDRESOURCEREAD_OFFSET))(this, F60224A0BF10C6B4);
+		}
+
+		::UnityEngine::Rendering::ProfilingSampler* get_customSampler()
+		{
+			return ((::UnityEngine::Rendering::ProfilingSampler*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_CUSTOMSAMPLER_OFFSET))(this);
+		}
+
+		::System::Boolean get_allowRendererListCulling()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ALLOWRENDERERLISTCULLING_OFFSET))(this);
+		}
+
+		::System::Void set_name(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_NAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UseRendererList(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle EFB1B5DD79E9245A)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_USERENDERERLIST_OFFSET))(this, EFB1B5DD79E9245A);
+		}
+
+		::System::Void set_depthBuffer(::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_DEPTHBUFFER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_generateDebugData(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_GENERATEDEBUGDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetDepthBuffer(::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle B0693192753DA232, ::UnityEngine::Experimental::Rendering::RenderGraphModule::DepthAccess A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle, ::UnityEngine::Experimental::Rendering::RenderGraphModule::DepthAccess))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SETDEPTHBUFFER_OFFSET))(this, B0693192753DA232, A7D557BFE69CBB13);
+		}
+
+		::System::Void AddTransientResource(::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle& F60224A0BF10C6B4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle&))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDTRANSIENTRESOURCE_OFFSET))(this, F60224A0BF10C6B4);
+		}
+
+		::Il2CppArray<::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle>* get_colorBuffers()
+		{
+			return ((::Il2CppArray<::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_COLORBUFFERS_OFFSET))(this);
+		}
+
+		::System::Boolean get_generateDebugData()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_GENERATEDEBUGDATA_OFFSET))(this);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_CLEAR_OFFSET))(this);
+		}
+
+		::System::Int32 get_index()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_INDEX_OFFSET))(this);
+		}
+
+		::System::Void AddResourceWrite(::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle& F60224A0BF10C6B4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::ResourceHandle&))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ADDRESOURCEWRITE_OFFSET))(this, F60224A0BF10C6B4);
+		}
+
+		::System::Int32 get_refCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_REFCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_allowPassCulling(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ALLOWPASSCULLING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_index(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_INDEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_colorBufferMaxIndex(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_COLORBUFFERMAXINDEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void AllowPassCulling(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ALLOWPASSCULLING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_allowRendererListCulling(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ALLOWRENDERERLISTCULLING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_NAME_OFFSET))(this);
+		}
+
+		::System::Void set_customSampler(::UnityEngine::Rendering::ProfilingSampler* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::ProfilingSampler*))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_CUSTOMSAMPLER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void GenerateDebugData(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GENERATEDEBUGDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_refCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_REFCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_colorBuffers(::Il2CppArray<::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle>*))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_COLORBUFFERS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_allowPassCulling()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ALLOWPASSCULLING_OFFSET))(this);
+		}
+
+		::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle get_depthBuffer()
+		{
+			return ((::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_DEPTHBUFFER_OFFSET))(this);
+		}
+
+		::System::Void EnableAsyncCompute(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_ENABLEASYNCCOMPUTE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_enableAsyncCompute(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SET_ENABLEASYNCCOMPUTE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_enableAsyncCompute()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_GET_ENABLEASYNCCOMPUTE_OFFSET))(this);
+		}
+
+		::System::Void SetColorBuffer(::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle B0693192753DA232, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::TextureHandle, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERGRAPHPASS_SETCOLORBUFFER_OFFSET))(this, B0693192753DA232, A49D34EC4D431153);
+		}
+	};
+}

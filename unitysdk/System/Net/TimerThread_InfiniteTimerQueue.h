@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Net/TimerThread_Queue.h"
+
+namespace System { class Object; }
+namespace System::Net { class TimerThread_Callback; }
+namespace System::Net { class TimerThread_Timer; }
+
+#define SYSTEM_NET_TIMERTHREAD_INFINITETIMERQUEUE_CREATETIMER_OFFSET UNITYSDK_OFFSET(0x14A1C3D0)
+#define SYSTEM_NET_TIMERTHREAD_INFINITETIMERQUEUE__CTOR_OFFSET UNITYSDK_OFFSET(0x14A1A6D0)
+
+namespace System::Net
+{
+	inline static constexpr unsigned int TimerThread_InfiniteTimerQueue_TypeDefinitionIndex = 49937;
+
+	class TimerThread_InfiniteTimerQueue : public ::System::Net::TimerThread_Queue
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_NET_TIMERTHREAD_INFINITETIMERQUEUE__CTOR_OFFSET))(this);
+		}
+
+		::System::Net::TimerThread_Timer* CreateTimer(::System::Net::TimerThread_Callback* B3D271288425E9AB, ::System::Object* EFF8DE3240CAF48C)
+		{
+			return ((::System::Net::TimerThread_Timer*(*)(::PVOID, ::System::Net::TimerThread_Callback*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_NET_TIMERTHREAD_INFINITETIMERQUEUE_CREATETIMER_OFFSET))(this, B3D271288425E9AB, EFF8DE3240CAF48C);
+		}
+	};
+}

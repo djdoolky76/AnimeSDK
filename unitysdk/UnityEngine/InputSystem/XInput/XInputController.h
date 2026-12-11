@@ -1,0 +1,77 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/InputSystem/XInput/XInputController_DeviceFlags.h"
+#include "unitysdk/UnityEngine/InputSystem/XInput/XInputController_DeviceSubType.h"
+#include "unitysdk/UnityEngine/InputSystem/Gamepad.h"
+
+namespace UnityEngine::InputSystem::Controls { class ButtonControl; }
+
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x14C2F600)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_FLAGS_OFFSET UNITYSDK_OFFSET(0x14C2F720)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_MENU_OFFSET UNITYSDK_OFFSET(0x14C2F690)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_SUBTYPE_OFFSET UNITYSDK_OFFSET(0x14C2F780)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_VIEW_OFFSET UNITYSDK_OFFSET(0x14C2F6A0)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_PARSECAPABILITIES_OFFSET UNITYSDK_OFFSET(0x14C2F6C0)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_SET_MENU_OFFSET UNITYSDK_OFFSET(0x14C2F6B0)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_SET_VIEW_OFFSET UNITYSDK_OFFSET(0x14C2F710)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x14C2F630)
+
+namespace UnityEngine::InputSystem::XInput
+{
+	inline static constexpr unsigned int XInputController_TypeDefinitionIndex = 51743;
+
+	class XInputController : public ::UnityEngine::InputSystem::Gamepad
+	{
+	public:
+		::UnityEngine::InputSystem::Controls::ButtonControl* _view_k__BackingField; // 0x1F0
+		::UnityEngine::InputSystem::Controls::ButtonControl* _menu_k__BackingField; // 0x1F8
+		::UnityEngine::InputSystem::XInput::XInputController_DeviceFlags m_Flags; // 0x200
+		::UnityEngine::InputSystem::XInput::XInputController_DeviceSubType m_SubType; // 0x204
+		::System::Boolean m_HaveParsedCapabilities; // 0x208
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void FinishSetup()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_FINISHSETUP_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Controls::ButtonControl* get_menu()
+		{
+			return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_MENU_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Controls::ButtonControl* get_view()
+		{
+			return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_VIEW_OFFSET))(this);
+		}
+
+		::System::Void set_menu(::UnityEngine::InputSystem::Controls::ButtonControl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::Controls::ButtonControl*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_SET_MENU_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ParseCapabilities()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_PARSECAPABILITIES_OFFSET))(this);
+		}
+
+		::System::Void set_view(::UnityEngine::InputSystem::Controls::ButtonControl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::Controls::ButtonControl*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_SET_VIEW_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::InputSystem::XInput::XInputController_DeviceFlags get_flags()
+		{
+			return ((::UnityEngine::InputSystem::XInput::XInputController_DeviceFlags(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_FLAGS_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::XInput::XInputController_DeviceSubType get_subType()
+		{
+			return ((::UnityEngine::InputSystem::XInput::XInputController_DeviceSubType(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLER_GET_SUBTYPE_OFFSET))(this);
+		}
+	};
+}

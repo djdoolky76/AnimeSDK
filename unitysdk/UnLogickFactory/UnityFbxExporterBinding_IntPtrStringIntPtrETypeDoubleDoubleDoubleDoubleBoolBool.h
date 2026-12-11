@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+#include "unitysdk/UnLogickFactory/UnityFbxExporterBinding_EType.h"
+
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xA56DB40)
+#define UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xA56DC90)
+#define UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_INVOKE_OFFSET UNITYSDK_OFFSET(0xA56DAE0)
+#define UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0xA56DA60)
+
+namespace UnLogickFactory
+{
+	inline static constexpr unsigned int UnityFbxExporterBinding_IntPtrStringIntPtrETypeDoubleDoubleDoubleDoubleBoolBool_TypeDefinitionIndex = 25308;
+
+	class UnityFbxExporterBinding_IntPtrStringIntPtrETypeDoubleDoubleDoubleDoubleBoolBool : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::IntPtr Invoke(::System::String* E195662459BB85EA, ::System::IntPtr B689296A1EA608B3, ::UnLogickFactory::UnityFbxExporterBinding_EType E853E00710FEC253, ::System::Double AE218F7B6DB3A24C, ::System::Double EFF8E71D90A1BC5E, ::System::Double E127E220E7FA5ED0, ::System::Double AF87698DBE9CC800, ::System::Boolean A22745965382A559, ::System::Boolean BF3295AB57795F78)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::String*, ::System::IntPtr, ::UnLogickFactory::UnityFbxExporterBinding_EType, ::System::Double, ::System::Double, ::System::Double, ::System::Double, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_INVOKE_OFFSET))(this, E195662459BB85EA, B689296A1EA608B3, E853E00710FEC253, AE218F7B6DB3A24C, EFF8E71D90A1BC5E, E127E220E7FA5ED0, AF87698DBE9CC800, A22745965382A559, BF3295AB57795F78);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::System::String* E195662459BB85EA, ::System::IntPtr B689296A1EA608B3, ::UnLogickFactory::UnityFbxExporterBinding_EType E853E00710FEC253, ::System::Double AE218F7B6DB3A24C, ::System::Double EFF8E71D90A1BC5E, ::System::Double E127E220E7FA5ED0, ::System::Double AF87698DBE9CC800, ::System::Boolean A22745965382A559, ::System::Boolean BF3295AB57795F78, ::System::AsyncCallback* B3D271288425E9AB, ::System::Object* A3EF192D4A4811CA)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::System::String*, ::System::IntPtr, ::UnLogickFactory::UnityFbxExporterBinding_EType, ::System::Double, ::System::Double, ::System::Double, ::System::Double, ::System::Boolean, ::System::Boolean, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_BEGININVOKE_OFFSET))(this, E195662459BB85EA, B689296A1EA608B3, E853E00710FEC253, AE218F7B6DB3A24C, EFF8E71D90A1BC5E, E127E220E7FA5ED0, AF87698DBE9CC800, A22745965382A559, BF3295AB57795F78, B3D271288425E9AB, A3EF192D4A4811CA);
+		}
+
+		::System::IntPtr EndInvoke(::System::IAsyncResult* EA4F97DD668BF1E6)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + UNLOGICKFACTORY_UNITYFBXEXPORTERBINDING_INTPTRSTRINGINTPTRETYPEDOUBLEDOUBLEDOUBLEDOUBLEBOOLBOOL_ENDINVOKE_OFFSET))(this, EA4F97DD668BF1E6);
+		}
+	};
+}

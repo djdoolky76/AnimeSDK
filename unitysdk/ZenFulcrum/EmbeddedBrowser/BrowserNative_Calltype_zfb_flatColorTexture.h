@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x153A2580)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x153A2650)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_INVOKE_OFFSET UNITYSDK_OFFSET(0x153A2540)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x153A24D0)
+
+namespace ZenFulcrum::EmbeddedBrowser
+{
+	inline static constexpr unsigned int BrowserNative_Calltype_zfb_flatColorTexture_TypeDefinitionIndex = 56765;
+
+	class BrowserNative_Calltype_zfb_flatColorTexture : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::IntPtr Invoke(::System::Int32 EF7EF7784CCCB091, ::System::Int32 AE218F7B6DB3A24C, ::System::Int32 EFF8E71D90A1BC5E, ::System::Int32 E127E220E7FA5ED0, ::System::Int32 BF834F5665C88EA2)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_INVOKE_OFFSET))(this, EF7EF7784CCCB091, AE218F7B6DB3A24C, EFF8E71D90A1BC5E, E127E220E7FA5ED0, BF834F5665C88EA2);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::System::Int32 EF7EF7784CCCB091, ::System::Int32 AE218F7B6DB3A24C, ::System::Int32 EFF8E71D90A1BC5E, ::System::Int32 E127E220E7FA5ED0, ::System::Int32 BF834F5665C88EA2, ::System::AsyncCallback* B3D271288425E9AB, ::System::Object* A3EF192D4A4811CA)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_BEGININVOKE_OFFSET))(this, EF7EF7784CCCB091, AE218F7B6DB3A24C, EFF8E71D90A1BC5E, E127E220E7FA5ED0, BF834F5665C88EA2, B3D271288425E9AB, A3EF192D4A4811CA);
+		}
+
+		::System::IntPtr EndInvoke(::System::IAsyncResult* EA4F97DD668BF1E6)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_CALLTYPE_ZFB_FLATCOLORTEXTURE_ENDINVOKE_OFFSET))(this, EA4F97DD668BF1E6);
+		}
+	};
+}

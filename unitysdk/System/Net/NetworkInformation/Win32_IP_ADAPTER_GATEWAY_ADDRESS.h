@@ -1,0 +1,17 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Net/NetworkInformation/Win32LengthFlagsUnion.h"
+#include "unitysdk/System/Net/NetworkInformation/Win32_SOCKET_ADDRESS.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System::Net::NetworkInformation
+{
+	inline static constexpr unsigned int Win32_IP_ADAPTER_GATEWAY_ADDRESS_TypeDefinitionIndex = 49898;
+
+	struct alignas(4) Win32_IP_ADAPTER_GATEWAY_ADDRESS
+	{
+		::System::Net::NetworkInformation::Win32LengthFlagsUnion LengthFlags; // 0x10
+		::System::IntPtr Next; // 0x18
+		::System::Net::NetworkInformation::Win32_SOCKET_ADDRESS Address; // 0x20
+	};
+}

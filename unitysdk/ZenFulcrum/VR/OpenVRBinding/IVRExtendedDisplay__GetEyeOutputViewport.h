@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+#include "unitysdk/ZenFulcrum/VR/OpenVRBinding/EVREye.h"
+
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+
+#define ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x153C1360)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x153C1450)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_INVOKE_OFFSET UNITYSDK_OFFSET(0x153C1330)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x153C12C0)
+
+namespace ZenFulcrum::VR::OpenVRBinding
+{
+	inline static constexpr unsigned int IVRExtendedDisplay__GetEyeOutputViewport_TypeDefinitionIndex = 56943;
+
+	class IVRExtendedDisplay__GetEyeOutputViewport : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::Void Invoke(::ZenFulcrum::VR::OpenVRBinding::EVREye A394FA4B60866ED5, ::System::UInt32& BA5A2E11FE163D61, ::System::UInt32& FFE3B4C68A4D7D95, ::System::UInt32& A5DE6C095C49698E, ::System::UInt32& F564675BE0AAC693)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZenFulcrum::VR::OpenVRBinding::EVREye, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_INVOKE_OFFSET))(this, A394FA4B60866ED5, BA5A2E11FE163D61, FFE3B4C68A4D7D95, A5DE6C095C49698E, F564675BE0AAC693);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::ZenFulcrum::VR::OpenVRBinding::EVREye A394FA4B60866ED5, ::System::UInt32& BA5A2E11FE163D61, ::System::UInt32& FFE3B4C68A4D7D95, ::System::UInt32& A5DE6C095C49698E, ::System::UInt32& F564675BE0AAC693, ::System::AsyncCallback* B3D271288425E9AB, ::System::Object* A3EF192D4A4811CA)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::ZenFulcrum::VR::OpenVRBinding::EVREye, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_BEGININVOKE_OFFSET))(this, A394FA4B60866ED5, BA5A2E11FE163D61, FFE3B4C68A4D7D95, A5DE6C095C49698E, F564675BE0AAC693, B3D271288425E9AB, A3EF192D4A4811CA);
+		}
+
+		::System::Void EndInvoke(::System::UInt32& BA5A2E11FE163D61, ::System::UInt32& FFE3B4C68A4D7D95, ::System::UInt32& A5DE6C095C49698E, ::System::UInt32& F564675BE0AAC693, ::System::IAsyncResult* EA4F97DD668BF1E6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVREXTENDEDDISPLAY__GETEYEOUTPUTVIEWPORT_ENDINVOKE_OFFSET))(this, BA5A2E11FE163D61, FFE3B4C68A4D7D95, A5DE6C095C49698E, F564675BE0AAC693, EA4F97DD668BF1E6);
+		}
+	};
+}

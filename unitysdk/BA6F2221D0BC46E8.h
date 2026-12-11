@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace miHoYo::HYG { class GameWorld; }
+
+#define BA6F2221D0BC46E8_A98AC0283CA2E517_OFFSET UNITYSDK_OFFSET(0xBDAF1A0)
+#define BA6F2221D0BC46E8_AEBB075708BE8FF3_OFFSET UNITYSDK_OFFSET(0xBDAF310)
+#define BA6F2221D0BC46E8_E0A615EA8B75225C_OFFSET UNITYSDK_OFFSET(0xBDAF3E0)
+#define BA6F2221D0BC46E8_E81CE1DF21735F28_OFFSET UNITYSDK_OFFSET(0xBDAF260)
+#define BA6F2221D0BC46E8_ECEC52D61AA08647_OFFSET UNITYSDK_OFFSET(0xBDAF250)
+#define BA6F2221D0BC46E8__CTOR_OFFSET UNITYSDK_OFFSET(0xBDAF3D0)
+
+inline static constexpr unsigned int BA6F2221D0BC46E8_TypeDefinitionIndex = 10812;
+
+class BA6F2221D0BC46E8 : public ::System::Object
+{
+public:
+	::System::UInt64 ECADA32D70343DCD; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A98AC0283CA2E517()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8_A98AC0283CA2E517_OFFSET))(this);
+	}
+
+	::System::UInt64 ECEC52D61AA08647()
+	{
+		return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8_ECEC52D61AA08647_OFFSET))(this);
+	}
+
+	::System::Void E81CE1DF21735F28(::System::UInt64 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8_E81CE1DF21735F28_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::miHoYo::HYG::GameWorld* AEBB075708BE8FF3()
+	{
+		return ((::miHoYo::HYG::GameWorld*(*)(::PVOID))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8_AEBB075708BE8FF3_OFFSET))(this);
+	}
+
+	::System::Void E0A615EA8B75225C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BA6F2221D0BC46E8_E0A615EA8B75225C_OFFSET))(this);
+	}
+};

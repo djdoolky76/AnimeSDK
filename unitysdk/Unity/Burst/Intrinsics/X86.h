@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define UNITY_BURST_INTRINSICS_X86_BURSTINTRINSICGETCSRFROMMANAGED_OFFSET UNITYSDK_OFFSET(0x14B33C00)
+#define UNITY_BURST_INTRINSICS_X86_BURSTINTRINSICSETCSRFROMMANAGED_OFFSET UNITYSDK_OFFSET(0x14B33A70)
+#define UNITY_BURST_INTRINSICS_X86_DOGETCSRTRAMPOLINE_BURSTMANAGED_OFFSET UNITYSDK_OFFSET(0x14B33D60)
+#define UNITY_BURST_INTRINSICS_X86_DOGETCSRTRAMPOLINE_OFFSET UNITYSDK_OFFSET(0x14B33C10)
+#define UNITY_BURST_INTRINSICS_X86_DOSETCSRTRAMPOLINE_BURSTMANAGED_OFFSET UNITYSDK_OFFSET(0x14B33A50)
+#define UNITY_BURST_INTRINSICS_X86_DOSETCSRTRAMPOLINE_OFFSET UNITYSDK_OFFSET(0x14B33A80)
+
+namespace Unity::Burst::Intrinsics
+{
+	inline static constexpr unsigned int X86_TypeDefinitionIndex = 60902;
+
+	class X86 : public ::System::Object
+	{
+	public:
+		static ::System::Void DoSetCSRTrampoline_BurstManaged(::System::Int32 FD47768B20C74EC5)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_DOSETCSRTRAMPOLINE_BURSTMANAGED_OFFSET))(FD47768B20C74EC5);
+		}
+
+		static ::System::Void DoSetCSRTrampoline(::System::Int32 FD47768B20C74EC5)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_DOSETCSRTRAMPOLINE_OFFSET))(FD47768B20C74EC5);
+		}
+
+		static ::System::Int32 BurstIntrinsicGetCSRFromManaged()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_BURSTINTRINSICGETCSRFROMMANAGED_OFFSET))();
+		}
+
+		static ::System::Int32 DoGetCSRTrampoline()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_DOGETCSRTRAMPOLINE_OFFSET))();
+		}
+
+		static ::System::Int32 DoGetCSRTrampoline_BurstManaged()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_DOGETCSRTRAMPOLINE_BURSTMANAGED_OFFSET))();
+		}
+
+		static ::System::Void BurstIntrinsicSetCSRFromManaged(::System::Int32 FFBE49A82BA1ACC4)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_INTRINSICS_X86_BURSTINTRINSICSETCSRFROMMANAGED_OFFSET))(FFBE49A82BA1ACC4);
+		}
+	};
+}

@@ -1,0 +1,461 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BDIYGroupCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BIdCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BItemCfg.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_CARDPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x826C990)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_CARDPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826B3E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x826B6D0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_FRAMEPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x826DB40)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_FRAMEPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826B820)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x826D9B0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x826D720)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ACTION_OFFSET UNITYSDK_OFFSET(0x826BE10)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ACT_P1_OFFSET UNITYSDK_OFFSET(0x826A9E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_CANREMOVE_OFFSET UNITYSDK_OFFSET(0x826C2E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_CARDPATH_OFFSET UNITYSDK_OFFSET(0x826ABB0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_DIYGROUPCFG_OFFSET UNITYSDK_OFFSET(0x826D2E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_DIYTYPE_OFFSET UNITYSDK_OFFSET(0x826D3C0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_FRAMEPATH_OFFSET UNITYSDK_OFFSET(0x826CE20)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_GROUPID_OFFSET UNITYSDK_OFFSET(0x826D090)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_GROUPINDEX_OFFSET UNITYSDK_OFFSET(0x826B2A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_IDCFG_OFFSET UNITYSDK_OFFSET(0x826C410)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x826BD70)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMCARDBACKPATH_OFFSET UNITYSDK_OFFSET(0x826D040)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMCARDPATH_OFFSET UNITYSDK_OFFSET(0x826CB80)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID1_OFFSET UNITYSDK_OFFSET(0x826B4A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID2_OFFSET UNITYSDK_OFFSET(0x826D870)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID3_OFFSET UNITYSDK_OFFSET(0x826C0D0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID4_OFFSET UNITYSDK_OFFSET(0x826D910)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID5_OFFSET UNITYSDK_OFFSET(0x826C6E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID_OFFSET UNITYSDK_OFFSET(0x826ACD0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM1_OFFSET UNITYSDK_OFFSET(0x826A6A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM2_OFFSET UNITYSDK_OFFSET(0x826B340)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM3_OFFSET UNITYSDK_OFFSET(0x826A940)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM4_OFFSET UNITYSDK_OFFSET(0x826D200)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM5_OFFSET UNITYSDK_OFFSET(0x826AFD0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG1_OFFSET UNITYSDK_OFFSET(0x826B8E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG2_OFFSET UNITYSDK_OFFSET(0x826B1A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG3_OFFSET UNITYSDK_OFFSET(0x826AF90)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG4_OFFSET UNITYSDK_OFFSET(0x826D2A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG5_OFFSET UNITYSDK_OFFSET(0x826AF50)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_NAME_OFFSET UNITYSDK_OFFSET(0x826C380)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_RECIPETYPE_OFFSET UNITYSDK_OFFSET(0x826DD10)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM1_OFFSET UNITYSDK_OFFSET(0x826AD70)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM2_OFFSET UNITYSDK_OFFSET(0x826CE60)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM3_OFFSET UNITYSDK_OFFSET(0x826DC70)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM4_OFFSET UNITYSDK_OFFSET(0x826C780)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM5_OFFSET UNITYSDK_OFFSET(0x826CF00)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TARGETCFG_OFFSET UNITYSDK_OFFSET(0x826ABF0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TRACKERID_OFFSET UNITYSDK_OFFSET(0x826C030)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x826CFA0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x826A930)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x826D080)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x826B7A0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x826AE10)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDBACKPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x826A740)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDBACKPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826CAC0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x826AE20)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826BEB0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG1_EQUALS_OFFSET UNITYSDK_OFFSET(0x826B070)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG1_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826B1E0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG2_EQUALS_OFFSET UNITYSDK_OFFSET(0x826C4F0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG2_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826B610)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG3_EQUALS_OFFSET UNITYSDK_OFFSET(0x826CCF0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG3_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826C620)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG4_EQUALS_OFFSET UNITYSDK_OFFSET(0x826CBC0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG4_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826A870)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG5_EQUALS_OFFSET UNITYSDK_OFFSET(0x826AA80)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG5_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x826BF70)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x826C170)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x826B540)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x826D130)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x826C820)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x826BBE0)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG___INIT_OFFSET UNITYSDK_OFFSET(0x826DA80)
+#define MIHOYO_HYG_EXCELDATA_BRECIPECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x826B920)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BRecipeCfg_TypeDefinitionIndex = 28513;
+
+	struct alignas(4) BRecipeCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Int32 get_itemnum1()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM1_OFFSET))(this);
+		}
+
+		::System::Boolean itemcardbackpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDBACKPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean itemtag4_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG4_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Int32 get_itemnum3()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM3_OFFSET))(this);
+		}
+
+		::System::Int32 get_act_p1()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ACT_P1_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag5_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG5_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_cardpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_CARDPATH_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::ExcelData::BItemCfg get_targetCfg()
+		{
+			return ((::miHoYo::HYG::ExcelData::BItemCfg(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TARGETCFG_OFFSET))(this);
+		}
+
+		::System::Int32 get_tagnum1()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM1_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean itemcardpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_itemtag5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG5_OFFSET))(this);
+		}
+
+		::System::String* get_itemtag3()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG3_OFFSET))(this);
+		}
+
+		::System::Int32 get_itemnum5()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM5_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag1_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG1_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_itemtag2()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG2_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag1_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG1_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Int32 get_groupindex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_GROUPINDEX_OFFSET))(this);
+		}
+
+		::System::Int32 get_itemnum2()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM2_OFFSET))(this);
+		}
+
+		::System::Boolean cardpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_CARDPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid1()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID1_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BRecipeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BRecipeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRecipeCfg, ::miHoYo::HYG::ExcelData::BRecipeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean itemtag2_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG2_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean framepath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_FRAMEPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_itemtag1()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG1_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BRecipeCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BRecipeCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Int32 get_action()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ACTION_OFFSET))(this);
+		}
+
+		::System::Boolean itemcardpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag5_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG5_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_trackerid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TRACKERID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid3()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID3_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BRecipeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRecipeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRecipeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRecipeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean get_canremove()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_CANREMOVE_OFFSET))(this);
+		}
+
+		::System::String* get_name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_NAME_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag2_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG2_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean itemtag3_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG3_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid5()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID5_OFFSET))(this);
+		}
+
+		::System::Int32 get_tagnum4()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM4_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BRecipeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRecipeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRecipeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRecipeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean cardpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_CARDPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean itemcardbackpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMCARDBACKPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_itemcardpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMCARDPATH_OFFSET))(this);
+		}
+
+		::System::Boolean itemtag4_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG4_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean itemtag3_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_ITEMTAG3_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::String* get_framepath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_FRAMEPATH_OFFSET))(this);
+		}
+
+		::System::Int32 get_tagnum2()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM2_OFFSET))(this);
+		}
+
+		::System::Int32 get_tagnum5()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM5_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_type()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TYPE_OFFSET))(this);
+		}
+
+		::System::String* get_itemcardbackpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMCARDBACKPATH_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_groupid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_GROUPID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BRecipeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BRecipeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRecipeCfg, ::miHoYo::HYG::ExcelData::BRecipeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_itemnum4()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMNUM4_OFFSET))(this);
+		}
+
+		::System::String* get_itemtag4()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMTAG4_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::ExcelData::BDIYGroupCfg get_DiyGroupCfg()
+		{
+			return ((::miHoYo::HYG::ExcelData::BDIYGroupCfg(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_DIYGROUPCFG_OFFSET))(this);
+		}
+
+		::System::UInt32 get_DIYType()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_DIYTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid2()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID2_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::ExcelData::BIdCfg get_idCfg()
+		{
+			return ((::miHoYo::HYG::ExcelData::BIdCfg(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_IDCFG_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid4()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID4_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BRecipeCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BRecipeCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean framepath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_FRAMEPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 get_tagnum3()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_TAGNUM3_OFFSET))(this);
+		}
+
+		::System::UInt32 get_recipetype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_RECIPETYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRECIPECFG_GET_ITEMID_OFFSET))(this);
+		}
+	};
+}

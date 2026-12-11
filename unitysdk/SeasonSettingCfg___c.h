@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class SeasonSettingCfg_BagAddReasonSwitchEntry;
+namespace System { template <typename T1, typename T2> class Func_2; }
+
+#define SEASONSETTINGCFG___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xCDBF890)
+#define SEASONSETTINGCFG___C__CTOR_OFFSET UNITYSDK_OFFSET(0xCDBF8D0)
+#define SEASONSETTINGCFG___C__NORMALIZEFORSAVE_B__10_0_OFFSET UNITYSDK_OFFSET(0xCDBF8E0)
+#define SEASONSETTINGCFG___C__NORMALIZEFORSAVE_B__10_1_OFFSET UNITYSDK_OFFSET(0xCDBF8F0)
+#define SEASONSETTINGCFG___C__NORMALIZEUINTLIST_B__11_0_OFFSET UNITYSDK_OFFSET(0xCDBF910)
+
+inline static constexpr unsigned int SeasonSettingCfg___c_TypeDefinitionIndex = 16282;
+
+class SeasonSettingCfg___c : public ::System::Object
+{
+public:
+	static ::System::Func_2<::System::UInt32, ::System::UInt32>** StaticGet___9__11_0()
+	{
+		return (::System::Func_2<::System::UInt32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(SeasonSettingCfg___c_TypeDefinitionIndex)->GetStaticField(0x10268, 2);
+	}
+	static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_1()
+	{
+		return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SeasonSettingCfg___c_TypeDefinitionIndex)->GetStaticField(0x10270, 2);
+	}
+	static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_0()
+	{
+		return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(SeasonSettingCfg___c_TypeDefinitionIndex)->GetStaticField(0x10278, 2);
+	}
+	static ::System::Object** StaticGet___9()
+	{
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SeasonSettingCfg___c_TypeDefinitionIndex)->GetStaticField(0x10280, 2);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + SEASONSETTINGCFG___C__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SEASONSETTINGCFG___C__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean _NormalizeForSave_b__10_0(::SeasonSettingCfg_BagAddReasonSwitchEntry* E0AE31CDB5AC59D6)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::SeasonSettingCfg_BagAddReasonSwitchEntry*))((::PBYTE)hIl2Cpp + SEASONSETTINGCFG___C__NORMALIZEFORSAVE_B__10_0_OFFSET))(this, E0AE31CDB5AC59D6);
+	}
+
+	::System::Int32 _NormalizeForSave_b__10_1(::SeasonSettingCfg_BagAddReasonSwitchEntry* E0AE31CDB5AC59D6)
+	{
+		return ((::System::Int32(*)(::PVOID, ::SeasonSettingCfg_BagAddReasonSwitchEntry*))((::PBYTE)hIl2Cpp + SEASONSETTINGCFG___C__NORMALIZEFORSAVE_B__10_1_OFFSET))(this, E0AE31CDB5AC59D6);
+	}
+
+	::System::UInt32 _NormalizeUintList_b__11_0(::System::UInt32 EA22924C70403BEB)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + SEASONSETTINGCFG___C__NORMALIZEUINTLIST_B__11_0_OFFSET))(this, EA22924C70403BEB);
+	}
+};

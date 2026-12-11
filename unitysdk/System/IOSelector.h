@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class IOSelectorJob; }
+
+#define SYSTEM_IOSELECTOR_ADD_OFFSET UNITYSDK_OFFSET(0x14665600)
+
+namespace System
+{
+	inline static constexpr unsigned int IOSelector_TypeDefinitionIndex = 49774;
+
+	class IOSelector : public ::System::Object
+	{
+	public:
+		static ::System::Void Add(::System::IntPtr E60C781D5FF2FD9B, ::System::IOSelectorJob* F879317972E7450D)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::IOSelectorJob*))((::PBYTE)hIl2Cpp + SYSTEM_IOSELECTOR_ADD_OFFSET))(E60C781D5FF2FD9B, F879317972E7450D);
+		}
+	};
+}

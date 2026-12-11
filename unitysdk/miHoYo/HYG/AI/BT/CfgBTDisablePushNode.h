@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/AI/BT/CfgBTLeafNode.h"
+
+namespace miHoYo::HYG::AI::BT { class BehaviourTreeNode; }
+namespace miHoYo::HYG::AI::BT { class BtCreateContext; }
+
+#define MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE_PROTECTEDBUILD_OFFSET UNITYSDK_OFFSET(0xBF27AF0)
+#define MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xBF27AE0)
+#define MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE___IFIXBASEPROXY_PROTECTEDBUILD_OFFSET UNITYSDK_OFFSET(0xBF27BD0)
+
+namespace miHoYo::HYG::AI::BT
+{
+	inline static constexpr unsigned int CfgBTDisablePushNode_TypeDefinitionIndex = 11141;
+
+	class CfgBTDisablePushNode : public ::miHoYo::HYG::AI::BT::CfgBTLeafNode
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE__CTOR_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::AI::BT::BehaviourTreeNode* ProtectedBuild(::miHoYo::HYG::AI::BT::BtCreateContext* B3A520062982CAA4)
+		{
+			return ((::miHoYo::HYG::AI::BT::BehaviourTreeNode*(*)(::PVOID, ::miHoYo::HYG::AI::BT::BtCreateContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE_PROTECTEDBUILD_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::miHoYo::HYG::AI::BT::BehaviourTreeNode* __iFixBaseProxy_ProtectedBuild(::miHoYo::HYG::AI::BT::BtCreateContext* BB578268137759BE)
+		{
+			return ((::miHoYo::HYG::AI::BT::BehaviourTreeNode*(*)(::PVOID, ::miHoYo::HYG::AI::BT::BtCreateContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_CFGBTDISABLEPUSHNODE___IFIXBASEPROXY_PROTECTEDBUILD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

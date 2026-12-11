@@ -1,0 +1,145 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/LevelFlow/SyncMode.h"
+#include "unitysdk/System/Nullable_1.h"
+
+class EE694F786D1909BC;
+namespace Proto { class FinishFlowNotify; }
+namespace Proto { class StartFlowNotify; }
+namespace Proto { class SyncFlowCurNodeNotify; }
+namespace Proto { class UpdateTriggerStateNotify; }
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define EAB35DDC6F62DBE9_A60FF33A6FAF5883_OFFSET UNITYSDK_OFFSET(0xD325560)
+#define EAB35DDC6F62DBE9_A8F69E6D9FC3AE70_OFFSET UNITYSDK_OFFSET(0xD3249A0)
+#define EAB35DDC6F62DBE9_ABA40061272717C2_OFFSET UNITYSDK_OFFSET(0xD3244C0)
+#define EAB35DDC6F62DBE9_ACF14ED119D6858B_OFFSET UNITYSDK_OFFSET(0xD324F80)
+#define EAB35DDC6F62DBE9_AE133C2F93D588A7_OFFSET UNITYSDK_OFFSET(0xD324AA0)
+#define EAB35DDC6F62DBE9_B1765A2C5B4C6B37_OFFSET UNITYSDK_OFFSET(0xD324810)
+#define EAB35DDC6F62DBE9_B2D22A56A93FD54B_OFFSET UNITYSDK_OFFSET(0xD324760)
+#define EAB35DDC6F62DBE9_B585416EE4D0A853_OFFSET UNITYSDK_OFFSET(0xD324E90)
+#define EAB35DDC6F62DBE9_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xD325550)
+#define EAB35DDC6F62DBE9_E256E4048A0256E2_OFFSET UNITYSDK_OFFSET(0xD324D20)
+#define EAB35DDC6F62DBE9_E35BDD27DB816937_OFFSET UNITYSDK_OFFSET(0xD3258F0)
+#define EAB35DDC6F62DBE9_E57028FF1A490738_OFFSET UNITYSDK_OFFSET(0xD325B60)
+#define EAB35DDC6F62DBE9_E9FBE17D08FE3AAF_OFFSET UNITYSDK_OFFSET(0xD3241A0)
+#define EAB35DDC6F62DBE9_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xD324380)
+#define EAB35DDC6F62DBE9_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0xD325620)
+#define EAB35DDC6F62DBE9_F0F87D6872F231F8_OFFSET UNITYSDK_OFFSET(0xD324990)
+#define EAB35DDC6F62DBE9_F24AE325DA7EAF90_OFFSET UNITYSDK_OFFSET(0xD3240D0)
+#define EAB35DDC6F62DBE9_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xD325150)
+#define EAB35DDC6F62DBE9_FD3906B0DECA6880_1_OFFSET UNITYSDK_OFFSET(0xD3259E0)
+#define EAB35DDC6F62DBE9__CTOR_OFFSET UNITYSDK_OFFSET(0xD324E80)
+
+inline static constexpr unsigned int EAB35DDC6F62DBE9_TypeDefinitionIndex = 18085;
+
+class EAB35DDC6F62DBE9
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::System::UInt64, ::EE694F786D1909BC*>* A10A7B780C049253; // 0x20
+	::System::Collections::Generic::List_1<::System::UInt64>* BFA45241D104D56C; // 0x28
+	::System::Action* F5BEFFBC9CA2D3DB; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9__CTOR_OFFSET))(this);
+	}
+
+	::System::UInt64 F24AE325DA7EAF90(::System::UInt64 ACF17A1ED1BC5B42, ::System::Action_1<::System::Boolean>* B14657CECD5DC7FF)
+	{
+		return ((::System::UInt64(*)(::PVOID, ::System::UInt64, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_F24AE325DA7EAF90_OFFSET))(this, ACF17A1ED1BC5B42, B14657CECD5DC7FF);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void ABA40061272717C2(::Proto::UpdateTriggerStateNotify* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::UpdateTriggerStateNotify*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_ABA40061272717C2_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void B2D22A56A93FD54B(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_B2D22A56A93FD54B_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void F0F87D6872F231F8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_F0F87D6872F231F8_OFFSET))(this);
+	}
+
+	::System::UInt64 E9FBE17D08FE3AAF(::System::UInt64 ACF17A1ED1BC5B42, ::System::Nullable_1<::System::UInt64> FACD45542242DFC4, ::miHoYo::HYG::LevelFlow::SyncMode ECD2D994EE5DD5BF, ::System::Action_1<::System::Boolean>* B14657CECD5DC7FF)
+	{
+		return ((::System::UInt64(*)(::PVOID, ::System::UInt64, ::System::Nullable_1<::System::UInt64>, ::miHoYo::HYG::LevelFlow::SyncMode, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_E9FBE17D08FE3AAF_OFFSET))(this, ACF17A1ED1BC5B42, FACD45542242DFC4, ECD2D994EE5DD5BF, B14657CECD5DC7FF);
+	}
+
+	::System::Void A8F69E6D9FC3AE70(::Proto::StartFlowNotify* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::StartFlowNotify*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_A8F69E6D9FC3AE70_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void AE133C2F93D588A7(::System::UInt64 ACF17A1ED1BC5B42, ::System::Action_1<::System::UInt64>* BE338B5A0126E7A7, ::System::Action_1<::System::Boolean>* B14657CECD5DC7FF)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Action_1<::System::UInt64>*, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_AE133C2F93D588A7_OFFSET))(this, ACF17A1ED1BC5B42, BE338B5A0126E7A7, B14657CECD5DC7FF);
+	}
+
+	::System::Void E256E4048A0256E2(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_E256E4048A0256E2_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void B585416EE4D0A853(::System::Action* B68FE63E3C4511BA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_B585416EE4D0A853_OFFSET))(this, B68FE63E3C4511BA);
+	}
+
+	::System::Void ACF14ED119D6858B(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_ACF14ED119D6858B_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void B1765A2C5B4C6B37(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_B1765A2C5B4C6B37_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void A60FF33A6FAF5883(::Proto::FinishFlowNotify* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::FinishFlowNotify*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_A60FF33A6FAF5883_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void E35BDD27DB816937(::System::Action* B68FE63E3C4511BA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_E35BDD27DB816937_OFFSET))(this, B68FE63E3C4511BA);
+	}
+
+	::System::Void FD3906B0DECA6880_1(::System::UInt64 FACD45542242DFC4, ::System::Int32 F587995595C81441)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_FD3906B0DECA6880_1_OFFSET))(this, FACD45542242DFC4, F587995595C81441);
+	}
+
+	::System::Void E57028FF1A490738(::Proto::SyncFlowCurNodeNotify* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::SyncFlowCurNodeNotify*))((::PBYTE)hIl2Cpp + EAB35DDC6F62DBE9_E57028FF1A490738_OFFSET))(this, AB86B43DFE29D347);
+	}
+};

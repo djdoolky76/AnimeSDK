@@ -1,0 +1,114 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Rendering/RTHandleProperties.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace UnityEngine::Rendering { class RTHandle; }
+namespace UnityEngine::Rendering { class RTHandleSystem; }
+
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_ALLOCBUFFER_OFFSET UNITYSDK_OFFSET(0x14CC0340)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_CALCULATERATIOAGAINSTMAXSIZE_OFFSET UNITYSDK_OFFSET(0x14CC05B0)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x14CC0010)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14CBFFD0)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GETFRAMERT_OFFSET UNITYSDK_OFFSET(0x14CBFF00)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GETNUMFRAMESALLOCATED_OFFSET UNITYSDK_OFFSET(0x14CBF850)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_MAXHEIGHT_OFFSET UNITYSDK_OFFSET(0x14CC0590)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_MAXWIDTH_OFFSET UNITYSDK_OFFSET(0x14CBF830)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_RTHANDLEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x14CC0550)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RELEASEALL_OFFSET UNITYSDK_OFFSET(0x14CC0060)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RELEASEBUFFER_OFFSET UNITYSDK_OFFSET(0x14CBFD70)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RESETREFERENCESIZE_OFFSET UNITYSDK_OFFSET(0x14CBF800)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_SWAPANDSETREFERENCESIZE_OFFSET UNITYSDK_OFFSET(0x14CBFF90)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_SWAP_OFFSET UNITYSDK_OFFSET(0x14CBF8C0)
+#define UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14CBFCB0)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int BufferedRTHandleSystem_TypeDefinitionIndex = 54377;
+
+	class BufferedRTHandleSystem : public ::System::Object
+	{
+	public:
+		::UnityEngine::Rendering::RTHandleSystem* m_RTHandleSystem; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::Il2CppArray<::UnityEngine::Rendering::RTHandle*>*>* m_RTHandles; // 0x18
+		::System::Boolean m_DisposedValue; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ResetReferenceSize(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RESETREFERENCESIZE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Int32 get_maxWidth()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_MAXWIDTH_OFFSET))(this);
+		}
+
+		::System::Int32 GetNumFramesAllocated(::System::Int32 A2C6C41EA60B7EFA)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GETNUMFRAMESALLOCATED_OFFSET))(this, A2C6C41EA60B7EFA);
+		}
+
+		::System::Void Swap()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_SWAP_OFFSET))(this);
+		}
+
+		::System::Void ReleaseBuffer(::System::Int32 A2C6C41EA60B7EFA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RELEASEBUFFER_OFFSET))(this, A2C6C41EA60B7EFA);
+		}
+
+		::UnityEngine::Rendering::RTHandle* GetFrameRT(::System::Int32 A2C6C41EA60B7EFA, ::System::Int32 E78FB1320DABBB46)
+		{
+			return ((::UnityEngine::Rendering::RTHandle*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GETFRAMERT_OFFSET))(this, A2C6C41EA60B7EFA, E78FB1320DABBB46);
+		}
+
+		::System::Void SwapAndSetReferenceSize(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_SWAPANDSETREFERENCESIZE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void Dispose_1(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_DISPOSE_1_OFFSET))(this, F11C664A89D48698);
+		}
+
+		::System::Void AllocBuffer(::System::Int32 A2C6C41EA60B7EFA, ::System::Func_3<::UnityEngine::Rendering::RTHandleSystem*, ::System::Int32, ::UnityEngine::Rendering::RTHandle*>* FD85DF51F22AC2D2, ::System::Int32 B4800F2F13B63857)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Func_3<::UnityEngine::Rendering::RTHandleSystem*, ::System::Int32, ::UnityEngine::Rendering::RTHandle*>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_ALLOCBUFFER_OFFSET))(this, A2C6C41EA60B7EFA, FD85DF51F22AC2D2, B4800F2F13B63857);
+		}
+
+		::UnityEngine::Rendering::RTHandleProperties get_rtHandleProperties()
+		{
+			return ((::UnityEngine::Rendering::RTHandleProperties(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_RTHANDLEPROPERTIES_OFFSET))(this);
+		}
+
+		::System::Void ReleaseAll()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_RELEASEALL_OFFSET))(this);
+		}
+
+		::System::Int32 get_maxHeight()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_GET_MAXHEIGHT_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 CalculateRatioAgainstMaxSize(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BUFFEREDRTHANDLESYSTEM_CALCULATERATIOAGAINSTMAXSIZE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+	};
+}

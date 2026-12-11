@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/CommonEntityInterfaceComponent.h"
+
+class A31361E991C8D372;
+class A6C2DAD2647270AD;
+class FD9AF466F351737B;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define B923712DE3462EDE_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xAA163E0)
+#define B923712DE3462EDE_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xAA16BD0)
+#define B923712DE3462EDE_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xAA16520)
+#define B923712DE3462EDE_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xAA16920)
+#define B923712DE3462EDE_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xAA167B0)
+#define B923712DE3462EDE_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xAA167C0)
+#define B923712DE3462EDE__CTOR_OFFSET UNITYSDK_OFFSET(0xAA16910)
+
+inline static constexpr unsigned int B923712DE3462EDE_TypeDefinitionIndex = 3748;
+
+class B923712DE3462EDE : public ::miHoYo::HYG::Entities::CommonEntityInterfaceComponent
+{
+public:
+	::FD9AF466F351737B* BBA7DF558EE93051; // 0xA0
+	::A31361E991C8D372* FA82FB331DBC7427; // 0xA8
+	::A6C2DAD2647270AD* F2954337467A90D1; // 0xB0
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B923712DE3462EDE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B923712DE3462EDE_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B923712DE3462EDE_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + B923712DE3462EDE_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B923712DE3462EDE_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + B923712DE3462EDE_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B923712DE3462EDE_B733EEAA29E5306F_OFFSET))(this);
+	}
+};

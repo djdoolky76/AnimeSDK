@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class AkDeviceDescription;
+
+#define AKDEVICEDESCRIPTIONARRAY_CLONEINTOREFERENCEFROMINTPTR_OFFSET UNITYSDK_OFFSET(0x6113340)
+#define AKDEVICEDESCRIPTIONARRAY_CREATENEWREFERENCEFROMINTPTR_OFFSET UNITYSDK_OFFSET(0x6113300)
+#define AKDEVICEDESCRIPTIONARRAY_DEFAULTCONSTRUCTATINTPTR_OFFSET UNITYSDK_OFFSET(0x6113440)
+#define AKDEVICEDESCRIPTIONARRAY_GET_STRUCTURESIZE_OFFSET UNITYSDK_OFFSET(0x61133D0)
+#define AKDEVICEDESCRIPTIONARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x6113270)
+
+inline static constexpr unsigned int AkDeviceDescriptionArray_TypeDefinitionIndex = 55848;
+
+class AkDeviceDescriptionArray
+{
+public:
+	::System::Void _ctor(::System::Int32 A8641AFB2F850245)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AKDEVICEDESCRIPTIONARRAY__CTOR_OFFSET))(this, A8641AFB2F850245);
+	}
+
+	::AkDeviceDescription* CreateNewReferenceFromIntPtr(::System::IntPtr EB1C54802FD3D52D)
+	{
+		return ((::AkDeviceDescription*(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKDEVICEDESCRIPTIONARRAY_CREATENEWREFERENCEFROMINTPTR_OFFSET))(this, EB1C54802FD3D52D);
+	}
+
+	::System::Void CloneIntoReferenceFromIntPtr(::System::IntPtr EB1C54802FD3D52D, ::AkDeviceDescription* EA7DFFDE8620248D)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::AkDeviceDescription*))((::PBYTE)hIl2Cpp + AKDEVICEDESCRIPTIONARRAY_CLONEINTOREFERENCEFROMINTPTR_OFFSET))(this, EB1C54802FD3D52D, EA7DFFDE8620248D);
+	}
+
+	::System::Int32 get_StructureSize()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDEVICEDESCRIPTIONARRAY_GET_STRUCTURESIZE_OFFSET))(this);
+	}
+
+	::System::Void DefaultConstructAtIntPtr(::System::IntPtr EB1C54802FD3D52D)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKDEVICEDESCRIPTIONARRAY_DEFAULTCONSTRUCTATINTPTR_OFFSET))(this, EB1C54802FD3D52D);
+	}
+};

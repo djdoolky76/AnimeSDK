@@ -1,0 +1,137 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueTuple_2.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/Unity/Collections/Allocator.h"
+#include "unitysdk/Unity/Collections/NativeArray_1.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/BuddyAllocation.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/BuddyAllocator_Header.h"
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_ALIGNFORWARD_OFFSET UNITYSDK_OFFSET(0x14EEFDD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14EEFDF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREEMASKINDICES_OFFSET UNITYSDK_OFFSET(0x14EEF750)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREEMASKS_OFFSET UNITYSDK_OFFSET(0x14EEFB70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREE_OFFSET UNITYSDK_OFFSET(0x14EEFE20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKCOUNTS_OFFSET UNITYSDK_OFFSET(0x14EEFB50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKINDICESSTORAGE_OFFSET UNITYSDK_OFFSET(0x14EEF7E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKSSTORAGE_OFFSET UNITYSDK_OFFSET(0x14EEFFF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_HEADER_OFFSET UNITYSDK_OFFSET(0x14EEF800)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_LEVELCOUNT_OFFSET UNITYSDK_OFFSET(0x14EEF890)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELLENGTH64_OFFSET UNITYSDK_OFFSET(0x14EEF860)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELLENGTH_OFFSET UNITYSDK_OFFSET(0x14EEFFD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELOFFSET64_OFFSET UNITYSDK_OFFSET(0x14EEF810)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELOFFSET_OFFSET UNITYSDK_OFFSET(0x14EEF8B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_POW2N_OFFSET UNITYSDK_OFFSET(0x14EEF8A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_POW2_OFFSET UNITYSDK_OFFSET(0x14EEFC00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_PTRADD_OFFSET UNITYSDK_OFFSET(0x14EEFFE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_TRYALLOCATE_OFFSET UNITYSDK_OFFSET(0x14EEF8E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x14EEFC10)
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int BuddyAllocator_TypeDefinitionIndex = 48354;
+
+	struct alignas(8) BuddyAllocator
+	{
+		::PVOID m_Data; // 0x10
+		::System::ValueTuple_2<::System::Int32, ::System::Int32> m_ActiveFreeMaskCounts; // 0x18
+		::System::ValueTuple_2<::System::Int32, ::System::Int32> m_FreeMasksStorage; // 0x20
+		::System::ValueTuple_2<::System::Int32, ::System::Int32> m_FreeMaskIndicesStorage; // 0x28
+		::Unity::Collections::Allocator m_Allocator; // 0x30
+
+		::System::Void _ctor(::System::Int32 B6696C56D90189C5, ::System::Int32 EA398133AF86D0DE, ::Unity::Collections::Allocator FD85DF51F22AC2D2, ::System::Int32 FFC5BE58E94613D8)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::Unity::Collections::Allocator, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR__CTOR_OFFSET))(this, B6696C56D90189C5, EA398133AF86D0DE, FD85DF51F22AC2D2, FFC5BE58E94613D8);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::Int32> FreeMaskIndices(::System::Int32 B87F71C1D8C0A03E)
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Int32>(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREEMASKINDICES_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::Int32 get_levelCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_LEVELCOUNT_OFFSET))(this);
+		}
+
+		static ::System::Int32 LevelLength64(::System::Int32 B87F71C1D8C0A03E, ::System::Int32 EA398133AF86D0DE)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELLENGTH64_OFFSET))(B87F71C1D8C0A03E, EA398133AF86D0DE);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::Int32> get_freeMaskIndicesStorage()
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Int32>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKINDICESSTORAGE_OFFSET))(this);
+		}
+
+		static ::System::Int32 LevelOffset64(::System::Int32 B87F71C1D8C0A03E, ::System::Int32 EA398133AF86D0DE)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELOFFSET64_OFFSET))(B87F71C1D8C0A03E, EA398133AF86D0DE);
+		}
+
+		::System::Boolean TryAllocate(::System::Int32 A1FB432EFF531560, ::UnityEngine::Rendering::Universal::BuddyAllocation& ADD5F125E100AECE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::UnityEngine::Rendering::Universal::BuddyAllocation&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_TRYALLOCATE_OFFSET))(this, A1FB432EFF531560, ADD5F125E100AECE);
+		}
+
+		::UnityEngine::Rendering::Universal::BuddyAllocator_Header& get_header()
+		{
+			return ((::UnityEngine::Rendering::Universal::BuddyAllocator_Header&(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_HEADER_OFFSET))(this);
+		}
+
+		static ::System::Int32 LevelOffset(::System::Int32 B87F71C1D8C0A03E, ::System::Int32 EA398133AF86D0DE)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELOFFSET_OFFSET))(B87F71C1D8C0A03E, EA398133AF86D0DE);
+		}
+
+		static ::System::Int32 AlignForward(::System::Int32 A9B543FB0CE9D405, ::System::Int32 E2064D9C78BDBE44)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_ALIGNFORWARD_OFFSET))(A9B543FB0CE9D405, E2064D9C78BDBE44);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_DISPOSE_OFFSET))(this);
+		}
+
+		static ::System::Int32 Pow2(::System::Int32 FE6160C56CD6FF71)
+		{
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_POW2_OFFSET))(FE6160C56CD6FF71);
+		}
+
+		::System::Void Free(::UnityEngine::Rendering::Universal::BuddyAllocation ADD5F125E100AECE)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::BuddyAllocation))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREE_OFFSET))(this, ADD5F125E100AECE);
+		}
+
+		static ::System::Int32 LevelLength(::System::Int32 B87F71C1D8C0A03E, ::System::Int32 EA398133AF86D0DE)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_LEVELLENGTH_OFFSET))(B87F71C1D8C0A03E, EA398133AF86D0DE);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::Int32> get_freeMaskCounts()
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Int32>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKCOUNTS_OFFSET))(this);
+		}
+
+		static ::PVOID PtrAdd(::PVOID B1A3E144B1059284, ::System::Int32 E3FEC88589E9A39C)
+		{
+			return ((::PVOID(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_PTRADD_OFFSET))(B1A3E144B1059284, E3FEC88589E9A39C);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::UInt64> get_freeMasksStorage()
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::UInt64>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_GET_FREEMASKSSTORAGE_OFFSET))(this);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::UInt64> FreeMasks(::System::Int32 B87F71C1D8C0A03E)
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::UInt64>(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_FREEMASKS_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		static ::System::Int32 Pow2N(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 FE6160C56CD6FF71)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_BUDDYALLOCATOR_POW2N_OFFSET))(EFF1A49B2A0B062F, FE6160C56CD6FF71);
+		}
+	};
+}

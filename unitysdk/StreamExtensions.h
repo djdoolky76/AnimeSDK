@@ -1,0 +1,297 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/Guid.h"
+
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::IO { class Stream; }
+
+#define STREAMEXTENSIONS_READBOOLEAN_1_OFFSET UNITYSDK_OFFSET(0xA560E50)
+#define STREAMEXTENSIONS_READBOOLEAN_OFFSET UNITYSDK_OFFSET(0xA55E3A0)
+#define STREAMEXTENSIONS_READBYTE_OFFSET UNITYSDK_OFFSET(0xA55E540)
+#define STREAMEXTENSIONS_READCHAR_OFFSET UNITYSDK_OFFSET(0xA55E600)
+#define STREAMEXTENSIONS_READDOUBLE_1_OFFSET UNITYSDK_OFFSET(0xA561B70)
+#define STREAMEXTENSIONS_READDOUBLE_OFFSET UNITYSDK_OFFSET(0xA5606E0)
+#define STREAMEXTENSIONS_READGUID_OFFSET UNITYSDK_OFFSET(0xA5610C0)
+#define STREAMEXTENSIONS_READINT16_OFFSET UNITYSDK_OFFSET(0xA5603C0)
+#define STREAMEXTENSIONS_READINT32_1_OFFSET UNITYSDK_OFFSET(0xA540480)
+#define STREAMEXTENSIONS_READINT32_OFFSET UNITYSDK_OFFSET(0xA561230)
+#define STREAMEXTENSIONS_READINT64_1_OFFSET UNITYSDK_OFFSET(0xA561F90)
+#define STREAMEXTENSIONS_READINT64_OFFSET UNITYSDK_OFFSET(0xA560A30)
+#define STREAMEXTENSIONS_READLEN_OFFSET UNITYSDK_OFFSET(0xA55FDA0)
+#define STREAMEXTENSIONS_READSBYTE_OFFSET UNITYSDK_OFFSET(0xA561500)
+#define STREAMEXTENSIONS_READSINGLE_1_OFFSET UNITYSDK_OFFSET(0xA561700)
+#define STREAMEXTENSIONS_READSINGLE_OFFSET UNITYSDK_OFFSET(0xA5615C0)
+#define STREAMEXTENSIONS_READSTRING_OFFSET UNITYSDK_OFFSET(0xA55FFE0)
+#define STREAMEXTENSIONS_READTYPE_1_OFFSET UNITYSDK_OFFSET(0xA5605A0)
+#define STREAMEXTENSIONS_READTYPE_OFFSET UNITYSDK_OFFSET(0xA5604F0)
+#define STREAMEXTENSIONS_READUINT16_OFFSET UNITYSDK_OFFSET(0xA561CB0)
+#define STREAMEXTENSIONS_READUINT32_1_OFFSET UNITYSDK_OFFSET(0xA5618A0)
+#define STREAMEXTENSIONS_READUINT32_OFFSET UNITYSDK_OFFSET(0xA55E8D0)
+#define STREAMEXTENSIONS_READUINT64_OFFSET UNITYSDK_OFFSET(0xA5405B0)
+#define STREAMEXTENSIONS_WRITEBOOLEAN_1_OFFSET UNITYSDK_OFFSET(0xA5619D0)
+#define STREAMEXTENSIONS_WRITEBOOLEAN_OFFSET UNITYSDK_OFFSET(0xA5613D0)
+#define STREAMEXTENSIONS_WRITEBYTE_OFFSET UNITYSDK_OFFSET(0xA5602F0)
+#define STREAMEXTENSIONS_WRITECHAR_OFFSET UNITYSDK_OFFSET(0xA560B70)
+#define STREAMEXTENSIONS_WRITEDOUBLE_1_OFFSET UNITYSDK_OFFSET(0xA561DE0)
+#define STREAMEXTENSIONS_WRITEDOUBLE_OFFSET UNITYSDK_OFFSET(0xA560F80)
+#define STREAMEXTENSIONS_WRITEGUID_OFFSET UNITYSDK_OFFSET(0xA560880)
+#define STREAMEXTENSIONS_WRITEINT16_OFFSET UNITYSDK_OFFSET(0xA55E130)
+#define STREAMEXTENSIONS_WRITEINT32_1_OFFSET UNITYSDK_OFFSET(0xA55FE40)
+#define STREAMEXTENSIONS_WRITEINT32_OFFSET UNITYSDK_OFFSET(0xA53FA10)
+#define STREAMEXTENSIONS_WRITEINT64_1_OFFSET UNITYSDK_OFFSET(0xA55FC70)
+#define STREAMEXTENSIONS_WRITEINT64_OFFSET UNITYSDK_OFFSET(0xA55EE70)
+#define STREAMEXTENSIONS_WRITELEN_1_OFFSET UNITYSDK_OFFSET(0xA53F960)
+#define STREAMEXTENSIONS_WRITELEN_OFFSET UNITYSDK_OFFSET(0xA53FC70)
+#define STREAMEXTENSIONS_WRITEOBJECT_OFFSET UNITYSDK_OFFSET(0xA55F010)
+#define STREAMEXTENSIONS_WRITESBYTE_OFFSET UNITYSDK_OFFSET(0xA55F940)
+#define STREAMEXTENSIONS_WRITESINGLE_1_OFFSET UNITYSDK_OFFSET(0xA560CA0)
+#define STREAMEXTENSIONS_WRITESINGLE_OFFSET UNITYSDK_OFFSET(0xA55E260)
+#define STREAMEXTENSIONS_WRITESTRING_OFFSET UNITYSDK_OFFSET(0xA55EA70)
+#define STREAMEXTENSIONS_WRITETYPE_OFFSET UNITYSDK_OFFSET(0xA53F6E0)
+#define STREAMEXTENSIONS_WRITEUINT16_OFFSET UNITYSDK_OFFSET(0xA55FA10)
+#define STREAMEXTENSIONS_WRITEUINT32_1_OFFSET UNITYSDK_OFFSET(0xA55FB40)
+#define STREAMEXTENSIONS_WRITEUINT32_OFFSET UNITYSDK_OFFSET(0xA55E730)
+#define STREAMEXTENSIONS_WRITEUINT64_OFFSET UNITYSDK_OFFSET(0xA53FB40)
+
+inline static constexpr unsigned int StreamExtensions_TypeDefinitionIndex = 25281;
+
+class StreamExtensions : public ::System::Object
+{
+public:
+	static ::System::Void WriteInt16(::System::IO::Stream* EB30153A0677D6FC, ::System::Int16 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int16))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEINT16_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteSingle(::System::IO::Stream* EB30153A0677D6FC, ::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Single))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITESINGLE_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Boolean ReadBoolean(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Boolean(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READBOOLEAN_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+
+	static ::System::Byte ReadByte(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Byte(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READBYTE_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Char ReadChar(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Char(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READCHAR_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteUInt32(::System::IO::Stream* EB30153A0677D6FC, ::System::UInt32 E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::UInt32, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEUINT32_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::UInt32 ReadUInt32(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::UInt32(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READUINT32_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+
+	static ::System::Void WriteString(::System::IO::Stream* EB30153A0677D6FC, ::System::String* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::String*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITESTRING_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteInt64(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int64, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEINT64_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::Void WriteObject(::System::IO::Stream* EB30153A0677D6FC, ::System::Object* E6305A864FEE47A4, ::System::Type* F001312809ED3B48)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Object*, ::System::Type*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEOBJECT_OFFSET))(EB30153A0677D6FC, E6305A864FEE47A4, F001312809ED3B48);
+	}
+
+	static ::System::Void WriteUInt32_1(::System::IO::Stream* EB30153A0677D6FC, ::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::UInt32))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEUINT32_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Int32 ReadLen(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Int32(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READLEN_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteLen(::System::IO::Stream* EB30153A0677D6FC, ::System::Int32 E79DE4D13BA0C0E0, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int32, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITELEN_OFFSET))(EB30153A0677D6FC, E79DE4D13BA0C0E0, AF78CCBDE604A425);
+	}
+
+	static ::System::String* ReadString(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::String*(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READSTRING_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteByte(::System::IO::Stream* EB30153A0677D6FC, ::System::Byte E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Byte))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEBYTE_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Int16 ReadInt16(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Int16(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READINT16_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteUInt64(::System::IO::Stream* EB30153A0677D6FC, ::System::UInt64 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::UInt64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEUINT64_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Type* ReadType(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Type*(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READTYPE_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Double ReadDouble(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Double(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READDOUBLE_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+
+	static ::System::Void WriteGuid(::System::IO::Stream* EB30153A0677D6FC, ::System::Guid E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Guid))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEGUID_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteInt64_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEINT64_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteType(::System::IO::Stream* EB30153A0677D6FC, ::System::Type* F001312809ED3B48)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Type*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITETYPE_OFFSET))(EB30153A0677D6FC, F001312809ED3B48);
+	}
+
+	static ::System::Int64 ReadInt64(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Int64(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READINT64_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteUInt16(::System::IO::Stream* EB30153A0677D6FC, ::System::UInt16 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::UInt16))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEUINT16_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteChar(::System::IO::Stream* EB30153A0677D6FC, ::System::Char E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Char))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITECHAR_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteSingle_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Single E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Single, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITESINGLE_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::Boolean ReadBoolean_1(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Boolean(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READBOOLEAN_1_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteInt32(::System::IO::Stream* EB30153A0677D6FC, ::System::Int32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int32))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEINT32_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteDouble(::System::IO::Stream* EB30153A0677D6FC, ::System::Double E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Double))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEDOUBLE_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Guid ReadGuid(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Guid(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READGUID_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Int32 ReadInt32(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Int32(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READINT32_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+
+	static ::System::Void WriteBoolean(::System::IO::Stream* EB30153A0677D6FC, ::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Boolean))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEBOOLEAN_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::Void WriteSByte(::System::IO::Stream* EB30153A0677D6FC, ::System::SByte E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::SByte))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITESBYTE_OFFSET))(EB30153A0677D6FC, E195662459BB85EA);
+	}
+
+	static ::System::SByte ReadSByte(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::SByte(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READSBYTE_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Single ReadSingle(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Single(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READSINGLE_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteInt32_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int32 E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int32, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEINT32_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::Int32 ReadInt32_1(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Int32(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READINT32_1_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Single ReadSingle_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Single(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READSINGLE_1_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+
+	static ::System::UInt32 ReadUInt32_1(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::UInt32(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READUINT32_1_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Void WriteBoolean_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Boolean E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Boolean, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEBOOLEAN_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::Void WriteLen_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int32 E79DE4D13BA0C0E0)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Int32))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITELEN_1_OFFSET))(EB30153A0677D6FC, E79DE4D13BA0C0E0);
+	}
+
+	static ::System::Double ReadDouble_1(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::Double(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READDOUBLE_1_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::UInt16 ReadUInt16(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::UInt16(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READUINT16_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Type* ReadType_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int32& B767217424AE09C1)
+	{
+		return ((::System::Type*(*)(::System::IO::Stream*, ::System::Int32&))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READTYPE_1_OFFSET))(EB30153A0677D6FC, B767217424AE09C1);
+	}
+
+	static ::System::Void WriteDouble_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Double E195662459BB85EA, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::System::IO::Stream*, ::System::Double, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_WRITEDOUBLE_1_OFFSET))(EB30153A0677D6FC, E195662459BB85EA, AF78CCBDE604A425);
+	}
+
+	static ::System::UInt64 ReadUInt64(::System::IO::Stream* EB30153A0677D6FC)
+	{
+		return ((::System::UInt64(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READUINT64_OFFSET))(EB30153A0677D6FC);
+	}
+
+	static ::System::Int64 ReadInt64_1(::System::IO::Stream* EB30153A0677D6FC, ::System::Int64 AF78CCBDE604A425)
+	{
+		return ((::System::Int64(*)(::System::IO::Stream*, ::System::Int64))((::PBYTE)hIl2Cpp + STREAMEXTENSIONS_READINT64_1_OFFSET))(EB30153A0677D6FC, AF78CCBDE604A425);
+	}
+};

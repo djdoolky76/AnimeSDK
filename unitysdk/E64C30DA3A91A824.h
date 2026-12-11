@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class EC2E6EC39B726FAD;
+namespace miHoYo::HYG::Entities { class EntityInterfaceComponent; }
+
+#define E64C30DA3A91A824_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0x88BB5D0)
+#define E64C30DA3A91A824_B6D2684ADD1E9994_OFFSET UNITYSDK_OFFSET(0x88BB760)
+#define E64C30DA3A91A824_BAEA7504BA9E4F9B_OFFSET UNITYSDK_OFFSET(0x88BB5C0)
+
+inline static constexpr unsigned int E64C30DA3A91A824_TypeDefinitionIndex = 19559;
+
+struct alignas(8) E64C30DA3A91A824
+{
+	::EC2E6EC39B726FAD* F3CF55BEF90CFF0E; // 0x10
+
+	::EC2E6EC39B726FAD* BAEA7504BA9E4F9B()
+	{
+		return ((::EC2E6EC39B726FAD*(*)(::PVOID))((::PBYTE)hIl2Cpp + E64C30DA3A91A824_BAEA7504BA9E4F9B_OFFSET))(this);
+	}
+
+	::System::Boolean A7534EF53CEEEB06(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*))((::PBYTE)hIl2Cpp + E64C30DA3A91A824_A7534EF53CEEEB06_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::Void B6D2684ADD1E9994(::EC2E6EC39B726FAD* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::EC2E6EC39B726FAD*))((::PBYTE)hIl2Cpp + E64C30DA3A91A824_B6D2684ADD1E9994_OFFSET))(this, E195662459BB85EA);
+	}
+};

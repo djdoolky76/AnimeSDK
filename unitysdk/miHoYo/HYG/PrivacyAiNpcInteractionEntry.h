@@ -1,0 +1,85 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/BaseSettingEntry.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_CANSWITCHTO_OFFSET UNITYSDK_OFFSET(0xD4734C0)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_CLAMPDISPLAYSWITCH_OFFSET UNITYSDK_OFFSET(0xD473100)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD473330)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ISPARENTALAIALLOWED_OFFSET UNITYSDK_OFFSET(0xD4731B0)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD473770)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ONAPPLY_OFFSET UNITYSDK_OFFSET(0xD4735D0)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_READTRAININGDATACONSENT_OFFSET UNITYSDK_OFFSET(0xD472F60)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xD473820)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_CANSWITCHTO_OFFSET UNITYSDK_OFFSET(0xD472F50)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_CLAMPDISPLAYSWITCH_OFFSET UNITYSDK_OFFSET(0xD4738B0)
+#define MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD473810)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int PrivacyAiNpcInteractionEntry_TypeDefinitionIndex = 18578;
+
+	class PrivacyAiNpcInteractionEntry : public ::miHoYo::HYG::BaseSettingEntry
+	{
+	public:
+		// static const ::System::String* BlockedByParentalAuthTipTextId; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_CanSwitchTo(::System::Boolean BB578268137759BE, ::System::String*& E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_CANSWITCHTO_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		static ::System::Boolean ReadTrainingDataConsent()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_READTRAININGDATACONSENT_OFFSET))();
+		}
+
+		::System::Boolean ClampDisplaySwitch(::System::Boolean E0A452F8CC55D449)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_CLAMPDISPLAYSWITCH_OFFSET))(this, E0A452F8CC55D449);
+		}
+
+		static ::System::Boolean IsParentalAiAllowed()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ISPARENTALAIALLOWED_OFFSET))();
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean CanSwitchTo(::System::Boolean E0A452F8CC55D449, ::System::String*& A3D572EB5D27C5B9)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_CANSWITCHTO_OFFSET))(this, E0A452F8CC55D449, A3D572EB5D27C5B9);
+		}
+
+		::System::Void OnApply(::System::Object* B4CF108738ECB5B7, ::System::Boolean E8AB97AF3D37CA79)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ONAPPLY_OFFSET))(this, B4CF108738ECB5B7, E8AB97AF3D37CA79);
+		}
+
+		::System::Void OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_ClampDisplaySwitch(::System::Boolean BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYAINPCINTERACTIONENTRY___IFIXBASEPROXY_CLAMPDISPLAYSWITCH_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

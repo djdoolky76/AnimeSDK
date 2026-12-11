@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BA638C7C602D7CA1_ColliderType.h"
+#include "unitysdk/System/ValueType.h"
+
+class BE0BF598585CA617_A1B5BA7A83B11929;
+class EA974BC651E87089_E694C5CC6C631856;
+namespace UnityEngine { class GameObject; }
+
+#define BA638C7C602D7CA1_B5ABCB9DB49F5F84_AD287BE2A40FA085_OFFSET UNITYSDK_OFFSET(0xA0DC630)
+
+inline static constexpr unsigned int BA638C7C602D7CA1_B5ABCB9DB49F5F84_TypeDefinitionIndex = 23809;
+
+struct alignas(8) BA638C7C602D7CA1_B5ABCB9DB49F5F84
+{
+	::BA638C7C602D7CA1_ColliderType F001312809ED3B48; // 0x10
+	::System::Byte _padding0[0x4];
+	::BE0BF598585CA617_A1B5BA7A83B11929* E8FBC0421854BD1A; // 0x18
+	::EA974BC651E87089_E694C5CC6C631856* EEE6BE08AB3B9099; // 0x20
+
+	::UnityEngine::GameObject* AD287BE2A40FA085()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + BA638C7C602D7CA1_B5ABCB9DB49F5F84_AD287BE2A40FA085_OFFSET))(this);
+	}
+};

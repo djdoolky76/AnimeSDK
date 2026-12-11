@@ -1,0 +1,532 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::Runtime { class StreamTransferProgressArgs; }
+namespace Amazon::S3 { class ChecksumAlgorithm; }
+namespace Amazon::S3 { class RequestPayer; }
+namespace Amazon::S3 { class ServerSideEncryptionCustomerMethod; }
+namespace System { class String; }
+namespace System { template <typename T> class EventHandler_1; }
+namespace System::IO { class Stream; }
+
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6CC330)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CALCULATECONTENTMD5HEADER_OFFSET UNITYSDK_OFFSET(0xD6CC410)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6CCC80)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD6CC480)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD6CCC50)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD6CCA60)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD6CCC90)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD6CCBA0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEDEFAULTCHECKSUMVALIDATION_OFFSET UNITYSDK_OFFSET(0xD6CCC30)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEMD5STREAM_OFFSET UNITYSDK_OFFSET(0xD6CC6C0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEPAYLOADSIGNING_OFFSET UNITYSDK_OFFSET(0xD6CC8D0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_EXPECT100CONTINUE_OFFSET UNITYSDK_OFFSET(0xD6CCBE0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6CC6F0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_FILEPATH_OFFSET UNITYSDK_OFFSET(0xD6CC440)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_FILEPOSITION_OFFSET UNITYSDK_OFFSET(0xD6CC650)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_INCLUDESHA256HEADER_OFFSET UNITYSDK_OFFSET(0xD6CCC70)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_INPUTSTREAM_OFFSET UNITYSDK_OFFSET(0xD6CCB90)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_ISLASTPART_OFFSET UNITYSDK_OFFSET(0xD6CC490)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_IVSIZE_OFFSET UNITYSDK_OFFSET(0xD6CC4D0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD6CCC60)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_MD5DIGEST_OFFSET UNITYSDK_OFFSET(0xD6CCBF0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD6CC3F0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_PARTSIZE_OFFSET UNITYSDK_OFFSET(0xD6CC990)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD6CC6E0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD6CC500)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD6CCB70)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD6CC460)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_STREAMTRANSFERPROGRESS_OFFSET UNITYSDK_OFFSET(0xD6CCA70)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_UPLOADID_OFFSET UNITYSDK_OFFSET(0xD6CC470)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_USECHUNKENCODING_OFFSET UNITYSDK_OFFSET(0xD6CC5B0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6CC450)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6CC8E0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD6CC420)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD6CC6B0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD6CCC00)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD6CC3C0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD6CC400)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6CC4E0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETFILEPATH_OFFSET UNITYSDK_OFFSET(0xD6CCBC0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETFILEPOSITION_OFFSET UNITYSDK_OFFSET(0xD6CC4A0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETINPUTSTREAM_OFFSET UNITYSDK_OFFSET(0xD6CC4C0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD6CC670)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETMD5DIGEST_OFFSET UNITYSDK_OFFSET(0xD6CC690)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETPARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD6CC320)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETPARTSIZE_OFFSET UNITYSDK_OFFSET(0xD6CC700)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETREQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD6CC9A0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD6CC720)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD6CC3D0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD6CC350)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETUPLOADID_OFFSET UNITYSDK_OFFSET(0xD6CC680)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SETUPFORFILEPATH_OFFSET UNITYSDK_OFFSET(0xD6CC5C0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6CC380)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CALCULATECONTENTMD5HEADER_OFFSET UNITYSDK_OFFSET(0xD6CCB50)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6CC3B0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD6CC340)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD6CC4B0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD6CCB40)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD6CCB80)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD6CCC20)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEDEFAULTCHECKSUMVALIDATION_OFFSET UNITYSDK_OFFSET(0xD6CCB10)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEMD5STREAM_OFFSET UNITYSDK_OFFSET(0xD6CCC10)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEPAYLOADSIGNING_OFFSET UNITYSDK_OFFSET(0xD6CC390)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6CCB30)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_FILEPATH_OFFSET UNITYSDK_OFFSET(0xD6CCBB0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_FILEPOSITION_OFFSET UNITYSDK_OFFSET(0xD69CF40)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_INPUTSTREAM_OFFSET UNITYSDK_OFFSET(0xD6CC3A0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_ISLASTPART_OFFSET UNITYSDK_OFFSET(0xD6CC430)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_IVSIZE_OFFSET UNITYSDK_OFFSET(0xD6CCB20)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD6CC710)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_MD5DIGEST_OFFSET UNITYSDK_OFFSET(0xD6CCC40)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD69CF10)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_PARTSIZE_OFFSET UNITYSDK_OFFSET(0xD69CF20)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD6CC370)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD6CC6D0)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD6CCB60)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD6CCB00)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_STREAMTRANSFERPROGRESS_OFFSET UNITYSDK_OFFSET(0xD6CC510)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_UPLOADID_OFFSET UNITYSDK_OFFSET(0xD6CC660)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_USECHUNKENCODING_OFFSET UNITYSDK_OFFSET(0xD6CCA50)
+#define AMAZON_S3_MODEL_UPLOADPARTREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD69E280)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int UploadPartRequest_TypeDefinitionIndex = 53210;
+
+	class UploadPartRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* _checksumCRC64NVME; // 0x40
+		::System::String* _checksumSHA256; // 0x48
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* serverSideCustomerEncryption; // 0x50
+		::System::String* serverSideEncryptionCustomerProvidedKeyMD5; // 0x58
+		::System::String* md5Digest; // 0x60
+		::System::String* key; // 0x68
+		::System::String* expectedBucketOwner; // 0x70
+		::Amazon::S3::RequestPayer* requestPayer; // 0x78
+		::System::String* _checksumCRC32; // 0x80
+		::System::String* serverSideEncryptionCustomerProvidedKey; // 0x88
+		::Amazon::S3::ChecksumAlgorithm* _checksumAlgorithm; // 0x90
+		::System::String* bucketName; // 0x98
+		::System::IO::Stream* inputStream; // 0xA0
+		::System::String* _checksumSHA1; // 0xA8
+		::System::String* _checksumCRC32C; // 0xB0
+		::System::String* uploadId; // 0xB8
+		::System::String* filePath; // 0xC0
+		::System::Nullable_1<::System::Boolean> _DisableDefaultChecksumValidation_k__BackingField; // 0xC8
+		::System::Nullable_1<::System::Boolean> _DisablePayloadSigning_k__BackingField; // 0xCA
+		::System::Nullable_1<::System::Int64> partSize; // 0xD0
+		::System::Byte _padding0[0x8];
+		::System::Nullable_1<::System::Int64> filePosition; // 0xE0
+		::System::Byte _padding1[0x8];
+		::System::Int32 _IVSize_k__BackingField; // 0xF0
+		::System::Boolean useChunkEncoding; // 0xF4
+		::System::Boolean lastPart; // 0xF5
+		::System::Boolean calculateContentMD5Header; // 0xF6
+		::System::Byte _padding2[0x1];
+		::System::Nullable_1<::System::Int32> partNumber; // 0xF8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetPartNumber()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETPARTNUMBER_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumCRC32C(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC32C_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DisablePayloadSigning(::System::Nullable_1<::System::Boolean> E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Nullable_1<::System::Boolean>))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEPAYLOADSIGNING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_InputStream(::System::IO::Stream* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::Stream*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_INPUTSTREAM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumAlgorithm(::Amazon::S3::ChecksumAlgorithm* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumAlgorithm*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetChecksumSHA1()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMSHA1_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::Int32 get_PartNumber()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_PARTNUMBER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumSHA256()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMSHA256_OFFSET))(this);
+		}
+
+		::System::Boolean get_CalculateContentMD5Header()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CALCULATECONTENTMD5HEADER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC32C()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC32C_OFFSET))(this);
+		}
+
+		::System::Void set_IsLastPart(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_ISLASTPART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_FilePath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_FILEPATH_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::String* get_UploadId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_UPLOADID_OFFSET))(this);
+		}
+
+		::System::String* get_ChecksumCRC32C()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC32C_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsLastPart()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_ISLASTPART_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetFilePosition()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETFILEPOSITION_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumCRC32(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC32_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetInputStream()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETINPUTSTREAM_OFFSET))(this);
+		}
+
+		::System::Int32 get_IVSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_IVSIZE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* get_ServerSideEncryptionCustomerMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionCustomerMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Void set_StreamTransferProgress(::System::EventHandler_1<::Amazon::Runtime::StreamTransferProgressArgs*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::EventHandler_1<::Amazon::Runtime::StreamTransferProgressArgs*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_STREAMTRANSFERPROGRESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_UseChunkEncoding()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_USECHUNKENCODING_OFFSET))(this);
+		}
+
+		::System::Void SetupForFilePath()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SETUPFORFILEPATH_OFFSET))(this);
+		}
+
+		::System::Void set_UploadId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_UPLOADID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetUploadId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETUPLOADID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetMD5Digest()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETMD5DIGEST_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC32()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC32_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::System::Boolean> get_DisableMD5Stream()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEMD5STREAM_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerMethod(::Amazon::S3::ServerSideEncryptionCustomerMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionCustomerMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetPartSize()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETPARTSIZE_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerMethod()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::System::Boolean> get_DisablePayloadSigning()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEPAYLOADSIGNING_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Int64 get_PartSize()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_PARTSIZE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetRequestPayer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETREQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Void set_UseChunkEncoding(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_USECHUNKENCODING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ChecksumCRC64NVME()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC64NVME_OFFSET))(this);
+		}
+
+		::System::Void set_FilePosition(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_FILEPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::EventHandler_1<::Amazon::Runtime::StreamTransferProgressArgs*>* get_StreamTransferProgress()
+		{
+			return ((::System::EventHandler_1<::Amazon::Runtime::StreamTransferProgressArgs*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_STREAMTRANSFERPROGRESS_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DisableDefaultChecksumValidation(::System::Nullable_1<::System::Boolean> E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Nullable_1<::System::Boolean>))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEDEFAULTCHECKSUMVALIDATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IVSize(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_IVSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumCRC64NVME(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMCRC64NVME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CalculateContentMD5Header(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CALCULATECONTENTMD5HEADER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKeyMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumSHA1(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMSHA1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::IO::Stream* get_InputStream()
+		{
+			return ((::System::IO::Stream*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_INPUTSTREAM_OFFSET))(this);
+		}
+
+		::System::String* get_ChecksumSHA256()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMSHA256_OFFSET))(this);
+		}
+
+		::System::Void set_FilePath(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_FILEPATH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetFilePath()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETFILEPATH_OFFSET))(this);
+		}
+
+		::System::Boolean get_Expect100Continue()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_EXPECT100CONTINUE_OFFSET))(this);
+		}
+
+		::System::String* get_MD5Digest()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_MD5DIGEST_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC64NVME()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_ISSETCHECKSUMCRC64NVME_OFFSET))(this);
+		}
+
+		::System::Void set_DisableMD5Stream(::System::Nullable_1<::System::Boolean> E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Nullable_1<::System::Boolean>))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_DISABLEMD5STREAM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumSHA256(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_CHECKSUMSHA256_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Nullable_1<::System::Boolean> get_DisableDefaultChecksumValidation()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_DISABLEDEFAULTCHECKSUMVALIDATION_OFFSET))(this);
+		}
+
+		::System::Void set_MD5Digest(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_MD5DIGEST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ChecksumCRC32()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMCRC32_OFFSET))(this);
+		}
+
+		::System::Void set_PartNumber(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_PARTNUMBER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Int64 get_FilePosition()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_FILEPOSITION_OFFSET))(this);
+		}
+
+		::System::Boolean get_IncludeSHA256Header()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_INCLUDESHA256HEADER_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumAlgorithm* get_ChecksumAlgorithm()
+		{
+			return ((::Amazon::S3::ChecksumAlgorithm*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::String* get_ChecksumSHA1()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_GET_CHECKSUMSHA1_OFFSET))(this);
+		}
+
+		::System::Void set_PartSize(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_UPLOADPARTREQUEST_SET_PARTSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

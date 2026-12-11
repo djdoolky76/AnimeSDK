@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Entities/SelectGridMode.h"
+
+class E8E5B599C423B3E1;
+namespace miHoYo::HYG::Entities { class GameplayUtilities_Shovel_ShovelAtom; }
+
+#define AAE0FD6B8E204406_A942FC69A382AA8E_OFFSET UNITYSDK_OFFSET(0xB514050)
+#define AAE0FD6B8E204406_AA5EFFA221680443_OFFSET UNITYSDK_OFFSET(0xB514100)
+#define AAE0FD6B8E204406_BA65B1D1D8B7F13C_OFFSET UNITYSDK_OFFSET(0xB5141A0)
+#define AAE0FD6B8E204406_E66B0C0FD3AF5A6C_OFFSET UNITYSDK_OFFSET(0xB5144B0)
+#define AAE0FD6B8E204406_E70E0259F139A988_OFFSET UNITYSDK_OFFSET(0xB5144A0)
+#define AAE0FD6B8E204406_E8E1BC719187BAD6_OFFSET UNITYSDK_OFFSET(0xB514270)
+#define AAE0FD6B8E204406_F479B6D91AD6017C_OFFSET UNITYSDK_OFFSET(0xB514550)
+#define AAE0FD6B8E204406_F50D61D4C5AEB1E9_OFFSET UNITYSDK_OFFSET(0xB514350)
+#define AAE0FD6B8E204406_F50EDD9632C8A4FA_OFFSET UNITYSDK_OFFSET(0xB5143F0)
+#define AAE0FD6B8E204406__CTOR_OFFSET UNITYSDK_OFFSET(0xB5145F0)
+
+inline static constexpr unsigned int AAE0FD6B8E204406_TypeDefinitionIndex = 7756;
+
+class AAE0FD6B8E204406 : public ::System::Object
+{
+public:
+	::E8E5B599C423B3E1* ED68A360C1883881; // 0x10
+	::miHoYo::HYG::Entities::Entity AC80182A0CF06268; // 0x18
+	::miHoYo::HYG::Entities::SelectGridMode E316156B3B50EE88; // 0x28
+
+	::System::Void _ctor(::E8E5B599C423B3E1* B57A48BA7F25F541, ::miHoYo::HYG::Entities::Entity E066A3A7FCE3DFA2)
+	{
+		return ((::System::Void(*)(::PVOID, ::E8E5B599C423B3E1*, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406__CTOR_OFFSET))(this, B57A48BA7F25F541, E066A3A7FCE3DFA2);
+	}
+
+	::System::Void A942FC69A382AA8E()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_A942FC69A382AA8E_OFFSET))(this);
+	}
+
+	::System::Void AA5EFFA221680443()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_AA5EFFA221680443_OFFSET))(this);
+	}
+
+	::System::Void BA65B1D1D8B7F13C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_BA65B1D1D8B7F13C_OFFSET))(this);
+	}
+
+	::System::Void E8E1BC719187BAD6(::miHoYo::HYG::Entities::SelectGridMode BE07DDE78696B027)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::SelectGridMode))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_E8E1BC719187BAD6_OFFSET))(this, BE07DDE78696B027);
+	}
+
+	::System::Void F50D61D4C5AEB1E9(::miHoYo::HYG::Entities::GameplayUtilities_Shovel_ShovelAtom* B9794746875DCEA6)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::GameplayUtilities_Shovel_ShovelAtom*))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_F50D61D4C5AEB1E9_OFFSET))(this, B9794746875DCEA6);
+	}
+
+	::System::Void F50EDD9632C8A4FA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_F50EDD9632C8A4FA_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Entities::SelectGridMode E70E0259F139A988()
+	{
+		return ((::miHoYo::HYG::Entities::SelectGridMode(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_E70E0259F139A988_OFFSET))(this);
+	}
+
+	::System::Void E66B0C0FD3AF5A6C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_E66B0C0FD3AF5A6C_OFFSET))(this);
+	}
+
+	::System::Void F479B6D91AD6017C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAE0FD6B8E204406_F479B6D91AD6017C_OFFSET))(this);
+	}
+};

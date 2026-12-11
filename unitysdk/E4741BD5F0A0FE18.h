@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define E4741BD5F0A0FE18_A3AA5E9E14E9ACEF_OFFSET UNITYSDK_OFFSET(0x9884140)
+#define E4741BD5F0A0FE18_BA1BA05618137D32_OFFSET UNITYSDK_OFFSET(0x9883DD0)
+#define E4741BD5F0A0FE18_E4389C1B3053126D_OFFSET UNITYSDK_OFFSET(0x9883F20)
+#define E4741BD5F0A0FE18_E763F9767CF1BCCF_OFFSET UNITYSDK_OFFSET(0x9883FD0)
+#define E4741BD5F0A0FE18_F9F7B2FD87445509_OFFSET UNITYSDK_OFFSET(0x9883D20)
+#define E4741BD5F0A0FE18_FE8E216C1F191B7D_OFFSET UNITYSDK_OFFSET(0x9884160)
+#define E4741BD5F0A0FE18__CTOR_OFFSET UNITYSDK_OFFSET(0x9883F40)
+
+inline static constexpr unsigned int E4741BD5F0A0FE18_TypeDefinitionIndex = 21922;
+
+class E4741BD5F0A0FE18 : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::System::Object*>* AAADE4010A7742DF; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F9F7B2FD87445509()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_F9F7B2FD87445509_OFFSET))(this);
+	}
+
+	::System::Boolean BA1BA05618137D32(::System::Int64 B1351897F5360FAA, ::System::Int32 EA1E3C2C7691950C, ::System::Int32 E60C781D5FF2FD9B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Int64, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_BA1BA05618137D32_OFFSET))(this, B1351897F5360FAA, EA1E3C2C7691950C, E60C781D5FF2FD9B);
+	}
+
+	::System::Int32 E4389C1B3053126D()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_E4389C1B3053126D_OFFSET))(this);
+	}
+
+	::System::Void E763F9767CF1BCCF(::System::Int64 B1B9C9AC6E2B2584)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_E763F9767CF1BCCF_OFFSET))(this, B1B9C9AC6E2B2584);
+	}
+
+	::System::Boolean A3AA5E9E14E9ACEF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_A3AA5E9E14E9ACEF_OFFSET))(this);
+	}
+
+	::System::Void FE8E216C1F191B7D(::System::Int32 E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + E4741BD5F0A0FE18_FE8E216C1F191B7D_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

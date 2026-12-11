@@ -1,0 +1,230 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceResponse.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class RequestCharged; }
+namespace Amazon::S3::Model { class MultipartUpload; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD7398E0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_COMMONPREFIXES_OFFSET UNITYSDK_OFFSET(0xD7395D0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_DELIMITER_OFFSET UNITYSDK_OFFSET(0xD7394E0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD71A7D0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_KEYMARKER_OFFSET UNITYSDK_OFFSET(0xD739860)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_MAXUPLOADS_OFFSET UNITYSDK_OFFSET(0xD739450)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_MULTIPARTUPLOADS_OFFSET UNITYSDK_OFFSET(0xD739880)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_NEXTKEYMARKER_OFFSET UNITYSDK_OFFSET(0xD739410)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_NEXTUPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD7394D0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD7394C0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD739470)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_UPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD739460)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD739430)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD7398A0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETKEYMARKER_OFFSET UNITYSDK_OFFSET(0xD739420)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETMAXUPLOADS_OFFSET UNITYSDK_OFFSET(0xD739440)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETNEXTKEYMARKER_OFFSET UNITYSDK_OFFSET(0xD7398B0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETNEXTUPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD739500)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETREQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD739520)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETUPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD7394A0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD739870)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_COMMONPREFIXES_OFFSET UNITYSDK_OFFSET(0xD739830)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_DELIMITER_OFFSET UNITYSDK_OFFSET(0xD7398C0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD739490)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_KEYMARKER_OFFSET UNITYSDK_OFFSET(0xD739850)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_MAXUPLOADS_OFFSET UNITYSDK_OFFSET(0xD7394F0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_MULTIPARTUPLOADS_OFFSET UNITYSDK_OFFSET(0xD7398D0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_NEXTKEYMARKER_OFFSET UNITYSDK_OFFSET(0xD739480)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_NEXTUPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD739890)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD739510)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD739840)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_UPLOADIDMARKER_OFFSET UNITYSDK_OFFSET(0xD7394B0)
+#define AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0xD7395E0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int ListMultipartUploadsResponse_TypeDefinitionIndex = 53457;
+
+	class ListMultipartUploadsResponse : public ::Amazon::Runtime::AmazonWebServiceResponse
+	{
+	public:
+		::System::String* nextKeyMarker; // 0x28
+		::System::String* delimiter; // 0x30
+		::Amazon::S3::RequestCharged* _requestCharged; // 0x38
+		::System::String* keyMarker; // 0x40
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::MultipartUpload*>* multipartUploads; // 0x48
+		::System::String* _bucketName; // 0x50
+		::System::String* uploadIdMarker; // 0x58
+		::System::String* prefix; // 0x60
+		::System::String* nextUploadIdMarker; // 0x68
+		::System::Collections::Generic::List_1<::System::String*>* commonPrefixes; // 0x70
+		::System::Nullable_1<::System::Boolean> isTruncated; // 0x78
+		::System::Nullable_1<::System::Int32> maxUploads; // 0x7C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_NextKeyMarker()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_NEXTKEYMARKER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetKeyMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETKEYMARKER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetMaxUploads()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETMAXUPLOADS_OFFSET))(this);
+		}
+
+		::System::Int32 get_MaxUploads()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_MAXUPLOADS_OFFSET))(this);
+		}
+
+		::System::String* get_UploadIdMarker()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_UPLOADIDMARKER_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestCharged* get_RequestCharged()
+		{
+			return ((::Amazon::S3::RequestCharged*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_REQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::Void set_NextKeyMarker(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_NEXTKEYMARKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsTruncated(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_ISTRUNCATED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetUploadIdMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETUPLOADIDMARKER_OFFSET))(this);
+		}
+
+		::System::Void set_UploadIdMarker(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_UPLOADIDMARKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Prefix()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_PREFIX_OFFSET))(this);
+		}
+
+		::System::String* get_NextUploadIdMarker()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_NEXTUPLOADIDMARKER_OFFSET))(this);
+		}
+
+		::System::String* get_Delimiter()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_DELIMITER_OFFSET))(this);
+		}
+
+		::System::Void set_MaxUploads(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_MAXUPLOADS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetNextUploadIdMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETNEXTUPLOADIDMARKER_OFFSET))(this);
+		}
+
+		::System::Void set_Prefix(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_PREFIX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetRequestCharged()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETREQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::System::String*>* get_CommonPrefixes()
+		{
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_COMMONPREFIXES_OFFSET))(this);
+		}
+
+		::System::Void set_CommonPrefixes(::System::Collections::Generic::List_1<::System::String*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_COMMONPREFIXES_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RequestCharged(::Amazon::S3::RequestCharged* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestCharged*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_REQUESTCHARGED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_KeyMarker(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_KEYMARKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_KeyMarker()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_KEYMARKER_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::MultipartUpload*>* get_MultipartUploads()
+		{
+			return ((::System::Collections::Generic::List_1<::Amazon::S3::Model::MultipartUpload*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_MULTIPARTUPLOADS_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_ISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::Void set_NextUploadIdMarker(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_NEXTUPLOADIDMARKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetIsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetNextKeyMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_ISSETNEXTKEYMARKER_OFFSET))(this);
+		}
+
+		::System::Void set_Delimiter(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_DELIMITER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MultipartUploads(::System::Collections::Generic::List_1<::Amazon::S3::Model::MultipartUpload*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Amazon::S3::Model::MultipartUpload*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_SET_MULTIPARTUPLOADS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTMULTIPARTUPLOADSRESPONSE_GET_BUCKETNAME_OFFSET))(this);
+		}
+	};
+}

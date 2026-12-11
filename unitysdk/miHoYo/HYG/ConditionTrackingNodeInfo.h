@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/TrackingNodeInfo.h"
+
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ISCANTRACKING_OFFSET UNITYSDK_OFFSET(0xA0A14E0)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ISFINISH_OFFSET UNITYSDK_OFFSET(0xA0A0FB0)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ONLYINSELFWORLD_OFFSET UNITYSDK_OFFSET(0xA0A1140)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_REFRESHISPLAYFINISHANIM_OFFSET UNITYSDK_OFFSET(0xA0A0E00)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_REFRESHTRIGGERCOUNT_OFFSET UNITYSDK_OFFSET(0xA0A16C0)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xA0A1670)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_ISFINISH_OFFSET UNITYSDK_OFFSET(0xA0A1650)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_ONLYINSELFWORLD_OFFSET UNITYSDK_OFFSET(0xA0A0DF0)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHISPLAYFINISHANIM_OFFSET UNITYSDK_OFFSET(0xA0A0DE0)
+#define MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHTRIGGERCOUNT_OFFSET UNITYSDK_OFFSET(0xA0A1660)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int ConditionTrackingNodeInfo_TypeDefinitionIndex = 2584;
+
+	class ConditionTrackingNodeInfo : public ::miHoYo::HYG::TrackingNodeInfo
+	{
+	public:
+		::System::UInt32 conditionId; // 0x50
+		::System::Boolean isConditionRegistered; // 0x54
+		::System::Boolean isNot; // 0x55
+		::System::Byte _padding0[0x2];
+		::System::UInt64 conditionGuid; // 0x58
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_RefreshIsPlayFinishAnim()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHISPLAYFINISHANIM_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_OnlyInSelfWorld()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_ONLYINSELFWORLD_OFFSET))(this);
+		}
+
+		::System::Void RefreshIsPlayFinishAnim()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_REFRESHISPLAYFINISHANIM_OFFSET))(this);
+		}
+
+		::System::Boolean IsFinish()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ISFINISH_OFFSET))(this);
+		}
+
+		::System::Boolean OnlyInSelfWorld()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ONLYINSELFWORLD_OFFSET))(this);
+		}
+
+		::System::Boolean IsCanTracking()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_ISCANTRACKING_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsFinish()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_ISFINISH_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_RefreshTriggerCount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHTRIGGERCOUNT_OFFSET))(this);
+		}
+
+		::System::Void RefreshTriggerCount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CONDITIONTRACKINGNODEINFO_REFRESHTRIGGERCOUNT_OFFSET))(this);
+		}
+	};
+}

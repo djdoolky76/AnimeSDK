@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BB4CC5B6C03CBFDE.h"
+#include "unitysdk/FF47943AAFBFE6C9.h"
+#include "unitysdk/miHoYo/HYG/PrefabToPNGTool/PrefabToPngATLModeKind.h"
+#include "unitysdk/E66359DF045E8F66.h"
+
+namespace System { class String; }
+
+#define FE22CC29866CED5D_A35AAB7DBA264A9F_OFFSET UNITYSDK_OFFSET(0xA844E30)
+#define FE22CC29866CED5D_AE23970ABAE86698_OFFSET UNITYSDK_OFFSET(0xA844D00)
+#define FE22CC29866CED5D__CTOR_OFFSET UNITYSDK_OFFSET(0xA844E40)
+
+inline static constexpr unsigned int FE22CC29866CED5D_TypeDefinitionIndex = 3226;
+
+class FE22CC29866CED5D : public ::BB4CC5B6C03CBFDE
+{
+public:
+	::FF47943AAFBFE6C9 BB21465D73EA92C8; // 0x10
+
+	::System::Void _ctor(::System::UInt64 A4976DFCF4542F84, ::System::String* E72BDBB74FF9E4A2, ::System::Int32 FFE7E3A04E6519C1)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + FE22CC29866CED5D__CTOR_OFFSET))(this, A4976DFCF4542F84, E72BDBB74FF9E4A2, FFE7E3A04E6519C1);
+	}
+
+	::FF47943AAFBFE6C9 AE23970ABAE86698(::E66359DF045E8F66& EFF8DE3240CAF48C)
+	{
+		return ((::FF47943AAFBFE6C9(*)(::PVOID, ::E66359DF045E8F66&))((::PBYTE)hIl2Cpp + FE22CC29866CED5D_AE23970ABAE86698_OFFSET))(this, EFF8DE3240CAF48C);
+	}
+
+	::miHoYo::HYG::PrefabToPNGTool::PrefabToPngATLModeKind A35AAB7DBA264A9F()
+	{
+		return ((::miHoYo::HYG::PrefabToPNGTool::PrefabToPngATLModeKind(*)(::PVOID))((::PBYTE)hIl2Cpp + FE22CC29866CED5D_A35AAB7DBA264A9F_OFFSET))(this);
+	}
+};

@@ -1,0 +1,205 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/MoveTaskHandle.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTask.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTaskDeactivationReason.h"
+#include "unitysdk/miHoYo/HYG/Events/HEventSubscriber_1.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+namespace miHoYo::HYG::Events { template <typename T> class HEvent_1; }
+
+#define B4B52794C3DEC930_A065DA9BB47CE6C8_OFFSET UNITYSDK_OFFSET(0xC4C1120)
+#define B4B52794C3DEC930_A11DAFA8EFF67FC0_OFFSET UNITYSDK_OFFSET(0xC4C21E0)
+#define B4B52794C3DEC930_A1348E229CCFC584_OFFSET UNITYSDK_OFFSET(0xC4C1140)
+#define B4B52794C3DEC930_A1F9744DDDA287D9_OFFSET UNITYSDK_OFFSET(0xC4C13A0)
+#define B4B52794C3DEC930_A22759430390F5C2_OFFSET UNITYSDK_OFFSET(0xC4C22D0)
+#define B4B52794C3DEC930_B629189BA2DF58E9_OFFSET UNITYSDK_OFFSET(0xC4C1400)
+#define B4B52794C3DEC930_B650ACE8501146C0_OFFSET UNITYSDK_OFFSET(0xC4BFE70)
+#define B4B52794C3DEC930_B76862F90ED40E7B_OFFSET UNITYSDK_OFFSET(0xC4C0ED0)
+#define B4B52794C3DEC930_B9BE5AD99A91BA09_OFFSET UNITYSDK_OFFSET(0xC4C2290)
+#define B4B52794C3DEC930_BA65B1D1D8B7F13C_OFFSET UNITYSDK_OFFSET(0xC4C01E0)
+#define B4B52794C3DEC930_BB6333D154F34EFF_OFFSET UNITYSDK_OFFSET(0xC4C0FF0)
+#define B4B52794C3DEC930_BC4F2BA3060D75DD_OFFSET UNITYSDK_OFFSET(0xC4C1100)
+#define B4B52794C3DEC930_BF059645030B5900_OFFSET UNITYSDK_OFFSET(0xC4C22A0)
+#define B4B52794C3DEC930_BF237D71814E0515_OFFSET UNITYSDK_OFFSET(0xC4BFEA0)
+#define B4B52794C3DEC930_BF4736C0D36BBE05_OFFSET UNITYSDK_OFFSET(0xC4C1050)
+#define B4B52794C3DEC930_E689371273797693_OFFSET UNITYSDK_OFFSET(0xC4C22E0)
+#define B4B52794C3DEC930_E851F6771EC33B1A_OFFSET UNITYSDK_OFFSET(0xC4C1710)
+#define B4B52794C3DEC930_E98D5D3DFCCE7368_OFFSET UNITYSDK_OFFSET(0xC4C0610)
+#define B4B52794C3DEC930_EB4B065E6D6B41CF_OFFSET UNITYSDK_OFFSET(0xC4C1110)
+#define B4B52794C3DEC930_EC5397B53E6F5E06_OFFSET UNITYSDK_OFFSET(0xC4C1130)
+#define B4B52794C3DEC930_F0264694E0F87406_OFFSET UNITYSDK_OFFSET(0xC4C0370)
+#define B4B52794C3DEC930_F0B84C2FD99AB2FF_OFFSET UNITYSDK_OFFSET(0xC4C0EC0)
+#define B4B52794C3DEC930_F50EDD9632C8A4FA_OFFSET UNITYSDK_OFFSET(0xC4BFF70)
+#define B4B52794C3DEC930_F7A42C1275B4B83E_OFFSET UNITYSDK_OFFSET(0xC4C0FE0)
+#define B4B52794C3DEC930_F8CF2500B059FDE6_OFFSET UNITYSDK_OFFSET(0xC4C22B0)
+#define B4B52794C3DEC930_F97B7CF9E9FE7516_OFFSET UNITYSDK_OFFSET(0xC4C0020)
+#define B4B52794C3DEC930_FB16B6FA2BFAE355_OFFSET UNITYSDK_OFFSET(0xC4C13F0)
+#define B4B52794C3DEC930__CCTOR_OFFSET UNITYSDK_OFFSET(0xC4C16F0)
+#define B4B52794C3DEC930__CTOR_OFFSET UNITYSDK_OFFSET(0xC4C1000)
+
+inline static constexpr unsigned int B4B52794C3DEC930_TypeDefinitionIndex = 13130;
+
+class B4B52794C3DEC930 : public ::miHoYo::HYG::GameplayTasks::GameplayTask
+{
+public:
+	static ::System::Boolean* StaticGet_E75E62552BAEF7C8()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(B4B52794C3DEC930_TypeDefinitionIndex)->GetStaticField(0x8948, 1);
+	}
+	::miHoYo::HYG::Events::HEvent_1<::System::Boolean>* F2543B1079177178; // 0x30
+	::miHoYo::HYG::GameplayTags::GameplayTag B0B0C0093CE120F0; // 0x38
+	::System::Int32 A795F2F39E164A7E; // 0x3C
+	::miHoYo::HYG::Entities::MoveTaskHandle AF8B6CD9CB6EE63C; // 0x40
+	::UnityEngine::Vector3 F9BC14CB6EABC46C; // 0x50
+	::System::Single BD63CEFFC6EE8B46; // 0x5C
+	::System::Double AEB388640BB61877; // 0x60
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + B4B52794C3DEC930__CCTOR_OFFSET))();
+	}
+
+	::System::Boolean B650ACE8501146C0(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_B650ACE8501146C0_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+	}
+
+	static ::System::Boolean BF237D71814E0515()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BF237D71814E0515_OFFSET))();
+	}
+
+	::System::Void F50EDD9632C8A4FA(::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason ABF0A19B81CAB3C5)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F50EDD9632C8A4FA_OFFSET))(this, ABF0A19B81CAB3C5);
+	}
+
+	::System::Void BA65B1D1D8B7F13C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BA65B1D1D8B7F13C_OFFSET))(this);
+	}
+
+	::System::Void E98D5D3DFCCE7368(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_E98D5D3DFCCE7368_OFFSET))(this, B8025DF1FB0FB262);
+	}
+
+	::System::Void F0B84C2FD99AB2FF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F0B84C2FD99AB2FF_OFFSET))(this);
+	}
+
+	::System::Void B76862F90ED40E7B(::System::Boolean F26E7B06638D0199)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_B76862F90ED40E7B_OFFSET))(this, F26E7B06638D0199);
+	}
+
+	::System::Void F7A42C1275B4B83E(::System::Int32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F7A42C1275B4B83E_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::miHoYo::HYG::GameplayTags::GameplayTag BB6333D154F34EFF()
+	{
+		return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BB6333D154F34EFF_OFFSET))(this);
+	}
+
+	::System::Void BF4736C0D36BBE05()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BF4736C0D36BBE05_OFFSET))(this);
+	}
+
+	::System::Void BC4F2BA3060D75DD(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BC4F2BA3060D75DD_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Int32 EB4B065E6D6B41CF()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_EB4B065E6D6B41CF_OFFSET))(this);
+	}
+
+	::System::Void A065DA9BB47CE6C8(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_A065DA9BB47CE6C8_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void EC5397B53E6F5E06(::UnityEngine::Vector3 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_EC5397B53E6F5E06_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A1348E229CCFC584(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_A1348E229CCFC584_OFFSET))(this, B3A520062982CAA4);
+	}
+
+	::miHoYo::HYG::Events::HEventSubscriber_1<::System::Boolean> A1F9744DDDA287D9()
+	{
+		return ((::miHoYo::HYG::Events::HEventSubscriber_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_A1F9744DDDA287D9_OFFSET))(this);
+	}
+
+	::System::Void FB16B6FA2BFAE355()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_FB16B6FA2BFAE355_OFFSET))(this);
+	}
+
+	::System::Void B629189BA2DF58E9(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_B629189BA2DF58E9_OFFSET))(this, B3A520062982CAA4);
+	}
+
+	::System::Boolean E851F6771EC33B1A(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_E851F6771EC33B1A_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+	}
+
+	::System::Void A11DAFA8EFF67FC0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_A11DAFA8EFF67FC0_OFFSET))(this);
+	}
+
+	::System::Void F97B7CF9E9FE7516()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F97B7CF9E9FE7516_OFFSET))(this);
+	}
+
+	::System::Void B9BE5AD99A91BA09(::miHoYo::HYG::GameplayTags::GameplayTag E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_B9BE5AD99A91BA09_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void BF059645030B5900(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_BF059645030B5900_OFFSET))(this, BB578268137759BE);
+	}
+
+	::UnityEngine::Vector3 F8CF2500B059FDE6()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F8CF2500B059FDE6_OFFSET))(this);
+	}
+
+	::System::Single A22759430390F5C2()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_A22759430390F5C2_OFFSET))(this);
+	}
+
+	::System::Void F0264694E0F87406()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_F0264694E0F87406_OFFSET))(this);
+	}
+
+	::System::Void E689371273797693(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B4B52794C3DEC930_E689371273797693_OFFSET))(this, BB578268137759BE);
+	}
+};

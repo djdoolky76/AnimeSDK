@@ -1,0 +1,217 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class RequestPayer; }
+namespace Amazon::S3::Model { class MfaCodes; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD710890)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_BYPASSGOVERNANCERETENTION_OFFSET UNITYSDK_OFFSET(0xD710850)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD710900)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCHLASTMODIFIEDTIME_OFFSET UNITYSDK_OFFSET(0xD7108D0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCHSIZE_OFFSET UNITYSDK_OFFSET(0xD710950)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCH_OFFSET UNITYSDK_OFFSET(0xD710730)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD710820)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_MFACODES_OFFSET UNITYSDK_OFFSET(0xD7106F0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD7106A0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD710750)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD710880)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETBYPASSGOVERNANCERETENTION_OFFSET UNITYSDK_OFFSET(0xD7108A0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD710910)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCHLASTMODIFIEDTIME_OFFSET UNITYSDK_OFFSET(0xD710840)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCHSIZE_OFFSET UNITYSDK_OFFSET(0xD710690)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCH_OFFSET UNITYSDK_OFFSET(0xD7108E0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD7106B0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETMFACODES_OFFSET UNITYSDK_OFFSET(0xD7106C0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETREQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD710770)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD710700)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD710720)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_BYPASSGOVERNANCERETENTION_OFFSET UNITYSDK_OFFSET(0xD710680)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7108B0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCHLASTMODIFIEDTIME_OFFSET UNITYSDK_OFFSET(0xD710860)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCHSIZE_OFFSET UNITYSDK_OFFSET(0xD710930)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCH_OFFSET UNITYSDK_OFFSET(0xD710830)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD710760)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_MFACODES_OFFSET UNITYSDK_OFFSET(0xD710740)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD710650)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD7108C0)
+#define AMAZON_S3_MODEL_DELETEOBJECTREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD710660)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int DeleteObjectRequest_TypeDefinitionIndex = 53353;
+
+	class DeleteObjectRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::Amazon::S3::Model::MfaCodes* mfaCodes; // 0x40
+		::System::String* ifMatch; // 0x48
+		::Amazon::S3::RequestPayer* requestPayer; // 0x50
+		::System::String* expectedBucketOwner; // 0x58
+		::System::String* key; // 0x60
+		::System::String* versionId; // 0x68
+		::System::String* bucketName; // 0x70
+		::System::Nullable_1<::System::Boolean> bypassGovernanceRetention; // 0x78
+		::System::Nullable_1<::System::Int64> ifMatchSize; // 0x80
+		::System::Byte _padding0[0x8];
+		::System::Nullable_1<::System::DateTime> ifMatchLastModifiedTime; // 0x90
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BypassGovernanceRetention(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_BYPASSGOVERNANCERETENTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetIfMatchSize()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCHSIZE_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetMfaCodes()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETMFACODES_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::MfaCodes* get_MfaCodes()
+		{
+			return ((::Amazon::S3::Model::MfaCodes*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_MFACODES_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_IfMatch()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCH_OFFSET))(this);
+		}
+
+		::System::Void set_MfaCodes(::Amazon::S3::Model::MfaCodes* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::MfaCodes*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_MFACODES_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetRequestPayer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETREQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Void set_IfMatch(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetIfMatchLastModifiedTime()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCHLASTMODIFIEDTIME_OFFSET))(this);
+		}
+
+		::System::Boolean get_BypassGovernanceRetention()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_BYPASSGOVERNANCERETENTION_OFFSET))(this);
+		}
+
+		::System::Void set_IfMatchLastModifiedTime(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCHLASTMODIFIEDTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBypassGovernanceRetention()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETBYPASSGOVERNANCERETENTION_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_IfMatchLastModifiedTime()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCHLASTMODIFIEDTIME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetIfMatch()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETIFMATCH_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_IfMatchSize(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_SET_IFMATCHSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_IfMatchSize()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTREQUEST_GET_IFMATCHSIZE_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,171 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xB72D0B0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xB72D860)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xB72D1B0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xB72DCA0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB72CC70)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xB72D2F0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xB72CFF0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xB72CF20)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xB72DDB0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0xB72CFE0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xB72D4E0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xB72CAA0)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xB72D630)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB72CD70)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xB72D750)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xB72D990)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xB72CE70)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_SET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0xB72D980)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB72D000)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xB72DB20)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xB72D590)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xB72CE50)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xB72D170)
+#define HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB72D160)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int SaveToServerPerformExtension_TypeDefinitionIndex = 8599;
+
+	class SaveToServerPerformExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(SaveToServerPerformExtension_TypeDefinitionIndex)->GetStaticField(0xC980, 2);
+		}
+		::System::UInt32 performanceId_; // 0x20
+
+		::System::Void _ctor(::HYGProtoTool::Condition::SaveToServerPerformExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::HYGProtoTool::Condition::SaveToServerPerformExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPerformExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_PerformanceId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_PERFORMANCEID_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::SaveToServerPerformExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::SaveToServerPerformExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::Condition::SaveToServerPerformExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::SaveToServerPerformExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::SaveToServerPerformExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::SaveToServerPerformExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void set_PerformanceId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_SET_PERFORMANCEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPerformExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPerformExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_SAVETOSERVERPERFORMEXTENSION_GET_PARSER_OFFSET))();
+		}
+	};
+}

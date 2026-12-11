@@ -1,0 +1,219 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x63A5F00)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x63A48D0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x63A5180)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x63A52D0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICA_OFFSET UNITYSDK_OFFSET(0x63A5430)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICB_OFFSET UNITYSDK_OFFSET(0x63A56F0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICC_OFFSET UNITYSDK_OFFSET(0x63A50F0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICD_OFFSET UNITYSDK_OFFSET(0x63A4FB0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICE_OFFSET UNITYSDK_OFFSET(0x63A5900)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICF_OFFSET UNITYSDK_OFFSET(0x63A5DC0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICG_OFFSET UNITYSDK_OFFSET(0x63A4A60)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICH_OFFSET UNITYSDK_OFFSET(0x63A4C60)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICA_OFFSET UNITYSDK_OFFSET(0x63A5370)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICB_OFFSET UNITYSDK_OFFSET(0x63A5630)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICC_OFFSET UNITYSDK_OFFSET(0x63A5030)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICD_OFFSET UNITYSDK_OFFSET(0x63A5E40)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICE_OFFSET UNITYSDK_OFFSET(0x63A5C40)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICF_OFFSET UNITYSDK_OFFSET(0x63A5D00)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICG_OFFSET UNITYSDK_OFFSET(0x63A49A0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICH_OFFSET UNITYSDK_OFFSET(0x63A4BA0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x63A4DB0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x63A5620)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x63A4F30)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x63A5170)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x63A54B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x63A4800)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x63A4DC0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x63A4CE0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x63A5770)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___INIT_OFFSET UNITYSDK_OFFSET(0x63A4AE0)
+#define MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x63A5980)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BNpcTopicCfg_TypeDefinitionIndex = 29307;
+
+	struct alignas(4) BNpcTopicCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BNpcTopicCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcTopicCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcTopicCfg, ::miHoYo::HYG::ExcelData::BNpcTopicCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::String* get_topicg()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICG_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::String* get_topich()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICH_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BNpcTopicCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcTopicCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcTopicCfg, ::miHoYo::HYG::ExcelData::BNpcTopicCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BNpcTopicCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcTopicCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcTopicCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcTopicCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::EEF2130EE90ED77F get_textid_topicd()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICD_OFFSET))(this);
+		}
+
+		::System::String* get_topicc()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICC_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___POS_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_topicg()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICG_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_topica()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICA_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BNpcTopicCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcTopicCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcTopicCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcTopicCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_topich()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICH_OFFSET))(this);
+		}
+
+		::System::String* get_topicb()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICB_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BNpcTopicCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcTopicCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::EEF2130EE90ED77F get_textid_topice()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICE_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_topicc()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICC_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BNpcTopicCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcTopicCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::String* get_topice()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICE_OFFSET))(this);
+		}
+
+		::System::String* get_topicf()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICF_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::String* get_topicd()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TOPICD_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_topicb()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICB_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_topica()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICA_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::EEF2130EE90ED77F get_textid_topicf()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCTOPICCFG_GET_TEXTID_TOPICF_OFFSET))(this);
+		}
+	};
+}

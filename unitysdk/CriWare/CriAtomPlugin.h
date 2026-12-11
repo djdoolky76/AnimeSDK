@@ -1,0 +1,506 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CriWare/Common_CpuUsage.h"
+#include "unitysdk/CriWare/CriAtomConfig_LinuxOutput.h"
+#include "unitysdk/CriWare/CriAtomEx_SoundRendererType.h"
+#include "unitysdk/CriWare/CriAtom_SpeakerMapping.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/CriWare/CriAtomPlugin_FileOpenCondition.h"
+
+namespace CriWare { class CriAtomConfig; }
+namespace CriWare { class CriAtomExAcb; }
+namespace CriWare { class CriAtomPlugin_CallbackFromNativeDelegate; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define CRIWARE_CRIATOMPLUGIN_ADD_ONBEFOREFINALIZE_OFFSET UNITYSDK_OFFSET(0xD92E310)
+#define CRIWARE_CRIATOMPLUGIN_ADD_ONBEFOREINITIALIZE_OFFSET UNITYSDK_OFFSET(0xD92E080)
+#define CRIWARE_CRIATOMPLUGIN_ADD_ONFINALIZED_OFFSET UNITYSDK_OFFSET(0xD92EA60)
+#define CRIWARE_CRIATOMPLUGIN_ADD_ONINITIALIZED_OFFSET UNITYSDK_OFFSET(0xD92E390)
+#define CRIWARE_CRIATOMPLUGIN_CALLBACKFROMNATIVE_OFFSET UNITYSDK_OFFSET(0xD92E8C0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE0DC87E1B_OFFSET UNITYSDK_OFFSET(0xD92E480)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE12A7B67D_OFFSET UNITYSDK_OFFSET(0xD92D860)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE2DD8CA72_OFFSET UNITYSDK_OFFSET(0xD92E780)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE327AA439_OFFSET UNITYSDK_OFFSET(0xD8EFD90)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE398C7D3B_OFFSET UNITYSDK_OFFSET(0xD92E9F0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE4047B2C6_OFFSET UNITYSDK_OFFSET(0xD92E530)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE42CC4C11_OFFSET UNITYSDK_OFFSET(0xD92D590)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE43BC08E6_OFFSET UNITYSDK_OFFSET(0xD8F1660)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE5C426122_OFFSET UNITYSDK_OFFSET(0xD92D600)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE7379256E_OFFSET UNITYSDK_OFFSET(0xD92D6E0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE78D4DCD5_OFFSET UNITYSDK_OFFSET(0xD92E410)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE7F398A3A_OFFSET UNITYSDK_OFFSET(0xD92E190)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE8556AA6E_OFFSET UNITYSDK_OFFSET(0xD92E5F0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE8BDF4875_OFFSET UNITYSDK_OFFSET(0xD92D8D0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE912275C3_OFFSET UNITYSDK_OFFSET(0xD92DC60)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE93D0F200_OFFSET UNITYSDK_OFFSET(0xD92DDD0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE9D7B85D0_OFFSET UNITYSDK_OFFSET(0xD92D430)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARE9E6FE8C6_OFFSET UNITYSDK_OFFSET(0xD92E980)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREB038D089_OFFSET UNITYSDK_OFFSET(0xD92D670)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREC582BA6C_OFFSET UNITYSDK_OFFSET(0xD92D7C0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREC6A6ABD9_OFFSET UNITYSDK_OFFSET(0xD8EF3D0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWARED100DE47_OFFSET UNITYSDK_OFFSET(0xD92E290)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREE53FFB06_OFFSET UNITYSDK_OFFSET(0xD92D940)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREEC96E4D7_OFFSET UNITYSDK_OFFSET(0xD8F1380)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREF387ABE9_OFFSET UNITYSDK_OFFSET(0xD92E200)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREF39C9ED5_OFFSET UNITYSDK_OFFSET(0xD92E100)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREF824542E_OFFSET UNITYSDK_OFFSET(0xD92E6F0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREF8609254_OFFSET UNITYSDK_OFFSET(0xD92DCD0)
+#define CRIWARE_CRIATOMPLUGIN_CRIWAREF9C76501_OFFSET UNITYSDK_OFFSET(0xD92D750)
+#define CRIWARE_CRIATOMPLUGIN_DECRYPTACB_OFFSET UNITYSDK_OFFSET(0xD922A70)
+#define CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDBEATSYNCCALLBACKS_OFFSET UNITYSDK_OFFSET(0xD91C500)
+#define CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDCUELINKCALLBACKS_OFFSET UNITYSDK_OFFSET(0xD91C3E0)
+#define CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDEVENTCALLBACKS_OFFSET UNITYSDK_OFFSET(0xD91C470)
+#define CRIWARE_CRIATOMPLUGIN_FINALIZELIBRARY_OFFSET UNITYSDK_OFFSET(0xD8E8460)
+#define CRIWARE_CRIATOMPLUGIN_GETAUDIOEFFECTINTERFACELIST_OFFSET UNITYSDK_OFFSET(0xD90DEA0)
+#define CRIWARE_CRIATOMPLUGIN_GETCPUUSAGE_OFFSET UNITYSDK_OFFSET(0xD92D9B0)
+#define CRIWARE_CRIATOMPLUGIN_GETFILEOPENCONDITION_OFFSET UNITYSDK_OFFSET(0xD92D040)
+#define CRIWARE_CRIATOMPLUGIN_GETLOOPCOUNTPARAMETERID_OFFSET UNITYSDK_OFFSET(0xD92D4A0)
+#define CRIWARE_CRIATOMPLUGIN_GETOUTPUTCHANNELS_OFFSET UNITYSDK_OFFSET(0xD92DBE0)
+#define CRIWARE_CRIATOMPLUGIN_GETOUTPUTSAMPLINGRATE_OFFSET UNITYSDK_OFFSET(0xD92DD50)
+#define CRIWARE_CRIATOMPLUGIN_GETREQUIREDMAXVIRTUALVOICES_OFFSET UNITYSDK_OFFSET(0xD90D580)
+#define CRIWARE_CRIATOMPLUGIN_GETWAVESAMPLES_OFFSET UNITYSDK_OFFSET(0xD92EB20)
+#define CRIWARE_CRIATOMPLUGIN_GET_ISINITIALIZED_OFFSET UNITYSDK_OFFSET(0xD92D830)
+#define CRIWARE_CRIATOMPLUGIN_INITIALIZELIBRARY_OFFSET UNITYSDK_OFFSET(0xD8EA090)
+#define CRIWARE_CRIATOMPLUGIN_ISINITIALIZEDFORPCMOUTPUT_OFFSET UNITYSDK_OFFSET(0xD92E280)
+#define CRIWARE_CRIATOMPLUGIN_ISLIBRARYINITIALIZED_OFFSET UNITYSDK_OFFSET(0xD8E2660)
+#define CRIWARE_CRIATOMPLUGIN_LOG_OFFSET UNITYSDK_OFFSET(0xD92E8F0)
+#define CRIWARE_CRIATOMPLUGIN_PAUSE_OFFSET UNITYSDK_OFFSET(0xD91C040)
+#define CRIWARE_CRIATOMPLUGIN_REMOVE_ONBEFOREFINALIZE_OFFSET UNITYSDK_OFFSET(0xD92E000)
+#define CRIWARE_CRIATOMPLUGIN_REMOVE_ONBEFOREINITIALIZE_OFFSET UNITYSDK_OFFSET(0xD92E670)
+#define CRIWARE_CRIATOMPLUGIN_REMOVE_ONFINALIZED_OFFSET UNITYSDK_OFFSET(0xD92D3B0)
+#define CRIWARE_CRIATOMPLUGIN_REMOVE_ONINITIALIZED_OFFSET UNITYSDK_OFFSET(0xD92E900)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_ANDROID_OFFSET UNITYSDK_OFFSET(0xD90DB50)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_EDITOR_OFFSET UNITYSDK_OFFSET(0xD90D8D0)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_IOS_OFFSET UNITYSDK_OFFSET(0xD90DAA0)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_LINUX_OFFSET UNITYSDK_OFFSET(0xD90DA00)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PC_OFFSET UNITYSDK_OFFSET(0xD90D960)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PS4_OFFSET UNITYSDK_OFFSET(0xD90DC50)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PS5_OFFSET UNITYSDK_OFFSET(0xD90DC60)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_SWITCH2_OFFSET UNITYSDK_OFFSET(0xD90DC80)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_SWITCH_OFFSET UNITYSDK_OFFSET(0xD90DC70)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_VITA_OFFSET UNITYSDK_OFFSET(0xD90DC40)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_WEBGL_OFFSET UNITYSDK_OFFSET(0xD90DC90)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGMONITORPARAMETES_OFFSET UNITYSDK_OFFSET(0xD90D820)
+#define CRIWARE_CRIATOMPLUGIN_SETCONFIGPARAMETERS_OFFSET UNITYSDK_OFFSET(0xD90D5C0)
+#define CRIWARE_CRIATOMPLUGIN_SETMAXSAMPLINGRATEFORSTANDARDVOICEPOOL_OFFSET UNITYSDK_OFFSET(0xD92E7F0)
+#define CRIWARE_CRIATOMPLUGIN__CCTOR_OFFSET UNITYSDK_OFFSET(0xD92EAE0)
+
+namespace CriWare
+{
+	inline static constexpr unsigned int CriAtomPlugin_TypeDefinitionIndex = 57414;
+
+	class CriAtomPlugin : public ::System::Object
+	{
+	public:
+		static ::System::Action** StaticGet_OnBeforeFinalize()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x21588, 2);
+		}
+		static ::System::Action** StaticGet_OnBeforeInitialize()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x21590, 2);
+		}
+		static ::System::Action** StaticGet_OnInitialized()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x21598, 2);
+		}
+		static ::System::Action** StaticGet_OnFinalized()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x215A0, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::IntPtr>** StaticGet_effectInterfaceList()
+		{
+			return (::System::Collections::Generic::List_1<::System::IntPtr>**)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x215A8, 2);
+		}
+		static ::System::Boolean* StaticGet_isConfigured()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BB8, 1);
+		}
+		static ::System::UInt16* StaticGet_CRIATOMPARAMETER2_ID_INVALID()
+		{
+			return (::System::UInt16*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BBA, 1);
+		}
+		static ::CriWare::Common_CpuUsage* StaticGet_cpuUsage()
+		{
+			return (::CriWare::Common_CpuUsage*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BBC, 1);
+		}
+		static ::System::Single* StaticGet_timeSinceStartup()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BC8, 1);
+		}
+		static ::System::UInt64* StaticGet_temporalStorage()
+		{
+			return (::System::UInt64*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BD0, 1);
+		}
+		static ::System::Int32* StaticGet_CRIATOMUNITY_PARAMETER_ID_LOOP_COUNT()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BD8, 1);
+		}
+		static ::System::Int32* StaticGet_initializationCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CriAtomPlugin_TypeDefinitionIndex)->GetStaticField(0x9BDC, 1);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN__CCTOR_OFFSET))();
+		}
+
+		static ::CriWare::CriAtomPlugin_FileOpenCondition GetFileOpenCondition()
+		{
+			return ((::CriWare::CriAtomPlugin_FileOpenCondition(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETFILEOPENCONDITION_OFFSET))();
+		}
+
+		static ::System::Void remove_OnFinalized(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_REMOVE_ONFINALIZED_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void ExecuteQueuedEventCallbacks()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDEVENTCALLBACKS_OFFSET))();
+		}
+
+		static ::System::UInt16 GetLoopCountParameterId()
+		{
+			return ((::System::UInt16(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETLOOPCOUNTPARAMETERID_OFFSET))();
+		}
+
+		static ::System::Void CRIWARE5C426122()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE5C426122_OFFSET))();
+		}
+
+		static ::System::Void CRIWAREB038D089(::System::Boolean BD3BB758BEC2C167)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREB038D089_OFFSET))(BD3BB758BEC2C167);
+		}
+
+		static ::System::Void CRIWARE7379256E(::System::Int32 A315CCB7B9A70099)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE7379256E_OFFSET))(A315CCB7B9A70099);
+		}
+
+		static ::System::UInt32 CRIWAREF9C76501()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREF9C76501_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_SWITCH(::System::Boolean EEA1A405FD042F25, ::System::Int32 EFC9D9720763E8D8, ::System::Int32 A56A8362FCB89A9D, ::System::Boolean A0E3105B8996B143)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_SWITCH_OFFSET))(EEA1A405FD042F25, EFC9D9720763E8D8, A56A8362FCB89A9D, A0E3105B8996B143);
+		}
+
+		static ::System::Void CRIWAREC582BA6C()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREC582BA6C_OFFSET))();
+		}
+
+		static ::System::Void CRIWARE43BC08E6(::System::IntPtr E9D8DB7D16C01FE4)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE43BC08E6_OFFSET))(E9D8DB7D16C01FE4);
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_EDITOR(::System::Boolean A5B3D17BCAF7658C, ::System::Int32 A0F4A0E5029D9E25)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_EDITOR_OFFSET))(A5B3D17BCAF7658C, A0F4A0E5029D9E25);
+		}
+
+		static ::System::Boolean get_isInitialized()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GET_ISINITIALIZED_OFFSET))();
+		}
+
+		static ::System::Void Pause(::System::Boolean FEC8D0CDD6BB2DB5)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_PAUSE_OFFSET))(FEC8D0CDD6BB2DB5);
+		}
+
+		static ::System::Int32 CRIWARE8BDF4875()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE8BDF4875_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_SWITCH2(::System::Int32 EFC9D9720763E8D8, ::System::Int32 A56A8362FCB89A9D, ::System::Boolean A0E3105B8996B143)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_SWITCH2_OFFSET))(EFC9D9720763E8D8, A56A8362FCB89A9D, A0E3105B8996B143);
+		}
+
+		static ::System::Void CRIWAREE53FFB06()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREE53FFB06_OFFSET))();
+		}
+
+		static ::CriWare::Common_CpuUsage GetCpuUsage()
+		{
+			return ((::CriWare::Common_CpuUsage(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETCPUUSAGE_OFFSET))();
+		}
+
+		static ::System::Int32 GetOutputChannels()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETOUTPUTCHANNELS_OFFSET))();
+		}
+
+		static ::System::Void CRIWARE327AA439(::System::IntPtr E9D8DB7D16C01FE4, ::System::String* AC10691E86F5749C)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::String*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE327AA439_OFFSET))(E9D8DB7D16C01FE4, AC10691E86F5749C);
+		}
+
+		static ::System::Void CRIWAREEC96E4D7(::System::IntPtr E9D8DB7D16C01FE4)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREEC96E4D7_OFFSET))(E9D8DB7D16C01FE4);
+		}
+
+		static ::System::Void SetConfigMonitorParametes(::System::Int32 BD3789D5320436E7, ::System::Int32 FA0FD29B5D7EC2D3, ::System::Int32 E56AAF76ACC51B67)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGMONITORPARAMETES_OFFSET))(BD3789D5320436E7, FA0FD29B5D7EC2D3, E56AAF76ACC51B67);
+		}
+
+		static ::System::Int32 GetOutputSamplingRate()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETOUTPUTSAMPLINGRATE_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_PS5(::System::Int32 F00F27559C5E5809, ::System::Int32 AC3773A7A9E2CC0F, ::System::Int32 EBD6D8AA8A79FBBC)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PS5_OFFSET))(F00F27559C5E5809, AC3773A7A9E2CC0F, EBD6D8AA8A79FBBC);
+		}
+
+		static ::System::Int32 CRIWARE912275C3()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE912275C3_OFFSET))();
+		}
+
+		static ::System::Void SetConfigParameters(::System::Int32 A465E02718975CF7, ::System::Int32 F50797C8072D857A, ::System::Int32 A3A35DF0A65F8C7A, ::System::Byte BE0B00A764E1BE62, ::System::Byte A1E93B2B45CEAABF, ::System::Int32 E14C91FD29D28905, ::System::Int32 E8F1241632C6F45C, ::System::Int32 F060E2E74B499976, ::System::Int32 E6C03E952449D989, ::System::Int32 B96B811411160855, ::System::Int32 FBB49D2034ACA228, ::System::Int32 AB70D69CEE4C3CA5, ::System::Int32 FB07094C92A5D6F3, ::System::Int32 EEFF7FC97616B2E8, ::CriWare::CriAtom_SpeakerMapping B090B609B78663EE, ::System::Boolean F93103DAEED574D4, ::System::Single F9AD4491D3E3FBEB, ::System::Int32 E7D2A2CF01EAFB19, ::System::Int32 F7A907B899368201, ::System::Int32 B9BE9569686A5666, ::System::Int32 BCF44DC18183BBB8, ::System::Single FDC424B389FE8D86, ::CriWare::CriAtomEx_SoundRendererType F9A5A92C9AD931DB, ::System::Boolean A043968EF8559461, ::System::Boolean AEAB9DCD32D1CCC6)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32, ::System::Byte, ::System::Byte, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::CriWare::CriAtom_SpeakerMapping, ::System::Boolean, ::System::Single, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Single, ::CriWare::CriAtomEx_SoundRendererType, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGPARAMETERS_OFFSET))(A465E02718975CF7, F50797C8072D857A, A3A35DF0A65F8C7A, BE0B00A764E1BE62, A1E93B2B45CEAABF, E14C91FD29D28905, E8F1241632C6F45C, F060E2E74B499976, E6C03E952449D989, B96B811411160855, FBB49D2034ACA228, AB70D69CEE4C3CA5, FB07094C92A5D6F3, EEFF7FC97616B2E8, B090B609B78663EE, F93103DAEED574D4, F9AD4491D3E3FBEB, E7D2A2CF01EAFB19, F7A907B899368201, B9BE9569686A5666, BCF44DC18183BBB8, FDC424B389FE8D86, F9A5A92C9AD931DB, A043968EF8559461, AEAB9DCD32D1CCC6);
+		}
+
+		static ::System::Void remove_OnBeforeFinalize(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_REMOVE_ONBEFOREFINALIZE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void add_OnBeforeInitialize(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ADD_ONBEFOREINITIALIZE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_IOS(::System::Boolean EEA1A405FD042F25, ::System::UInt32 EE12184725A3DFCF, ::System::Boolean A0E54F1640F3FAA9, ::System::Boolean AE40165B4B185B59)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_IOS_OFFSET))(EEA1A405FD042F25, EE12184725A3DFCF, A0E54F1640F3FAA9, AE40165B4B185B59);
+		}
+
+		static ::System::Void CRIWARE93D0F200(::System::Int32 A465E02718975CF7, ::System::Int32 F50797C8072D857A, ::System::Int32 A3A35DF0A65F8C7A, ::System::Byte BE0B00A764E1BE62, ::System::Byte A1E93B2B45CEAABF, ::System::Int32 E14C91FD29D28905, ::System::Int32 E8F1241632C6F45C, ::System::Int32 F060E2E74B499976, ::System::Int32 E6C03E952449D989, ::System::Int32 B96B811411160855, ::System::Int32 FBB49D2034ACA228, ::System::Int32 AB70D69CEE4C3CA5, ::System::Int32 FB07094C92A5D6F3, ::System::Int32 EEFF7FC97616B2E8, ::CriWare::CriAtom_SpeakerMapping B090B609B78663EE, ::System::Boolean F93103DAEED574D4, ::System::Single F9AD4491D3E3FBEB, ::System::Int32 E7D2A2CF01EAFB19, ::System::Int32 F7A907B899368201, ::System::Int32 B9BE9569686A5666, ::System::Int32 BCF44DC18183BBB8, ::System::Single FDC424B389FE8D86, ::CriWare::CriAtomEx_SoundRendererType F9A5A92C9AD931DB, ::System::Boolean A043968EF8559461, ::System::Boolean AEAB9DCD32D1CCC6)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32, ::System::Byte, ::System::Byte, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::CriWare::CriAtom_SpeakerMapping, ::System::Boolean, ::System::Single, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Single, ::CriWare::CriAtomEx_SoundRendererType, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE93D0F200_OFFSET))(A465E02718975CF7, F50797C8072D857A, A3A35DF0A65F8C7A, BE0B00A764E1BE62, A1E93B2B45CEAABF, E14C91FD29D28905, E8F1241632C6F45C, F060E2E74B499976, E6C03E952449D989, B96B811411160855, FBB49D2034ACA228, AB70D69CEE4C3CA5, FB07094C92A5D6F3, EEFF7FC97616B2E8, B090B609B78663EE, F93103DAEED574D4, F9AD4491D3E3FBEB, E7D2A2CF01EAFB19, F7A907B899368201, B9BE9569686A5666, BCF44DC18183BBB8, FDC424B389FE8D86, F9A5A92C9AD931DB, A043968EF8559461, AEAB9DCD32D1CCC6);
+		}
+
+		static ::System::Void CRIWARE12A7B67D(::System::Boolean FEC8D0CDD6BB2DB5)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE12A7B67D_OFFSET))(FEC8D0CDD6BB2DB5);
+		}
+
+		static ::System::Boolean CRIWARE7F398A3A()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE7F398A3A_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_VITA(::System::Int32 E018075E98CE874C, ::System::Int32 A07B7D31375C700A, ::System::Int32 A81605F895F0522B)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_VITA_OFFSET))(E018075E98CE874C, A07B7D31375C700A, A81605F895F0522B);
+		}
+
+		static ::System::Void CRIWAREF387ABE9(::System::Int64 B40C5B29B04D4895, ::System::Boolean F5BF26E1D2FA3C18)
+		{
+			return ((::System::Void(*)(::System::Int64, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREF387ABE9_OFFSET))(B40C5B29B04D4895, F5BF26E1D2FA3C18);
+		}
+
+		static ::System::Boolean IsInitializedForPcmOutput()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ISINITIALIZEDFORPCMOUTPUT_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_PS4(::System::Int32 E018075E98CE874C, ::System::Int32 A07B7D31375C700A, ::System::Boolean F0F78502C12CA666, ::System::Int32 A9A59EE1A4302C2C, ::System::Int32 EF15E2B9EE6EF375, ::System::Int32 EBD6D8AA8A79FBBC)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Boolean, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PS4_OFFSET))(E018075E98CE874C, A07B7D31375C700A, F0F78502C12CA666, A9A59EE1A4302C2C, EF15E2B9EE6EF375, EBD6D8AA8A79FBBC);
+		}
+
+		static ::System::Void CRIWARED100DE47(::System::Int32 F02FFA17D2C3E0C1, ::System::Int32 F9AA76DF47F31084)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARED100DE47_OFFSET))(F02FFA17D2C3E0C1, F9AA76DF47F31084);
+		}
+
+		static ::System::Void add_OnBeforeFinalize(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ADD_ONBEFOREFINALIZE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::UInt16 CRIWARE42CC4C11(::System::Int32 F91819856C862CCF)
+		{
+			return ((::System::UInt16(*)(::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE42CC4C11_OFFSET))(F91819856C862CCF);
+		}
+
+		static ::System::Void add_OnInitialized(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ADD_ONINITIALIZED_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void CRIWARE78D4DCD5()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE78D4DCD5_OFFSET))();
+		}
+
+		static ::System::Void CRIWARE9D7B85D0()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE9D7B85D0_OFFSET))();
+		}
+
+		static ::System::Boolean CRIWARE0DC87E1B(::System::IntPtr E35B9B28C2F4D019, ::System::String* A68AAA13E22EE22A, ::System::IntPtr ACC832B2AC57E336, ::System::Int64 EC84E31DAB0B8DA8)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::System::String*, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE0DC87E1B_OFFSET))(E35B9B28C2F4D019, A68AAA13E22EE22A, ACC832B2AC57E336, EC84E31DAB0B8DA8);
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_ANDROID(::System::Boolean EEA1A405FD042F25, ::System::Int32 A1A896C4D6B130FA, ::System::Int32 F93EF328AA0E1D09, ::System::Int32 E7F435B15F77C33A, ::System::Int32 EE1F9C503E3086C6, ::System::Boolean A2CCDFFC77C3ED4C, ::System::Boolean A278C923EA0100D6, ::System::Int32 A132284E54C9252B)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_ANDROID_OFFSET))(EEA1A405FD042F25, A1A896C4D6B130FA, F93EF328AA0E1D09, E7F435B15F77C33A, EE1F9C503E3086C6, A2CCDFFC77C3ED4C, A278C923EA0100D6, A132284E54C9252B);
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_LINUX(::CriWare::CriAtomConfig_LinuxOutput F846B53F2831829D, ::System::Int32 F1F692C9432AF72D)
+		{
+			return ((::System::Void(*)(::CriWare::CriAtomConfig_LinuxOutput, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_LINUX_OFFSET))(F846B53F2831829D, F1F692C9432AF72D);
+		}
+
+		static ::System::Void remove_OnBeforeInitialize(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_REMOVE_ONBEFOREINITIALIZE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void DecryptAcb(::System::IntPtr FBBED25BEED2A428, ::System::UInt64 A4976DFCF4542F84, ::System::UInt64 A832F6D12707BA25)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_DECRYPTACB_OFFSET))(FBBED25BEED2A428, A4976DFCF4542F84, A832F6D12707BA25);
+		}
+
+		static ::System::Void InitializeLibrary()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_INITIALIZELIBRARY_OFFSET))();
+		}
+
+		static ::System::Void SetMaxSamplingRateForStandardVoicePool(::System::Int32 F02FFA17D2C3E0C1, ::System::Int32 F9AA76DF47F31084)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETMAXSAMPLINGRATEFORSTANDARDVOICEPOOL_OFFSET))(F02FFA17D2C3E0C1, F9AA76DF47F31084);
+		}
+
+		static ::System::Void FinalizeLibrary()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_FINALIZELIBRARY_OFFSET))();
+		}
+
+		static ::System::UInt64 CallbackFromNative(::System::IntPtr E82478EF5D92ECF7)
+		{
+			return ((::System::UInt64(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CALLBACKFROMNATIVE_OFFSET))(E82478EF5D92ECF7);
+		}
+
+		static ::System::Void Log(::System::String* BF5E592DA2EF5E13)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_LOG_OFFSET))(BF5E592DA2EF5E13);
+		}
+
+		static ::System::Void CRIWARE8556AA6E(::System::Int32 F846B53F2831829D, ::System::Int32 F1F692C9432AF72D)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE8556AA6E_OFFSET))(F846B53F2831829D, F1F692C9432AF72D);
+		}
+
+		static ::System::Void CRIWAREC6A6ABD9(::System::IntPtr E9D8DB7D16C01FE4)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREC6A6ABD9_OFFSET))(E9D8DB7D16C01FE4);
+		}
+
+		static ::System::Void remove_OnInitialized(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_REMOVE_ONINITIALIZED_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void CRIWAREF8609254(::System::UInt32 E2923E6156913D98, ::System::UInt32 FA0FD29B5D7EC2D3, ::System::Int32 E56AAF76ACC51B67)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREF8609254_OFFSET))(E2923E6156913D98, FA0FD29B5D7EC2D3, E56AAF76ACC51B67);
+		}
+
+		static ::System::Void ExecuteQueuedCueLinkCallbacks()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDCUELINKCALLBACKS_OFFSET))();
+		}
+
+		static ::System::Void CRIWAREF39C9ED5(::System::Boolean EEA1A405FD042F25, ::System::UInt32 EE12184725A3DFCF, ::System::Boolean A0E54F1640F3FAA9, ::System::Boolean AE40165B4B185B59)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREF39C9ED5_OFFSET))(EEA1A405FD042F25, EE12184725A3DFCF, A0E54F1640F3FAA9, AE40165B4B185B59);
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_PC(::System::Int64 B40C5B29B04D4895, ::System::Boolean F5BF26E1D2FA3C18)
+		{
+			return ((::System::Void(*)(::System::Int64, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_PC_OFFSET))(B40C5B29B04D4895, F5BF26E1D2FA3C18);
+		}
+
+		static ::System::Void ExecuteQueuedBeatSyncCallbacks()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_EXECUTEQUEUEDBEATSYNCCALLBACKS_OFFSET))();
+		}
+
+		static ::System::Void SetConfigAdditionalParameters_WEBGL(::System::Int32 A3FFE8BF8C887455)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_SETCONFIGADDITIONALPARAMETERS_WEBGL_OFFSET))(A3FFE8BF8C887455);
+		}
+
+		static ::System::Void CRIWARE9E6FE8C6()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE9E6FE8C6_OFFSET))();
+		}
+
+		static ::System::Void CRIWAREF824542E(::System::IntPtr FBBED25BEED2A428, ::CriWare::CriAtomPlugin_CallbackFromNativeDelegate* FED501E57977C463, ::System::IntPtr E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::CriWare::CriAtomPlugin_CallbackFromNativeDelegate*, ::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWAREF824542E_OFFSET))(FBBED25BEED2A428, FED501E57977C463, E6305A864FEE47A4);
+		}
+
+		static ::System::Boolean CRIWARE398C7D3B()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE398C7D3B_OFFSET))();
+		}
+
+		static ::System::Int32 GetRequiredMaxVirtualVoices(::CriWare::CriAtomConfig* B7F978623B4C1980)
+		{
+			return ((::System::Int32(*)(::CriWare::CriAtomConfig*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETREQUIREDMAXVIRTUALVOICES_OFFSET))(B7F978623B4C1980);
+		}
+
+		static ::System::Boolean GetAudioEffectInterfaceList(::System::Collections::Generic::List_1<::System::IntPtr>*& AD3D08C058CA3BFE)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::System::IntPtr>*&))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETAUDIOEFFECTINTERFACELIST_OFFSET))(AD3D08C058CA3BFE);
+		}
+
+		static ::System::Void add_OnFinalized(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ADD_ONFINALIZED_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean IsLibraryInitialized()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_ISLIBRARYINITIALIZED_OFFSET))();
+		}
+
+		static ::System::Void CRIWARE4047B2C6(::System::Boolean EEA1A405FD042F25, ::System::Int32 A1A896C4D6B130FA, ::System::Int32 F93EF328AA0E1D09, ::System::Int32 E7F435B15F77C33A, ::System::Int32 EE1F9C503E3086C6, ::System::Boolean F7A8DB9DA92C0BC7, ::System::Int32 A132284E54C9252B)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE4047B2C6_OFFSET))(EEA1A405FD042F25, A1A896C4D6B130FA, F93EF328AA0E1D09, E7F435B15F77C33A, EE1F9C503E3086C6, F7A8DB9DA92C0BC7, A132284E54C9252B);
+		}
+
+		static ::System::Boolean GetWaveSamples(::CriWare::CriAtomExAcb* B293F134D68BA7DE, ::System::String* FAA559A5CBD472DC, ::Il2CppArray<::System::Int16>* F82BD8D0C4E86711)
+		{
+			return ((::System::Boolean(*)(::CriWare::CriAtomExAcb*, ::System::String*, ::Il2CppArray<::System::Int16>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_GETWAVESAMPLES_OFFSET))(B293F134D68BA7DE, FAA559A5CBD472DC, F82BD8D0C4E86711);
+		}
+
+		static ::System::Void CRIWARE2DD8CA72()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMPLUGIN_CRIWARE2DD8CA72_OFFSET))();
+		}
+	};
+}

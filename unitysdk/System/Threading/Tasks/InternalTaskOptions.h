@@ -1,0 +1,18 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace System::Threading::Tasks
+{
+	inline static constexpr unsigned int InternalTaskOptions_TypeDefinitionIndex = 41909;
+
+	enum class InternalTaskOptions : ::System::Int32
+	{
+		None = 0,
+		InternalOptionsMask = 65280,
+		ContinuationTask = 512,
+		PromiseTask = 1024,
+		LazyCancellation = 4096,
+		QueuedByRuntime = 8192,
+		DoNotDispose = 16384,
+	};
+}

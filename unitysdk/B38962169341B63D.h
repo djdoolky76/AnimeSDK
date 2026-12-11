@@ -1,0 +1,158 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/miHoYo/HYG/Entities/ReactionClipInterruptionSource.h"
+#include "unitysdk/miHoYo/HYG/Entities/ReactionClipPlaybackToolPolicy.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define B38962169341B63D_A1348E229CCFC584_OFFSET UNITYSDK_OFFSET(0xCF74020)
+#define B38962169341B63D_A193A5C4C2614BAE_OFFSET UNITYSDK_OFFSET(0xCF74380)
+#define B38962169341B63D_A19A013D0E6BE75F_OFFSET UNITYSDK_OFFSET(0xCF74390)
+#define B38962169341B63D_A562E544DF93ACDF_OFFSET UNITYSDK_OFFSET(0xCF72E00)
+#define B38962169341B63D_A776E1C626F5CCB7_OFFSET UNITYSDK_OFFSET(0xCF72AA0)
+#define B38962169341B63D_B09766FA6F1760CF_OFFSET UNITYSDK_OFFSET(0xCF72DF0)
+#define B38962169341B63D_B23F6A506D104C63_OFFSET UNITYSDK_OFFSET(0xCF74310)
+#define B38962169341B63D_B2F4A8441303202C_OFFSET UNITYSDK_OFFSET(0xCF72D90)
+#define B38962169341B63D_B489C19321A87CC0_OFFSET UNITYSDK_OFFSET(0xCF732C0)
+#define B38962169341B63D_B629189BA2DF58E9_OFFSET UNITYSDK_OFFSET(0xCF72E10)
+#define B38962169341B63D_B7C60AD5FC85A20F_OFFSET UNITYSDK_OFFSET(0xCF74010)
+#define B38962169341B63D_BB0EC2DECA4445C2_OFFSET UNITYSDK_OFFSET(0xCF72A90)
+#define B38962169341B63D_BF237D71814E0515_OFFSET UNITYSDK_OFFSET(0xCF72AF0)
+#define B38962169341B63D_E080B05F0800672F_OFFSET UNITYSDK_OFFSET(0xCF74370)
+#define B38962169341B63D_E2387EA0809596D5_OFFSET UNITYSDK_OFFSET(0xCF72AE0)
+#define B38962169341B63D_E52F6FE9EBDE66C2_OFFSET UNITYSDK_OFFSET(0xCF72AD0)
+#define B38962169341B63D_E851F6771EC33B1A_OFFSET UNITYSDK_OFFSET(0xCF71BE0)
+#define B38962169341B63D_E98D5D3DFCCE7368_OFFSET UNITYSDK_OFFSET(0xCF732F0)
+#define B38962169341B63D_F2151269262FC1FF_OFFSET UNITYSDK_OFFSET(0xCF74000)
+#define B38962169341B63D_F3B134BC86506EE6_OFFSET UNITYSDK_OFFSET(0xCF72AB0)
+#define B38962169341B63D_F8D875D833E1E954_OFFSET UNITYSDK_OFFSET(0xCF72AC0)
+#define B38962169341B63D__CCTOR_OFFSET UNITYSDK_OFFSET(0xCF732D0)
+
+inline static constexpr unsigned int B38962169341B63D_TypeDefinitionIndex = 16963;
+
+struct alignas(4) B38962169341B63D
+{
+	static ::System::Boolean* StaticGet_E75E62552BAEF7C8()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(B38962169341B63D_TypeDefinitionIndex)->GetStaticField(0x910D, 1);
+	}
+	::System::Boolean ADF5F0472F43BF8F; // 0x10
+	::miHoYo::HYG::Entities::ReactionClipPlaybackToolPolicy F905540A54649749; // 0x11
+	::miHoYo::HYG::Entities::ReactionClipInterruptionSource BD516679C98BED20; // 0x12
+	::System::Single E21DB2947DF95382; // 0x14
+	::System::Single F6846A74920D1BD8; // 0x18
+	::System::Single F651C6CA6B01E394; // 0x1C
+	::System::Single A9E51D57202D501B; // 0x20
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + B38962169341B63D__CCTOR_OFFSET))();
+	}
+
+	::System::Boolean E851F6771EC33B1A(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + B38962169341B63D_E851F6771EC33B1A_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+	}
+
+	::System::Void BB0EC2DECA4445C2(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + B38962169341B63D_BB0EC2DECA4445C2_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A776E1C626F5CCB7(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + B38962169341B63D_A776E1C626F5CCB7_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void F3B134BC86506EE6(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + B38962169341B63D_F3B134BC86506EE6_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single F8D875D833E1E954()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_F8D875D833E1E954_OFFSET))(this);
+	}
+
+	::System::Single E52F6FE9EBDE66C2()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_E52F6FE9EBDE66C2_OFFSET))(this);
+	}
+
+	::System::Void E2387EA0809596D5(::miHoYo::HYG::Entities::ReactionClipPlaybackToolPolicy E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::ReactionClipPlaybackToolPolicy))((::PBYTE)hIl2Cpp + B38962169341B63D_E2387EA0809596D5_OFFSET))(this, E195662459BB85EA);
+	}
+
+	static ::System::Boolean BF237D71814E0515()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + B38962169341B63D_BF237D71814E0515_OFFSET))();
+	}
+
+	::System::Boolean B2F4A8441303202C()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_B2F4A8441303202C_OFFSET))(this);
+	}
+
+	::System::Void B09766FA6F1760CF(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + B38962169341B63D_B09766FA6F1760CF_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A562E544DF93ACDF(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + B38962169341B63D_A562E544DF93ACDF_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void B629189BA2DF58E9(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B38962169341B63D_B629189BA2DF58E9_OFFSET))(this, B3A520062982CAA4);
+	}
+
+	::System::Boolean B489C19321A87CC0()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_B489C19321A87CC0_OFFSET))(this);
+	}
+
+	::System::Void E98D5D3DFCCE7368(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B38962169341B63D_E98D5D3DFCCE7368_OFFSET))(this, B8025DF1FB0FB262);
+	}
+
+	::System::Single F2151269262FC1FF()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_F2151269262FC1FF_OFFSET))(this);
+	}
+
+	::System::Void B7C60AD5FC85A20F(::miHoYo::HYG::Entities::ReactionClipInterruptionSource E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::ReactionClipInterruptionSource))((::PBYTE)hIl2Cpp + B38962169341B63D_B7C60AD5FC85A20F_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A1348E229CCFC584(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + B38962169341B63D_A1348E229CCFC584_OFFSET))(this, B3A520062982CAA4);
+	}
+
+	::System::Boolean B23F6A506D104C63()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_B23F6A506D104C63_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Entities::ReactionClipPlaybackToolPolicy E080B05F0800672F()
+	{
+		return ((::miHoYo::HYG::Entities::ReactionClipPlaybackToolPolicy(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_E080B05F0800672F_OFFSET))(this);
+	}
+
+	::System::Single A193A5C4C2614BAE()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_A193A5C4C2614BAE_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Entities::ReactionClipInterruptionSource A19A013D0E6BE75F()
+	{
+		return ((::miHoYo::HYG::Entities::ReactionClipInterruptionSource(*)(::PVOID))((::PBYTE)hIl2Cpp + B38962169341B63D_A19A013D0E6BE75F_OFFSET))(this);
+	}
+};

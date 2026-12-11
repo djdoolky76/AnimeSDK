@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FlyingWormConsole3/LiteNetLib/Layers/PacketLayerBase.h"
+
+namespace System { class String; }
+namespace System::Net { class IPEndPoint; }
+
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_PROCESSINBOUNDPACKET_OFFSET UNITYSDK_OFFSET(0x837C500)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_PROCESSOUTBOUNDPACKET_OFFSET UNITYSDK_OFFSET(0x837C3C0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_SETKEY_1_OFFSET UNITYSDK_OFFSET(0x837C2C0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_SETKEY_OFFSET UNITYSDK_OFFSET(0x837C330)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x837C2B0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_2_OFFSET UNITYSDK_OFFSET(0x837C460)
+#define FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x837C230)
+
+namespace FlyingWormConsole3::LiteNetLib::Layers
+{
+	inline static constexpr unsigned int XorEncryptLayer_TypeDefinitionIndex = 45837;
+
+	class XorEncryptLayer : public ::FlyingWormConsole3::LiteNetLib::Layers::PacketLayerBase
+	{
+	public:
+		::Il2CppArray<::System::Byte>* _byteKey; // 0x18
+
+		::System::Void _ctor(::Il2CppArray<::System::Byte>* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void _ctor_2(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER__CTOR_2_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Void SetKey(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_SETKEY_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Void SetKey_1(::Il2CppArray<::System::Byte>* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_SETKEY_1_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Void ProcessOutBoundPacket(::System::Net::IPEndPoint* AABE2BB0F0155BBA, ::Il2CppArray<::System::Byte>*& AB86B43DFE29D347, ::System::Int32& A9B543FB0CE9D405, ::System::Int32& A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Net::IPEndPoint*, ::Il2CppArray<::System::Byte>*&, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_PROCESSOUTBOUNDPACKET_OFFSET))(this, AABE2BB0F0155BBA, AB86B43DFE29D347, A9B543FB0CE9D405, A766843D968F3F74);
+		}
+
+		::System::Void ProcessInboundPacket(::System::Net::IPEndPoint* AABE2BB0F0155BBA, ::Il2CppArray<::System::Byte>*& AB86B43DFE29D347, ::System::Int32& A9B543FB0CE9D405, ::System::Int32& A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Net::IPEndPoint*, ::Il2CppArray<::System::Byte>*&, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_LAYERS_XORENCRYPTLAYER_PROCESSINBOUNDPACKET_OFFSET))(this, AABE2BB0F0155BBA, AB86B43DFE29D347, A9B543FB0CE9D405, A766843D968F3F74);
+		}
+	};
+}

@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Proto
+{
+	inline static constexpr unsigned int HandleApplyEnterOwnerSceneRsp_Types_TypeDefinitionIndex = 29243;
+
+	class HandleApplyEnterOwnerSceneRsp_Types : public ::System::Object
+	{
+	public:
+	};
+}

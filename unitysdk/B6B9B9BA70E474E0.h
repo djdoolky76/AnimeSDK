@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/FurnitureEdit/AutoPlace/FilterReason.h"
+#include "unitysdk/A353169142A20400.h"
+
+class A54140B8FFD4CC1D;
+
+#define B6B9B9BA70E474E0_A3AD153DB2146CCE_OFFSET UNITYSDK_OFFSET(0x13D18C20)
+#define B6B9B9BA70E474E0_BBCD2F50417FA51F_OFFSET UNITYSDK_OFFSET(0x13D190D0)
+
+inline static constexpr unsigned int B6B9B9BA70E474E0_TypeDefinitionIndex = 61237;
+
+class B6B9B9BA70E474E0 : public ::System::Object
+{
+public:
+	static ::System::Boolean A3AD153DB2146CCE(::A54140B8FFD4CC1D* F26414C46C419C55, ::A353169142A20400& A9CF98C4ADA39894, ::miHoYo::HYG::FurnitureEdit::AutoPlace::FilterReason& ABF0A19B81CAB3C5, ::System::Boolean B838E119BC8E1F14)
+	{
+		return ((::System::Boolean(*)(::A54140B8FFD4CC1D*, ::A353169142A20400&, ::miHoYo::HYG::FurnitureEdit::AutoPlace::FilterReason&, ::System::Boolean))((::PBYTE)hIl2Cpp + B6B9B9BA70E474E0_A3AD153DB2146CCE_OFFSET))(F26414C46C419C55, A9CF98C4ADA39894, ABF0A19B81CAB3C5, B838E119BC8E1F14);
+	}
+
+	static ::System::Boolean BBCD2F50417FA51F(::A54140B8FFD4CC1D* F26414C46C419C55, ::A353169142A20400& A9CF98C4ADA39894, ::System::Int32 B845648A9EBC812F, ::miHoYo::HYG::FurnitureEdit::AutoPlace::FilterReason& ABF0A19B81CAB3C5, ::System::Boolean B838E119BC8E1F14)
+	{
+		return ((::System::Boolean(*)(::A54140B8FFD4CC1D*, ::A353169142A20400&, ::System::Int32, ::miHoYo::HYG::FurnitureEdit::AutoPlace::FilterReason&, ::System::Boolean))((::PBYTE)hIl2Cpp + B6B9B9BA70E474E0_BBCD2F50417FA51F_OFFSET))(F26414C46C419C55, A9CF98C4ADA39894, B845648A9EBC812F, ABF0A19B81CAB3C5, B838E119BC8E1F14);
+	}
+};

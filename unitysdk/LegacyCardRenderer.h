@@ -1,0 +1,78 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/CardAppearance.h"
+
+class BEEFB1ECF7585749;
+class CardAtlasConfig;
+class CardMaterialFactory;
+namespace UnityEngine { class Material; }
+
+#define LEGACYCARDRENDERER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xAE4AF50)
+#define LEGACYCARDRENDERER_GETAPPEARANCEMATERIAL_OFFSET UNITYSDK_OFFSET(0xAE4ADB0)
+#define LEGACYCARDRENDERER_ICARDRENDERER_PRELOADMATERIAL_OFFSET UNITYSDK_OFFSET(0xAE4AB00)
+#define LEGACYCARDRENDERER_ICARDRENDERER_TRYAPPLYAPPEARANCE_OFFSET UNITYSDK_OFFSET(0xAE4B0C0)
+#define LEGACYCARDRENDERER_ICARDRENDERER_TRYATTACHVISUAL_OFFSET UNITYSDK_OFFSET(0xAE4A880)
+#define LEGACYCARDRENDERER_PRELOADMATERIAL_OFFSET UNITYSDK_OFFSET(0xAE4AC40)
+#define LEGACYCARDRENDERER_RELEASEVISUAL_OFFSET UNITYSDK_OFFSET(0xAE4AEB0)
+#define LEGACYCARDRENDERER_TRYAPPLYAPPEARANCE_OFFSET UNITYSDK_OFFSET(0xAE4B000)
+#define LEGACYCARDRENDERER_TRYATTACHVISUAL_OFFSET UNITYSDK_OFFSET(0xAE4A940)
+#define LEGACYCARDRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0xAE4ACF0)
+
+inline static constexpr unsigned int LegacyCardRenderer_TypeDefinitionIndex = 5440;
+
+class LegacyCardRenderer : public ::System::Object
+{
+public:
+	::CardMaterialFactory* _materialFactory; // 0x10
+
+	::System::Void _ctor(::CardAtlasConfig* F060E33C3417F783)
+	{
+		return ((::System::Void(*)(::PVOID, ::CardAtlasConfig*))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER__CTOR_OFFSET))(this, F060E33C3417F783);
+	}
+
+	::System::Boolean ICardRenderer_TryAttachVisual(::BEEFB1ECF7585749* BFADF3D8BE4A3DE6, ::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::BEEFB1ECF7585749*, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_ICARDRENDERER_TRYATTACHVISUAL_OFFSET))(this, BFADF3D8BE4A3DE6, B086DE764E7F3EC1);
+	}
+
+	::UnityEngine::Material* ICardRenderer_PreloadMaterial(::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::UnityEngine::Material*(*)(::PVOID, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_ICARDRENDERER_PRELOADMATERIAL_OFFSET))(this, B086DE764E7F3EC1);
+	}
+
+	::System::Boolean TryAttachVisual(::BEEFB1ECF7585749* BFADF3D8BE4A3DE6, ::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::BEEFB1ECF7585749*, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_TRYATTACHVISUAL_OFFSET))(this, BFADF3D8BE4A3DE6, B086DE764E7F3EC1);
+	}
+
+	::UnityEngine::Material* GetAppearanceMaterial(::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::UnityEngine::Material*(*)(::PVOID, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_GETAPPEARANCEMATERIAL_OFFSET))(this, B086DE764E7F3EC1);
+	}
+
+	::System::Void ReleaseVisual(::BEEFB1ECF7585749* BFADF3D8BE4A3DE6)
+	{
+		return ((::System::Void(*)(::PVOID, ::BEEFB1ECF7585749*))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_RELEASEVISUAL_OFFSET))(this, BFADF3D8BE4A3DE6);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean TryApplyAppearance(::BEEFB1ECF7585749* BFADF3D8BE4A3DE6, ::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::BEEFB1ECF7585749*, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_TRYAPPLYAPPEARANCE_OFFSET))(this, BFADF3D8BE4A3DE6, B086DE764E7F3EC1);
+	}
+
+	::UnityEngine::Material* PreloadMaterial(::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::UnityEngine::Material*(*)(::PVOID, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_PRELOADMATERIAL_OFFSET))(this, B086DE764E7F3EC1);
+	}
+
+	::System::Boolean ICardRenderer_TryApplyAppearance(::BEEFB1ECF7585749* BFADF3D8BE4A3DE6, ::CardAppearance& B086DE764E7F3EC1)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::BEEFB1ECF7585749*, ::CardAppearance&))((::PBYTE)hIl2Cpp + LEGACYCARDRENDERER_ICARDRENDERER_TRYAPPLYAPPEARANCE_OFFSET))(this, BFADF3D8BE4A3DE6, B086DE764E7F3EC1);
+	}
+};

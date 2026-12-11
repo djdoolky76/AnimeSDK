@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_1_OFFSET UNITYSDK_OFFSET(0x142545E0)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_2_OFFSET UNITYSDK_OFFSET(0x142546D0)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_OFFSET UNITYSDK_OFFSET(0x14254580)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPARE_1_OFFSET UNITYSDK_OFFSET(0x142548A0)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0x14254750)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x14254850)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x14254840)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_GETHASHCODE_1_OFFSET UNITYSDK_OFFSET(0x14254790)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x14254450)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER_HASHFUNCTION_OFFSET UNITYSDK_OFFSET(0x142544E0)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14254530)
+#define SYSTEM_RESOURCES_FASTRESOURCECOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x14254570)
+
+namespace System::Resources
+{
+	inline static constexpr unsigned int FastResourceComparer_TypeDefinitionIndex = 42479;
+
+	class FastResourceComparer : public ::System::Object
+	{
+	public:
+		static ::System::Resources::FastResourceComparer** StaticGet_Default()
+		{
+			return (::System::Resources::FastResourceComparer**)Il2CppClass::FromTypeDefinitionIndex(FastResourceComparer_TypeDefinitionIndex)->GetStaticField(0x2C630, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_GETHASHCODE_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		static ::System::Int32 CompareOrdinal(::PVOID BF834F5665C88EA2, ::System::Int32 B9ABCDB667ECC6BE, ::System::String* E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_OFFSET))(BF834F5665C88EA2, B9ABCDB667ECC6BE, E127E220E7FA5ED0);
+		}
+
+		static ::System::Int32 CompareOrdinal_1(::Il2CppArray<::System::Byte>* E3FEC88589E9A39C, ::System::Int32 B778B22582EE1D05, ::System::String* E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_1_OFFSET))(E3FEC88589E9A39C, B778B22582EE1D05, E127E220E7FA5ED0);
+		}
+
+		::System::Int32 Compare(::System::String* BF834F5665C88EA2, ::System::String* E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPARE_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		::System::Int32 GetHashCode_1(::System::Object* A4976DFCF4542F84)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_GETHASHCODE_1_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Boolean Equals(::System::String* BF834F5665C88EA2, ::System::String* E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_EQUALS_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		::System::Boolean Equals_1(::System::Object* BF834F5665C88EA2, ::System::Object* E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_EQUALS_1_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Int32 CompareOrdinal_2(::System::String* BF834F5665C88EA2, ::Il2CppArray<::System::Byte>* E3FEC88589E9A39C, ::System::Int32 F7B36D325AAAD9FE)
+		{
+			return ((::System::Int32(*)(::System::String*, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPAREORDINAL_2_OFFSET))(BF834F5665C88EA2, E3FEC88589E9A39C, F7B36D325AAAD9FE);
+		}
+
+		static ::System::Int32 HashFunction(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Int32(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_HASHFUNCTION_OFFSET))(A4976DFCF4542F84);
+		}
+
+		::System::Int32 Compare_1(::System::Object* BF834F5665C88EA2, ::System::Object* E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_RESOURCES_FASTRESOURCECOMPARER_COMPARE_1_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+	};
+}

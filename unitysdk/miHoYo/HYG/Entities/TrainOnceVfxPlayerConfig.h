@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/TrainVfxPlayerConfig.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class F08FF315EBD6E62D;
+class FAF16CF22B502436;
+namespace System { class String; }
+
+#define MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG_CREATEVFXPLAYER_OFFSET UNITYSDK_OFFSET(0x8A74770)
+#define MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8A74860)
+#define MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x8A74990)
+#define MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG___IFIXBASEPROXY_CREATEVFXPLAYER_OFFSET UNITYSDK_OFFSET(0x8A74850)
+#define MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8A74980)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int TrainOnceVfxPlayerConfig_TypeDefinitionIndex = 20331;
+
+	class TrainOnceVfxPlayerConfig : public ::miHoYo::HYG::Entities::TrainVfxPlayerConfig
+	{
+	public:
+		::System::String* vfxPath; // 0x10
+		::UnityEngine::Vector3 positionOffset; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG__CTOR_OFFSET))(this);
+		}
+
+		::FAF16CF22B502436* CreateVfxPlayer(::F08FF315EBD6E62D* F0F6F3F0541E783C)
+		{
+			return ((::FAF16CF22B502436*(*)(::PVOID, ::F08FF315EBD6E62D*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG_CREATEVFXPLAYER_OFFSET))(this, F0F6F3F0541E783C);
+		}
+
+		::FAF16CF22B502436* __iFixBaseProxy_CreateVfxPlayer(::F08FF315EBD6E62D* BB578268137759BE)
+		{
+			return ((::FAF16CF22B502436*(*)(::PVOID, ::F08FF315EBD6E62D*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG___IFIXBASEPROXY_CREATEVFXPLAYER_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINONCEVFXPLAYERCONFIG___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

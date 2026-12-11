@@ -1,0 +1,212 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EFFECTREGIONLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x80D2A80)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80D29C0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x80D20E0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONBEGIN_EQUALS_OFFSET UNITYSDK_OFFSET(0x80D3520)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80D3A10)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONEND_EQUALS_OFFSET UNITYSDK_OFFSET(0x80D33B0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONEND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80D3950)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x80D2D20)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x80D3090)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_EFFECTREGIONLIST_OFFSET UNITYSDK_OFFSET(0x80D3370)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_ENTITYID_OFFSET UNITYSDK_OFFSET(0x80D2680)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_GAMEVERSIONBEGIN_OFFSET UNITYSDK_OFFSET(0x80D31F0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_GAMEVERSIONEND_OFFSET UNITYSDK_OFFSET(0x80D1E60)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_PREFABPATH_OFFSET UNITYSDK_OFFSET(0x80D34E0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_SEASONID_OFFSET UNITYSDK_OFFSET(0x80D1EB0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x80D31E0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x80D3230)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x80D21B0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x80D1EA0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80D37C0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x80D3650)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80D2BB0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x80D1F50)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_PREFABPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x80D3240)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_PREFABPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80D3890)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x80D24F0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___INIT_OFFSET UNITYSDK_OFFSET(0x80D2020)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x80D2230)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x80D2DF0)
+#define MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x80D2720)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BSeasonPrefabChangeCfg_TypeDefinitionIndex = 40709;
+
+	struct alignas(4) BSeasonPrefabChangeCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::String* get_gameversionend()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_GAMEVERSIONEND_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::UInt32 get_seasonid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_SEASONID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg, ::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 ECC79A2A91117FDC, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, ECC79A2A91117FDC, FA2DC7BEF762974A);
+		}
+		*/
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 ECC79A2A91117FDC, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, ECC79A2A91117FDC, FA2DC7BEF762974A);
+		}
+
+		::System::UInt32 get_entityid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_ENTITYID_OFFSET))(this);
+		}
+
+		::System::Boolean effectregionlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean effectregionlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_EFFECTREGIONLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 ECC79A2A91117FDC, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, ECC79A2A91117FDC, FA2DC7BEF762974A);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::String* get_gameversionbegin()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_GAMEVERSIONBEGIN_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean prefabpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_PREFABPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_effectregionlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_EFFECTREGIONLIST_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionend_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONEND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_prefabpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET_PREFABPATH_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONBEGIN_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg, ::miHoYo::HYG::ExcelData::BSeasonPrefabChangeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean prefabpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_PREFABPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionend_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONEND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSEASONPREFABCHANGECFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET))(this);
+		}
+	};
+}

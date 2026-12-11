@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A4EE3AD4EA1DF982.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace miHoYo::HYG::AI { class WorldIncidentSpawner; }
+
+#define B881CDDCD6CBD4A3_EB5B9AA08E845FA0_OFFSET UNITYSDK_OFFSET(0xBD175F0)
+#define B881CDDCD6CBD4A3_EEC32A73BEA7FF1C_OFFSET UNITYSDK_OFFSET(0xBD174F0)
+#define B881CDDCD6CBD4A3_F61816B9F108E964_OFFSET UNITYSDK_OFFSET(0xBD175E0)
+#define B881CDDCD6CBD4A3_FB4ADC8F7028CC81_OFFSET UNITYSDK_OFFSET(0xBD174D0)
+#define B881CDDCD6CBD4A3_FE50BD1205231515_OFFSET UNITYSDK_OFFSET(0xBD174C0)
+#define B881CDDCD6CBD4A3__CTOR_OFFSET UNITYSDK_OFFSET(0xBD176A0)
+
+inline static constexpr unsigned int B881CDDCD6CBD4A3_TypeDefinitionIndex = 10535;
+
+class B881CDDCD6CBD4A3 : public ::System::Object
+{
+public:
+	::A4EE3AD4EA1DF982 AA95AE290556F27F; // 0x10
+	::miHoYo::HYG::AI::WorldIncidentSpawner* AE091373BFF8E247; // 0x28
+
+	::System::Void _ctor(::miHoYo::HYG::AI::WorldIncidentSpawner* BE45B03E4E3F63E0, ::A4EE3AD4EA1DF982 B48323973B7D31A2)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::WorldIncidentSpawner*, ::A4EE3AD4EA1DF982))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3__CTOR_OFFSET))(this, BE45B03E4E3F63E0, B48323973B7D31A2);
+	}
+
+	::miHoYo::HYG::AI::WorldIncidentSpawner* FE50BD1205231515()
+	{
+		return ((::miHoYo::HYG::AI::WorldIncidentSpawner*(*)(::PVOID))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3_FE50BD1205231515_OFFSET))(this);
+	}
+
+	::A4EE3AD4EA1DF982 FB4ADC8F7028CC81()
+	{
+		return ((::A4EE3AD4EA1DF982(*)(::PVOID))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3_FB4ADC8F7028CC81_OFFSET))(this);
+	}
+
+	::System::Void EEC32A73BEA7FF1C(::miHoYo::HYG::Entities::Entity A0554493DC7820D1)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3_EEC32A73BEA7FF1C_OFFSET))(this, A0554493DC7820D1);
+	}
+
+	::System::Void F61816B9F108E964(::miHoYo::HYG::AI::WorldIncidentSpawner* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::WorldIncidentSpawner*))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3_F61816B9F108E964_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void EB5B9AA08E845FA0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B881CDDCD6CBD4A3_EB5B9AA08E845FA0_OFFSET))(this);
+	}
+};

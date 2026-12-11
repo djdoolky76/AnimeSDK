@@ -1,0 +1,206 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EFFECTREGIONLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x63F56C0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x63F5890)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x63F5F10)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONBEGIN_EQUALS_OFFSET UNITYSDK_OFFSET(0x63F6410)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x63F5960)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONEND_EQUALS_OFFSET UNITYSDK_OFFSET(0x63F6B70)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONEND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x63F5FE0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x63F6540)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x63F6240)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_CHANGEID_OFFSET UNITYSDK_OFFSET(0x63F5E70)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_EFFECTREGIONLIST_OFFSET UNITYSDK_OFFSET(0x63F6390)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_GAMEVERSIONBEGIN_OFFSET UNITYSDK_OFFSET(0x63F69C0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_GAMEVERSIONEND_OFFSET UNITYSDK_OFFSET(0x63F63D0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_HOUSEGROUPID_OFFSET UNITYSDK_OFFSET(0x63F57F0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_NEWASSET_OFFSET UNITYSDK_OFFSET(0x63F68C0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x63F6820)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x63F60A0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x63F5950)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x63F5640)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x63F6610)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_NEWASSET_EQUALS_OFFSET UNITYSDK_OFFSET(0x63F6620)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_NEWASSET_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x63F6900)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x63F6170)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x63F54D0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x63F6A00)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x63F6750)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x63F5CE0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___INIT_OFFSET UNITYSDK_OFFSET(0x63F60B0)
+#define MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x63F5A20)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BHousePrefabChangeCfg_TypeDefinitionIndex = 29494;
+
+	struct alignas(4) BHousePrefabChangeCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean effectregionlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EFFECTREGIONLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_housegroupid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_HOUSEGROUPID_OFFSET))(this);
+		}
+
+		::System::Boolean effectregionlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 AC7FC5637EB437F0, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, AC7FC5637EB437F0, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean gameversionend_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONEND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg, ::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_effectregionlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_EFFECTREGIONLIST_OFFSET))(this);
+		}
+
+		::System::String* get_gameversionend()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_GAMEVERSIONEND_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONBEGIN_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean newasset_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_NEWASSET_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg, ::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_changeid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_CHANGEID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_sceneid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_SCENEID_OFFSET))(this);
+		}
+
+		::System::String* get_newasset()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_NEWASSET_OFFSET))(this);
+		}
+
+		::System::Boolean newasset_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_NEWASSET_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_gameversionbegin()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GET_GAMEVERSIONBEGIN_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BHousePrefabChangeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean gameversionend_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BHOUSEPREFABCHANGECFG_GAMEVERSIONEND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+	};
+}

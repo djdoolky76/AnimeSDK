@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Color.h"
+
+namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
+
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_GET_SAMEFUNC_OFFSET UNITYSDK_OFFSET(0x15254210)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_ISSAME_OFFSET UNITYSDK_OFFSET(0x15254220)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_LERP_OFFSET UNITYSDK_OFFSET(0x15254300)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATECOMPUTEDSTYLE_1_OFFSET UNITYSDK_OFFSET(0x152545C0)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATECOMPUTEDSTYLE_OFFSET UNITYSDK_OFFSET(0x152544E0)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATEVALUES_OFFSET UNITYSDK_OFFSET(0x152543A0)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x15254670)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int StylePropertyAnimationSystem_ValuesColor_TypeDefinitionIndex = 49022;
+
+	class StylePropertyAnimationSystem_ValuesColor
+	{
+	public:
+		::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, ::System::Boolean>* _SameFunc_k__BackingField; // 0x88
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR__CTOR_OFFSET))(this);
+		}
+
+		::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, ::System::Boolean>* get_SameFunc()
+		{
+			return ((::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, ::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_GET_SAMEFUNC_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsSame(::UnityEngine::Color A9CF98C4ADA39894, ::UnityEngine::Color AA42009FA25CF70C)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Color, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_ISSAME_OFFSET))(A9CF98C4ADA39894, AA42009FA25CF70C);
+		}
+
+		static ::UnityEngine::Color Lerp(::UnityEngine::Color BF834F5665C88EA2, ::UnityEngine::Color E127E220E7FA5ED0, ::System::Single E3528DD04464D710)
+		{
+			return ((::UnityEngine::Color(*)(::UnityEngine::Color, ::UnityEngine::Color, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_LERP_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, E3528DD04464D710);
+		}
+
+		::System::Void UpdateValues()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATEVALUES_OFFSET))(this);
+		}
+
+		::System::Void UpdateComputedStyle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATECOMPUTEDSTYLE_OFFSET))(this);
+		}
+
+		::System::Void UpdateComputedStyle_1(::System::Int32 A9C7618D29BF4DC0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYANIMATIONSYSTEM_VALUESCOLOR_UPDATECOMPUTEDSTYLE_1_OFFSET))(this, A9C7618D29BF4DC0);
+		}
+	};
+}

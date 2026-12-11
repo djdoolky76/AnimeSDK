@@ -1,0 +1,123 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/UI/LayoutGroup.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class RectTransform; }
+
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTALONGAXIS_OFFSET UNITYSDK_OFFSET(0xCB10BC0)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET UNITYSDK_OFFSET(0xCB11730)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTVERTICAL_OFFSET UNITYSDK_OFFSET(0xCB10B20)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_GETAVAILABLEWIDTH_OFFSET UNITYSDK_OFFSET(0xCB10A10)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_GETCHILDWIDTH_OFFSET UNITYSDK_OFFSET(0xCB10930)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_HANDLEROWCOUNTMISMATCH_OFFSET UNITYSDK_OFFSET(0xCB11E70)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_LAYOUTCURRENTROW_OFFSET UNITYSDK_OFFSET(0xCB11880)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_ONENABLE_OFFSET UNITYSDK_OFFSET(0xCB11F50)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET UNITYSDK_OFFSET(0xCB10750)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETCHILDRENALONGAXIS_OFFSET UNITYSDK_OFFSET(0xCB11100)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETDIRTY_OFFSET UNITYSDK_OFFSET(0xCB10830)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETLAYOUTHORIZONTAL_OFFSET UNITYSDK_OFFSET(0xCB10F80)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETLAYOUTVERTICAL_OFFSET UNITYSDK_OFFSET(0xCB11DA0)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT__CTOR_OFFSET UNITYSDK_OFFSET(0xCB11F30)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET UNITYSDK_OFFSET(0xCB10920)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0xCB10740)
+#define MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET UNITYSDK_OFFSET(0xCB11E40)
+
+namespace miHoYo::HYG::UI
+{
+	inline static constexpr unsigned int FlexibleGridLayout_TypeDefinitionIndex = 15394;
+
+	class FlexibleGridLayout : public ::UnityEngine::UI::LayoutGroup
+	{
+	public:
+		::System::Single _rowHeight; // 0x60
+		::System::Single _horizontalSpacing; // 0x64
+		::System::Single _verticalSpacing; // 0x68
+		::System::Int32 _calculatedRows; // 0x6C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnRectTransformDimensionsChange()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_CalculateLayoutInputHorizontal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET))(this);
+		}
+
+		::System::Single GetChildWidth(::UnityEngine::RectTransform* E2CEC2A6690E15E9)
+		{
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_GETCHILDWIDTH_OFFSET))(this, E2CEC2A6690E15E9);
+		}
+
+		::System::Void CalculateLayoutInputVertical()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTVERTICAL_OFFSET))(this);
+		}
+
+		::System::Void SetLayoutHorizontal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETLAYOUTHORIZONTAL_OFFSET))(this);
+		}
+
+		::System::Void CalculateLayoutInputHorizontal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET))(this);
+		}
+
+		::System::Void LayoutCurrentRow(::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* E72C15F04FA3CC05, ::System::Single& AFE9533D151F4BB9, ::System::Int32& AD25A5A72BE7F872)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>*, ::System::Single&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_LAYOUTCURRENTROW_OFFSET))(this, E72C15F04FA3CC05, AFE9533D151F4BB9, AD25A5A72BE7F872);
+		}
+
+		::System::Void SetLayoutVertical()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETLAYOUTVERTICAL_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRectTransformDimensionsChange()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT___IFIXBASEPROXY_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET))(this);
+		}
+
+		::System::Void SetChildrenAlongAxis(::System::Int32 EC12E2CAB40B9172)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETCHILDRENALONGAXIS_OFFSET))(this, EC12E2CAB40B9172);
+		}
+
+		::System::Void HandleRowCountMismatch()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_HANDLEROWCOUNTMISMATCH_OFFSET))(this);
+		}
+
+		::System::Single GetAvailableWidth()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_GETAVAILABLEWIDTH_OFFSET))(this);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void SetDirty()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_SETDIRTY_OFFSET))(this);
+		}
+
+		::System::Void CalculateLayoutInputAlongAxis(::System::Int32 EC12E2CAB40B9172)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_FLEXIBLEGRIDLAYOUT_CALCULATELAYOUTINPUTALONGAXIS_OFFSET))(this, EC12E2CAB40B9172);
+		}
+	};
+}

@@ -1,0 +1,163 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/InputSystem/DualShock/DualShockGamepad.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/InputEventPtr.h"
+
+namespace UnityEngine::InputSystem { class InputControl; }
+namespace UnityEngine::InputSystem::Controls { class ButtonControl; }
+
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x14B915A0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GETSTATEOFFSETFOREVENT_OFFSET UNITYSDK_OFFSET(0x14B91720)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_LEFTTRIGGERBUTTON_OFFSET UNITYSDK_OFFSET(0x14B918E0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_PLAYSTATIONBUTTON_OFFSET UNITYSDK_OFFSET(0x14B918D0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_RIGHTTRIGGERBUTTON_OFFSET UNITYSDK_OFFSET(0x14B91AD0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_1_OFFSET UNITYSDK_OFFSET(0x14B91910)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_2_OFFSET UNITYSDK_OFFSET(0x14B91B30)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_OFFSET UNITYSDK_OFFSET(0x14B916E0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_ONNEXTUPDATE_OFFSET UNITYSDK_OFFSET(0x14B91900)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_ONSTATEEVENT_OFFSET UNITYSDK_OFFSET(0x14B91950)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_PAUSEHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B91C10)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_RESETHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B91E30)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_RESUMEHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B91AE0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETLIGHTBARCOLOR_OFFSET UNITYSDK_OFFSET(0x14B91B70)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETMOTORSPEEDSANDLIGHTBARCOLOR_OFFSET UNITYSDK_OFFSET(0x14B91400)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETMOTORSPEEDS_OFFSET UNITYSDK_OFFSET(0x14B913A0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_LEFTTRIGGERBUTTON_OFFSET UNITYSDK_OFFSET(0x14B91FD0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_PLAYSTATIONBUTTON_OFFSET UNITYSDK_OFFSET(0x14B91FE0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_RIGHTTRIGGERBUTTON_OFFSET UNITYSDK_OFFSET(0x14B918F0)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_UNITYENGINE_INPUTSYSTEM_LOWLEVEL_IEVENTMERGER_MERGEFORWARD_OFFSET UNITYSDK_OFFSET(0x14B91730)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_UNITYENGINE_INPUTSYSTEM_LOWLEVEL_IEVENTPREPROCESSOR_PREPROCESSEVENT_OFFSET UNITYSDK_OFFSET(0x14B91C60)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID__CTOR_OFFSET UNITYSDK_OFFSET(0x14B91F70)
+
+namespace UnityEngine::InputSystem::DualShock
+{
+	inline static constexpr unsigned int DualSenseGamepadHID_TypeDefinitionIndex = 51476;
+
+	class DualSenseGamepadHID : public ::UnityEngine::InputSystem::DualShock::DualShockGamepad
+	{
+	public:
+		// static const ::System::Byte JitterMaskLow = 0x78; // 0x0
+		// static const ::System::Byte JitterMaskHigh = 0x87; // 0x0
+		::UnityEngine::InputSystem::Controls::ButtonControl* _playStationButton_k__BackingField; // 0x238
+		::UnityEngine::InputSystem::Controls::ButtonControl* _leftTriggerButton_k__BackingField; // 0x240
+		::UnityEngine::InputSystem::Controls::ButtonControl* _rightTriggerButton_k__BackingField; // 0x248
+		::System::Nullable_1<::System::Single> m_LowFrequencyMotorSpeed; // 0x250
+		::System::Nullable_1<::UnityEngine::Color> m_LightBarColor; // 0x258
+		::System::Byte _padding0[0xC];
+		::System::Byte outputSequenceId; // 0x26C
+		::System::Byte _padding1[0x3];
+		::System::Nullable_1<::System::Single> m_HighFrequenceyMotorSpeed; // 0x270
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID__CTOR_OFFSET))(this);
+		}
+
+		::System::Void SetMotorSpeeds(::System::Single ECF511D1318B4A89, ::System::Single EA755BEAFD3CE3B6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETMOTORSPEEDS_OFFSET))(this, ECF511D1318B4A89, EA755BEAFD3CE3B6);
+		}
+
+		::System::Void FinishSetup()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_FINISHSETUP_OFFSET))(this);
+		}
+
+		static ::System::Boolean MergeForward(::PVOID B4373DB8008C0037, ::PVOID E204A716B762BB77)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_OFFSET))(B4373DB8008C0037, E204A716B762BB77);
+		}
+
+		::System::Boolean GetStateOffsetForEvent(::UnityEngine::InputSystem::InputControl* AAB35B8CEE927536, ::UnityEngine::InputSystem::LowLevel::InputEventPtr FA2EF625CA1F37A4, ::System::UInt32& A9B543FB0CE9D405)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::InputSystem::InputControl*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, ::System::UInt32&))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GETSTATEOFFSETFOREVENT_OFFSET))(this, AAB35B8CEE927536, FA2EF625CA1F37A4, A9B543FB0CE9D405);
+		}
+
+		::System::Boolean UnityEngine_InputSystem_LowLevel_IEventMerger_MergeForward(::UnityEngine::InputSystem::LowLevel::InputEventPtr F0432590BBA5EA0D, ::UnityEngine::InputSystem::LowLevel::InputEventPtr ACC1D68FA763A898)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, ::UnityEngine::InputSystem::LowLevel::InputEventPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_UNITYENGINE_INPUTSYSTEM_LOWLEVEL_IEVENTMERGER_MERGEFORWARD_OFFSET))(this, F0432590BBA5EA0D, ACC1D68FA763A898);
+		}
+
+		::UnityEngine::InputSystem::Controls::ButtonControl* get_playStationButton()
+		{
+			return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_PLAYSTATIONBUTTON_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Controls::ButtonControl* get_leftTriggerButton()
+		{
+			return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_LEFTTRIGGERBUTTON_OFFSET))(this);
+		}
+
+		::System::Boolean SetMotorSpeedsAndLightBarColor(::System::Nullable_1<::System::Single> ECF511D1318B4A89, ::System::Nullable_1<::System::Single> EA755BEAFD3CE3B6, ::System::Nullable_1<::UnityEngine::Color> E82EDB15B6C516A7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Nullable_1<::System::Single>, ::System::Nullable_1<::System::Single>, ::System::Nullable_1<::UnityEngine::Color>))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETMOTORSPEEDSANDLIGHTBARCOLOR_OFFSET))(this, ECF511D1318B4A89, EA755BEAFD3CE3B6, E82EDB15B6C516A7);
+		}
+
+		::System::Void set_rightTriggerButton(::UnityEngine::InputSystem::Controls::ButtonControl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::Controls::ButtonControl*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_RIGHTTRIGGERBUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnNextUpdate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_ONNEXTUPDATE_OFFSET))(this);
+		}
+
+		static ::System::Boolean MergeForward_1(::PVOID B4373DB8008C0037, ::PVOID E204A716B762BB77)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_1_OFFSET))(B4373DB8008C0037, E204A716B762BB77);
+		}
+
+		::System::Void OnStateEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr FA2EF625CA1F37A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::LowLevel::InputEventPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_ONSTATEEVENT_OFFSET))(this, FA2EF625CA1F37A4);
+		}
+
+		::UnityEngine::InputSystem::Controls::ButtonControl* get_rightTriggerButton()
+		{
+			return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_GET_RIGHTTRIGGERBUTTON_OFFSET))(this);
+		}
+
+		::System::Void ResumeHaptics()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_RESUMEHAPTICS_OFFSET))(this);
+		}
+
+		static ::System::Boolean MergeForward_2(::PVOID B4373DB8008C0037, ::PVOID E204A716B762BB77)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_MERGEFORWARD_2_OFFSET))(B4373DB8008C0037, E204A716B762BB77);
+		}
+
+		::System::Void SetLightBarColor(::UnityEngine::Color E82EDB15B6C516A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SETLIGHTBARCOLOR_OFFSET))(this, E82EDB15B6C516A7);
+		}
+
+		::System::Void PauseHaptics()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_PAUSEHAPTICS_OFFSET))(this);
+		}
+
+		::System::Boolean UnityEngine_InputSystem_LowLevel_IEventPreProcessor_PreProcessEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr FA2EF625CA1F37A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::InputSystem::LowLevel::InputEventPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_UNITYENGINE_INPUTSYSTEM_LOWLEVEL_IEVENTPREPROCESSOR_PREPROCESSEVENT_OFFSET))(this, FA2EF625CA1F37A4);
+		}
+
+		::System::Void ResetHaptics()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_RESETHAPTICS_OFFSET))(this);
+		}
+
+		::System::Void set_leftTriggerButton(::UnityEngine::InputSystem::Controls::ButtonControl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::Controls::ButtonControl*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_LEFTTRIGGERBUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_playStationButton(::UnityEngine::InputSystem::Controls::ButtonControl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::Controls::ButtonControl*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_SET_PLAYSTATIONBUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

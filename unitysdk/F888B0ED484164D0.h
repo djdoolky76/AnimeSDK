@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector2Int.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+#define F888B0ED484164D0_AB75AB9DE8323D73_OFFSET UNITYSDK_OFFSET(0xB3034F0)
+#define F888B0ED484164D0_B4ABE84694992139_1_OFFSET UNITYSDK_OFFSET(0xB303770)
+#define F888B0ED484164D0_B4ABE84694992139_OFFSET UNITYSDK_OFFSET(0xB303410)
+#define F888B0ED484164D0_B606765539A9A7CA_OFFSET UNITYSDK_OFFSET(0xB303830)
+#define F888B0ED484164D0_BCBC67DBCEFF939A_OFFSET UNITYSDK_OFFSET(0xB303060)
+#define F888B0ED484164D0_F507C38E4DDB3C5B_OFFSET UNITYSDK_OFFSET(0xB302F40)
+
+inline static constexpr unsigned int F888B0ED484164D0_TypeDefinitionIndex = 7098;
+
+class F888B0ED484164D0 : public ::System::Object
+{
+public:
+	// static const ::System::Single A0141180D8A4ACC8; // 0x0
+	// static const ::System::Int32 F8BC75DBC87E83AD = 0x4; // 0x0
+
+	static ::UnityEngine::Vector3 F507C38E4DDB3C5B(::UnityEngine::Vector2Int A6FA9A63BDAA871B, ::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+	{
+		return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector2Int, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F888B0ED484164D0_F507C38E4DDB3C5B_OFFSET))(A6FA9A63BDAA871B, A3E33A54D93E6797, FD358CE667466C93);
+	}
+
+	static ::UnityEngine::Vector3 BCBC67DBCEFF939A()
+	{
+		return ((::UnityEngine::Vector3(*)())((::PBYTE)hIl2Cpp + F888B0ED484164D0_BCBC67DBCEFF939A_OFFSET))();
+	}
+
+	static ::UnityEngine::Vector2Int B4ABE84694992139(::UnityEngine::Vector3 A6B1D35EF4AEB7CB, ::System::Int32 EB010E17D92791BC, ::System::Int32 F7AB48B41A35F8A4)
+	{
+		return ((::UnityEngine::Vector2Int(*)(::UnityEngine::Vector3, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F888B0ED484164D0_B4ABE84694992139_OFFSET))(A6B1D35EF4AEB7CB, EB010E17D92791BC, F7AB48B41A35F8A4);
+	}
+
+	static ::UnityEngine::Vector2Int AB75AB9DE8323D73(::UnityEngine::Vector3 AEC8D42E59162A9C, ::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+	{
+		return ((::UnityEngine::Vector2Int(*)(::UnityEngine::Vector3, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F888B0ED484164D0_AB75AB9DE8323D73_OFFSET))(AEC8D42E59162A9C, A3E33A54D93E6797, FD358CE667466C93);
+	}
+
+	static ::UnityEngine::Vector2Int B4ABE84694992139_1(::System::Int32 EB010E17D92791BC, ::System::Int32 F7AB48B41A35F8A4)
+	{
+		return ((::UnityEngine::Vector2Int(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F888B0ED484164D0_B4ABE84694992139_1_OFFSET))(EB010E17D92791BC, F7AB48B41A35F8A4);
+	}
+
+	static ::UnityEngine::Vector2Int B606765539A9A7CA(::UnityEngine::Vector3 A6B1D35EF4AEB7CB, ::System::Int32 EB010E17D92791BC, ::System::Int32 F7AB48B41A35F8A4)
+	{
+		return ((::UnityEngine::Vector2Int(*)(::UnityEngine::Vector3, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F888B0ED484164D0_B606765539A9A7CA_OFFSET))(A6B1D35EF4AEB7CB, EB010E17D92791BC, F7AB48B41A35F8A4);
+	}
+};

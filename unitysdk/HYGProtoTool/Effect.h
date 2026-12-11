@@ -1,0 +1,1071 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/Effect_DetailOneofCase.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace HYGProtoTool { class AddArchpor; }
+namespace HYGProtoTool { class AddBuildingSubEntity; }
+namespace HYGProtoTool { class AddNpcFavor; }
+namespace HYGProtoTool { class AddNpcGiftRecord; }
+namespace HYGProtoTool { class AddNpcVisit; }
+namespace HYGProtoTool { class BatchUpdateEntity; }
+namespace HYGProtoTool { class BatchUpdateEntityByGalaxy; }
+namespace HYGProtoTool { class BlueprintLevelup; }
+namespace HYGProtoTool { class BuyCar; }
+namespace HYGProtoTool { class ChangeGameTime; }
+namespace HYGProtoTool { class CloseSocialTutorialRecommed; }
+namespace HYGProtoTool { class CreateAndCopyHouseScene; }
+namespace HYGProtoTool { class CreateBuriedPit; }
+namespace HYGProtoTool { class CreateCinematicScene; }
+namespace HYGProtoTool { class CreateEntity; }
+namespace HYGProtoTool { class CreateEntityByGalaxy; }
+namespace HYGProtoTool { class CreateEntityNearByBuilding; }
+namespace HYGProtoTool { class CreateEntityOnPlane; }
+namespace HYGProtoTool { class CreateFurnitureForNpc; }
+namespace HYGProtoTool { class CreateGridEntityNearByEntity; }
+namespace HYGProtoTool { class CreateGridEntityNearByEntityByGalaxy; }
+namespace HYGProtoTool { class CreateInstanceSceneAndAppendEntity; }
+namespace HYGProtoTool { class CreateInstanceSceneAndAppendEntityByGalaxy; }
+namespace HYGProtoTool { class CreateSceneInstance; }
+namespace HYGProtoTool { class DestroyCinematicScene; }
+namespace HYGProtoTool { class DispatchItemToNpcWarehouse; }
+namespace HYGProtoTool { class DispatchTaskItemToNpc; }
+namespace HYGProtoTool { class DropAffair; }
+namespace HYGProtoTool { class DynamicCreateEntity; }
+namespace HYGProtoTool { class DynamicCreateNonGridEntity; }
+namespace HYGProtoTool { class EraseWatcher; }
+namespace HYGProtoTool { class FinishAffair; }
+namespace HYGProtoTool { class GoToScene; }
+namespace HYGProtoTool { class LearnRecipeByGM; }
+namespace HYGProtoTool { class LockEntityByGalaxy; }
+namespace HYGProtoTool { class MarkCreateEntityDynamicIdList; }
+namespace HYGProtoTool { class NpcFinishSecondEncounter; }
+namespace HYGProtoTool { class OpenSocialTutorialRecommed; }
+namespace HYGProtoTool { class OverrideBlocks; }
+namespace HYGProtoTool { class PutDownBuilding; }
+namespace HYGProtoTool { class RecordHandleItem; }
+namespace HYGProtoTool { class RefreshBlueprintCropPlant; }
+namespace HYGProtoTool { class RemoveAllEntitiesOnPlane; }
+namespace HYGProtoTool { class RemoveEntityByEditorGUID; }
+namespace HYGProtoTool { class RemoveEntityByEditorGUIDByGalaxy; }
+namespace HYGProtoTool { class RemoveInstanceScene; }
+namespace HYGProtoTool { class RemoveItem; }
+namespace HYGProtoTool { class ReplaceBuriedPitSpawnerToday; }
+namespace HYGProtoTool { class SendLetter; }
+namespace HYGProtoTool { class SetEntityGadgetState; }
+namespace HYGProtoTool { class SetEntityGadgetStateByGalaxy; }
+namespace HYGProtoTool { class SetNpcBirthdayAttended; }
+namespace HYGProtoTool { class SetNpcIsLockByTask; }
+namespace HYGProtoTool { class SetNpcVariantModel; }
+namespace HYGProtoTool { class SetOverrideWeather; }
+namespace HYGProtoTool { class SetSceneOverrideWeather; }
+namespace HYGProtoTool { class ShelfNpcFriendShopGoods; }
+namespace HYGProtoTool { class StellarSeaTaskEncounterNpc; }
+namespace HYGProtoTool { class TriggerPlayerHomeScore; }
+namespace HYGProtoTool { class TryPlanetTreeUpgrade; }
+namespace HYGProtoTool { class TrySendBirthdayBlueprintLetter; }
+namespace HYGProtoTool { class UnLockNpc; }
+namespace HYGProtoTool { class UnlockHabitat; }
+namespace HYGProtoTool { class UnlockReactionInteraction; }
+namespace HYGProtoTool { class UnlockRobotSeller; }
+namespace HYGProtoTool { class UnlockTeleportEntity; }
+namespace HYGProtoTool { class UpdateDynamicForbiddenZone; }
+namespace HYGProtoTool { class UpdateNpcGameplayInteractionTime; }
+namespace HYGProtoTool { class UpdateSceneResource; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_EFFECT_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x6F49520)
+#define HYGPROTOTOOL_EFFECT_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x6F55E50)
+#define HYGPROTOTOOL_EFFECT_CLEARDETAIL_OFFSET UNITYSDK_OFFSET(0x6F4B8B0)
+#define HYGPROTOTOOL_EFFECT_CLEAR_OFFSET UNITYSDK_OFFSET(0x6F4DEE0)
+#define HYGPROTOTOOL_EFFECT_CLONE_OFFSET UNITYSDK_OFFSET(0x6F506F0)
+#define HYGPROTOTOOL_EFFECT_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x6F4B590)
+#define HYGPROTOTOOL_EFFECT_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x6F498F0)
+#define HYGPROTOTOOL_EFFECT_EQUALS_OFFSET UNITYSDK_OFFSET(0x6F49420)
+#define HYGPROTOTOOL_EFFECT_GET_ADDARCHPOR_OFFSET UNITYSDK_OFFSET(0x6F47D00)
+#define HYGPROTOTOOL_EFFECT_GET_ADDBUILDINGSUBENTITY_OFFSET UNITYSDK_OFFSET(0x6F47700)
+#define HYGPROTOTOOL_EFFECT_GET_ADDNPCFAVOR_OFFSET UNITYSDK_OFFSET(0x6F47880)
+#define HYGPROTOTOOL_EFFECT_GET_ADDNPCGIFTRECORD_OFFSET UNITYSDK_OFFSET(0x6F48D00)
+#define HYGPROTOTOOL_EFFECT_GET_ADDNPCVISIT_OFFSET UNITYSDK_OFFSET(0x6F48000)
+#define HYGPROTOTOOL_EFFECT_GET_BATCHUPDATEENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48280)
+#define HYGPROTOTOOL_EFFECT_GET_BATCHUPDATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F47980)
+#define HYGPROTOTOOL_EFFECT_GET_BLUEPRINTLEVELUP_OFFSET UNITYSDK_OFFSET(0x6F48780)
+#define HYGPROTOTOOL_EFFECT_GET_BUYCAR_OFFSET UNITYSDK_OFFSET(0x6F47C00)
+#define HYGPROTOTOOL_EFFECT_GET_CHANGEGAMETIME_OFFSET UNITYSDK_OFFSET(0x6F47580)
+#define HYGPROTOTOOL_EFFECT_GET_CLOSESOCIALTUTORIALRECOMMED_OFFSET UNITYSDK_OFFSET(0x6F48100)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEANDCOPYHOUSESCENE_OFFSET UNITYSDK_OFFSET(0x6F48800)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEBURIEDPIT_OFFSET UNITYSDK_OFFSET(0x6F48F80)
+#define HYGPROTOTOOL_EFFECT_GET_CREATECINEMATICSCENE_OFFSET UNITYSDK_OFFSET(0x6F48600)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48200)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEENTITYNEARBYBUILDING_OFFSET UNITYSDK_OFFSET(0x6F48580)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEENTITYONPLANE_OFFSET UNITYSDK_OFFSET(0x6F48880)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F47680)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEFURNITUREFORNPC_OFFSET UNITYSDK_OFFSET(0x6F47B80)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEGRIDENTITYNEARBYENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48300)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEGRIDENTITYNEARBYENTITY_OFFSET UNITYSDK_OFFSET(0x6F47E80)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEINSTANCESCENEANDAPPENDENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F473A0)
+#define HYGPROTOTOOL_EFFECT_GET_CREATEINSTANCESCENEANDAPPENDENTITY_OFFSET UNITYSDK_OFFSET(0x6F47320)
+#define HYGPROTOTOOL_EFFECT_GET_CREATESCENEINSTANCE_OFFSET UNITYSDK_OFFSET(0x6F48C80)
+#define HYGPROTOTOOL_EFFECT_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x6F496B0)
+#define HYGPROTOTOOL_EFFECT_GET_DESTROYCINEMATICSCENE_OFFSET UNITYSDK_OFFSET(0x6F48680)
+#define HYGPROTOTOOL_EFFECT_GET_DETAILCASE_OFFSET UNITYSDK_OFFSET(0x6F497C0)
+#define HYGPROTOTOOL_EFFECT_GET_DISPATCHITEMTONPCWAREHOUSE_OFFSET UNITYSDK_OFFSET(0x6F47F80)
+#define HYGPROTOTOOL_EFFECT_GET_DISPATCHTASKITEMTONPC_OFFSET UNITYSDK_OFFSET(0x6F48180)
+#define HYGPROTOTOOL_EFFECT_GET_DROPAFFAIR_OFFSET UNITYSDK_OFFSET(0x6F47400)
+#define HYGPROTOTOOL_EFFECT_GET_DYNAMICCREATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F49120)
+#define HYGPROTOTOOL_EFFECT_GET_DYNAMICCREATENONGRIDENTITY_OFFSET UNITYSDK_OFFSET(0x6F49320)
+#define HYGPROTOTOOL_EFFECT_GET_ERASEWATCHER_OFFSET UNITYSDK_OFFSET(0x6F47900)
+#define HYGPROTOTOOL_EFFECT_GET_FINISHAFFAIR_OFFSET UNITYSDK_OFFSET(0x6F47480)
+#define HYGPROTOTOOL_EFFECT_GET_GOTOSCENE_OFFSET UNITYSDK_OFFSET(0x6F47780)
+#define HYGPROTOTOOL_EFFECT_GET_LEARNRECIPEBYGM_OFFSET UNITYSDK_OFFSET(0x6F47A00)
+#define HYGPROTOTOOL_EFFECT_GET_LOCKENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48500)
+#define HYGPROTOTOOL_EFFECT_GET_MARKCREATEENTITYDYNAMICIDLIST_OFFSET UNITYSDK_OFFSET(0x6F49220)
+#define HYGPROTOTOOL_EFFECT_GET_NPCFINISHSECONDENCOUNTER_OFFSET UNITYSDK_OFFSET(0x6F48B20)
+#define HYGPROTOTOOL_EFFECT_GET_OPENSOCIALTUTORIALRECOMMED_OFFSET UNITYSDK_OFFSET(0x6F48080)
+#define HYGPROTOTOOL_EFFECT_GET_OVERRIDEBLOCKS_OFFSET UNITYSDK_OFFSET(0x6F490A0)
+#define HYGPROTOTOOL_EFFECT_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x6F4B960)
+#define HYGPROTOTOOL_EFFECT_GET_PUTDOWNBUILDING_OFFSET UNITYSDK_OFFSET(0x6F49020)
+#define HYGPROTOTOOL_EFFECT_GET_RECORDTASKHANDLEITEM_OFFSET UNITYSDK_OFFSET(0x6F47E00)
+#define HYGPROTOTOOL_EFFECT_GET_REFRESHBLUEPRINTCROPPLANT_OFFSET UNITYSDK_OFFSET(0x6F48700)
+#define HYGPROTOTOOL_EFFECT_GET_REMOVEALLENTITIESONPLANE_OFFSET UNITYSDK_OFFSET(0x6F48F00)
+#define HYGPROTOTOOL_EFFECT_GET_REMOVEENTITYBYEDITORGUIDBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48380)
+#define HYGPROTOTOOL_EFFECT_GET_REMOVEENTITYBYEDITORGUID_OFFSET UNITYSDK_OFFSET(0x6F47800)
+#define HYGPROTOTOOL_EFFECT_GET_REMOVEINSTANCESCENE_OFFSET UNITYSDK_OFFSET(0x6F472A0)
+#define HYGPROTOTOOL_EFFECT_GET_REMOVEITEM_OFFSET UNITYSDK_OFFSET(0x6F47500)
+#define HYGPROTOTOOL_EFFECT_GET_REPLACEBURIEDPITSPAWNERTODAY_OFFSET UNITYSDK_OFFSET(0x6F47B00)
+#define HYGPROTOTOOL_EFFECT_GET_SENDLETTER_OFFSET UNITYSDK_OFFSET(0x6F47D80)
+#define HYGPROTOTOOL_EFFECT_GET_SETENTITYGADGETSTATEBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48400)
+#define HYGPROTOTOOL_EFFECT_GET_SETENTITYGADGETSTATE_OFFSET UNITYSDK_OFFSET(0x6F47F00)
+#define HYGPROTOTOOL_EFFECT_GET_SETNPCBIRTHDAYATTENDED_OFFSET UNITYSDK_OFFSET(0x6F491A0)
+#define HYGPROTOTOOL_EFFECT_GET_SETNPCISLOCKBYTASK_OFFSET UNITYSDK_OFFSET(0x6F47C80)
+#define HYGPROTOTOOL_EFFECT_GET_SETNPCVARIANTMODEL_OFFSET UNITYSDK_OFFSET(0x6F492A0)
+#define HYGPROTOTOOL_EFFECT_GET_SETOVERRIDEWEATHER_OFFSET UNITYSDK_OFFSET(0x6F48920)
+#define HYGPROTOTOOL_EFFECT_GET_SETSCENEOVERRIDEWEATHER_OFFSET UNITYSDK_OFFSET(0x6F48D80)
+#define HYGPROTOTOOL_EFFECT_GET_SHELFNPCFRIENDSHOPGOODS_OFFSET UNITYSDK_OFFSET(0x6F48E80)
+#define HYGPROTOTOOL_EFFECT_GET_STELLARSEATASKENCOUNTERNPC_OFFSET UNITYSDK_OFFSET(0x6F41490)
+#define HYGPROTOTOOL_EFFECT_GET_TRIGGERPLAYERHOMESCORE_OFFSET UNITYSDK_OFFSET(0x6F493A0)
+#define HYGPROTOTOOL_EFFECT_GET_TRYPLANETTREEUPGRADE_OFFSET UNITYSDK_OFFSET(0x6F48480)
+#define HYGPROTOTOOL_EFFECT_GET_TRYSENDBIRTHDAYBLUEPRINTLETTER_OFFSET UNITYSDK_OFFSET(0x6F48C20)
+#define HYGPROTOTOOL_EFFECT_GET_UNLOCKHABITAT_OFFSET UNITYSDK_OFFSET(0x6F41510)
+#define HYGPROTOTOOL_EFFECT_GET_UNLOCKNPC_OFFSET UNITYSDK_OFFSET(0x6F47600)
+#define HYGPROTOTOOL_EFFECT_GET_UNLOCKPLAYERINTERACTION_OFFSET UNITYSDK_OFFSET(0x6F47A80)
+#define HYGPROTOTOOL_EFFECT_GET_UNLOCKROBOTSELLER_OFFSET UNITYSDK_OFFSET(0x6F48AA0)
+#define HYGPROTOTOOL_EFFECT_GET_UNLOCKTELEPORTENTITY_OFFSET UNITYSDK_OFFSET(0x6F48E00)
+#define HYGPROTOTOOL_EFFECT_GET_UPDATEDYNAMICFORBIDDENZONE_OFFSET UNITYSDK_OFFSET(0x6F48A20)
+#define HYGPROTOTOOL_EFFECT_GET_UPDATENPCGAMEPLAYINTERACTIONTIME_OFFSET UNITYSDK_OFFSET(0x6F48BA0)
+#define HYGPROTOTOOL_EFFECT_GET_UPDATESCENERESOURCE_OFFSET UNITYSDK_OFFSET(0x6F489A0)
+#define HYGPROTOTOOL_EFFECT_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x6F4B6E0)
+#define HYGPROTOTOOL_EFFECT_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x6F41590)
+#define HYGPROTOTOOL_EFFECT_ONCLONE_OFFSET UNITYSDK_OFFSET(0x6F497D0)
+#define HYGPROTOTOOL_EFFECT_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x6F49430)
+#define HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x6F52380)
+#define HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x6F4BA70)
+#define HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x6F495D0)
+#define HYGPROTOTOOL_EFFECT_SET_ADDARCHPOR_OFFSET UNITYSDK_OFFSET(0x6F47D60)
+#define HYGPROTOTOOL_EFFECT_SET_ADDBUILDINGSUBENTITY_OFFSET UNITYSDK_OFFSET(0x6F47760)
+#define HYGPROTOTOOL_EFFECT_SET_ADDNPCFAVOR_OFFSET UNITYSDK_OFFSET(0x6F478E0)
+#define HYGPROTOTOOL_EFFECT_SET_ADDNPCGIFTRECORD_OFFSET UNITYSDK_OFFSET(0x6F48D60)
+#define HYGPROTOTOOL_EFFECT_SET_ADDNPCVISIT_OFFSET UNITYSDK_OFFSET(0x6F48060)
+#define HYGPROTOTOOL_EFFECT_SET_BATCHUPDATEENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F482E0)
+#define HYGPROTOTOOL_EFFECT_SET_BATCHUPDATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F479E0)
+#define HYGPROTOTOOL_EFFECT_SET_BLUEPRINTLEVELUP_OFFSET UNITYSDK_OFFSET(0x6F487E0)
+#define HYGPROTOTOOL_EFFECT_SET_BUYCAR_OFFSET UNITYSDK_OFFSET(0x6F47C60)
+#define HYGPROTOTOOL_EFFECT_SET_CHANGEGAMETIME_OFFSET UNITYSDK_OFFSET(0x6F475E0)
+#define HYGPROTOTOOL_EFFECT_SET_CLOSESOCIALTUTORIALRECOMMED_OFFSET UNITYSDK_OFFSET(0x6F48160)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEANDCOPYHOUSESCENE_OFFSET UNITYSDK_OFFSET(0x6F48860)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEBURIEDPIT_OFFSET UNITYSDK_OFFSET(0x6F48FE0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATECINEMATICSCENE_OFFSET UNITYSDK_OFFSET(0x6F48660)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48260)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEENTITYNEARBYBUILDING_OFFSET UNITYSDK_OFFSET(0x6F485E0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEENTITYONPLANE_OFFSET UNITYSDK_OFFSET(0x6F488E0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F476E0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEFURNITUREFORNPC_OFFSET UNITYSDK_OFFSET(0x6F47BE0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEGRIDENTITYNEARBYENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48360)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEGRIDENTITYNEARBYENTITY_OFFSET UNITYSDK_OFFSET(0x6F47EE0)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEINSTANCESCENEANDAPPENDENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F41570)
+#define HYGPROTOTOOL_EFFECT_SET_CREATEINSTANCESCENEANDAPPENDENTITY_OFFSET UNITYSDK_OFFSET(0x6F47380)
+#define HYGPROTOTOOL_EFFECT_SET_CREATESCENEINSTANCE_OFFSET UNITYSDK_OFFSET(0x6F48CE0)
+#define HYGPROTOTOOL_EFFECT_SET_DESTROYCINEMATICSCENE_OFFSET UNITYSDK_OFFSET(0x6F486E0)
+#define HYGPROTOTOOL_EFFECT_SET_DISPATCHITEMTONPCWAREHOUSE_OFFSET UNITYSDK_OFFSET(0x6F47FE0)
+#define HYGPROTOTOOL_EFFECT_SET_DISPATCHTASKITEMTONPC_OFFSET UNITYSDK_OFFSET(0x6F481E0)
+#define HYGPROTOTOOL_EFFECT_SET_DROPAFFAIR_OFFSET UNITYSDK_OFFSET(0x6F47460)
+#define HYGPROTOTOOL_EFFECT_SET_DYNAMICCREATEENTITY_OFFSET UNITYSDK_OFFSET(0x6F49180)
+#define HYGPROTOTOOL_EFFECT_SET_DYNAMICCREATENONGRIDENTITY_OFFSET UNITYSDK_OFFSET(0x6F49380)
+#define HYGPROTOTOOL_EFFECT_SET_ERASEWATCHER_OFFSET UNITYSDK_OFFSET(0x6F47960)
+#define HYGPROTOTOOL_EFFECT_SET_FINISHAFFAIR_OFFSET UNITYSDK_OFFSET(0x6F474E0)
+#define HYGPROTOTOOL_EFFECT_SET_GOTOSCENE_OFFSET UNITYSDK_OFFSET(0x6F477E0)
+#define HYGPROTOTOOL_EFFECT_SET_LEARNRECIPEBYGM_OFFSET UNITYSDK_OFFSET(0x6F47A60)
+#define HYGPROTOTOOL_EFFECT_SET_LOCKENTITYBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48560)
+#define HYGPROTOTOOL_EFFECT_SET_MARKCREATEENTITYDYNAMICIDLIST_OFFSET UNITYSDK_OFFSET(0x6F49280)
+#define HYGPROTOTOOL_EFFECT_SET_NPCFINISHSECONDENCOUNTER_OFFSET UNITYSDK_OFFSET(0x6F48B80)
+#define HYGPROTOTOOL_EFFECT_SET_OPENSOCIALTUTORIALRECOMMED_OFFSET UNITYSDK_OFFSET(0x6F480E0)
+#define HYGPROTOTOOL_EFFECT_SET_OVERRIDEBLOCKS_OFFSET UNITYSDK_OFFSET(0x6F49100)
+#define HYGPROTOTOOL_EFFECT_SET_PUTDOWNBUILDING_OFFSET UNITYSDK_OFFSET(0x6F49080)
+#define HYGPROTOTOOL_EFFECT_SET_RECORDTASKHANDLEITEM_OFFSET UNITYSDK_OFFSET(0x6F47E60)
+#define HYGPROTOTOOL_EFFECT_SET_REFRESHBLUEPRINTCROPPLANT_OFFSET UNITYSDK_OFFSET(0x6F48760)
+#define HYGPROTOTOOL_EFFECT_SET_REMOVEALLENTITIESONPLANE_OFFSET UNITYSDK_OFFSET(0x6F48F60)
+#define HYGPROTOTOOL_EFFECT_SET_REMOVEENTITYBYEDITORGUIDBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F483E0)
+#define HYGPROTOTOOL_EFFECT_SET_REMOVEENTITYBYEDITORGUID_OFFSET UNITYSDK_OFFSET(0x6F47860)
+#define HYGPROTOTOOL_EFFECT_SET_REMOVEINSTANCESCENE_OFFSET UNITYSDK_OFFSET(0x6F47300)
+#define HYGPROTOTOOL_EFFECT_SET_REMOVEITEM_OFFSET UNITYSDK_OFFSET(0x6F47560)
+#define HYGPROTOTOOL_EFFECT_SET_REPLACEBURIEDPITSPAWNERTODAY_OFFSET UNITYSDK_OFFSET(0x6F47B60)
+#define HYGPROTOTOOL_EFFECT_SET_SENDLETTER_OFFSET UNITYSDK_OFFSET(0x6F47DE0)
+#define HYGPROTOTOOL_EFFECT_SET_SETENTITYGADGETSTATEBYGALAXY_OFFSET UNITYSDK_OFFSET(0x6F48460)
+#define HYGPROTOTOOL_EFFECT_SET_SETENTITYGADGETSTATE_OFFSET UNITYSDK_OFFSET(0x6F47F60)
+#define HYGPROTOTOOL_EFFECT_SET_SETNPCBIRTHDAYATTENDED_OFFSET UNITYSDK_OFFSET(0x6F49200)
+#define HYGPROTOTOOL_EFFECT_SET_SETNPCISLOCKBYTASK_OFFSET UNITYSDK_OFFSET(0x6F47CE0)
+#define HYGPROTOTOOL_EFFECT_SET_SETNPCVARIANTMODEL_OFFSET UNITYSDK_OFFSET(0x6F49300)
+#define HYGPROTOTOOL_EFFECT_SET_SETOVERRIDEWEATHER_OFFSET UNITYSDK_OFFSET(0x6F48980)
+#define HYGPROTOTOOL_EFFECT_SET_SETSCENEOVERRIDEWEATHER_OFFSET UNITYSDK_OFFSET(0x6F48DE0)
+#define HYGPROTOTOOL_EFFECT_SET_SHELFNPCFRIENDSHOPGOODS_OFFSET UNITYSDK_OFFSET(0x6F48EE0)
+#define HYGPROTOTOOL_EFFECT_SET_STELLARSEATASKENCOUNTERNPC_OFFSET UNITYSDK_OFFSET(0x6F48900)
+#define HYGPROTOTOOL_EFFECT_SET_TRIGGERPLAYERHOMESCORE_OFFSET UNITYSDK_OFFSET(0x6F49400)
+#define HYGPROTOTOOL_EFFECT_SET_TRYPLANETTREEUPGRADE_OFFSET UNITYSDK_OFFSET(0x6F484E0)
+#define HYGPROTOTOOL_EFFECT_SET_TRYSENDBIRTHDAYBLUEPRINTLETTER_OFFSET UNITYSDK_OFFSET(0x6F414F0)
+#define HYGPROTOTOOL_EFFECT_SET_UNLOCKHABITAT_OFFSET UNITYSDK_OFFSET(0x6F49000)
+#define HYGPROTOTOOL_EFFECT_SET_UNLOCKNPC_OFFSET UNITYSDK_OFFSET(0x6F47660)
+#define HYGPROTOTOOL_EFFECT_SET_UNLOCKPLAYERINTERACTION_OFFSET UNITYSDK_OFFSET(0x6F47AE0)
+#define HYGPROTOTOOL_EFFECT_SET_UNLOCKROBOTSELLER_OFFSET UNITYSDK_OFFSET(0x6F48B00)
+#define HYGPROTOTOOL_EFFECT_SET_UNLOCKTELEPORTENTITY_OFFSET UNITYSDK_OFFSET(0x6F48E60)
+#define HYGPROTOTOOL_EFFECT_SET_UPDATEDYNAMICFORBIDDENZONE_OFFSET UNITYSDK_OFFSET(0x6F48A80)
+#define HYGPROTOTOOL_EFFECT_SET_UPDATENPCGAMEPLAYINTERACTIONTIME_OFFSET UNITYSDK_OFFSET(0x6F48C00)
+#define HYGPROTOTOOL_EFFECT_SET_UPDATESCENERESOURCE_OFFSET UNITYSDK_OFFSET(0x6F48A00)
+#define HYGPROTOTOOL_EFFECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x6F522D0)
+#define HYGPROTOTOOL_EFFECT_WRITETO_OFFSET UNITYSDK_OFFSET(0x6F52150)
+#define HYGPROTOTOOL_EFFECT__CCTOR_OFFSET UNITYSDK_OFFSET(0x6F4B9A0)
+#define HYGPROTOTOOL_EFFECT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x6F50800)
+#define HYGPROTOTOOL_EFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x6F4B6C0)
+#define HYGPROTOTOOL_EFFECT___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x6F49510)
+
+namespace HYGProtoTool
+{
+	inline static constexpr unsigned int Effect_TypeDefinitionIndex = 34989;
+
+	class Effect : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0xA910, 2);
+		}
+		::System::Object* detail_; // 0x20
+		::HYGProtoTool::Effect_DetailOneofCase detailCase_; // 0x28
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Effect* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Effect*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::HYGProtoTool::StellarSeaTaskEncounterNpc* get_StellarSeaTaskEncounterNpc()
+		{
+			return ((::HYGProtoTool::StellarSeaTaskEncounterNpc*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_STELLARSEATASKENCOUNTERNPC_OFFSET))(this);
+		}
+
+		::System::Void set_TrySendBirthdayBlueprintLetter(::HYGProtoTool::TrySendBirthdayBlueprintLetter* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::TrySendBirthdayBlueprintLetter*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_TRYSENDBIRTHDAYBLUEPRINTLETTER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UnlockHabitat* get_UnlockHabitat()
+		{
+			return ((::HYGProtoTool::UnlockHabitat*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UNLOCKHABITAT_OFFSET))(this);
+		}
+
+		::System::Void set_CreateInstanceSceneAndAppendEntityByGalaxy(::HYGProtoTool::CreateInstanceSceneAndAppendEntityByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateInstanceSceneAndAppendEntityByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEINSTANCESCENEANDAPPENDENTITYBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Effect* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Effect*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Effect* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Effect*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::HYGProtoTool::AddArchpor* get_AddArchpor()
+		{
+			return ((::HYGProtoTool::AddArchpor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ADDARCHPOR_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RemoveItem* get_RemoveItem()
+		{
+			return ((::HYGProtoTool::RemoveItem*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REMOVEITEM_OFFSET))(this);
+		}
+
+		::System::Void set_RemoveItem(::HYGProtoTool::RemoveItem* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RemoveItem*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REMOVEITEM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::DispatchTaskItemToNpc* get_DispatchTaskItemToNpc()
+		{
+			return ((::HYGProtoTool::DispatchTaskItemToNpc*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DISPATCHTASKITEMTONPC_OFFSET))(this);
+		}
+
+		::System::Void set_SendLetter(::HYGProtoTool::SendLetter* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SendLetter*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SENDLETTER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateGridEntityNearByEntityByGalaxy* get_CreateGridEntityNearByEntityByGalaxy()
+		{
+			return ((::HYGProtoTool::CreateGridEntityNearByEntityByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEGRIDENTITYNEARBYENTITYBYGALAXY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::UpdateDynamicForbiddenZone* get_UpdateDynamicForbiddenZone()
+		{
+			return ((::HYGProtoTool::UpdateDynamicForbiddenZone*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UPDATEDYNAMICFORBIDDENZONE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::BatchUpdateEntityByGalaxy* get_BatchUpdateEntityByGalaxy()
+		{
+			return ((::HYGProtoTool::BatchUpdateEntityByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_BATCHUPDATEENTITYBYGALAXY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::ShelfNpcFriendShopGoods* get_ShelfNpcFriendShopGoods()
+		{
+			return ((::HYGProtoTool::ShelfNpcFriendShopGoods*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SHELFNPCFRIENDSHOPGOODS_OFFSET))(this);
+		}
+
+		::System::Void set_TriggerPlayerHomeScore(::HYGProtoTool::TriggerPlayerHomeScore* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::TriggerPlayerHomeScore*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_TRIGGERPLAYERHOMESCORE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Effect*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Effect*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::HYGProtoTool::CloseSocialTutorialRecommed* get_CloseSocialTutorialRecommed()
+		{
+			return ((::HYGProtoTool::CloseSocialTutorialRecommed*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CLOSESOCIALTUTORIALRECOMMED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::AddNpcGiftRecord* get_AddNpcGiftRecord()
+		{
+			return ((::HYGProtoTool::AddNpcGiftRecord*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ADDNPCGIFTRECORD_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RemoveInstanceScene* get_RemoveInstanceScene()
+		{
+			return ((::HYGProtoTool::RemoveInstanceScene*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REMOVEINSTANCESCENE_OFFSET))(this);
+		}
+
+		::System::Void set_EraseWatcher(::HYGProtoTool::EraseWatcher* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::EraseWatcher*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ERASEWATCHER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CreateEntity(::HYGProtoTool::CreateEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CreateEntityOnPlane(::HYGProtoTool::CreateEntityOnPlane* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityOnPlane*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEENTITYONPLANE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ReplaceBuriedPitSpawnerToday(::HYGProtoTool::ReplaceBuriedPitSpawnerToday* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::ReplaceBuriedPitSpawnerToday*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REPLACEBURIEDPITSPAWNERTODAY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UnlockTeleportEntity(::HYGProtoTool::UnlockTeleportEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UnlockTeleportEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UNLOCKTELEPORTENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_OverrideBlocks(::HYGProtoTool::OverrideBlocks* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::OverrideBlocks*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_OVERRIDEBLOCKS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UpdateDynamicForbiddenZone(::HYGProtoTool::UpdateDynamicForbiddenZone* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateDynamicForbiddenZone*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UPDATEDYNAMICFORBIDDENZONE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::TryPlanetTreeUpgrade* get_TryPlanetTreeUpgrade()
+		{
+			return ((::HYGProtoTool::TryPlanetTreeUpgrade*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_TRYPLANETTREEUPGRADE_OFFSET))(this);
+		}
+
+		::System::Void set_NpcFinishSecondEncounter(::HYGProtoTool::NpcFinishSecondEncounter* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::NpcFinishSecondEncounter*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_NPCFINISHSECONDENCOUNTER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateGridEntityNearByEntity* get_CreateGridEntityNearByEntity()
+		{
+			return ((::HYGProtoTool::CreateGridEntityNearByEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEGRIDENTITYNEARBYENTITY_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_CreateAndCopyHouseScene(::HYGProtoTool::CreateAndCopyHouseScene* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateAndCopyHouseScene*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEANDCOPYHOUSESCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UnlockPlayerInteraction(::HYGProtoTool::UnlockReactionInteraction* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UnlockReactionInteraction*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UNLOCKPLAYERINTERACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::HYGProtoTool::BlueprintLevelup* get_BlueprintLevelup()
+		{
+			return ((::HYGProtoTool::BlueprintLevelup*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_BLUEPRINTLEVELUP_OFFSET))(this);
+		}
+
+		::System::Void set_CreateFurnitureForNpc(::HYGProtoTool::CreateFurnitureForNpc* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateFurnitureForNpc*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEFURNITUREFORNPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UnLockNpc* get_UnLockNpc()
+		{
+			return ((::HYGProtoTool::UnLockNpc*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UNLOCKNPC_OFFSET))(this);
+		}
+
+		::System::Void set_SetNpcIsLockByTask(::HYGProtoTool::SetNpcIsLockByTask* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetNpcIsLockByTask*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETNPCISLOCKBYTASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::FinishAffair* get_FinishAffair()
+		{
+			return ((::HYGProtoTool::FinishAffair*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_FINISHAFFAIR_OFFSET))(this);
+		}
+
+		::System::Void set_OpenSocialTutorialRecommed(::HYGProtoTool::OpenSocialTutorialRecommed* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::OpenSocialTutorialRecommed*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_OPENSOCIALTUTORIALRECOMMED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RemoveEntityByEditorGuidByGalaxy(::HYGProtoTool::RemoveEntityByEditorGUIDByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RemoveEntityByEditorGUIDByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REMOVEENTITYBYEDITORGUIDBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::LearnRecipeByGM* get_LearnRecipeByGm()
+		{
+			return ((::HYGProtoTool::LearnRecipeByGM*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_LEARNRECIPEBYGM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RemoveEntityByEditorGUIDByGalaxy* get_RemoveEntityByEditorGuidByGalaxy()
+		{
+			return ((::HYGProtoTool::RemoveEntityByEditorGUIDByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REMOVEENTITYBYEDITORGUIDBYGALAXY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RemoveEntityByEditorGUID* get_RemoveEntityByEditorGuid()
+		{
+			return ((::HYGProtoTool::RemoveEntityByEditorGUID*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REMOVEENTITYBYEDITORGUID_OFFSET))(this);
+		}
+
+		::System::Void set_AddBuildingSubEntity(::HYGProtoTool::AddBuildingSubEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::AddBuildingSubEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ADDBUILDINGSUBENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MarkCreateEntityDynamicIdList(::HYGProtoTool::MarkCreateEntityDynamicIdList* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::MarkCreateEntityDynamicIdList*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_MARKCREATEENTITYDYNAMICIDLIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Effect_DetailOneofCase get_DetailCase()
+		{
+			return ((::HYGProtoTool::Effect_DetailOneofCase(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DETAILCASE_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Effect*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Effect*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void set_FinishAffair(::HYGProtoTool::FinishAffair* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::FinishAffair*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_FINISHAFFAIR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChangeGameTime(::HYGProtoTool::ChangeGameTime* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::ChangeGameTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CHANGEGAMETIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CreateSceneInstance(::HYGProtoTool::CreateSceneInstance* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateSceneInstance*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATESCENEINSTANCE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SetSceneOverrideWeather(::HYGProtoTool::SetSceneOverrideWeather* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetSceneOverrideWeather*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETSCENEOVERRIDEWEATHER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::HYGProtoTool::Effect* CreateInstance()
+		{
+			return ((::HYGProtoTool::Effect*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void set_DispatchTaskItemToNpc(::HYGProtoTool::DispatchTaskItemToNpc* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DispatchTaskItemToNpc*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DISPATCHTASKITEMTONPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::DispatchItemToNpcWarehouse* get_DispatchItemToNpcWarehouse()
+		{
+			return ((::HYGProtoTool::DispatchItemToNpcWarehouse*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DISPATCHITEMTONPCWAREHOUSE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RecordHandleItem* get_RecordTaskHandleItem()
+		{
+			return ((::HYGProtoTool::RecordHandleItem*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_RECORDTASKHANDLEITEM_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::UnlockReactionInteraction* get_UnlockPlayerInteraction()
+		{
+			return ((::HYGProtoTool::UnlockReactionInteraction*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UNLOCKPLAYERINTERACTION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::SetNpcIsLockByTask* get_SetNpcIsLockByTask()
+		{
+			return ((::HYGProtoTool::SetNpcIsLockByTask*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETNPCISLOCKBYTASK_OFFSET))(this);
+		}
+
+		::System::Void set_LearnRecipeByGm(::HYGProtoTool::LearnRecipeByGM* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::LearnRecipeByGM*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_LEARNRECIPEBYGM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::RemoveAllEntitiesOnPlane* get_RemoveAllEntitiesOnPlane()
+		{
+			return ((::HYGProtoTool::RemoveAllEntitiesOnPlane*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REMOVEALLENTITIESONPLANE_OFFSET))(this);
+		}
+
+		::System::Void set_CreateGridEntityNearByEntityByGalaxy(::HYGProtoTool::CreateGridEntityNearByEntityByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntityByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEGRIDENTITYNEARBYENTITYBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::DynamicCreateNonGridEntity* get_DynamicCreateNonGridEntity()
+		{
+			return ((::HYGProtoTool::DynamicCreateNonGridEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DYNAMICCREATENONGRIDENTITY_OFFSET))(this);
+		}
+
+		::System::Void set_CreateEntityNearByBuilding(::HYGProtoTool::CreateEntityNearByBuilding* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityNearByBuilding*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEENTITYNEARBYBUILDING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::AddBuildingSubEntity* get_AddBuildingSubEntity()
+		{
+			return ((::HYGProtoTool::AddBuildingSubEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ADDBUILDINGSUBENTITY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::SetNpcVariantModel* get_SetNpcVariantModel()
+		{
+			return ((::HYGProtoTool::SetNpcVariantModel*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETNPCVARIANTMODEL_OFFSET))(this);
+		}
+
+		::System::Void set_AddNpcVisit(::HYGProtoTool::AddNpcVisit* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::AddNpcVisit*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ADDNPCVISIT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::SetSceneOverrideWeather* get_SetSceneOverrideWeather()
+		{
+			return ((::HYGProtoTool::SetSceneOverrideWeather*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETSCENEOVERRIDEWEATHER_OFFSET))(this);
+		}
+
+		::System::Void set_UpdateNpcGameplayInteractionTime(::HYGProtoTool::UpdateNpcGameplayInteractionTime* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UPDATENPCGAMEPLAYINTERACTIONTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::DynamicCreateEntity* get_DynamicCreateEntity()
+		{
+			return ((::HYGProtoTool::DynamicCreateEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DYNAMICCREATEENTITY_OFFSET))(this);
+		}
+
+		::System::Void ClearDetail()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_CLEARDETAIL_OFFSET))(this);
+		}
+
+		::System::Void set_DynamicCreateNonGridEntity(::HYGProtoTool::DynamicCreateNonGridEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DynamicCreateNonGridEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DYNAMICCREATENONGRIDENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UpdateNpcGameplayInteractionTime* get_UpdateNpcGameplayInteractionTime()
+		{
+			return ((::HYGProtoTool::UpdateNpcGameplayInteractionTime*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UPDATENPCGAMEPLAYINTERACTIONTIME_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_PARSER_OFFSET))();
+		}
+
+		::HYGProtoTool::ChangeGameTime* get_ChangeGameTime()
+		{
+			return ((::HYGProtoTool::ChangeGameTime*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CHANGEGAMETIME_OFFSET))(this);
+		}
+
+		::HYGProtoTool::CreateInstanceSceneAndAppendEntity* get_CreateInstanceSceneAndAppendEntity()
+		{
+			return ((::HYGProtoTool::CreateInstanceSceneAndAppendEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEINSTANCESCENEANDAPPENDENTITY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::BuyCar* get_BuyCar()
+		{
+			return ((::HYGProtoTool::BuyCar*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_BUYCAR_OFFSET))(this);
+		}
+
+		::HYGProtoTool::BatchUpdateEntity* get_BatchUpdateEntity()
+		{
+			return ((::HYGProtoTool::BatchUpdateEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_BATCHUPDATEENTITY_OFFSET))(this);
+		}
+
+		::System::Void set_BatchUpdateEntity(::HYGProtoTool::BatchUpdateEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::BatchUpdateEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_BATCHUPDATEENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CreateGridEntityNearByEntity(::HYGProtoTool::CreateGridEntityNearByEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEGRIDENTITYNEARBYENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::AddNpcVisit* get_AddNpcVisit()
+		{
+			return ((::HYGProtoTool::AddNpcVisit*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ADDNPCVISIT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::PutDownBuilding* get_PutDownBuilding()
+		{
+			return ((::HYGProtoTool::PutDownBuilding*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_PUTDOWNBUILDING_OFFSET))(this);
+		}
+
+		::System::Void set_RecordTaskHandleItem(::HYGProtoTool::RecordHandleItem* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RecordHandleItem*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_RECORDTASKHANDLEITEM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TryPlanetTreeUpgrade(::HYGProtoTool::TryPlanetTreeUpgrade* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::TryPlanetTreeUpgrade*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_TRYPLANETTREEUPGRADE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BuyCar(::HYGProtoTool::BuyCar* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::BuyCar*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_BUYCAR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::HYGProtoTool::CreateAndCopyHouseScene* get_CreateAndCopyHouseScene()
+		{
+			return ((::HYGProtoTool::CreateAndCopyHouseScene*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEANDCOPYHOUSESCENE_OFFSET))(this);
+		}
+
+		::System::Void set_GoToScene(::HYGProtoTool::GoToScene* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::GoToScene*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_GOTOSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateSceneInstance* get_CreateSceneInstance()
+		{
+			return ((::HYGProtoTool::CreateSceneInstance*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATESCENEINSTANCE_OFFSET))(this);
+		}
+
+		::System::Void set_RemoveAllEntitiesOnPlane(::HYGProtoTool::RemoveAllEntitiesOnPlane* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RemoveAllEntitiesOnPlane*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REMOVEALLENTITIESONPLANE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_AddNpcGiftRecord(::HYGProtoTool::AddNpcGiftRecord* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::AddNpcGiftRecord*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ADDNPCGIFTRECORD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateEntityNearByBuilding* get_CreateEntityNearByBuilding()
+		{
+			return ((::HYGProtoTool::CreateEntityNearByBuilding*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEENTITYNEARBYBUILDING_OFFSET))(this);
+		}
+
+		::System::Void set_AddArchpor(::HYGProtoTool::AddArchpor* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::AddArchpor*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ADDARCHPOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UnlockTeleportEntity* get_UnlockTeleportEntity()
+		{
+			return ((::HYGProtoTool::UnlockTeleportEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UNLOCKTELEPORTENTITY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::RefreshBlueprintCropPlant* get_RefreshBlueprintCropPlant()
+		{
+			return ((::HYGProtoTool::RefreshBlueprintCropPlant*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REFRESHBLUEPRINTCROPPLANT_OFFSET))(this);
+		}
+
+		::System::Void set_UnlockHabitat(::HYGProtoTool::UnlockHabitat* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UnlockHabitat*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UNLOCKHABITAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::SetOverrideWeather* get_SetOverrideWeather()
+		{
+			return ((::HYGProtoTool::SetOverrideWeather*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETOVERRIDEWEATHER_OFFSET))(this);
+		}
+
+		::System::Void set_AddNpcFavor(::HYGProtoTool::AddNpcFavor* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::AddNpcFavor*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_ADDNPCFAVOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::LockEntityByGalaxy* get_LockEntityByGalaxy()
+		{
+			return ((::HYGProtoTool::LockEntityByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_LOCKENTITYBYGALAXY_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::HYGProtoTool::EraseWatcher* get_EraseWatcher()
+		{
+			return ((::HYGProtoTool::EraseWatcher*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ERASEWATCHER_OFFSET))(this);
+		}
+
+		::System::Void set_SetOverrideWeather(::HYGProtoTool::SetOverrideWeather* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetOverrideWeather*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETOVERRIDEWEATHER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CreateCinematicScene(::HYGProtoTool::CreateCinematicScene* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateCinematicScene*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATECINEMATICSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UpdateSceneResource* get_UpdateSceneResource()
+		{
+			return ((::HYGProtoTool::UpdateSceneResource*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UPDATESCENERESOURCE_OFFSET))(this);
+		}
+
+		::System::Void set_CloseSocialTutorialRecommed(::HYGProtoTool::CloseSocialTutorialRecommed* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CloseSocialTutorialRecommed*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CLOSESOCIALTUTORIALRECOMMED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Effect* Clone()
+		{
+			return ((::HYGProtoTool::Effect*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_CLONE_OFFSET))(this);
+		}
+
+		::System::Void set_CreateBuriedPit(::HYGProtoTool::CreateBuriedPit* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateBuriedPit*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEBURIEDPIT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SetNpcBirthdayAttended(::HYGProtoTool::SetNpcBirthdayAttended* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetNpcBirthdayAttended*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETNPCBIRTHDAYATTENDED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::MarkCreateEntityDynamicIdList* get_MarkCreateEntityDynamicIdList()
+		{
+			return ((::HYGProtoTool::MarkCreateEntityDynamicIdList*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_MARKCREATEENTITYDYNAMICIDLIST_OFFSET))(this);
+		}
+
+		::HYGProtoTool::SetEntityGadgetStateByGalaxy* get_SetEntityGadgetStateByGalaxy()
+		{
+			return ((::HYGProtoTool::SetEntityGadgetStateByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETENTITYGADGETSTATEBYGALAXY_OFFSET))(this);
+		}
+
+		::System::Void set_LockEntityByGalaxy(::HYGProtoTool::LockEntityByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::LockEntityByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_LOCKENTITYBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DynamicCreateEntity(::HYGProtoTool::DynamicCreateEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DynamicCreateEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DYNAMICCREATEENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_PutDownBuilding(::HYGProtoTool::PutDownBuilding* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::PutDownBuilding*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_PUTDOWNBUILDING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::SendLetter* get_SendLetter()
+		{
+			return ((::HYGProtoTool::SendLetter*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SENDLETTER_OFFSET))(this);
+		}
+
+		::HYGProtoTool::TrySendBirthdayBlueprintLetter* get_TrySendBirthdayBlueprintLetter()
+		{
+			return ((::HYGProtoTool::TrySendBirthdayBlueprintLetter*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_TRYSENDBIRTHDAYBLUEPRINTLETTER_OFFSET))(this);
+		}
+
+		::System::Void set_UnlockRobotSeller(::HYGProtoTool::UnlockRobotSeller* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UnlockRobotSeller*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UNLOCKROBOTSELLER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::ReplaceBuriedPitSpawnerToday* get_ReplaceBuriedPitSpawnerToday()
+		{
+			return ((::HYGProtoTool::ReplaceBuriedPitSpawnerToday*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_REPLACEBURIEDPITSPAWNERTODAY_OFFSET))(this);
+		}
+
+		::System::Void set_RemoveEntityByEditorGuid(::HYGProtoTool::RemoveEntityByEditorGUID* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RemoveEntityByEditorGUID*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REMOVEENTITYBYEDITORGUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SetEntityGadgetStateByGalaxy(::HYGProtoTool::SetEntityGadgetStateByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetEntityGadgetStateByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETENTITYGADGETSTATEBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateEntityOnPlane* get_CreateEntityOnPlane()
+		{
+			return ((::HYGProtoTool::CreateEntityOnPlane*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEENTITYONPLANE_OFFSET))(this);
+		}
+
+		::System::Void set_DropAffair(::HYGProtoTool::DropAffair* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DropAffair*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DROPAFFAIR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UpdateSceneResource(::HYGProtoTool::UpdateSceneResource* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateSceneResource*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UPDATESCENERESOURCE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::NpcFinishSecondEncounter* get_NpcFinishSecondEncounter()
+		{
+			return ((::HYGProtoTool::NpcFinishSecondEncounter*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_NPCFINISHSECONDENCOUNTER_OFFSET))(this);
+		}
+
+		::System::Void set_BlueprintLevelup(::HYGProtoTool::BlueprintLevelup* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::BlueprintLevelup*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_BLUEPRINTLEVELUP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::GoToScene* get_GoToScene()
+		{
+			return ((::HYGProtoTool::GoToScene*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_GOTOSCENE_OFFSET))(this);
+		}
+
+		::System::Void set_CreateInstanceSceneAndAppendEntity(::HYGProtoTool::CreateInstanceSceneAndAppendEntity* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateInstanceSceneAndAppendEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEINSTANCESCENEANDAPPENDENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RefreshBlueprintCropPlant(::HYGProtoTool::RefreshBlueprintCropPlant* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RefreshBlueprintCropPlant*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REFRESHBLUEPRINTCROPPLANT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateFurnitureForNpc* get_CreateFurnitureForNpc()
+		{
+			return ((::HYGProtoTool::CreateFurnitureForNpc*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEFURNITUREFORNPC_OFFSET))(this);
+		}
+
+		::HYGProtoTool::SetNpcBirthdayAttended* get_SetNpcBirthdayAttended()
+		{
+			return ((::HYGProtoTool::SetNpcBirthdayAttended*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETNPCBIRTHDAYATTENDED_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Effect* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Effect*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::HYGProtoTool::CreateInstanceSceneAndAppendEntityByGalaxy* get_CreateInstanceSceneAndAppendEntityByGalaxy()
+		{
+			return ((::HYGProtoTool::CreateInstanceSceneAndAppendEntityByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEINSTANCESCENEANDAPPENDENTITYBYGALAXY_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_TOSTRING_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void set_UnLockNpc(::HYGProtoTool::UnLockNpc* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UnLockNpc*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_UNLOCKNPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateBuriedPit* get_CreateBuriedPit()
+		{
+			return ((::HYGProtoTool::CreateBuriedPit*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEBURIEDPIT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::UnlockRobotSeller* get_UnlockRobotSeller()
+		{
+			return ((::HYGProtoTool::UnlockRobotSeller*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_UNLOCKROBOTSELLER_OFFSET))(this);
+		}
+
+		::System::Void set_BatchUpdateEntityByGalaxy(::HYGProtoTool::BatchUpdateEntityByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::BatchUpdateEntityByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_BATCHUPDATEENTITYBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::CreateEntity* get_CreateEntity()
+		{
+			return ((::HYGProtoTool::CreateEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEENTITY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::DropAffair* get_DropAffair()
+		{
+			return ((::HYGProtoTool::DropAffair*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DROPAFFAIR_OFFSET))(this);
+		}
+
+		::System::Void set_SetNpcVariantModel(::HYGProtoTool::SetNpcVariantModel* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetNpcVariantModel*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETNPCVARIANTMODEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::AddNpcFavor* get_AddNpcFavor()
+		{
+			return ((::HYGProtoTool::AddNpcFavor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_ADDNPCFAVOR_OFFSET))(this);
+		}
+
+		::HYGProtoTool::CreateCinematicScene* get_CreateCinematicScene()
+		{
+			return ((::HYGProtoTool::CreateCinematicScene*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATECINEMATICSCENE_OFFSET))(this);
+		}
+
+		::System::Void set_RemoveInstanceScene(::HYGProtoTool::RemoveInstanceScene* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::RemoveInstanceScene*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_REMOVEINSTANCESCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::SetEntityGadgetState* get_SetEntityGadgetState()
+		{
+			return ((::HYGProtoTool::SetEntityGadgetState*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_SETENTITYGADGETSTATE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::OverrideBlocks* get_OverrideBlocks()
+		{
+			return ((::HYGProtoTool::OverrideBlocks*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_OVERRIDEBLOCKS_OFFSET))(this);
+		}
+
+		::System::Void set_CreateEntityByGalaxy(::HYGProtoTool::CreateEntityByGalaxy* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxy*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_CREATEENTITYBYGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ShelfNpcFriendShopGoods(::HYGProtoTool::ShelfNpcFriendShopGoods* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::ShelfNpcFriendShopGoods*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SHELFNPCFRIENDSHOPGOODS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::OpenSocialTutorialRecommed* get_OpenSocialTutorialRecommed()
+		{
+			return ((::HYGProtoTool::OpenSocialTutorialRecommed*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_OPENSOCIALTUTORIALRECOMMED_OFFSET))(this);
+		}
+
+		::System::Void set_DispatchItemToNpcWarehouse(::HYGProtoTool::DispatchItemToNpcWarehouse* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DispatchItemToNpcWarehouse*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DISPATCHITEMTONPCWAREHOUSE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DestroyCinematicScene(::HYGProtoTool::DestroyCinematicScene* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::DestroyCinematicScene*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_DESTROYCINEMATICSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::TriggerPlayerHomeScore* get_TriggerPlayerHomeScore()
+		{
+			return ((::HYGProtoTool::TriggerPlayerHomeScore*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_TRIGGERPLAYERHOMESCORE_OFFSET))(this);
+		}
+
+		::System::Void set_StellarSeaTaskEncounterNpc(::HYGProtoTool::StellarSeaTaskEncounterNpc* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::StellarSeaTaskEncounterNpc*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_STELLARSEATASKENCOUNTERNPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::DestroyCinematicScene* get_DestroyCinematicScene()
+		{
+			return ((::HYGProtoTool::DestroyCinematicScene*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_DESTROYCINEMATICSCENE_OFFSET))(this);
+		}
+
+		::System::Void set_SetEntityGadgetState(::HYGProtoTool::SetEntityGadgetState* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SetEntityGadgetState*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_SET_SETENTITYGADGETSTATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::CreateEntityByGalaxy* get_CreateEntityByGalaxy()
+		{
+			return ((::HYGProtoTool::CreateEntityByGalaxy*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_GET_CREATEENTITYBYGALAXY_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_EFFECT_CALCULATESIZE_OFFSET))(this);
+		}
+	};
+}

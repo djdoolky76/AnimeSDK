@@ -1,0 +1,219 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/UI/LayoutElement.h"
+
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET UNITYSDK_OFFSET(0xD3F26A0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_CALCULATELAYOUTINPUTVERTICAL_OFFSET UNITYSDK_OFFSET(0xD3F2C90)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GETEFFECTIVEPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F21E0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_FLEXIBLEHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2DA0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_FLEXIBLEWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2480)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_ISMAXLIMITACTIVE_OFFSET UNITYSDK_OFFSET(0xD3F2390)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_ISMINLOCKACTIVE_OFFSET UNITYSDK_OFFSET(0xD3F2690)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LAYOUTPRIORITY_OFFSET UNITYSDK_OFFSET(0xD3F2C50)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LOCKMINHEIGHTTOPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F2D80)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LOCKMINWIDTHTOPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F2C30)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MAXPREFERREDHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2470)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MAXPREFERREDWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2C40)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MINHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2DC0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MINWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2AE0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_NEEDNATURALPREFERREDHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2360)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_NEEDNATURALPREFERREDWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F24E0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_PREFERREDHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2500)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_PREFERREDWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F20D0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_QUERYSIBLINGPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F2770)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_FLEXIBLEHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F24C0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_FLEXIBLEWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2D90)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LAYOUTPRIORITY_OFFSET UNITYSDK_OFFSET(0xD3F24A0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LOCKMINHEIGHTTOPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F2610)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LOCKMINWIDTHTOPREFERRED_OFFSET UNITYSDK_OFFSET(0xD3F22E0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MAXPREFERREDHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2EC0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MAXPREFERREDWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F23B0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MINHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2D70)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MINWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2C10)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_PREFERREDHEIGHT_OFFSET UNITYSDK_OFFSET(0xD3F2C20)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_PREFERREDWIDTH_OFFSET UNITYSDK_OFFSET(0xD3F2380)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX__CTOR_OFFSET UNITYSDK_OFFSET(0xD3F2BD0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX___IFIXBASEPROXY_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET UNITYSDK_OFFSET(0xD3F24B0)
+#define MIHOYO_HYG_UI_LAYOUTELEMENTEX___IFIXBASEPROXY_CALCULATELAYOUTINPUTVERTICAL_OFFSET UNITYSDK_OFFSET(0xD3F24D0)
+
+namespace miHoYo::HYG::UI
+{
+	inline static constexpr unsigned int LayoutElementEx_TypeDefinitionIndex = 18380;
+
+	class LayoutElementEx : public ::UnityEngine::UI::LayoutElement
+	{
+	public:
+		::System::Single m_MaxPreferredWidth; // 0x40
+		::System::Single m_MaxPreferredHeight; // 0x44
+		::System::Boolean m_LockMinWidthToPreferred; // 0x48
+		::System::Boolean m_LockMinHeightToPreferred; // 0x49
+		::System::Byte _padding0[0x2];
+		::System::Single m_CachedNaturalPreferredWidth; // 0x4C
+		::System::Single m_CachedNaturalPreferredHeight; // 0x50
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX__CTOR_OFFSET))(this);
+		}
+
+		::System::Single get_preferredWidth()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_PREFERREDWIDTH_OFFSET))(this);
+		}
+
+		::System::Void set_lockMinWidthToPreferred(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LOCKMINWIDTHTOPREFERRED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_NeedNaturalPreferredHeight()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_NEEDNATURALPREFERREDHEIGHT_OFFSET))(this);
+		}
+
+		::System::Void set_preferredWidth(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_PREFERREDWIDTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsMaxLimitActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_ISMAXLIMITACTIVE_OFFSET))(this);
+		}
+
+		::System::Void set_maxPreferredWidth(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MAXPREFERREDWIDTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_maxPreferredHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MAXPREFERREDHEIGHT_OFFSET))(this);
+		}
+
+		::System::Single get_flexibleWidth()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_FLEXIBLEWIDTH_OFFSET))(this);
+		}
+
+		::System::Void set_layoutPriority(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LAYOUTPRIORITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void __iFixBaseProxy_CalculateLayoutInputHorizontal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX___IFIXBASEPROXY_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET))(this);
+		}
+
+		::System::Void set_flexibleHeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_FLEXIBLEHEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void __iFixBaseProxy_CalculateLayoutInputVertical()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX___IFIXBASEPROXY_CALCULATELAYOUTINPUTVERTICAL_OFFSET))(this);
+		}
+
+		::System::Boolean get_NeedNaturalPreferredWidth()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_NEEDNATURALPREFERREDWIDTH_OFFSET))(this);
+		}
+
+		::System::Single get_preferredHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_PREFERREDHEIGHT_OFFSET))(this);
+		}
+
+		::System::Void set_lockMinHeightToPreferred(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_LOCKMINHEIGHTTOPREFERRED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsMinLockActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_ISMINLOCKACTIVE_OFFSET))(this);
+		}
+
+		::System::Void CalculateLayoutInputHorizontal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_CALCULATELAYOUTINPUTHORIZONTAL_OFFSET))(this);
+		}
+
+		::System::Single get_minWidth()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MINWIDTH_OFFSET))(this);
+		}
+
+		::System::Void set_minWidth(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MINWIDTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_preferredHeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_PREFERREDHEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single QuerySiblingPreferred(::System::Int32 EC12E2CAB40B9172)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_QUERYSIBLINGPREFERRED_OFFSET))(this, EC12E2CAB40B9172);
+		}
+
+		::System::Boolean get_lockMinWidthToPreferred()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LOCKMINWIDTHTOPREFERRED_OFFSET))(this);
+		}
+
+		::System::Single get_maxPreferredWidth()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MAXPREFERREDWIDTH_OFFSET))(this);
+		}
+
+		::System::Int32 get_layoutPriority()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LAYOUTPRIORITY_OFFSET))(this);
+		}
+
+		::System::Void CalculateLayoutInputVertical()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_CALCULATELAYOUTINPUTVERTICAL_OFFSET))(this);
+		}
+
+		::System::Void set_minHeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MINHEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_lockMinHeightToPreferred()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_LOCKMINHEIGHTTOPREFERRED_OFFSET))(this);
+		}
+
+		::System::Single GetEffectivePreferred(::System::Int32 EC12E2CAB40B9172)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GETEFFECTIVEPREFERRED_OFFSET))(this, EC12E2CAB40B9172);
+		}
+
+		::System::Void set_flexibleWidth(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_FLEXIBLEWIDTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_flexibleHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_FLEXIBLEHEIGHT_OFFSET))(this);
+		}
+
+		::System::Single get_minHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_GET_MINHEIGHT_OFFSET))(this);
+		}
+
+		::System::Void set_maxPreferredHeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_LAYOUTELEMENTEX_SET_MAXPREFERREDHEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

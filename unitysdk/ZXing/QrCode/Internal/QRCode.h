@@ -1,0 +1,113 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace ZXing::QrCode::Internal { class ByteMatrix; }
+namespace ZXing::QrCode::Internal { class ErrorCorrectionLevel; }
+namespace ZXing::QrCode::Internal { class Mode; }
+namespace ZXing::QrCode::Internal { class Version; }
+
+#define ZXING_QRCODE_INTERNAL_QRCODE_GET_ECLEVEL_OFFSET UNITYSDK_OFFSET(0x153C5CA0)
+#define ZXING_QRCODE_INTERNAL_QRCODE_GET_MASKPATTERN_OFFSET UNITYSDK_OFFSET(0x153C5A60)
+#define ZXING_QRCODE_INTERNAL_QRCODE_GET_MATRIX_OFFSET UNITYSDK_OFFSET(0x153C5C90)
+#define ZXING_QRCODE_INTERNAL_QRCODE_GET_MODE_OFFSET UNITYSDK_OFFSET(0x153C5C50)
+#define ZXING_QRCODE_INTERNAL_QRCODE_GET_VERSION_OFFSET UNITYSDK_OFFSET(0x153C5CB0)
+#define ZXING_QRCODE_INTERNAL_QRCODE_ISVALIDMASKPATTERN_OFFSET UNITYSDK_OFFSET(0x153C5CC0)
+#define ZXING_QRCODE_INTERNAL_QRCODE_SET_ECLEVEL_OFFSET UNITYSDK_OFFSET(0x153C5D30)
+#define ZXING_QRCODE_INTERNAL_QRCODE_SET_MASKPATTERN_OFFSET UNITYSDK_OFFSET(0x153C5D20)
+#define ZXING_QRCODE_INTERNAL_QRCODE_SET_MATRIX_OFFSET UNITYSDK_OFFSET(0x153C5C60)
+#define ZXING_QRCODE_INTERNAL_QRCODE_SET_MODE_OFFSET UNITYSDK_OFFSET(0x153C5A80)
+#define ZXING_QRCODE_INTERNAL_QRCODE_SET_VERSION_OFFSET UNITYSDK_OFFSET(0x153C5A70)
+#define ZXING_QRCODE_INTERNAL_QRCODE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x153C5A90)
+#define ZXING_QRCODE_INTERNAL_QRCODE__CCTOR_OFFSET UNITYSDK_OFFSET(0x153C5C70)
+#define ZXING_QRCODE_INTERNAL_QRCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x153C5C80)
+
+namespace ZXing::QrCode::Internal
+{
+	inline static constexpr unsigned int QRCode_TypeDefinitionIndex = 58654;
+
+	class QRCode : public ::System::Object
+	{
+	public:
+		static ::System::Int32* StaticGet_NUM_MASK_PATTERNS()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(QRCode_TypeDefinitionIndex)->GetStaticField(0xD44C, 1);
+		}
+		::ZXing::QrCode::Internal::Version* _Version_k__BackingField; // 0x10
+		::ZXing::QrCode::Internal::ErrorCorrectionLevel* _ECLevel_k__BackingField; // 0x18
+		::ZXing::QrCode::Internal::Mode* _Mode_k__BackingField; // 0x20
+		::ZXing::QrCode::Internal::ByteMatrix* _Matrix_k__BackingField; // 0x28
+		::System::Int32 _MaskPattern_k__BackingField; // 0x30
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 get_MaskPattern()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_GET_MASKPATTERN_OFFSET))(this);
+		}
+
+		::System::Void set_Version(::ZXing::QrCode::Internal::Version* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZXing::QrCode::Internal::Version*))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_SET_VERSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Mode(::ZXing::QrCode::Internal::Mode* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZXing::QrCode::Internal::Mode*))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_SET_MODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_TOSTRING_OFFSET))(this);
+		}
+
+		::ZXing::QrCode::Internal::Mode* get_Mode()
+		{
+			return ((::ZXing::QrCode::Internal::Mode*(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_GET_MODE_OFFSET))(this);
+		}
+
+		::System::Void set_Matrix(::ZXing::QrCode::Internal::ByteMatrix* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZXing::QrCode::Internal::ByteMatrix*))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_SET_MATRIX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::ZXing::QrCode::Internal::ByteMatrix* get_Matrix()
+		{
+			return ((::ZXing::QrCode::Internal::ByteMatrix*(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_GET_MATRIX_OFFSET))(this);
+		}
+
+		::ZXing::QrCode::Internal::ErrorCorrectionLevel* get_ECLevel()
+		{
+			return ((::ZXing::QrCode::Internal::ErrorCorrectionLevel*(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_GET_ECLEVEL_OFFSET))(this);
+		}
+
+		::ZXing::QrCode::Internal::Version* get_Version()
+		{
+			return ((::ZXing::QrCode::Internal::Version*(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_GET_VERSION_OFFSET))(this);
+		}
+
+		static ::System::Boolean isValidMaskPattern(::System::Int32 BE1FCDEA1874A67D)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_ISVALIDMASKPATTERN_OFFSET))(BE1FCDEA1874A67D);
+		}
+
+		::System::Void set_MaskPattern(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_SET_MASKPATTERN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ECLevel(::ZXing::QrCode::Internal::ErrorCorrectionLevel* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZXing::QrCode::Internal::ErrorCorrectionLevel*))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_QRCODE_SET_ECLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

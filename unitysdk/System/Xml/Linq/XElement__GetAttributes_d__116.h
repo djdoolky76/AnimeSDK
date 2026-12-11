@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace System::Xml::Linq { class XAttribute; }
+namespace System::Xml::Linq { class XElement; }
+namespace System::Xml::Linq { class XName; }
+
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1485D260)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_XML_LINQ_XATTRIBUTE__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1485D350)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_XML_LINQ_XATTRIBUTE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1485D300)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1485D3D0)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1485D340)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1485D310)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1485D250)
+#define SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116__CTOR_OFFSET UNITYSDK_OFFSET(0x1485B6B0)
+
+namespace System::Xml::Linq
+{
+	inline static constexpr unsigned int XElement__GetAttributes_d__116_TypeDefinitionIndex = 60844;
+
+	class XElement__GetAttributes_d__116 : public ::System::Object
+	{
+	public:
+		::System::Xml::Linq::XName* name; // 0x10
+		::System::Xml::Linq::XAttribute* __2__current; // 0x18
+		::System::Xml::Linq::XName* __3__name; // 0x20
+		::System::Xml::Linq::XAttribute* _a_5__2; // 0x28
+		::System::Xml::Linq::XElement* __4__this; // 0x30
+		::System::Int32 __1__state; // 0x38
+		::System::Int32 __l__initialThreadId; // 0x3C
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Xml::Linq::XAttribute* System_Collections_Generic_IEnumerator_System_Xml_Linq_XAttribute__get_Current()
+		{
+			return ((::System::Xml::Linq::XAttribute*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_XML_LINQ_XATTRIBUTE__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::System::Xml::Linq::XAttribute*>* System_Collections_Generic_IEnumerable_System_Xml_Linq_XAttribute__GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::System::Xml::Linq::XAttribute*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_XML_LINQ_XATTRIBUTE__GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_LINQ_XELEMENT__GETATTRIBUTES_D__116_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+	};
+}

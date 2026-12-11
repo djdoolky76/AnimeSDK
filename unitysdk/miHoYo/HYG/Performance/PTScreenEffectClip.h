@@ -1,0 +1,91 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Performance/PTimelineClipBase.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace miHoYo::HYG::Performance { class IScreenEffect; }
+
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_FORCESTOP_OFFSET UNITYSDK_OFFSET(0x9FE0600)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_GET_ISPERSISTENTEFFECT_OFFSET UNITYSDK_OFFSET(0x9FE0FA0)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9FE0430)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_INIT_OFFSET UNITYSDK_OFFSET(0x9FE0D70)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_REFRESHDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x9FE1000)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_SKIP_OFFSET UNITYSDK_OFFSET(0x9FE0540)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_START_OFFSET UNITYSDK_OFFSET(0x9FE0880)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x9FE0D20)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9FE0420)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0x9FE0D60)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_SKIP_OFFSET UNITYSDK_OFFSET(0x9FE0D10)
+#define MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_START_OFFSET UNITYSDK_OFFSET(0x9FE0F90)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PTScreenEffectClip_TypeDefinitionIndex = 23598;
+
+	class PTScreenEffectClip : public ::miHoYo::HYG::Performance::PTimelineClipBase
+	{
+	public:
+		::miHoYo::HYG::Performance::IScreenEffect* effect; // 0x28
+		::System::Boolean isEnd; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void Skip()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_SKIP_OFFSET))(this);
+		}
+
+		::System::Void ForceStop()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_FORCESTOP_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_START_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Skip()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_SKIP_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_INIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP___IFIXBASEPROXY_START_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsPersistentEffect()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_GET_ISPERSISTENTEFFECT_OFFSET))(this);
+		}
+
+		::System::Void RefreshDisplayName()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTSCREENEFFECTCLIP_REFRESHDISPLAYNAME_OFFSET))(this);
+		}
+	};
+}

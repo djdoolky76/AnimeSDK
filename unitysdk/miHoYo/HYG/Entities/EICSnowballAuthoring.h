@@ -1,0 +1,235 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/EntityAuthoring.h"
+#include "unitysdk/miHoYo/HYG/Entities/KinematicMoveAuthoring.h"
+#include "unitysdk/miHoYo/HYG/Entities/ToolCfg.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class Type; }
+namespace UnityEngine { class GameObject; }
+namespace miHoYo { template <typename T> class AssetPicker_1; }
+
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_APPLYBUFFSTACKCOUNT_OFFSET UNITYSDK_OFFSET(0xBD1AC60)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_APPLYBUFFTOPLAYERONHIT_OFFSET UNITYSDK_OFFSET(0xBD1A930)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_DIAMETERINCREMENTPERLEVEL_OFFSET UNITYSDK_OFFSET(0xBD1ACA0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_DISTANCEREQUIREDTOLEVELUP_OFFSET UNITYSDK_OFFSET(0xBD1AC30)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_ENTITYINTERFACETYPE_OFFSET UNITYSDK_OFFSET(0xBD1ACC0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_INITIALVELOCITYWHENKICKED_OFFSET UNITYSDK_OFFSET(0xBD1AC20)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_LARGESNOWBALLREQUIREDDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1ACB0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MAXDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1A970)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MELTINGSPEED_OFFSET UNITYSDK_OFFSET(0xBD1A920)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MELTINGVFXPICKER_OFFSET UNITYSDK_OFFSET(0xBD1A990)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MINDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1AC70)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MOVEMENTSETTINGS_OFFSET UNITYSDK_OFFSET(0xBD1AC80)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SHATTERINGNOISEID_OFFSET UNITYSDK_OFFSET(0xBD1A8F0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SHATTERINGVFXPICKER_OFFSET UNITYSDK_OFFSET(0xBD1A960)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SNOWMANASSEMBLEDURATION_OFFSET UNITYSDK_OFFSET(0xBD1ACD0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SNOWMANIDFORPLACEMENTVALIDATION_OFFSET UNITYSDK_OFFSET(0xBD1AC40)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBD1A9F0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_APPLYBUFFSTACKCOUNT_OFFSET UNITYSDK_OFFSET(0xBD1A9E0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_APPLYBUFFTOPLAYERONHIT_OFFSET UNITYSDK_OFFSET(0xBD1ABF0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_DIAMETERINCREMENTPERLEVEL_OFFSET UNITYSDK_OFFSET(0xBD1A9D0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_DISTANCEREQUIREDTOLEVELUP_OFFSET UNITYSDK_OFFSET(0xBD1A940)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_INITIALVELOCITYWHENKICKED_OFFSET UNITYSDK_OFFSET(0xBD1A910)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_LARGESNOWBALLREQUIREDDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1A900)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MAXDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1AC00)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MELTINGSPEED_OFFSET UNITYSDK_OFFSET(0xBD1A950)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MELTINGVFXPICKER_OFFSET UNITYSDK_OFFSET(0xBD1A9C0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MINDIAMETER_OFFSET UNITYSDK_OFFSET(0xBD1AC50)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MOVEMENTSETTINGS_OFFSET UNITYSDK_OFFSET(0xBD1A8E0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SHATTERINGNOISEID_OFFSET UNITYSDK_OFFSET(0xBD1A9A0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SHATTERINGVFXPICKER_OFFSET UNITYSDK_OFFSET(0xBD1A9B0)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SNOWMANASSEMBLEDURATION_OFFSET UNITYSDK_OFFSET(0xBD1AC10)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SNOWMANIDFORPLACEMENTVALIDATION_OFFSET UNITYSDK_OFFSET(0xBD1A980)
+#define MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING__CTOR_OFFSET UNITYSDK_OFFSET(0xBD1A850)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int EICSnowballAuthoring_TypeDefinitionIndex = 10547;
+
+	class EICSnowballAuthoring : public ::miHoYo::HYG::Entities::EntityAuthoring
+	{
+	public:
+		::miHoYo::HYG::Entities::ToolCfg toolCfg; // 0x10
+		::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* _MeltingVfxPicker_k__BackingField; // 0x38
+		::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* _ShatteringVfxPicker_k__BackingField; // 0x40
+		::System::Single _DiameterIncrementPerLevel_k__BackingField; // 0x48
+		::System::Single _SnowmanAssembleDuration_k__BackingField; // 0x4C
+		::System::UInt32 _ShatteringNoiseId_k__BackingField; // 0x50
+		::System::Single _DistanceRequiredToLevelUp_k__BackingField; // 0x54
+		::System::Single _MeltingSpeed_k__BackingField; // 0x58
+		::System::UInt32 _ApplyBuffToPlayerOnHit_k__BackingField; // 0x5C
+		::System::Int32 _ApplyBuffStackCount_k__BackingField; // 0x60
+		::System::Single _LargeSnowballRequiredDiameter_k__BackingField; // 0x64
+		::System::Single _MaxDiameter_k__BackingField; // 0x68
+		::System::Single _InitialVelocityWhenKicked_k__BackingField; // 0x6C
+		::miHoYo::HYG::Entities::KinematicMoveAuthoring _MovementSettings_k__BackingField; // 0x70
+		::System::UInt32 _SnowmanIdForPlacementValidation_k__BackingField; // 0xD0
+		::System::Single _MinDiameter_k__BackingField; // 0xD4
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_MovementSettings(::miHoYo::HYG::Entities::KinematicMoveAuthoring E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::KinematicMoveAuthoring))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MOVEMENTSETTINGS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_ShatteringNoiseId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SHATTERINGNOISEID_OFFSET))(this);
+		}
+
+		::System::Void set_LargeSnowballRequiredDiameter(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_LARGESNOWBALLREQUIREDDIAMETER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_InitialVelocityWhenKicked(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_INITIALVELOCITYWHENKICKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_MeltingSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MELTINGSPEED_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ApplyBuffToPlayerOnHit()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_APPLYBUFFTOPLAYERONHIT_OFFSET))(this);
+		}
+
+		::System::Void set_DistanceRequiredToLevelUp(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_DISTANCEREQUIREDTOLEVELUP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MeltingSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MELTINGSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* get_ShatteringVfxPicker()
+		{
+			return ((::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SHATTERINGVFXPICKER_OFFSET))(this);
+		}
+
+		::System::Single get_MaxDiameter()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MAXDIAMETER_OFFSET))(this);
+		}
+
+		::System::Void set_SnowmanIdForPlacementValidation(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SNOWMANIDFORPLACEMENTVALIDATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* get_MeltingVfxPicker()
+		{
+			return ((::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MELTINGVFXPICKER_OFFSET))(this);
+		}
+
+		::System::Void set_ShatteringNoiseId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SHATTERINGNOISEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ShatteringVfxPicker(::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SHATTERINGVFXPICKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MeltingVfxPicker(::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::AssetPicker_1<::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MELTINGVFXPICKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DiameterIncrementPerLevel(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_DIAMETERINCREMENTPERLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ApplyBuffStackCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_APPLYBUFFSTACKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void set_ApplyBuffToPlayerOnHit(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_APPLYBUFFTOPLAYERONHIT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxDiameter(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MAXDIAMETER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SnowmanAssembleDuration(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_SNOWMANASSEMBLEDURATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_InitialVelocityWhenKicked()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_INITIALVELOCITYWHENKICKED_OFFSET))(this);
+		}
+
+		::System::Single get_DistanceRequiredToLevelUp()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_DISTANCEREQUIREDTOLEVELUP_OFFSET))(this);
+		}
+
+		::System::UInt32 get_SnowmanIdForPlacementValidation()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SNOWMANIDFORPLACEMENTVALIDATION_OFFSET))(this);
+		}
+
+		::System::Void set_MinDiameter(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_SET_MINDIAMETER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_ApplyBuffStackCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_APPLYBUFFSTACKCOUNT_OFFSET))(this);
+		}
+
+		::System::Single get_MinDiameter()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MINDIAMETER_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::KinematicMoveAuthoring get_MovementSettings()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicMoveAuthoring(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_MOVEMENTSETTINGS_OFFSET))(this);
+		}
+
+		::System::Single get_DiameterIncrementPerLevel()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_DIAMETERINCREMENTPERLEVEL_OFFSET))(this);
+		}
+
+		::System::Single get_LargeSnowballRequiredDiameter()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_LARGESNOWBALLREQUIREDDIAMETER_OFFSET))(this);
+		}
+
+		::System::Type* get_EntityInterfaceType()
+		{
+			return ((::System::Type*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_ENTITYINTERFACETYPE_OFFSET))(this);
+		}
+
+		::System::Single get_SnowmanAssembleDuration()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_EICSNOWBALLAUTHORING_GET_SNOWMANASSEMBLEDURATION_OFFSET))(this);
+		}
+	};
+}

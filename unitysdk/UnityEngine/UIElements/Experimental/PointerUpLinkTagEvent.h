@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace System { class String; }
+namespace UnityEngine::UIElements { class IPointerEvent; }
+
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_GETPOOLED_OFFSET UNITYSDK_OFFSET(0x152F7A40)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_INIT_OFFSET UNITYSDK_OFFSET(0x152F7980)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_LOCALINIT_OFFSET UNITYSDK_OFFSET(0x152F7A20)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_SET_LINKID_OFFSET UNITYSDK_OFFSET(0x152F7AE0)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_SET_LINKTEXT_OFFSET UNITYSDK_OFFSET(0x152F7A30)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x152F78C0)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x152F7AA0)
+
+namespace UnityEngine::UIElements::Experimental
+{
+	inline static constexpr unsigned int PointerUpLinkTagEvent_TypeDefinitionIndex = 49376;
+
+	class PointerUpLinkTagEvent
+	{
+	public:
+		::System::String* _linkID_k__BackingField; // 0x110
+		::System::String* _linkText_k__BackingField; // 0x118
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_INIT_OFFSET))(this);
+		}
+
+		::System::Void set_linkText(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_SET_LINKTEXT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent* GetPooled(::UnityEngine::UIElements::IPointerEvent* E69733F733EB6B08, ::System::String* A32E5DEC2102B775, ::System::String* E716DDD3B140BB2E)
+		{
+			return ((::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent*(*)(::UnityEngine::UIElements::IPointerEvent*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_GETPOOLED_OFFSET))(E69733F733EB6B08, A32E5DEC2102B775, E716DDD3B140BB2E);
+		}
+
+		::System::Void set_linkID(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_SET_LINKID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void LocalInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERUPLINKTAGEVENT_LOCALINIT_OFFSET))(this);
+		}
+	};
+}

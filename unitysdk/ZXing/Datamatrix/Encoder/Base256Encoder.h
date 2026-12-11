@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace ZXing::Datamatrix::Encoder { class EncoderContext; }
+
+#define ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_ENCODE_OFFSET UNITYSDK_OFFSET(0x153E5310)
+#define ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_GET_ENCODINGMODE_OFFSET UNITYSDK_OFFSET(0x153E5680)
+#define ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_RANDOMIZE255STATE_OFFSET UNITYSDK_OFFSET(0x153E5EF0)
+#define ZXING_DATAMATRIX_ENCODER_BASE256ENCODER__CTOR_OFFSET UNITYSDK_OFFSET(0x153E5F40)
+
+namespace ZXing::Datamatrix::Encoder
+{
+	inline static constexpr unsigned int Base256Encoder_TypeDefinitionIndex = 58690;
+
+	class Base256Encoder : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_DATAMATRIX_ENCODER_BASE256ENCODER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void encode(::ZXing::Datamatrix::Encoder::EncoderContext* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::ZXing::Datamatrix::Encoder::EncoderContext*))((::PBYTE)hIl2Cpp + ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_ENCODE_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+
+		static ::System::Char randomize255State(::System::Char FB8C9B6D1B255601, ::System::Int32 A4E7A31462E752A2)
+		{
+			return ((::System::Char(*)(::System::Char, ::System::Int32))((::PBYTE)hIl2Cpp + ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_RANDOMIZE255STATE_OFFSET))(FB8C9B6D1B255601, A4E7A31462E752A2);
+		}
+
+		::System::Int32 get_EncodingMode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ZXING_DATAMATRIX_ENCODER_BASE256ENCODER_GET_ENCODINGMODE_OFFSET))(this);
+		}
+	};
+}

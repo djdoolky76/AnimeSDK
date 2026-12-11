@@ -1,0 +1,116 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialStateConditionBase.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace TMPro { class TMP_Dropdown; }
+namespace UnityEngine { class Transform; }
+namespace UnityEngine::UI { class Button; }
+namespace UnityEngine::UI { class Toggle; }
+namespace miHoYo::HYG::Input { class VirtualButton; }
+namespace miHoYo::HYG::UI { class MultiStepSwitch; }
+namespace miHoYo::HYG::UI { class ToggleEx; }
+
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ADDBUTTONLISTENER_OFFSET UNITYSDK_OFFSET(0xBF40860)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_CLEAR_OFFSET UNITYSDK_OFFSET(0xBF41F80)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_DOPREPARE_OFFSET UNITYSDK_OFFSET(0xBF421C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBF420F0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_INTERNALTICK_OFFSET UNITYSDK_OFFSET(0xBF3FA20)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONBTNCLICK_OFFSET UNITYSDK_OFFSET(0xBF41BD0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONREGISTERTUTORIALUI_OFFSET UNITYSDK_OFFSET(0xBF41D70)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONTOGGLECLICK_OFFSET UNITYSDK_OFFSET(0xBF41CA0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_REMOVELISTENER_OFFSET UNITYSDK_OFFSET(0xBF41540)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xBF420E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_CLEAR_OFFSET UNITYSDK_OFFSET(0xBF41F60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_DOPREPARE_OFFSET UNITYSDK_OFFSET(0xBF41C90)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBF41F70)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_INTERNALTICK_OFFSET UNITYSDK_OFFSET(0xBF41C80)
+
+namespace miHoYo::HYG::Tutorial
+{
+	inline static constexpr unsigned int TutorialFinishButtonClickCondition_TypeDefinitionIndex = 11175;
+
+	class TutorialFinishButtonClickCondition : public ::miHoYo::HYG::Tutorial::TutorialStateConditionBase
+	{
+	public:
+		::miHoYo::HYG::UI::ToggleEx* _toggleEx; // 0x20
+		::UnityEngine::UI::Button* _btn; // 0x28
+		::UnityEngine::UI::Toggle* _toggle; // 0x30
+		::UnityEngine::Transform* _uiTrans; // 0x38
+		::miHoYo::HYG::UI::MultiStepSwitch* _multiStepSwitch; // 0x40
+		::miHoYo::HYG::Input::VirtualButton* _virtualButton; // 0x48
+		::TMPro::TMP_Dropdown* _dropdown; // 0x50
+		::System::UInt32 uiElementKey; // 0x58
+		::System::Boolean findCompInChild; // 0x5C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void InternalTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_INTERNALTICK_OFFSET))(this);
+		}
+
+		::System::Void OnBtnClick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONBTNCLICK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_InternalTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_INTERNALTICK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_DoPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_DOPREPARE_OFFSET))(this);
+		}
+
+		::System::Void OnToggleClick(::System::Boolean E0A452F8CC55D449)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONTOGGLECLICK_OFFSET))(this, E0A452F8CC55D449);
+		}
+
+		::System::Void OnRegisterTutorialUI(::System::UInt32 F2E4A5B2B90D7248)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ONREGISTERTUTORIALUI_OFFSET))(this, F2E4A5B2B90D7248);
+		}
+
+		::System::Void __iFixBaseProxy_Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_CLEAR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void RemoveListener()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_REMOVELISTENER_OFFSET))(this);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_CLEAR_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void DoPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_DOPREPARE_OFFSET))(this);
+		}
+
+		::System::Void AddButtonListener(::UnityEngine::Transform* E5C8460D94C72D44)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALFINISHBUTTONCLICKCONDITION_ADDBUTTONLISTENER_OFFSET))(this, E5C8460D94C72D44);
+		}
+	};
+}

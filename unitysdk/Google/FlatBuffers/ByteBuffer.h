@@ -1,0 +1,347 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/ArraySegment_1.h"
+#include "unitysdk/System/Span_1.h"
+
+namespace Google::FlatBuffers { class ByteBufferAllocator; }
+namespace Google::FlatBuffers { class Encryption; }
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::IO { class MemoryStream; }
+
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_ASSERTOFFSETANDLENGTH_OFFSET UNITYSDK_OFFSET(0xD9AB2D0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_COMPARESTRINGUTF8_OFFSET UNITYSDK_OFFSET(0xD9ABFF0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_DUPLICATE_OFFSET UNITYSDK_OFFSET(0xD9A7320)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_FINISH_OFFSET UNITYSDK_OFFSET(0xD9AC3B0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETDOUBLE_OFFSET UNITYSDK_OFFSET(0xD9AC1B0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETFLOAT_OFFSET UNITYSDK_OFFSET(0xD9ABD60)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETINT_OFFSET UNITYSDK_OFFSET(0xD9A7390)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETLONG_OFFSET UNITYSDK_OFFSET(0xD9AC410)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSBYTE_OFFSET UNITYSDK_OFFSET(0xD9A9BF0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSHORT_OFFSET UNITYSDK_OFFSET(0xD9AB170)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSTRINGUTF8_OFFSET UNITYSDK_OFFSET(0xD9AB960)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETUINT_OFFSET UNITYSDK_OFFSET(0xD9AA5F0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETULONG_OFFSET UNITYSDK_OFFSET(0xD9ABB60)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GETUSHORT_OFFSET UNITYSDK_OFFSET(0xD9ABD80)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0xD9ABE30)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_LENGTH_OFFSET UNITYSDK_OFFSET(0xD9A9600)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_OFFSET UNITYSDK_OFFSET(0xD9AA4B0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xD9ABE10)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_GROWFRONT_OFFSET UNITYSDK_OFFSET(0xD9AC420)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTBYTE_1_OFFSET UNITYSDK_OFFSET(0xD9ABC80)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTBYTE_OFFSET UNITYSDK_OFFSET(0xD9AB670)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTDOUBLE_OFFSET UNITYSDK_OFFSET(0xD9ABF80)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTFLOAT_OFFSET UNITYSDK_OFFSET(0xD9AB900)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTINT_OFFSET UNITYSDK_OFFSET(0xD9ABE40)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTLONG_OFFSET UNITYSDK_OFFSET(0xD9AB320)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSBYTE_OFFSET UNITYSDK_OFFSET(0xD9ABEA0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSHORT_OFFSET UNITYSDK_OFFSET(0xD9AB740)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSTRINGUTF8_OFFSET UNITYSDK_OFFSET(0xD9AC200)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTUINT_OFFSET UNITYSDK_OFFSET(0xD9AC120)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTULONG_OFFSET UNITYSDK_OFFSET(0xD9ABBD0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTUSHORT_OFFSET UNITYSDK_OFFSET(0xD9AC460)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_PUT_2_OFFSET UNITYSDK_OFFSET(0xD9ABFE0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_READLITTLEENDIAN_OFFSET UNITYSDK_OFFSET(0xD9AB7A0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_RELEASEDACCESS_OFFSET UNITYSDK_OFFSET(0xD9AB240)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_RELEASESTORAGE_OFFSET UNITYSDK_OFFSET(0xD9AC3D0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_RESET_OFFSET UNITYSDK_OFFSET(0xD9ABE20)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_1_OFFSET UNITYSDK_OFFSET(0xD9ABF70)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_2_OFFSET UNITYSDK_OFFSET(0xD9AC450)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_OFFSET UNITYSDK_OFFSET(0xD9ABC70)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_SET_ISVALID_OFFSET UNITYSDK_OFFSET(0xD9ABC30)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_SET_POSITION_OFFSET UNITYSDK_OFFSET(0xD9AC3C0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_TOARRAYSEGMENT_OFFSET UNITYSDK_OFFSET(0xD9AC180)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_TOARRAY_1_OFFSET UNITYSDK_OFFSET(0xD9AB110)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_TOFULLARRAY_OFFSET UNITYSDK_OFFSET(0xD9AB8D0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_TOMEMORYSTREAM_OFFSET UNITYSDK_OFFSET(0xD9ABD90)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_TOSIZEDARRAY_OFFSET UNITYSDK_OFFSET(0xD9AC1D0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER_WRITELITTLEENDIAN_OFFSET UNITYSDK_OFFSET(0xD9AB190)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER__CCTOR_OFFSET UNITYSDK_OFFSET(0xD9AB380)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_1_OFFSET UNITYSDK_OFFSET(0xD9ABB70)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_2_OFFSET UNITYSDK_OFFSET(0xD9ABDF0)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_3_OFFSET UNITYSDK_OFFSET(0xD9AC350)
+#define GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0xD9AB120)
+
+namespace Google::FlatBuffers
+{
+	inline static constexpr unsigned int ByteBuffer_TypeDefinitionIndex = 60750;
+
+	class ByteBuffer : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Int32>** StaticGet_genericSizes()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(ByteBuffer_TypeDefinitionIndex)->GetStaticField(0x218E8, 2);
+		}
+		static ::System::Boolean* StaticGet_ThrowOnReleasedAccess()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ByteBuffer_TypeDefinitionIndex)->GetStaticField(0x9C3C, 1);
+		}
+		::Google::FlatBuffers::ByteBufferAllocator* _buffer; // 0x10
+		::Google::FlatBuffers::Encryption* _encryption; // 0x18
+		::System::Int32 _pos; // 0x20
+		::System::Boolean _isValid; // 0x24
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::Google::FlatBuffers::Encryption* B3AB2337F60647CC)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Google::FlatBuffers::Encryption*))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_OFFSET))(this, BB05D173188559F3, B3AB2337F60647CC);
+		}
+
+		::System::Void _ctor_1(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 AF78CCBDE604A425, ::Google::FlatBuffers::Encryption* B3AB2337F60647CC)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::Google::FlatBuffers::Encryption*))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_1_OFFSET))(this, BB05D173188559F3, AF78CCBDE604A425, B3AB2337F60647CC);
+		}
+
+		::System::Void _ctor_2(::Google::FlatBuffers::ByteBufferAllocator* FD85DF51F22AC2D2, ::System::Int32 E9B0D312D0999C8E, ::Google::FlatBuffers::Encryption* B3AB2337F60647CC)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::FlatBuffers::ByteBufferAllocator*, ::System::Int32, ::Google::FlatBuffers::Encryption*))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_2_OFFSET))(this, FD85DF51F22AC2D2, E9B0D312D0999C8E, B3AB2337F60647CC);
+		}
+
+		::System::Void _ctor_3(::System::Int32 F0C4195D45FF4AC5, ::Google::FlatBuffers::Encryption* B3AB2337F60647CC)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::Encryption*))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER__CTOR_3_OFFSET))(this, F0C4195D45FF4AC5, B3AB2337F60647CC);
+		}
+
+		::System::Void WriteLittleEndian(::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245, ::System::UInt64 AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::UInt64))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_WRITELITTLEENDIAN_OFFSET))(this, A9B543FB0CE9D405, A8641AFB2F850245, AB86B43DFE29D347);
+		}
+
+		::System::SByte GetSbyte(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::SByte(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSBYTE_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void PutLong(::System::Int32 A9B543FB0CE9D405, ::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int64))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTLONG_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Void PutByte(::System::Int32 A9B543FB0CE9D405, ::System::Byte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Byte))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTBYTE_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Void PutShort(::System::Int32 A9B543FB0CE9D405, ::System::Int16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int16))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSHORT_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Int16 GetShort(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Int16(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSHORT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::Il2CppArray<::System::Byte>* ToFullArray()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_TOFULLARRAY_OFFSET))(this);
+		}
+
+		::System::Void PutFloat(::System::Int32 A9B543FB0CE9D405, ::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTFLOAT_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::String* GetStringUTF8(::System::Int32 B317EBBE7F1D679C, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETSTRINGUTF8_OFFSET))(this, B317EBBE7F1D679C, E79DE4D13BA0C0E0);
+		}
+
+		::System::UInt64 GetUlong(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETULONG_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void PutUlong(::System::Int32 A9B543FB0CE9D405, ::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::UInt64))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTULONG_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Void set_IsValid(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_SET_ISVALID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::UInt32 ReverseBytes(::System::UInt32 ED98CF975E7FF3B0)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		::System::UInt32 GetUint(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETUINT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void PutByte_1(::System::Int32 A9B543FB0CE9D405, ::System::Byte E195662459BB85EA, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Byte, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTBYTE_1_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA, A8641AFB2F850245);
+		}
+
+		::System::Single GetFloat(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETFLOAT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::UInt16 GetUshort(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETUSHORT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Int32 get_Length()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_LENGTH_OFFSET))(this);
+		}
+
+		::System::IO::MemoryStream* ToMemoryStream(::System::Int32 AF78CCBDE604A425, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::IO::MemoryStream*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_TOMEMORYSTREAM_OFFSET))(this, AF78CCBDE604A425, E79DE4D13BA0C0E0);
+		}
+
+		::Google::FlatBuffers::ByteBuffer* Duplicate()
+		{
+			return ((::Google::FlatBuffers::ByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_DUPLICATE_OFFSET))(this);
+		}
+
+		::System::Int32 get_Position()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_POSITION_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_RESET_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_ISVALID_OFFSET))(this);
+		}
+
+		::System::Void PutInt(::System::Int32 A9B543FB0CE9D405, ::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTINT_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::UInt64 ReadLittleEndian(::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_READLITTLEENDIAN_OFFSET))(this, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+
+		::System::Byte Get(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Byte(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GET_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Int32 GetInt(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETINT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void PutSbyte(::System::Int32 A9B543FB0CE9D405, ::System::SByte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::SByte))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSBYTE_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		static ::System::UInt64 ReverseBytes_1(::System::UInt64 ED98CF975E7FF3B0)
+		{
+			return ((::System::UInt64(*)(::System::UInt64))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_1_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		::System::Void PutDouble(::System::Int32 A9B543FB0CE9D405, ::System::Double E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Double))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTDOUBLE_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Void Put_2(::System::Int32 A9B543FB0CE9D405, ::System::Byte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Byte))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUT_2_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Int32 CompareStringUTF8(::System::Int32 A9B543FB0CE9D405, ::System::Int32 E79DE4D13BA0C0E0, ::System::Span_1<::System::Byte> E3FEC88589E9A39C)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Span_1<::System::Byte>))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_COMPARESTRINGUTF8_OFFSET))(this, A9B543FB0CE9D405, E79DE4D13BA0C0E0, E3FEC88589E9A39C);
+		}
+
+		::System::Void PutUint(::System::Int32 A9B543FB0CE9D405, ::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTUINT_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::ArraySegment_1<::System::Byte> ToArraySegment(::System::Int32 AF78CCBDE604A425, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::ArraySegment_1<::System::Byte>(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_TOARRAYSEGMENT_OFFSET))(this, AF78CCBDE604A425, E79DE4D13BA0C0E0);
+		}
+
+		::System::Double GetDouble(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Double(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETDOUBLE_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Boolean ReleasedAccess()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_RELEASEDACCESS_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* ToSizedArray()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_TOSIZEDARRAY_OFFSET))(this);
+		}
+
+		::System::Void PutStringUTF8(::System::Int32 A9B543FB0CE9D405, ::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTSTRINGUTF8_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+
+		::System::Void Finish()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_FINISH_OFFSET))(this);
+		}
+
+		::System::Void set_Position(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_SET_POSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ReleaseStorage()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_RELEASESTORAGE_OFFSET))(this);
+		}
+
+		::System::Void AssertOffsetAndLength(::System::Int32 A9B543FB0CE9D405, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_ASSERTOFFSETANDLENGTH_OFFSET))(this, A9B543FB0CE9D405, A766843D968F3F74);
+		}
+
+		::System::Int64 GetLong(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GETLONG_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::Il2CppArray<::System::Byte>* ToArray_1(::System::Int32 AF78CCBDE604A425, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_TOARRAY_1_OFFSET))(this, AF78CCBDE604A425, E79DE4D13BA0C0E0);
+		}
+
+		::System::Void GrowFront(::System::Int32 EB08458E5DF850F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_GROWFRONT_OFFSET))(this, EB08458E5DF850F3);
+		}
+
+		static ::System::UInt16 ReverseBytes_2(::System::UInt16 ED98CF975E7FF3B0)
+		{
+			return ((::System::UInt16(*)(::System::UInt16))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_REVERSEBYTES_2_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		::System::Void PutUshort(::System::Int32 A9B543FB0CE9D405, ::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::UInt16))((::PBYTE)hIl2Cpp + GOOGLE_FLATBUFFERS_BYTEBUFFER_PUTUSHORT_OFFSET))(this, A9B543FB0CE9D405, E195662459BB85EA);
+		}
+	};
+}

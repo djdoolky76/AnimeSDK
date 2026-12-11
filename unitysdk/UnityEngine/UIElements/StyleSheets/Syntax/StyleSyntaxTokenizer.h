@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/UIElements/StyleSheets/Syntax/StyleSyntaxToken.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x151EA290)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_GLOBCHARACTER_OFFSET UNITYSDK_OFFSET(0x151EA4F0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTCHARACTER_OFFSET UNITYSDK_OFFSET(0x151EA550)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTLETTERORDASH_OFFSET UNITYSDK_OFFSET(0x151EA590)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTNUMBER_OFFSET UNITYSDK_OFFSET(0x151EA650)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x151EA3C0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_PEEKNEXT_OFFSET UNITYSDK_OFFSET(0x151EA320)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_TOKENIZE_OFFSET UNITYSDK_OFFSET(0x151EA690)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x151EB750)
+
+namespace UnityEngine::UIElements::StyleSheets::Syntax
+{
+	inline static constexpr unsigned int StyleSyntaxTokenizer_TypeDefinitionIndex = 48656;
+
+	class StyleSyntaxTokenizer : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken>* m_Tokens; // 0x10
+		::System::Int32 m_CurrentTokenIndex; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken get_current()
+		{
+			return ((::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_GET_CURRENT_OFFSET))(this);
+		}
+
+		::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken PeekNext()
+		{
+			return ((::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_PEEKNEXT_OFFSET))(this);
+		}
+
+		::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken MoveNext()
+		{
+			return ((::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_MOVENEXT_OFFSET))(this);
+		}
+
+		static ::System::Int32 GlobCharacter(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153, ::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::Int32, ::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_GLOBCHARACTER_OFFSET))(F26414C46C419C55, A49D34EC4D431153, A9CF98C4ADA39894);
+		}
+
+		static ::System::Boolean IsNextLetterOrDash(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTLETTERORDASH_OFFSET))(F26414C46C419C55, A49D34EC4D431153);
+		}
+
+		static ::System::Boolean IsNextNumber(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTNUMBER_OFFSET))(F26414C46C419C55, A49D34EC4D431153);
+		}
+
+		::System::Void Tokenize(::System::String* B1EE023E1CDB69F6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_TOKENIZE_OFFSET))(this, B1EE023E1CDB69F6);
+		}
+
+		static ::System::Boolean IsNextCharacter(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153, ::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Int32, ::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_SYNTAX_STYLESYNTAXTOKENIZER_ISNEXTCHARACTER_OFFSET))(F26414C46C419C55, A49D34EC4D431153, A9CF98C4ADA39894);
+		}
+	};
+}

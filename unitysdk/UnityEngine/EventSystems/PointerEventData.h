@@ -1,0 +1,493 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/EventSystems/BaseEventData.h"
+#include "unitysdk/UnityEngine/EventSystems/PointerEventData_InputButton.h"
+#include "unitysdk/UnityEngine/EventSystems/RaycastResult.h"
+#include "unitysdk/UnityEngine/PenStatus.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class Camera; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::EventSystems { class EventSystem; }
+
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ALTITUDEANGLE_OFFSET UNITYSDK_OFFSET(0x15152A00)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_AZIMUTHANGLE_OFFSET UNITYSDK_OFFSET(0x151529A0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_BUTTON_OFFSET UNITYSDK_OFFSET(0x15152A30)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_CLICKCOUNT_OFFSET UNITYSDK_OFFSET(0x151528B0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_CLICKTIME_OFFSET UNITYSDK_OFFSET(0x15152640)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DELTA_OFFSET UNITYSDK_OFFSET(0x15152420)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DISPLAYINDEX_OFFSET UNITYSDK_OFFSET(0x151526C0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DRAGGING_OFFSET UNITYSDK_OFFSET(0x151526E0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ELIGIBLEFORCLICK_OFFSET UNITYSDK_OFFSET(0x15152A10)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ENTEREVENTCAMERA_OFFSET UNITYSDK_OFFSET(0x15152A40)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_FULLYEXITED_OFFSET UNITYSDK_OFFSET(0x15152550)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_LASTPRESS_OFFSET UNITYSDK_OFFSET(0x1514FE90)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PENSTATUS_OFFSET UNITYSDK_OFFSET(0x15152570)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERCLICK_OFFSET UNITYSDK_OFFSET(0x151529E0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERCURRENTRAYCAST_OFFSET UNITYSDK_OFFSET(0x15152610)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERDRAG_OFFSET UNITYSDK_OFFSET(0x15152440)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERENTER_OFFSET UNITYSDK_OFFSET(0x1514FEA0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERID_OFFSET UNITYSDK_OFFSET(0x151526B0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERPRESSRAYCAST_OFFSET UNITYSDK_OFFSET(0x1514FE60)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERPRESS_OFFSET UNITYSDK_OFFSET(0x15152900)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POSITION_OFFSET UNITYSDK_OFFSET(0x151525F0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSEVENTCAMERA_OFFSET UNITYSDK_OFFSET(0x15152480)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSPOSITION_OFFSET UNITYSDK_OFFSET(0x151525D0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSURE_OFFSET UNITYSDK_OFFSET(0x15152580)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RADIUSVARIANCE_OFFSET UNITYSDK_OFFSET(0x15152910)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0x15152950)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RAWPOINTERPRESS_OFFSET UNITYSDK_OFFSET(0x15152940)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_REENTERED_OFFSET UNITYSDK_OFFSET(0x15152400)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_SCROLLDELTA_OFFSET UNITYSDK_OFFSET(0x15152530)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TANGENTIALPRESSURE_OFFSET UNITYSDK_OFFSET(0x151525E0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TILT_OFFSET UNITYSDK_OFFSET(0x151526F0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TWIST_OFFSET UNITYSDK_OFFSET(0x151526D0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_USEDRAGTHRESHOLD_OFFSET UNITYSDK_OFFSET(0x15152AF0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_WORLDNORMAL_OFFSET UNITYSDK_OFFSET(0x15152680)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x15152660)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_ISPOINTERMOVING_OFFSET UNITYSDK_OFFSET(0x151528D0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_ISSCROLLING_OFFSET UNITYSDK_OFFSET(0x15152700)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_ALTITUDEANGLE_OFFSET UNITYSDK_OFFSET(0x151529D0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_AZIMUTHANGLE_OFFSET UNITYSDK_OFFSET(0x15152A20)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_BUTTON_OFFSET UNITYSDK_OFFSET(0x15152740)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_CLICKCOUNT_OFFSET UNITYSDK_OFFSET(0x15152630)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_CLICKTIME_OFFSET UNITYSDK_OFFSET(0x15152600)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DELTA_OFFSET UNITYSDK_OFFSET(0x1514FE80)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DISPLAYINDEX_OFFSET UNITYSDK_OFFSET(0x15152650)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DRAGGING_OFFSET UNITYSDK_OFFSET(0x151526A0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_ELIGIBLEFORCLICK_OFFSET UNITYSDK_OFFSET(0x15152430)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_FULLYEXITED_OFFSET UNITYSDK_OFFSET(0x15152AE0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_LASTPRESS_OFFSET UNITYSDK_OFFSET(0x15152520)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PENSTATUS_OFFSET UNITYSDK_OFFSET(0x15152920)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERCLICK_OFFSET UNITYSDK_OFFSET(0x15152730)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERCURRENTRAYCAST_OFFSET UNITYSDK_OFFSET(0x15152590)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERDRAG_OFFSET UNITYSDK_OFFSET(0x151529F0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERENTER_OFFSET UNITYSDK_OFFSET(0x15152930)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERID_OFFSET UNITYSDK_OFFSET(0x151525B0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERPRESSRAYCAST_OFFSET UNITYSDK_OFFSET(0x151529B0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERPRESS_OFFSET UNITYSDK_OFFSET(0x15138BD0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POSITION_OFFSET UNITYSDK_OFFSET(0x15152990)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PRESSPOSITION_OFFSET UNITYSDK_OFFSET(0x15152560)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PRESSURE_OFFSET UNITYSDK_OFFSET(0x151528C0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RADIUSVARIANCE_OFFSET UNITYSDK_OFFSET(0x151525A0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RADIUS_OFFSET UNITYSDK_OFFSET(0x151523F0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RAWPOINTERPRESS_OFFSET UNITYSDK_OFFSET(0x15152410)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_REENTERED_OFFSET UNITYSDK_OFFSET(0x15152960)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_SCROLLDELTA_OFFSET UNITYSDK_OFFSET(0x1514FEB0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TANGENTIALPRESSURE_OFFSET UNITYSDK_OFFSET(0x151525C0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TILT_OFFSET UNITYSDK_OFFSET(0x15152540)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TWIST_OFFSET UNITYSDK_OFFSET(0x15152750)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_USEDRAGTHRESHOLD_OFFSET UNITYSDK_OFFSET(0x15152450)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_WORLDNORMAL_OFFSET UNITYSDK_OFFSET(0x15152460)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x15152970)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1514FEC0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15152760)
+
+namespace UnityEngine::EventSystems
+{
+	inline static constexpr unsigned int PointerEventData_TypeDefinitionIndex = 57579;
+
+	class PointerEventData : public ::UnityEngine::EventSystems::BaseEventData
+	{
+	public:
+		::UnityEngine::GameObject* _pointerEnter_k__BackingField; // 0x20
+		::UnityEngine::GameObject* m_PointerPress; // 0x28
+		::UnityEngine::GameObject* _lastPress_k__BackingField; // 0x30
+		::UnityEngine::GameObject* _rawPointerPress_k__BackingField; // 0x38
+		::UnityEngine::GameObject* _pointerDrag_k__BackingField; // 0x40
+		::UnityEngine::GameObject* _pointerClick_k__BackingField; // 0x48
+		::UnityEngine::EventSystems::RaycastResult _pointerCurrentRaycast_k__BackingField; // 0x50
+		::UnityEngine::EventSystems::RaycastResult _pointerPressRaycast_k__BackingField; // 0xA0
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* hovered; // 0xF0
+		::System::Boolean _eligibleForClick_k__BackingField; // 0xF8
+		::System::Byte _padding0[0x3];
+		::System::Int32 _displayIndex_k__BackingField; // 0xFC
+		::System::Int32 _pointerId_k__BackingField; // 0x100
+		::UnityEngine::Vector2 _position_k__BackingField; // 0x104
+		::UnityEngine::Vector2 _delta_k__BackingField; // 0x10C
+		::UnityEngine::Vector2 _pressPosition_k__BackingField; // 0x114
+		::UnityEngine::Vector3 _worldPosition_k__BackingField; // 0x11C
+		::UnityEngine::Vector3 _worldNormal_k__BackingField; // 0x128
+		::System::Single _clickTime_k__BackingField; // 0x134
+		::System::Int32 _clickCount_k__BackingField; // 0x138
+		::UnityEngine::Vector2 _scrollDelta_k__BackingField; // 0x13C
+		::System::Boolean _useDragThreshold_k__BackingField; // 0x144
+		::System::Boolean _dragging_k__BackingField; // 0x145
+		::System::Byte _padding1[0x2];
+		::UnityEngine::EventSystems::PointerEventData_InputButton _button_k__BackingField; // 0x148
+		::System::Single _pressure_k__BackingField; // 0x14C
+		::System::Single _tangentialPressure_k__BackingField; // 0x150
+		::System::Single _altitudeAngle_k__BackingField; // 0x154
+		::System::Single _azimuthAngle_k__BackingField; // 0x158
+		::System::Single _twist_k__BackingField; // 0x15C
+		::UnityEngine::Vector2 _tilt_k__BackingField; // 0x160
+		::UnityEngine::PenStatus _penStatus_k__BackingField; // 0x168
+		::UnityEngine::Vector2 _radius_k__BackingField; // 0x16C
+		::UnityEngine::Vector2 _radiusVariance_k__BackingField; // 0x174
+		::System::Boolean _fullyExited_k__BackingField; // 0x17C
+		::System::Boolean _reentered_k__BackingField; // 0x17D
+
+		::System::Void _ctor(::UnityEngine::EventSystems::EventSystem* A2E4C36B3BF870BA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::EventSystem*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA__CTOR_OFFSET))(this, A2E4C36B3BF870BA);
+		}
+
+		::UnityEngine::EventSystems::RaycastResult get_pointerPressRaycast()
+		{
+			return ((::UnityEngine::EventSystems::RaycastResult(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERPRESSRAYCAST_OFFSET))(this);
+		}
+
+		::System::Void set_delta(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DELTA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::GameObject* get_lastPress()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_LASTPRESS_OFFSET))(this);
+		}
+
+		::UnityEngine::GameObject* get_pointerEnter()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERENTER_OFFSET))(this);
+		}
+
+		::System::Void set_scrollDelta(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_SCROLLDELTA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void set_radius(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RADIUS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_reentered()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_REENTERED_OFFSET))(this);
+		}
+
+		::System::Void set_rawPointerPress(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RAWPOINTERPRESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector2 get_delta()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DELTA_OFFSET))(this);
+		}
+
+		::System::Void set_eligibleForClick(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_ELIGIBLEFORCLICK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::GameObject* get_pointerDrag()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERDRAG_OFFSET))(this);
+		}
+
+		::System::Void set_useDragThreshold(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_USEDRAGTHRESHOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_worldNormal(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_WORLDNORMAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Camera* get_pressEventCamera()
+		{
+			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSEVENTCAMERA_OFFSET))(this);
+		}
+
+		::System::Void set_lastPress(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_LASTPRESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector2 get_scrollDelta()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_SCROLLDELTA_OFFSET))(this);
+		}
+
+		::System::Void set_tilt(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TILT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_fullyExited()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_FULLYEXITED_OFFSET))(this);
+		}
+
+		::System::Void set_pressPosition(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PRESSPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::PenStatus get_penStatus()
+		{
+			return ((::UnityEngine::PenStatus(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PENSTATUS_OFFSET))(this);
+		}
+
+		::System::Single get_pressure()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSURE_OFFSET))(this);
+		}
+
+		::System::Void set_pointerCurrentRaycast(::UnityEngine::EventSystems::RaycastResult E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::RaycastResult))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERCURRENTRAYCAST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_radiusVariance(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_RADIUSVARIANCE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_pointerId(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_pointerPress(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERPRESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_tangentialPressure(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TANGENTIALPRESSURE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector2 get_pressPosition()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_PRESSPOSITION_OFFSET))(this);
+		}
+
+		::System::Single get_tangentialPressure()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TANGENTIALPRESSURE_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 get_position()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POSITION_OFFSET))(this);
+		}
+
+		::System::Void set_clickTime(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_CLICKTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::EventSystems::RaycastResult get_pointerCurrentRaycast()
+		{
+			return ((::UnityEngine::EventSystems::RaycastResult(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERCURRENTRAYCAST_OFFSET))(this);
+		}
+
+		::System::Void set_clickCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_CLICKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_clickTime()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_CLICKTIME_OFFSET))(this);
+		}
+
+		::System::Void set_displayIndex(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DISPLAYINDEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 get_worldPosition()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_WORLDPOSITION_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 get_worldNormal()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_WORLDNORMAL_OFFSET))(this);
+		}
+
+		::System::Void set_dragging(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_DRAGGING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_pointerId()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERID_OFFSET))(this);
+		}
+
+		::System::Int32 get_displayIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DISPLAYINDEX_OFFSET))(this);
+		}
+
+		::System::Single get_twist()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TWIST_OFFSET))(this);
+		}
+
+		::System::Boolean get_dragging()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_DRAGGING_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 get_tilt()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_TILT_OFFSET))(this);
+		}
+
+		::System::Boolean IsScrolling()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_ISSCROLLING_OFFSET))(this);
+		}
+
+		::System::Void set_pointerClick(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERCLICK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_button(::UnityEngine::EventSystems::PointerEventData_InputButton E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData_InputButton))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_BUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_twist(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_TWIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_clickCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_CLICKCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_pressure(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PRESSURE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsPointerMoving()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_ISPOINTERMOVING_OFFSET))(this);
+		}
+
+		::UnityEngine::GameObject* get_pointerPress()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERPRESS_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 get_radiusVariance()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RADIUSVARIANCE_OFFSET))(this);
+		}
+
+		::System::Void set_penStatus(::UnityEngine::PenStatus E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::PenStatus))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_PENSTATUS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_pointerEnter(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERENTER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::GameObject* get_rawPointerPress()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RAWPOINTERPRESS_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 get_radius()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_RADIUS_OFFSET))(this);
+		}
+
+		::System::Void set_reentered(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_REENTERED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_worldPosition(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_WORLDPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_position(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_azimuthAngle()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_AZIMUTHANGLE_OFFSET))(this);
+		}
+
+		::System::Void set_pointerPressRaycast(::UnityEngine::EventSystems::RaycastResult E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::RaycastResult))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERPRESSRAYCAST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_altitudeAngle(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_ALTITUDEANGLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::GameObject* get_pointerClick()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_POINTERCLICK_OFFSET))(this);
+		}
+
+		::System::Void set_pointerDrag(::UnityEngine::GameObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_POINTERDRAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_altitudeAngle()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ALTITUDEANGLE_OFFSET))(this);
+		}
+
+		::System::Boolean get_eligibleForClick()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ELIGIBLEFORCLICK_OFFSET))(this);
+		}
+
+		::System::Void set_azimuthAngle(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_AZIMUTHANGLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::EventSystems::PointerEventData_InputButton get_button()
+		{
+			return ((::UnityEngine::EventSystems::PointerEventData_InputButton(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_BUTTON_OFFSET))(this);
+		}
+
+		::UnityEngine::Camera* get_enterEventCamera()
+		{
+			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_ENTEREVENTCAMERA_OFFSET))(this);
+		}
+
+		::System::Void set_fullyExited(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_SET_FULLYEXITED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_useDragThreshold()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTEREVENTDATA_GET_USEDRAGTHRESHOLD_OFFSET))(this);
+		}
+	};
+}

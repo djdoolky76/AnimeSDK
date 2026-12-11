@@ -1,0 +1,193 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Xml/WriteState.h"
+#include "unitysdk/System/Xml/XmlWriter.h"
+
+namespace System { class String; }
+namespace System::IO { class Stream; }
+
+#define SYSTEM_DATA_DATATEXTWRITER_CLOSE_OFFSET UNITYSDK_OFFSET(0x147A4670)
+#define SYSTEM_DATA_DATATEXTWRITER_CREATEWRITER_OFFSET UNITYSDK_OFFSET(0x1478C910)
+#define SYSTEM_DATA_DATATEXTWRITER_FLUSH_OFFSET UNITYSDK_OFFSET(0x147A47F0)
+#define SYSTEM_DATA_DATATEXTWRITER_GET_BASESTREAM_OFFSET UNITYSDK_OFFSET(0x147A4A70)
+#define SYSTEM_DATA_DATATEXTWRITER_GET_WRITESTATE_OFFSET UNITYSDK_OFFSET(0x147A4880)
+#define SYSTEM_DATA_DATATEXTWRITER_LOOKUPPREFIX_OFFSET UNITYSDK_OFFSET(0x147A4A40)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEBASE64_OFFSET UNITYSDK_OFFSET(0x147A49B0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEBINHEX_OFFSET UNITYSDK_OFFSET(0x147A4A10)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITECDATA_OFFSET UNITYSDK_OFFSET(0x147A4940)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITECHARENTITY_OFFSET UNITYSDK_OFFSET(0x147A4730)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITECHARS_OFFSET UNITYSDK_OFFSET(0x147A48B0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITECOMMENT_OFFSET UNITYSDK_OFFSET(0x147A4910)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEDOCTYPE_OFFSET UNITYSDK_OFFSET(0x147A4B90)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEENDATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x147A4980)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEENDDOCUMENT_OFFSET UNITYSDK_OFFSET(0x147A4C00)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEENDELEMENT_OFFSET UNITYSDK_OFFSET(0x147A4700)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEENTITYREF_OFFSET UNITYSDK_OFFSET(0x147A4BD0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEFULLENDELEMENT_OFFSET UNITYSDK_OFFSET(0x147A4790)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEPROCESSINGINSTRUCTION_OFFSET UNITYSDK_OFFSET(0x147A4850)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITERAW_1_OFFSET UNITYSDK_OFFSET(0x147A49E0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITERAW_OFFSET UNITYSDK_OFFSET(0x147A47C0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESTARTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x147A46A0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESTARTDOCUMENT_1_OFFSET UNITYSDK_OFFSET(0x147A4760)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESTARTDOCUMENT_OFFSET UNITYSDK_OFFSET(0x147A46D0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESTARTELEMENT_OFFSET UNITYSDK_OFFSET(0x147A4820)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESTRING_OFFSET UNITYSDK_OFFSET(0x147A4B60)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITESURROGATECHARENTITY_OFFSET UNITYSDK_OFFSET(0x147A48E0)
+#define SYSTEM_DATA_DATATEXTWRITER_WRITEWHITESPACE_OFFSET UNITYSDK_OFFSET(0x147A4B30)
+#define SYSTEM_DATA_DATATEXTWRITER__CTOR_OFFSET UNITYSDK_OFFSET(0x147A4970)
+
+namespace System::Data
+{
+	inline static constexpr unsigned int DataTextWriter_TypeDefinitionIndex = 54086;
+
+	class DataTextWriter : public ::System::Xml::XmlWriter
+	{
+	public:
+		::System::Xml::XmlWriter* _xmltextWriter; // 0x18
+
+		::System::Void _ctor(::System::Xml::XmlWriter* FA30CB9475971A48)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Xml::XmlWriter*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER__CTOR_OFFSET))(this, FA30CB9475971A48);
+		}
+
+		::System::Void Close()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_CLOSE_OFFSET))(this);
+		}
+
+		::System::Void WriteStartAttribute(::System::String* EBD30E67C619EA94, ::System::String* FBB7F30DDE54DC56, ::System::String* B7F66932B715F69C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESTARTATTRIBUTE_OFFSET))(this, EBD30E67C619EA94, FBB7F30DDE54DC56, B7F66932B715F69C);
+		}
+
+		::System::Void WriteStartDocument(::System::Boolean A76D4C31EA8A8C14)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESTARTDOCUMENT_OFFSET))(this, A76D4C31EA8A8C14);
+		}
+
+		::System::Void WriteEndElement()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEENDELEMENT_OFFSET))(this);
+		}
+
+		::System::Void WriteCharEntity(::System::Char FB8C9B6D1B255601)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITECHARENTITY_OFFSET))(this, FB8C9B6D1B255601);
+		}
+
+		::System::Void WriteStartDocument_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESTARTDOCUMENT_1_OFFSET))(this);
+		}
+
+		::System::Void WriteFullEndElement()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEFULLENDELEMENT_OFFSET))(this);
+		}
+
+		::System::Void WriteRaw(::Il2CppArray<::System::Char>* BB05D173188559F3, ::System::Int32 A49D34EC4D431153, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Char>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITERAW_OFFSET))(this, BB05D173188559F3, A49D34EC4D431153, A8641AFB2F850245);
+		}
+
+		::System::Void Flush()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_FLUSH_OFFSET))(this);
+		}
+
+		::System::Void WriteStartElement(::System::String* EBD30E67C619EA94, ::System::String* FBB7F30DDE54DC56, ::System::String* B7F66932B715F69C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESTARTELEMENT_OFFSET))(this, EBD30E67C619EA94, FBB7F30DDE54DC56, B7F66932B715F69C);
+		}
+
+		::System::Void WriteProcessingInstruction(::System::String* E72BDBB74FF9E4A2, ::System::String* A2844BA7B3ADC246)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEPROCESSINGINSTRUCTION_OFFSET))(this, E72BDBB74FF9E4A2, A2844BA7B3ADC246);
+		}
+
+		::System::Xml::WriteState get_WriteState()
+		{
+			return ((::System::Xml::WriteState(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_GET_WRITESTATE_OFFSET))(this);
+		}
+
+		::System::Void WriteChars(::Il2CppArray<::System::Char>* BB05D173188559F3, ::System::Int32 A49D34EC4D431153, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Char>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITECHARS_OFFSET))(this, BB05D173188559F3, A49D34EC4D431153, A8641AFB2F850245);
+		}
+
+		::System::Void WriteSurrogateCharEntity(::System::Char FE4A2CA292CA52FB, ::System::Char E46237E8F9C83265)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char, ::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESURROGATECHARENTITY_OFFSET))(this, FE4A2CA292CA52FB, E46237E8F9C83265);
+		}
+
+		::System::Void WriteComment(::System::String* A2844BA7B3ADC246)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITECOMMENT_OFFSET))(this, A2844BA7B3ADC246);
+		}
+
+		::System::Void WriteCData(::System::String* A2844BA7B3ADC246)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITECDATA_OFFSET))(this, A2844BA7B3ADC246);
+		}
+
+		static ::System::Xml::XmlWriter* CreateWriter(::System::Xml::XmlWriter* A79E022923597150)
+		{
+			return ((::System::Xml::XmlWriter*(*)(::System::Xml::XmlWriter*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_CREATEWRITER_OFFSET))(A79E022923597150);
+		}
+
+		::System::Void WriteEndAttribute()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEENDATTRIBUTE_OFFSET))(this);
+		}
+
+		::System::Void WriteBase64(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A49D34EC4D431153, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEBASE64_OFFSET))(this, BB05D173188559F3, A49D34EC4D431153, A8641AFB2F850245);
+		}
+
+		::System::Void WriteRaw_1(::System::String* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITERAW_1_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		::System::Void WriteBinHex(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A49D34EC4D431153, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEBINHEX_OFFSET))(this, BB05D173188559F3, A49D34EC4D431153, A8641AFB2F850245);
+		}
+
+		::System::String* LookupPrefix(::System::String* B7F66932B715F69C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_LOOKUPPREFIX_OFFSET))(this, B7F66932B715F69C);
+		}
+
+		::System::IO::Stream* get_BaseStream()
+		{
+			return ((::System::IO::Stream*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_GET_BASESTREAM_OFFSET))(this);
+		}
+
+		::System::Void WriteWhitespace(::System::String* B27FD3AE7223A174)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEWHITESPACE_OFFSET))(this, B27FD3AE7223A174);
+		}
+
+		::System::Void WriteString(::System::String* A2844BA7B3ADC246)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITESTRING_OFFSET))(this, A2844BA7B3ADC246);
+		}
+
+		::System::Void WriteDocType(::System::String* E72BDBB74FF9E4A2, ::System::String* A319838736C8FD7D, ::System::String* B939F9980E798867, ::System::String* A802D05142E0851A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEDOCTYPE_OFFSET))(this, E72BDBB74FF9E4A2, A319838736C8FD7D, B939F9980E798867, A802D05142E0851A);
+		}
+
+		::System::Void WriteEntityRef(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEENTITYREF_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void WriteEndDocument()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_DATA_DATATEXTWRITER_WRITEENDDOCUMENT_OFFSET))(this);
+		}
+	};
+}

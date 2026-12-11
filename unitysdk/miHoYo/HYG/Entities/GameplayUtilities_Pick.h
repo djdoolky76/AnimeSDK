@@ -1,0 +1,111 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_CANPICKTARGETIGNOREPERMISSION_OFFSET UNITYSDK_OFFSET(0x99434E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_CREATEPICKFAKEITEM_OFFSET UNITYSDK_OFFSET(0x9942EF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETITEMCOUNTONENTITYPLANERECURRENT_OFFSET UNITYSDK_OFFSET(0x99419A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKSCORES_OFFSET UNITYSDK_OFFSET(0x9943370)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKTARGETHEIGHT_OFFSET UNITYSDK_OFFSET(0x9941AD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKTYPEPRIORITY_OFFSET UNITYSDK_OFFSET(0x9941FD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETTABLEUNDERTARGET_OFFSET UNITYSDK_OFFSET(0x9941E90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETTARGETLOCATEDPLANEOWNERGUID_OFFSET UNITYSDK_OFFSET(0x9941F30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_HASITEMONENTITYPLANEBYID_OFFSET UNITYSDK_OFFSET(0x9941850)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_HASITEMONENTITYPLANE_OFFSET UNITYSDK_OFFSET(0x9941710)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_ISENTITYDROPPEDBYPLAYER_OFFSET UNITYSDK_OFFSET(0x9942E50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_ISPUTITEMTOTARGETDESK_OFFSET UNITYSDK_OFFSET(0x99420B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_SCANAREAPICKTARGETS_OFFSET UNITYSDK_OFFSET(0x99435F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK__CCTOR_OFFSET UNITYSDK_OFFSET(0x99443B0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Pick_TypeDefinitionIndex = 22093;
+
+	class GameplayUtilities_Pick : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::List_1<::System::UInt64>** StaticGet__targetGuidCache()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt64>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Pick_TypeDefinitionIndex)->GetStaticField(0x84D8, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt64>** StaticGet__subEntities()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt64>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Pick_TypeDefinitionIndex)->GetStaticField(0x84E0, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean HasItemOnEntityPlane(::System::UInt64 E436AE464A35D3CF)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_HASITEMONENTITYPLANE_OFFSET))(E436AE464A35D3CF);
+		}
+
+		static ::System::Boolean HasItemOnEntityPlaneById(::System::UInt64 E436AE464A35D3CF, ::System::UInt32 B9D6E12E670C15C6)
+		{
+			return ((::System::Boolean(*)(::System::UInt64, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_HASITEMONENTITYPLANEBYID_OFFSET))(E436AE464A35D3CF, B9D6E12E670C15C6);
+		}
+
+		static ::System::Int32 GetItemCountOnEntityPlaneRecurrent(::System::UInt64 E436AE464A35D3CF)
+		{
+			return ((::System::Int32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETITEMCOUNTONENTITYPLANERECURRENT_OFFSET))(E436AE464A35D3CF);
+		}
+
+		static ::System::Single GetPickTargetHeight(::System::UInt64 EDAA25EC6734196F, ::System::UInt64 E436AE464A35D3CF)
+		{
+			return ((::System::Single(*)(::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKTARGETHEIGHT_OFFSET))(EDAA25EC6734196F, E436AE464A35D3CF);
+		}
+
+		static ::System::UInt64 GetTableUnderTarget(::System::UInt64 E436AE464A35D3CF)
+		{
+			return ((::System::UInt64(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETTABLEUNDERTARGET_OFFSET))(E436AE464A35D3CF);
+		}
+
+		static ::System::UInt64 GetTargetLocatedPlaneOwnerGuid(::System::UInt64 E436AE464A35D3CF)
+		{
+			return ((::System::UInt64(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETTARGETLOCATEDPLANEOWNERGUID_OFFSET))(E436AE464A35D3CF);
+		}
+
+		static ::System::Int32 GetPickTypePriority(::System::UInt32 F001312809ED3B48)
+		{
+			return ((::System::Int32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKTYPEPRIORITY_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsPutItemToTargetDesk(::System::UInt32 A798D77589A1327C, ::System::UInt64 B010AF1B69D0EF68)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_ISPUTITEMTOTARGETDESK_OFFSET))(A798D77589A1327C, B010AF1B69D0EF68);
+		}
+
+		static ::System::Boolean IsEntityDroppedByPlayer(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_ISENTITYDROPPEDBYPLAYER_OFFSET))(FACD45542242DFC4);
+		}
+
+		static ::System::Void CreatePickFakeItem(::miHoYo::HYG::Entities::Entity A9EB0E1F6B0613AC, ::miHoYo::HYG::Entities::Entity BF6C2B4854F0E1A1, ::System::String* EEA3E2B889B6419D, ::System::Single B72CFC8FA956AA6E, ::System::Single A7ECA3FED7FB3F10)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::System::String*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_CREATEPICKFAKEITEM_OFFSET))(A9EB0E1F6B0613AC, BF6C2B4854F0E1A1, EEA3E2B889B6419D, B72CFC8FA956AA6E, A7ECA3FED7FB3F10);
+		}
+
+		static ::System::Single GetPickScores(::System::UInt64 EDAA25EC6734196F, ::System::UInt64 F361957D0235D6C0)
+		{
+			return ((::System::Single(*)(::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_GETPICKSCORES_OFFSET))(EDAA25EC6734196F, F361957D0235D6C0);
+		}
+
+		static ::System::Boolean CanPickTargetIgnorePermission(::System::UInt64 B3AFD7874594DE33)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_CANPICKTARGETIGNOREPERMISSION_OFFSET))(B3AFD7874594DE33);
+		}
+
+		static ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* ScanAreaPickTargets(::UnityEngine::Vector3 F070817C475D62B5)
+		{
+			return ((::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>*(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_PICK_SCANAREAPICKTARGETS_OFFSET))(F070817C475D62B5);
+		}
+	};
+}

@@ -1,0 +1,184 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x62C35E0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x62C3CE0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CLEAR_OFFSET UNITYSDK_OFFSET(0x62C31A0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CLONE_OFFSET UNITYSDK_OFFSET(0x62BDE80)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x62BF5B0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x62C2FB0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_EQUALS_OFFSET UNITYSDK_OFFSET(0x62C3840)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_BEGINSECONDS_OFFSET UNITYSDK_OFFSET(0x62C3800)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x62C3420)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_ENDSECONDS_OFFSET UNITYSDK_OFFSET(0x62C3820)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x62C33E0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x62C3F20)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x62BF6E0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_ONCLONE_OFFSET UNITYSDK_OFFSET(0x62C36E0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x62C32E0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x62C40F0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x62C3A80)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x62C3500)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_SET_BEGINSECONDS_OFFSET UNITYSDK_OFFSET(0x62C3810)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_SET_ENDSECONDS_OFFSET UNITYSDK_OFFSET(0x62C3830)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x62C3850)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_WRITETO_OFFSET UNITYSDK_OFFSET(0x62C3900)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CCTOR_OFFSET UNITYSDK_OFFSET(0x62C4210)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x62C3690)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CTOR_OFFSET UNITYSDK_OFFSET(0x62C33C0)
+#define HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x62C42E0)
+
+namespace HYGProtoTool
+{
+	inline static constexpr unsigned int CommonSpawnCondition_Types_DailySeconds_TypeDefinitionIndex = 26440;
+
+	class CommonSpawnCondition_Types_DailySeconds : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(CommonSpawnCondition_Types_DailySeconds_TypeDefinitionIndex)->GetStaticField(0x11DB0, 2);
+		}
+		::System::Int64 endSeconds_; // 0x20
+		::System::Int64 beginSeconds_; // 0x28
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS__CCTOR_OFFSET))();
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* CreateInstance()
+		{
+			return ((::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_PARSER_OFFSET))();
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* Clone()
+		{
+			return ((::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CLONE_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Int64 get_BeginSeconds()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_BEGINSECONDS_OFFSET))(this);
+		}
+
+		::System::Void set_BeginSeconds(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_SET_BEGINSECONDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_EndSeconds()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_GET_ENDSECONDS_OFFSET))(this);
+		}
+
+		::System::Void set_EndSeconds(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_SET_ENDSECONDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CommonSpawnCondition_Types_DailySeconds*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_COMMONSPAWNCONDITION_TYPES_DAILYSECONDS___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+	};
+}

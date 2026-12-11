@@ -1,0 +1,383 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::ExcelData { class BNpcEmotionCfgEx; }
+
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EMOTIONNAME_EQUALS_OFFSET UNITYSDK_OFFSET(0x811D010)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EMOTIONNAME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811ACC0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x811AD90)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x811CF00)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x811D770)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_EMOTIONID_OFFSET UNITYSDK_OFFSET(0x811D350)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_EMOTIONNAME_OFFSET UNITYSDK_OFFSET(0x811CEC0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x811D400)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x811AE70)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAGS_OFFSET UNITYSDK_OFFSET(0x811D220)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_COLOR_FURNITURE_OFFSET UNITYSDK_OFFSET(0x811D730)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_COLOR_OUTFITS_OFFSET UNITYSDK_OFFSET(0x811BF70)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_CREATURE_OFFSET UNITYSDK_OFFSET(0x811BF30)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_INGREDIENTS_OFFSET UNITYSDK_OFFSET(0x811A830)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_MATERIAL_FURNITURE_OFFSET UNITYSDK_OFFSET(0x811D620)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_OFFSET UNITYSDK_OFFSET(0x811BEF0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_PROPERTY_FURNITURE_OFFSET UNITYSDK_OFFSET(0x811D240)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_PROPERTY_OUTFITS_OFFSET UNITYSDK_OFFSET(0x811B910)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_STYLE_FURNITURE_OFFSET UNITYSDK_OFFSET(0x811D440)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_STYLE_OUTFITS_OFFSET UNITYSDK_OFFSET(0x811C0E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_TYPE_OFFSET UNITYSDK_OFFSET(0x811CFD0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x811B250)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x811A820)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x811AB10)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x811B6A0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_ID_EQUALS_OFFSET UNITYSDK_OFFSET(0x811B6B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_ID_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811D480)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x811D8C0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x811C8B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x811D140)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x811A9A0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_FURNITURE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811AF20)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_FURNITURE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811D280)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_OUTFITS_EQUALS_OFFSET UNITYSDK_OFFSET(0x811A870)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_OUTFITS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811C4B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_CREATURE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811C650)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_CREATURE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811C3E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x811AB90)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_INGREDIENTS_EQUALS_OFFSET UNITYSDK_OFFSET(0x811BAF0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_INGREDIENTS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811CDF0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811C310)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_MATERIAL_FURNITURE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811C120)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_MATERIAL_FURNITURE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811C580)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_FURNITURE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811BFB0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_FURNITURE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811B950)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_OUTFITS_EQUALS_OFFSET UNITYSDK_OFFSET(0x811CCC0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_OUTFITS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811B180)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_FURNITURE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811C780)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_FURNITURE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811BA20)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_OUTFITS_EQUALS_OFFSET UNITYSDK_OFFSET(0x811B050)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_OUTFITS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811D660)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_TYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x811B7E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_TYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x811D550)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x811B500)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___INIT_OFFSET UNITYSDK_OFFSET(0x811C250)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x811BC20)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x811B260)
+#define MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x811CA20)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BNpcEmotionCfg_TypeDefinitionIndex = 27720;
+
+	struct alignas(8) BNpcEmotionCfg
+	{
+		::miHoYo::HYG::ExcelData::BNpcEmotionCfgEx* _ex; // 0x10
+		::Google::FlatBuffers::Table __p; // 0x18
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_tag_ingredients()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_INGREDIENTS_OFFSET))(this);
+		}
+
+		::System::Boolean tag_color_outfits_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_OUTFITS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BNpcEmotionCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcEmotionCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcEmotionCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcEmotionCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean tag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean emotionname_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EMOTIONNAME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::UInt32 get_npcid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::Boolean tag_color_furniture_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_FURNITURE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean tag_style_outfits_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_OUTFITS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean tag_property_outfits_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_OUTFITS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___BB_OFFSET))(this);
+		}
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean id_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_ID_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean tag_type_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_TYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_tag_property_outfits()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_PROPERTY_OUTFITS_OFFSET))(this);
+		}
+
+		::System::Boolean tag_property_furniture_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_FURNITURE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_style_furniture_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_FURNITURE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_ingredients_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_INGREDIENTS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BNpcEmotionCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcEmotionCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::String* get_tag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_OFFSET))(this);
+		}
+
+		::System::String* get_tag_creature()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_CREATURE_OFFSET))(this);
+		}
+
+		::System::String* get_tag_color_outfits()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_COLOR_OUTFITS_OFFSET))(this);
+		}
+
+		::System::Boolean tag_property_furniture_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_FURNITURE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_tag_style_outfits()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_STYLE_OUTFITS_OFFSET))(this);
+		}
+
+		::System::Boolean tag_material_furniture_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_MATERIAL_FURNITURE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean tag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_creature_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_CREATURE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_color_outfits_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_OUTFITS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_material_furniture_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_MATERIAL_FURNITURE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean tag_creature_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_CREATURE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean tag_style_furniture_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_FURNITURE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BNpcEmotionCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcEmotionCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcEmotionCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcEmotionCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+
+		::System::Boolean tag_property_outfits_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_PROPERTY_OUTFITS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean tag_ingredients_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_INGREDIENTS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_emotionname()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_EMOTIONNAME_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::String* get_tag_type()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_TYPE_OFFSET))(this);
+		}
+
+		::System::Boolean emotionname_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_EMOTIONNAME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BNpcEmotionCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcEmotionCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcEmotionCfg, ::miHoYo::HYG::ExcelData::BNpcEmotionCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Collections::Generic::List_1<::System::UInt32>* get_Tags()
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAGS_OFFSET))(this);
+		}
+
+		::System::String* get_tag_property_furniture()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_PROPERTY_FURNITURE_OFFSET))(this);
+		}
+
+		::System::Boolean tag_color_furniture_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_COLOR_FURNITURE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_emotionid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_EMOTIONID_OFFSET))(this);
+		}
+
+		::System::String* get_id()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::String* get_tag_style_furniture()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_STYLE_FURNITURE_OFFSET))(this);
+		}
+
+		::System::Boolean id_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_ID_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BNpcEmotionCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcEmotionCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean tag_type_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_TYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_tag_material_furniture()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_MATERIAL_FURNITURE_OFFSET))(this);
+		}
+
+		::System::Boolean tag_style_outfits_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_TAG_STYLE_OUTFITS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_tag_color_furniture()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GET_TAG_COLOR_FURNITURE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BNpcEmotionCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcEmotionCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcEmotionCfg, ::miHoYo::HYG::ExcelData::BNpcEmotionCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCEMOTIONCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+	};
+}

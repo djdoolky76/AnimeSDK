@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/Unity/Collections/AllocatorManager_AllocatorHandle.h"
+#include "unitysdk/Unity/Collections/NativeArrayOptions.h"
+
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_ALLOC_OFFSET UNITYSDK_OFFSET(0x14B3A180)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_CLEAR_OFFSET UNITYSDK_OFFSET(0x14B39D50)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B3D830)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_FREE_OFFSET UNITYSDK_OFFSET(0x14B39DC0)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_GET_ISCREATED_OFFSET UNITYSDK_OFFSET(0x14B39C70)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_ISSET_OFFSET UNITYSDK_OFFSET(0x14B39C30)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_REALLOC_OFFSET UNITYSDK_OFFSET(0x14B3D530)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_RESIZE_OFFSET UNITYSDK_OFFSET(0x14B3D6A0)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SETBITS_OFFSET UNITYSDK_OFFSET(0x14B3D770)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SETCAPACITY_OFFSET UNITYSDK_OFFSET(0x14B3D760)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SET_1_OFFSET UNITYSDK_OFFSET(0x14B39CE0)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SET_OFFSET UNITYSDK_OFFSET(0x14B3D8F0)
+#define UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x14B3A200)
+
+namespace Unity::Collections::LowLevel::Unsafe
+{
+	inline static constexpr unsigned int UnsafeBitArray_TypeDefinitionIndex = 59435;
+
+	struct alignas(8) UnsafeBitArray
+	{
+		::PVOID Ptr; // 0x10
+		::System::Int32 Length; // 0x18
+		::System::Int32 Capacity; // 0x1C
+		::Unity::Collections::AllocatorManager_AllocatorHandle Allocator; // 0x20
+
+		::System::Void _ctor(::System::Int32 E7A0A51E9BEC75ED, ::Unity::Collections::AllocatorManager_AllocatorHandle FD85DF51F22AC2D2, ::Unity::Collections::NativeArrayOptions ACC27FDF5E202582)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Unity::Collections::AllocatorManager_AllocatorHandle, ::Unity::Collections::NativeArrayOptions))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY__CTOR_OFFSET))(this, E7A0A51E9BEC75ED, FD85DF51F22AC2D2, ACC27FDF5E202582);
+		}
+
+		::System::Void Realloc(::System::Int32 E577C439F55EC233)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_REALLOC_OFFSET))(this, E577C439F55EC233);
+		}
+
+		::System::Boolean IsSet(::System::Int32 AF78CCBDE604A425)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_ISSET_OFFSET))(this, AF78CCBDE604A425);
+		}
+
+		::System::Void Resize(::System::Int32 E7A0A51E9BEC75ED, ::Unity::Collections::NativeArrayOptions ACC27FDF5E202582)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Unity::Collections::NativeArrayOptions))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_RESIZE_OFFSET))(this, E7A0A51E9BEC75ED, ACC27FDF5E202582);
+		}
+
+		::System::Void SetCapacity(::System::Int32 E577C439F55EC233)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SETCAPACITY_OFFSET))(this, E577C439F55EC233);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_CLEAR_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsCreated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_GET_ISCREATED_OFFSET))(this);
+		}
+
+		static ::System::Void Set(::PVOID B1A3E144B1059284, ::System::Int32 AF78CCBDE604A425, ::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SET_OFFSET))(B1A3E144B1059284, AF78CCBDE604A425, E195662459BB85EA);
+		}
+
+		static ::PVOID Alloc(::Unity::Collections::AllocatorManager_AllocatorHandle FD85DF51F22AC2D2)
+		{
+			return ((::PVOID(*)(::Unity::Collections::AllocatorManager_AllocatorHandle))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_ALLOC_OFFSET))(FD85DF51F22AC2D2);
+		}
+
+		::System::Void Set_1(::System::Int32 AF78CCBDE604A425, ::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SET_1_OFFSET))(this, AF78CCBDE604A425, E195662459BB85EA);
+		}
+
+		::System::Void SetBits(::System::Int32 AF78CCBDE604A425, ::System::Boolean E195662459BB85EA, ::System::Int32 E7A0A51E9BEC75ED)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_SETBITS_OFFSET))(this, AF78CCBDE604A425, E195662459BB85EA, E7A0A51E9BEC75ED);
+		}
+
+		static ::System::Void Free(::PVOID AB86B43DFE29D347, ::Unity::Collections::AllocatorManager_AllocatorHandle FD85DF51F22AC2D2)
+		{
+			return ((::System::Void(*)(::PVOID, ::Unity::Collections::AllocatorManager_AllocatorHandle))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_LOWLEVEL_UNSAFE_UNSAFEBITARRAY_FREE_OFFSET))(AB86B43DFE29D347, FD85DF51F22AC2D2);
+		}
+	};
+}

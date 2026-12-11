@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/E5043602AF0268F9_BE2D56B8C8873E5D.h"
+#include "unitysdk/E5043602AF0268F9_E9F14E4D01E2A676.h"
+#include "unitysdk/Unity/Mathematics/float2.h"
+#include "unitysdk/Unity/Mathematics/float3.h"
+#include "unitysdk/Unity/Mathematics/quaternion.h"
+
+#define E5043602AF0268F9_A75EA2FE7760E855_OFFSET UNITYSDK_OFFSET(0xB9C5C80)
+#define E5043602AF0268F9_AC358994684F2836_OFFSET UNITYSDK_OFFSET(0xB9C4FB0)
+#define E5043602AF0268F9_B4E0DCD0B72175EB_OFFSET UNITYSDK_OFFSET(0xB9C5B80)
+#define E5043602AF0268F9_E34B835558DBC7BA_OFFSET UNITYSDK_OFFSET(0xB9C5A20)
+#define E5043602AF0268F9_E4AF05C1649F25D2_OFFSET UNITYSDK_OFFSET(0xB9C63A0)
+#define E5043602AF0268F9_E708D1AE8FA8DE21_OFFSET UNITYSDK_OFFSET(0xB9C5220)
+#define E5043602AF0268F9_E88441DFD18E9B09_OFFSET UNITYSDK_OFFSET(0xB9C6190)
+#define E5043602AF0268F9_EF22B6CA1D52E6EF_OFFSET UNITYSDK_OFFSET(0xB9C6AF0)
+#define E5043602AF0268F9_FAD5D1EECB75AF10_OFFSET UNITYSDK_OFFSET(0xB9C5860)
+
+inline static constexpr unsigned int E5043602AF0268F9_TypeDefinitionIndex = 1069;
+
+class E5043602AF0268F9 : public ::System::Object
+{
+public:
+	static ::System::Single AC358994684F2836(::Unity::Mathematics::float3 BF834F5665C88EA2, ::Unity::Mathematics::float3 E127E220E7FA5ED0)
+	{
+		return ((::System::Single(*)(::Unity::Mathematics::float3, ::Unity::Mathematics::float3))((::PBYTE)hIl2Cpp + E5043602AF0268F9_AC358994684F2836_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+	}
+
+	static ::Unity::Mathematics::float3 E708D1AE8FA8DE21(::Unity::Mathematics::float3 E75E590137EF5392, ::Unity::Mathematics::quaternion A75B046BCAAD744F, ::Unity::Mathematics::float3 EA63EF95C9455FD4, ::System::Single A321B8B54D547B62, ::System::Single EFC00790CFA158F8, ::System::Single AF4A9979FAAD5C7C, ::System::Single E15C178302ADF380)
+	{
+		return ((::Unity::Mathematics::float3(*)(::Unity::Mathematics::float3, ::Unity::Mathematics::quaternion, ::Unity::Mathematics::float3, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + E5043602AF0268F9_E708D1AE8FA8DE21_OFFSET))(E75E590137EF5392, A75B046BCAAD744F, EA63EF95C9455FD4, A321B8B54D547B62, EFC00790CFA158F8, AF4A9979FAAD5C7C, E15C178302ADF380);
+	}
+
+	static ::System::Single B4E0DCD0B72175EB(::System::Single F94EBBF50F4E7D67)
+	{
+		return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + E5043602AF0268F9_B4E0DCD0B72175EB_OFFSET))(F94EBBF50F4E7D67);
+	}
+
+	static ::Unity::Mathematics::float3 E34B835558DBC7BA(::System::Single A296F6BD5C9D49EC, ::System::Single BAA9F6D64E7A2EC6)
+	{
+		return ((::Unity::Mathematics::float3(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + E5043602AF0268F9_E34B835558DBC7BA_OFFSET))(A296F6BD5C9D49EC, BAA9F6D64E7A2EC6);
+	}
+
+	static ::System::Void A75EA2FE7760E855(::E5043602AF0268F9_BE2D56B8C8873E5D& E4A1E691C4AF0F81, ::System::Single E8F0E7DA99CD2F86, ::System::Single EC3E491204774862, ::Unity::Mathematics::float3 B8BECA3DA1E78516, ::System::Single BD42F009B59E4028, ::System::Boolean& EB061C72F580CEF4)
+	{
+		return ((::System::Void(*)(::E5043602AF0268F9_BE2D56B8C8873E5D&, ::System::Single, ::System::Single, ::Unity::Mathematics::float3, ::System::Single, ::System::Boolean&))((::PBYTE)hIl2Cpp + E5043602AF0268F9_A75EA2FE7760E855_OFFSET))(E4A1E691C4AF0F81, E8F0E7DA99CD2F86, EC3E491204774862, B8BECA3DA1E78516, BD42F009B59E4028, EB061C72F580CEF4);
+	}
+
+	static ::Unity::Mathematics::float3 E88441DFD18E9B09(::Unity::Mathematics::quaternion A75B046BCAAD744F, ::Unity::Mathematics::float3 EF04056A05DDA0C9)
+	{
+		return ((::Unity::Mathematics::float3(*)(::Unity::Mathematics::quaternion, ::Unity::Mathematics::float3))((::PBYTE)hIl2Cpp + E5043602AF0268F9_E88441DFD18E9B09_OFFSET))(A75B046BCAAD744F, EF04056A05DDA0C9);
+	}
+
+	static ::System::Void FAD5D1EECB75AF10(::Unity::Mathematics::float3 BCE7ABB9696C7107, ::System::Single& A296F6BD5C9D49EC, ::System::Single& BAA9F6D64E7A2EC6)
+	{
+		return ((::System::Void(*)(::Unity::Mathematics::float3, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + E5043602AF0268F9_FAD5D1EECB75AF10_OFFSET))(BCE7ABB9696C7107, A296F6BD5C9D49EC, BAA9F6D64E7A2EC6);
+	}
+
+	static ::System::Void E4AF05C1649F25D2(::Unity::Mathematics::float3 E75E590137EF5392, ::Unity::Mathematics::quaternion A75B046BCAAD744F, ::E5043602AF0268F9_BE2D56B8C8873E5D& E4A1E691C4AF0F81, ::E5043602AF0268F9_E9F14E4D01E2A676& A9FF222B598023D1, ::System::Int32 AD0883B4E44D676B, ::System::Int32 A1EA4D8F84478ED1, ::Unity::Mathematics::float3 E45D1B91DCCE380D, ::Unity::Mathematics::float2 F0EE67C904CA17F5, ::System::Boolean E50773BBCBFBF472, ::System::Single BD42F009B59E4028, ::Unity::Mathematics::float3& F6CBD247E7252A11, ::Unity::Mathematics::float2& A261B2973AF572C8, ::System::Boolean& EB061C72F580CEF4)
+	{
+		return ((::System::Void(*)(::Unity::Mathematics::float3, ::Unity::Mathematics::quaternion, ::E5043602AF0268F9_BE2D56B8C8873E5D&, ::E5043602AF0268F9_E9F14E4D01E2A676&, ::System::Int32, ::System::Int32, ::Unity::Mathematics::float3, ::Unity::Mathematics::float2, ::System::Boolean, ::System::Single, ::Unity::Mathematics::float3&, ::Unity::Mathematics::float2&, ::System::Boolean&))((::PBYTE)hIl2Cpp + E5043602AF0268F9_E4AF05C1649F25D2_OFFSET))(E75E590137EF5392, A75B046BCAAD744F, E4A1E691C4AF0F81, A9FF222B598023D1, AD0883B4E44D676B, A1EA4D8F84478ED1, E45D1B91DCCE380D, F0EE67C904CA17F5, E50773BBCBFBF472, BD42F009B59E4028, F6CBD247E7252A11, A261B2973AF572C8, EB061C72F580CEF4);
+	}
+
+	static ::System::Void EF22B6CA1D52E6EF(::E5043602AF0268F9_BE2D56B8C8873E5D& E4A1E691C4AF0F81, ::E5043602AF0268F9_E9F14E4D01E2A676& A9FF222B598023D1, ::System::Single E8F0E7DA99CD2F86, ::System::Single EC3E491204774862, ::Unity::Mathematics::float3 B8BECA3DA1E78516, ::System::Single BD42F009B59E4028, ::System::Boolean& EB061C72F580CEF4)
+	{
+		return ((::System::Void(*)(::E5043602AF0268F9_BE2D56B8C8873E5D&, ::E5043602AF0268F9_E9F14E4D01E2A676&, ::System::Single, ::System::Single, ::Unity::Mathematics::float3, ::System::Single, ::System::Boolean&))((::PBYTE)hIl2Cpp + E5043602AF0268F9_EF22B6CA1D52E6EF_OFFSET))(E4A1E691C4AF0F81, A9FF222B598023D1, E8F0E7DA99CD2F86, EC3E491204774862, B8BECA3DA1E78516, BD42F009B59E4028, EB061C72F580CEF4);
+	}
+};

@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_GET_INVERTED_OFFSET UNITYSDK_OFFSET(0x14E0E460)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_GET_MASK_OFFSET UNITYSDK_OFFSET(0x14E0E440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_SET_INVERTED_OFFSET UNITYSDK_OFFSET(0x14E0E470)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_SET_MASK_OFFSET UNITYSDK_OFFSET(0x14E0E450)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x14E0E3F0)
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int Light2DBlendStyle_MaskChannelFilter_TypeDefinitionIndex = 47820;
+
+	struct alignas(4) Light2DBlendStyle_MaskChannelFilter
+	{
+		::UnityEngine::Vector4 _mask_k__BackingField; // 0x10
+		::UnityEngine::Vector4 _inverted_k__BackingField; // 0x20
+
+		::System::Void _ctor(::UnityEngine::Vector4 BE07DDE78696B027, ::UnityEngine::Vector4 A9C7618D29BF4DC0)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector4, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER__CTOR_OFFSET))(this, BE07DDE78696B027, A9C7618D29BF4DC0);
+		}
+
+		::UnityEngine::Vector4 get_mask()
+		{
+			return ((::UnityEngine::Vector4(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_GET_MASK_OFFSET))(this);
+		}
+
+		::System::Void set_mask(::UnityEngine::Vector4 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_SET_MASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector4 get_inverted()
+		{
+			return ((::UnityEngine::Vector4(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_GET_INVERTED_OFFSET))(this);
+		}
+
+		::System::Void set_inverted(::UnityEngine::Vector4 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHT2DBLENDSTYLE_MASKCHANNELFILTER_SET_INVERTED_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

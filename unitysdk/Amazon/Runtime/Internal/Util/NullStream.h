@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/IO/SeekOrigin.h"
+#include "unitysdk/System/IO/Stream.h"
+
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_FLUSH_OFFSET UNITYSDK_OFFSET(0xD65BC40)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANREAD_OFFSET UNITYSDK_OFFSET(0xD65BC30)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANSEEK_OFFSET UNITYSDK_OFFSET(0xD65BBC0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANWRITE_OFFSET UNITYSDK_OFFSET(0xD65BBB0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_LENGTH_OFFSET UNITYSDK_OFFSET(0xD65BC00)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xD65BC20)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_READ_OFFSET UNITYSDK_OFFSET(0xD65BB90)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SEEK_OFFSET UNITYSDK_OFFSET(0xD65BB80)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SETLENGTH_OFFSET UNITYSDK_OFFSET(0xD65BBF0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SET_POSITION_OFFSET UNITYSDK_OFFSET(0xD65BC10)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_WRITE_OFFSET UNITYSDK_OFFSET(0xD65BBA0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM__CTOR_OFFSET UNITYSDK_OFFSET(0xD65BBD0)
+
+namespace Amazon::Runtime::Internal::Util
+{
+	inline static constexpr unsigned int NullStream_TypeDefinitionIndex = 41589;
+
+	class NullStream : public ::System::IO::Stream
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM__CTOR_OFFSET))(this);
+		}
+
+		::System::Int64 Seek(::System::Int64 A9B543FB0CE9D405, ::System::IO::SeekOrigin A1E9FC52BB90CAF8)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int64, ::System::IO::SeekOrigin))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SEEK_OFFSET))(this, A9B543FB0CE9D405, A1E9FC52BB90CAF8);
+		}
+
+		::System::Int32 Read(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_READ_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+
+		::System::Void Write(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_WRITE_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+
+		::System::Boolean get_CanWrite()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANWRITE_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanSeek()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANSEEK_OFFSET))(this);
+		}
+
+		::System::Void SetLength(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SETLENGTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_Length()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_LENGTH_OFFSET))(this);
+		}
+
+		::System::Void set_Position(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_SET_POSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_Position()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_POSITION_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanRead()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_GET_CANREAD_OFFSET))(this);
+		}
+
+		::System::Void Flush()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_NULLSTREAM_FLUSH_OFFSET))(this);
+		}
+	};
+}

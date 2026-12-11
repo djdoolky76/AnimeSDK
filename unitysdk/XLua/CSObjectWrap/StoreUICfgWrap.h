@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xC14DED0)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_KEY_OFFSET UNITYSDK_OFFSET(0xC14CF00)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_PACKETTABINFOS_OFFSET UNITYSDK_OFFSET(0xC14D820)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_STOREID_OFFSET UNITYSDK_OFFSET(0xC14DC70)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__M_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0xC14D100)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__M_GETSTORETABINFOBYINDEX_OFFSET UNITYSDK_OFFSET(0xC14D360)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__S_SET_PACKETTABINFOS_OFFSET UNITYSDK_OFFSET(0xC14D9F0)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP__S_SET_STOREID_OFFSET UNITYSDK_OFFSET(0xC14D5D0)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xC14CC10)
+#define XLUA_CSOBJECTWRAP_STOREUICFGWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xC14DEE0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int StoreUICfgWrap_TypeDefinitionIndex = 11735;
+
+	class StoreUICfgWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_Key(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_KEY_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetMainKey(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__M_GETMAINKEY_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetStoreTabInfoByIndex(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__M_GETSTORETABINFOBYINDEX_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_storeId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__S_SET_STOREID_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_packetTabInfos(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_PACKETTABINFOS_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_packetTabInfos(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__S_SET_PACKETTABINFOS_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_storeId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_STOREUICFGWRAP__G_GET_STOREID_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

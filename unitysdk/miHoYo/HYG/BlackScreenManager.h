@@ -1,0 +1,301 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/miHoYo/HYG/BlackScreenManager_BlackScreenState.h"
+#include "unitysdk/miHoYo/HYG/BlackScreenShowType.h"
+#include "unitysdk/miHoYo/HYG/GlobalManager.h"
+#include "unitysdk/System/Nullable_1.h"
+
+class F056E170BD28A642;
+class F096A0EC9CECCBA1;
+class MonoCurtainDialog;
+namespace System { class Action; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ALLOWFORCECOLOR_OFFSET UNITYSDK_OFFSET(0xD532DC0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_BINDMONOCURTAIN_OFFSET UNITYSDK_OFFSET(0xD533290)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CHECKCURTAIN_OFFSET UNITYSDK_OFFSET(0xD530D00)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLEARBINDMONOCURTAIN_OFFSET UNITYSDK_OFFSET(0xD532E60)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONBACKHOME_OFFSET UNITYSDK_OFFSET(0xD5329C0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0xD532D20)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONLEVELDESTROY_OFFSET UNITYSDK_OFFSET(0xD533490)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLOSEBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD530FF0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_CLOSEOPENCURTAIN_OFFSET UNITYSDK_OFFSET(0xD532900)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xD532C80)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_GETANDCLEARPENDINGFADEOUTACTIONS_OFFSET UNITYSDK_OFFSET(0xD531720)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_GETBLACKSCREENCOLOR_OFFSET UNITYSDK_OFFSET(0xD531A50)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_HIDEBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD533610)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xD533C00)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ISALLCURTAINTASKFINISH_OFFSET UNITYSDK_OFFSET(0xD5315E0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ISBLACKSCREENESTABLISHED_OFFSET UNITYSDK_OFFSET(0xD532640)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ISBLACKSCREENOPEN_OFFSET UNITYSDK_OFFSET(0xD533070)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ISCURTAINVISIBLE_OFFSET UNITYSDK_OFFSET(0xD5327B0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ISSHOWING_OFFSET UNITYSDK_OFFSET(0xD533F10)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_NOTIFYVIEWREADY_OFFSET UNITYSDK_OFFSET(0xD533B30)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_ONLIGHTRECONNECTON_OFFSET UNITYSDK_OFFSET(0xD532F10)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_PREPAREBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD533150)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_RELOADRES_OFFSET UNITYSDK_OFFSET(0xD5331F0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_RESETALL_OFFSET UNITYSDK_OFFSET(0xD532B20)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_RESETTIMER_OFFSET UNITYSDK_OFFSET(0xD531E70)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SETACTIVEOPENCURTAIN_OFFSET UNITYSDK_OFFSET(0xD532580)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SETBLACKSCREENCOLORFORCE_OFFSET UNITYSDK_OFFSET(0xD530B30)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SETCURTAINHEIGHT_OFFSET UNITYSDK_OFFSET(0xD531970)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SETOPENCURTAINCOLORFORCE_OFFSET UNITYSDK_OFFSET(0xD531890)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SETVIEWACTIVE_OFFSET UNITYSDK_OFFSET(0xD530F10)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_SHOWBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD531BA0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_STARTBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD533CA0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_TICK_OFFSET UNITYSDK_OFFSET(0xD5321E0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_UPDATEBLACKSCREEN_OFFSET UNITYSDK_OFFSET(0xD531240)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_UPDATEOPENCURTAIN_OFFSET UNITYSDK_OFFSET(0xD5320C0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_UPDATETASKLIST_OFFSET UNITYSDK_OFFSET(0xD5322B0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER_WHENVIEWREADY_OFFSET UNITYSDK_OFFSET(0xD533890)
+#define MIHOYO_HYG_BLACKSCREENMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0xD532BE0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONBACKHOME_OFFSET UNITYSDK_OFFSET(0xD5328F0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0xD533F00)
+#define MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONLEVELDESTROY_OFFSET UNITYSDK_OFFSET(0xD533140)
+#define MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET UNITYSDK_OFFSET(0xD533EF0)
+#define MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_TICK_OFFSET UNITYSDK_OFFSET(0xD532570)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int BlackScreenManager_TypeDefinitionIndex = 18987;
+
+	class BlackScreenManager : public ::miHoYo::HYG::GlobalManager
+	{
+	public:
+		::MonoCurtainDialog* _curtainDialog; // 0x18
+		::System::Collections::Generic::List_1<::F096A0EC9CECCBA1*>* _taskList; // 0x20
+		::System::Action* _pendingViewReady; // 0x28
+		::System::Single _keepingTargetTime; // 0x30
+		::miHoYo::HYG::BlackScreenShowType showType; // 0x34
+		::UnityEngine::Color _bgColor; // 0x38
+		::System::Single _fadeInTargetTime; // 0x48
+		::System::Boolean _isViewActive; // 0x4C
+		::System::Boolean _isLoadDone; // 0x4D
+		::System::Byte _padding0[0x2];
+		::System::Single _tempCurrTime; // 0x50
+		::System::Single _tempStartTime; // 0x54
+		::System::Single _startAlphaValue; // 0x58
+		::System::Boolean _isInit; // 0x5C
+		::System::Boolean _suppressForceColor; // 0x5D
+		::System::Boolean _pendingForceClose; // 0x5E
+		::System::Byte _padding1[0x1];
+		::System::Single _fadeOutTargetTime; // 0x60
+		::miHoYo::HYG::BlackScreenManager_BlackScreenState _currState; // 0x64
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void SetBlackScreenColorForce(::UnityEngine::Color F3F9DC7118E1B5E3)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SETBLACKSCREENCOLORFORCE_OFFSET))(this, F3F9DC7118E1B5E3);
+		}
+
+		::System::Void CloseBlackScreen()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLOSEBLACKSCREEN_OFFSET))(this);
+		}
+
+		::System::Void UpdateBlackScreen()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_UPDATEBLACKSCREEN_OFFSET))(this);
+		}
+
+		::System::Void SetOpenCurtainColorForce(::UnityEngine::Color F3F9DC7118E1B5E3)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SETOPENCURTAINCOLORFORCE_OFFSET))(this, F3F9DC7118E1B5E3);
+		}
+
+		::System::Void SetCurtainHeight(::System::Single AA881D08EE9F4616)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SETCURTAINHEIGHT_OFFSET))(this, AA881D08EE9F4616);
+		}
+
+		::System::Nullable_1<::UnityEngine::Color> GetBlackScreenColor()
+		{
+			return ((::System::Nullable_1<::UnityEngine::Color>(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_GETBLACKSCREENCOLOR_OFFSET))(this);
+		}
+
+		::System::Void ShowBlackScreen(::System::Single A8DFBAAB385E7AE5, ::UnityEngine::Color B16D9A9B8197A790, ::System::Action* E14668D5C66C4AB4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::UnityEngine::Color, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SHOWBLACKSCREEN_OFFSET))(this, A8DFBAAB385E7AE5, B16D9A9B8197A790, E14668D5C66C4AB4);
+		}
+
+		::System::Void UpdateOpenCurtain(::System::Single E7CBDFB50A17080C, ::System::Single AA881D08EE9F4616, ::System::Single B3EF09B628A4BDCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_UPDATEOPENCURTAIN_OFFSET))(this, E7CBDFB50A17080C, AA881D08EE9F4616, B3EF09B628A4BDCF);
+		}
+
+		::System::Void Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_TICK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_TICK_OFFSET))(this);
+		}
+
+		::System::Void SetActiveOpenCurtain(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SETACTIVEOPENCURTAIN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsBlackScreenEstablished()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ISBLACKSCREENESTABLISHED_OFFSET))(this);
+		}
+
+		::System::Action* GetAndClearPendingFadeOutActions()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_GETANDCLEARPENDINGFADEOUTACTIONS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnBackHome()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONBACKHOME_OFFSET))(this);
+		}
+
+		::System::Void UpdateTaskList()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_UPDATETASKLIST_OFFSET))(this);
+		}
+
+		::System::Void CloseOpenCurtain()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLOSEOPENCURTAIN_OFFSET))(this);
+		}
+
+		::System::Void ClearOnBackHome()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONBACKHOME_OFFSET))(this);
+		}
+
+		::System::Void ResetTimer(::System::Single A7327B7926501982, ::System::Single B61ABEAA886BF935, ::System::Single BBB3F79EBF5ABC41, ::System::Single FE85E0D227B3B8D1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_RESETTIMER_OFFSET))(this, A7327B7926501982, B61ABEAA886BF935, BBB3F79EBF5ABC41, FE85E0D227B3B8D1);
+		}
+
+		::System::Void ResetAll()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_RESETALL_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_DESTROY_OFFSET))(this);
+		}
+
+		::System::Void ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Void AllowForceColor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ALLOWFORCECOLOR_OFFSET))(this);
+		}
+
+		::System::Boolean IsAllCurtainTaskFinish()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ISALLCURTAINTASKFINISH_OFFSET))(this);
+		}
+
+		::System::Void SetViewActive(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_SETVIEWACTIVE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ClearBindMonoCurtain()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLEARBINDMONOCURTAIN_OFFSET))(this);
+		}
+
+		::System::Void OnLightReconnecton()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ONLIGHTRECONNECTON_OFFSET))(this);
+		}
+
+		::System::Boolean IsBlackScreenOpen()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ISBLACKSCREENOPEN_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnLevelDestroy(::System::Int32 BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONLEVELDESTROY_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void PrepareBlackScreen()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_PREPAREBLACKSCREEN_OFFSET))(this);
+		}
+
+		::System::Void ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_RELOADRES_OFFSET))(this);
+		}
+
+		::System::Void BindMonoCurtain(::MonoCurtainDialog* B23D81377B9A10D6)
+		{
+			return ((::System::Void(*)(::PVOID, ::MonoCurtainDialog*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_BINDMONOCURTAIN_OFFSET))(this, B23D81377B9A10D6);
+		}
+
+		::System::Void ClearOnLevelDestroy(::System::Int32 A36DA081A8D8D37C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CLEARONLEVELDESTROY_OFFSET))(this, A36DA081A8D8D37C);
+		}
+
+		::System::Void HideBlackScreen(::System::Single AD702A3AD4C5A02F, ::System::Action* BA28863549CBF22E, ::System::Single E89B41DEE38885C1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Action*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_HIDEBLACKSCREEN_OFFSET))(this, AD702A3AD4C5A02F, BA28863549CBF22E, E89B41DEE38885C1);
+		}
+
+		::System::Void WhenViewReady(::System::Action* A64455A165712CD9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_WHENVIEWREADY_OFFSET))(this, A64455A165712CD9);
+		}
+
+		::System::Void NotifyViewReady()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_NOTIFYVIEWREADY_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_INIT_OFFSET))(this);
+		}
+
+		::System::Boolean IsCurtainVisible()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ISCURTAINVISIBLE_OFFSET))(this);
+		}
+
+		::System::Void StartBlackScreen(::System::Single A8DFBAAB385E7AE5, ::System::Single F2F90929342A8DAF, ::System::Single AD702A3AD4C5A02F, ::System::Action* E14668D5C66C4AB4, ::System::Action* BA28863549CBF22E, ::F056E170BD28A642* F4C74345857DD189)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single, ::System::Action*, ::System::Action*, ::F056E170BD28A642*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_STARTBLACKSCREEN_OFFSET))(this, A8DFBAAB385E7AE5, F2F90929342A8DAF, AD702A3AD4C5A02F, E14668D5C66C4AB4, BA28863549CBF22E, F4C74345857DD189);
+		}
+
+		::System::Void __iFixBaseProxy_ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Boolean IsShowing()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_ISSHOWING_OFFSET))(this);
+		}
+
+		::System::Boolean CheckCurtain()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_BLACKSCREENMANAGER_CHECKCURTAIN_OFFSET))(this);
+		}
+	};
+}

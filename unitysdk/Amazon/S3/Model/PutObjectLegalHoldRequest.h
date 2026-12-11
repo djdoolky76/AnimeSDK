@@ -1,0 +1,177 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+
+namespace Amazon::S3 { class ChecksumAlgorithm; }
+namespace Amazon::S3 { class RequestPayer; }
+namespace Amazon::S3::Model { class ObjectLockLegalHold; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6762A0)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD676260)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD676140)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD676350)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD676330)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_LEGALHOLD_OFFSET UNITYSDK_OFFSET(0xD676270)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD676120)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD676440)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD676150)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETCHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD676170)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETCONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6762B0)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD676220)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD676280)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETLEGALHOLD_OFFSET UNITYSDK_OFFSET(0xD6762E0)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETREQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD676370)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD676240)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6762D0)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6762F0)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD676310)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD676130)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD676360)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_LEGALHOLD_OFFSET UNITYSDK_OFFSET(0xD676300)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD676340)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD676320)
+#define AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD676420)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int PutObjectLegalHoldRequest_TypeDefinitionIndex = 52960;
+
+	class PutObjectLegalHoldRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* _bucketName; // 0x40
+		::System::String* expectedBucketOwner; // 0x48
+		::Amazon::S3::ChecksumAlgorithm* _checksumAlgorithm; // 0x50
+		::Amazon::S3::Model::ObjectLockLegalHold* _legalHold; // 0x58
+		::System::String* _contentMD5; // 0x60
+		::Amazon::S3::RequestPayer* _requestPayer; // 0x68
+		::System::String* _key; // 0x70
+		::System::String* _versionId; // 0x78
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ContentMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_CONTENTMD5_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETCHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumAlgorithm* get_ChecksumAlgorithm()
+		{
+			return ((::Amazon::S3::ChecksumAlgorithm*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_CHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::ObjectLockLegalHold* get_LegalHold()
+		{
+			return ((::Amazon::S3::Model::ObjectLockLegalHold*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_LEGALHOLD_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetContentMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETCONTENTMD5_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetLegalHold()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETLEGALHOLD_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumAlgorithm(::Amazon::S3::ChecksumAlgorithm* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumAlgorithm*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_CHECKSUMALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LegalHold(::Amazon::S3::Model::ObjectLockLegalHold* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::ObjectLockLegalHold*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_LEGALHOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ContentMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_CONTENTMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetRequestPayer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_ISSETREQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTOBJECTLEGALHOLDREQUEST_GET_VERSIONID_OFFSET))(this);
+		}
+	};
+}

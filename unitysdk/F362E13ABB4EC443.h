@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3Int.h"
+
+#define F362E13ABB4EC443_BF01B1CBE7C15286_OFFSET UNITYSDK_OFFSET(0xCF5E560)
+#define F362E13ABB4EC443_E49726FC0E2BAF29_OFFSET UNITYSDK_OFFSET(0xCF5E410)
+#define F362E13ABB4EC443_E583B5F75221BD07_OFFSET UNITYSDK_OFFSET(0xCF5E420)
+#define F362E13ABB4EC443_F7DC2C6A37448DBE_OFFSET UNITYSDK_OFFSET(0xCF5E320)
+#define F362E13ABB4EC443__CTOR_1_OFFSET UNITYSDK_OFFSET(0xCF5E310)
+#define F362E13ABB4EC443__CTOR_OFFSET UNITYSDK_OFFSET(0xCF5E300)
+
+inline static constexpr unsigned int F362E13ABB4EC443_TypeDefinitionIndex = 16902;
+
+class F362E13ABB4EC443
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F362E13ABB4EC443__CTOR_OFFSET))(this);
+	}
+
+	::System::Void _ctor_1(::System::Int32 A797D328F2D1133D)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + F362E13ABB4EC443__CTOR_1_OFFSET))(this, A797D328F2D1133D);
+	}
+
+	::System::Boolean F7DC2C6A37448DBE(::UnityEngine::Vector3Int BF834F5665C88EA2, ::UnityEngine::Vector3Int E127E220E7FA5ED0)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3Int, ::UnityEngine::Vector3Int))((::PBYTE)hIl2Cpp + F362E13ABB4EC443_F7DC2C6A37448DBE_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+	}
+
+	::System::Int32 E49726FC0E2BAF29()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + F362E13ABB4EC443_E49726FC0E2BAF29_OFFSET))(this);
+	}
+
+	::System::Int32 E583B5F75221BD07(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E465EEC3516E23B5, ::System::Int32 F7494A8759395B17)
+	{
+		return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F362E13ABB4EC443_E583B5F75221BD07_OFFSET))(this, BB05D173188559F3, E465EEC3516E23B5, F7494A8759395B17);
+	}
+
+	::System::Int32 BF01B1CBE7C15286(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E465EEC3516E23B5, ::System::Int32 F7494A8759395B17)
+	{
+		return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F362E13ABB4EC443_BF01B1CBE7C15286_OFFSET))(this, BB05D173188559F3, E465EEC3516E23B5, F7494A8759395B17);
+	}
+};

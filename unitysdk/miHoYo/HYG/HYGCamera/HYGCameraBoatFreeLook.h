@@ -1,0 +1,237 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+#include "unitysdk/A3D67E5AC4890822.h"
+#include "unitysdk/AA0638ECABD41F95.h"
+#include "unitysdk/EF6BF2385026338A.h"
+#include "unitysdk/FA549C2ED1E2A8F1.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace Cinemachine { class CinemachineFreeLook; }
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_FRAMERATEINDEPENDENTATT_OFFSET UNITYSDK_OFFSET(0xB7E4030)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_GETFOLLOWYAW_OFFSET UNITYSDK_OFFSET(0xB7E4150)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_GETYAWCORRECTTARGET_OFFSET UNITYSDK_OFFSET(0xB7E4500)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEINPUT_OFFSET UNITYSDK_OFFSET(0xB7E2960)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLERESET_OFFSET UNITYSDK_OFFSET(0xB7E4930)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEXAXIS_OFFSET UNITYSDK_OFFSET(0xB7E2A10)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEYAXIS_OFFSET UNITYSDK_OFFSET(0xB7E28A0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB7E2F30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_INIT_OFFSET UNITYSDK_OFFSET(0xB7E4630)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONLEVELPREPARE_OFFSET UNITYSDK_OFFSET(0xB7E2DD0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xB7E4AB0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xB7E1FA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xB7E47F0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0xB7E30D0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_RESETYAWCORRECTSTATE_OFFSET UNITYSDK_OFFSET(0xB7E24D0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_RESET_OFFSET UNITYSDK_OFFSET(0xB7E27F0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_SETABSOLUTEYAW_OFFSET UNITYSDK_OFFSET(0xB7E2AD0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_TRYALIGNFOLLOWYAW_OFFSET UNITYSDK_OFFSET(0xB7E2370)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEAXISIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xB7E2580)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEDATA_OFFSET UNITYSDK_OFFSET(0xB7E3270)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEFOLLOWLAYER_OFFSET UNITYSDK_OFFSET(0xB7E3650)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEYAWCORRECT_OFFSET UNITYSDK_OFFSET(0xB7E3AD0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK__CTOR_OFFSET UNITYSDK_OFFSET(0xB7E3220)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB7E47E0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xB7E1F90)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xB7E4AA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xB7E3210)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xB7E30C0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0xB7E4620)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_UPDATEDATA_OFFSET UNITYSDK_OFFSET(0xB7E47D0)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraBoatFreeLook_TypeDefinitionIndex = 8949;
+
+	class HYGCameraBoatFreeLook : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		// static const ::System::Single kAngularSpeedFilterTau; // 0x0
+		// static const ::System::Single kMaxTrackedAngularSpeed; // 0x0
+		// static const ::System::Single kDefaultSoftness; // 0x0
+		::Cinemachine::CinemachineFreeLook* _freelook; // 0x18
+		::System::Single _prevBoatYaw; // 0x20
+		::System::Single yawCorrectWaitTime; // 0x24
+		::UnityEngine::Vector2 inputAxis; // 0x28
+		::System::Single _dampedBoatYaw; // 0x30
+		::System::Single yawCorrectInputDeadzone; // 0x34
+		::System::Single mouseYAtt; // 0x38
+		::System::Single _dampedBoatYawVel; // 0x3C
+		::System::Single _yawIdleElapsedTime; // 0x40
+		::System::Single mouseXSensitivity; // 0x44
+		::System::Single _yawCorrectVel; // 0x48
+		::System::Single yawCorrectSmoothTime; // 0x4C
+		::System::Single mouseYSensitivity; // 0x50
+		::System::Single defaultEnterY; // 0x54
+		::System::Single _yawCorrectTarget; // 0x58
+		::System::Boolean _isYawCorrecting; // 0x5C
+		::System::Boolean inheritEnterYaw; // 0x5D
+		::System::Boolean enableFollowLayer; // 0x5E
+		::System::Boolean enableYawCorrect; // 0x5F
+		::UnityEngine::Vector2 lastFrameInputAxis; // 0x60
+		::System::Single yawCorrectStopAngle; // 0x68
+		::System::Boolean _hasDampedBoatYaw; // 0x6C
+		::System::Boolean _yawCorrectInputSeen; // 0x6D
+		::System::Byte _padding0[0x2];
+		::System::Single _targetX; // 0x70
+		::System::Single _boatAngularSpeed; // 0x74
+		::System::Single followLagTime; // 0x78
+		::System::Single defaultEnterX; // 0x7C
+		::System::Single _playerOffsetX; // 0x80
+		::System::Single followSoftness; // 0x84
+		::System::Single _targetY; // 0x88
+		::System::Single yawCorrectThreshold; // 0x8C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Void OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_RESET_OFFSET))(this);
+		}
+
+		::System::Void UpdateAxisImmediate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEAXISIMMEDIATE_OFFSET))(this);
+		}
+
+		::System::Void HandleYAxis(::FA549C2ED1E2A8F1 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::FA549C2ED1E2A8F1))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEYAXIS_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void HandleInput(::EF6BF2385026338A BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::EF6BF2385026338A))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEINPUT_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void HandleXAxis(::A3D67E5AC4890822 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::A3D67E5AC4890822))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLEXAXIS_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void OnLevelPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONLEVELPREPARE_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEENTER_OFFSET))(this);
+		}
+
+		::System::Void OnStateExit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEEXIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void ResetYawCorrectState()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_RESETYAWCORRECTSTATE_OFFSET))(this);
+		}
+
+		::System::Void UpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Void UpdateFollowLayer(::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEFOLLOWLAYER_OFFSET))(this, BD42F009B59E4028);
+		}
+
+		::System::Single GetYawCorrectTarget()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_GETYAWCORRECTTARGET_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateExit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEEXIT_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_INIT_OFFSET))(this);
+		}
+
+		static ::System::Single FrameRateIndependentAtt(::System::Single F9DA2FDC812AF6E4, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_FRAMERATEINDEPENDENTATT_OFFSET))(F9DA2FDC812AF6E4, BD42F009B59E4028);
+		}
+
+		::System::Void SetAbsoluteYaw(::System::Single A2E744387B730328, ::System::Boolean F0671292525957AD)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_SETABSOLUTEYAW_OFFSET))(this, A2E744387B730328, F0671292525957AD);
+		}
+
+		::System::Void __iFixBaseProxy_UpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_UPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Void TryAlignFollowYaw()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_TRYALIGNFOLLOWYAW_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEENTER_OFFSET))(this);
+		}
+
+		::System::Void UpdateYawCorrect(::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_UPDATEYAWCORRECT_OFFSET))(this, BD42F009B59E4028);
+		}
+
+		::System::Void HandleReset(::AA0638ECABD41F95 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::AA0638ECABD41F95))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_HANDLERESET_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Single GetFollowYaw()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERABOATFREELOOK_GETFOLLOWYAW_OFFSET))(this);
+		}
+	};
+}

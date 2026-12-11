@@ -1,0 +1,259 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NativeGallery_MediaType.h"
+#include "unitysdk/NativeGallery_Permission.h"
+#include "unitysdk/NativeGallery_PermissionType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/NativeGallery_E945B2097C1D1A7F.h"
+#include "unitysdk/NativeGallery_EAE7B3FF2CCA5283.h"
+
+class NativeGallery_A9A85CA923D551FD;
+class NativeGallery_B5C6709183375B89;
+class NativeGallery_BC642B43E18B1B5A;
+class NativeGallery_FD075717F2526D41;
+namespace System { class String; }
+namespace System::Threading::Tasks { template <typename T> class Task_1; }
+namespace UnityEngine { class Texture2D; }
+
+#define NATIVEGALLERY_CANSELECTMULTIPLEFILESFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DB340)
+#define NATIVEGALLERY_CANSELECTMULTIPLEMEDIATYPESFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DACD0)
+#define NATIVEGALLERY_CHECKPERMISSION_OFFSET UNITYSDK_OFFSET(0x143DAF60)
+#define NATIVEGALLERY_GETAUDIOFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143D97A0)
+#define NATIVEGALLERY_GETAUDIOSFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAF90)
+#define NATIVEGALLERY_GETIMAGEFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DB350)
+#define NATIVEGALLERY_GETIMAGEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x143DACE0)
+#define NATIVEGALLERY_GETIMAGESFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DB280)
+#define NATIVEGALLERY_GETMEDIAFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143D9830)
+#define NATIVEGALLERY_GETMEDIATYPEOFFILE_OFFSET UNITYSDK_OFFSET(0x143DADC0)
+#define NATIVEGALLERY_GETMIXEDMEDIAFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAA80)
+#define NATIVEGALLERY_GETMIXEDMEDIASFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAB90)
+#define NATIVEGALLERY_GETMULTIPLEMEDIAFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAC40)
+#define NATIVEGALLERY_GETTEMPORARYSAVEPATH_OFFSET UNITYSDK_OFFSET(0x143DA980)
+#define NATIVEGALLERY_GETTEXTUREBYTESFROMCOPY_OFFSET UNITYSDK_OFFSET(0x143D98C0)
+#define NATIVEGALLERY_GETTEXTUREBYTES_OFFSET UNITYSDK_OFFSET(0x143DB570)
+#define NATIVEGALLERY_GETVIDEOFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DA9F0)
+#define NATIVEGALLERY_GETVIDEOPROPERTIES_OFFSET UNITYSDK_OFFSET(0x143DAE10)
+#define NATIVEGALLERY_GETVIDEOSFROMGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAEC0)
+#define NATIVEGALLERY_GETVIDEOTHUMBNAILASYNC_OFFSET UNITYSDK_OFFSET(0x143DB660)
+#define NATIVEGALLERY_GETVIDEOTHUMBNAIL_OFFSET UNITYSDK_OFFSET(0x143D9F90)
+#define NATIVEGALLERY_ISMEDIAPICKERBUSY_OFFSET UNITYSDK_OFFSET(0x143DAB80)
+#define NATIVEGALLERY_LOADIMAGEATPATHASYNC_OFFSET UNITYSDK_OFFSET(0x143DB020)
+#define NATIVEGALLERY_LOADIMAGEATPATH_OFFSET UNITYSDK_OFFSET(0x143D9FB0)
+#define NATIVEGALLERY_OPENSETTINGS_OFFSET UNITYSDK_OFFSET(0x143DA500)
+#define NATIVEGALLERY_PROCESSPERMISSION_OFFSET UNITYSDK_OFFSET(0x143DB650)
+#define NATIVEGALLERY_REQUESTPERMISSIONASYNC_1_OFFSET UNITYSDK_OFFSET(0x143DA920)
+#define NATIVEGALLERY_REQUESTPERMISSIONASYNC_OFFSET UNITYSDK_OFFSET(0x143DB160)
+#define NATIVEGALLERY_SAVEAUDIOTOGALLERY_1_OFFSET UNITYSDK_OFFSET(0x143DA960)
+#define NATIVEGALLERY_SAVEAUDIOTOGALLERY_OFFSET UNITYSDK_OFFSET(0x143DA510)
+#define NATIVEGALLERY_SAVEIMAGETOGALLERY_1_OFFSET UNITYSDK_OFFSET(0x143DAB50)
+#define NATIVEGALLERY_SAVEIMAGETOGALLERY_2_OFFSET UNITYSDK_OFFSET(0x143DB3E0)
+#define NATIVEGALLERY_SAVEIMAGETOGALLERY_OFFSET UNITYSDK_OFFSET(0x143DAB30)
+#define NATIVEGALLERY_SAVETOGALLERYINTERNAL_OFFSET UNITYSDK_OFFSET(0x143DAF70)
+#define NATIVEGALLERY_SAVETOGALLERY_1_OFFSET UNITYSDK_OFFSET(0x143DA530)
+#define NATIVEGALLERY_SAVETOGALLERY_OFFSET UNITYSDK_OFFSET(0x143DA700)
+#define NATIVEGALLERY_SAVEVIDEOTOGALLERY_1_OFFSET UNITYSDK_OFFSET(0x143DB310)
+#define NATIVEGALLERY_SAVEVIDEOTOGALLERY_OFFSET UNITYSDK_OFFSET(0x143DADA0)
+#define NATIVEGALLERY_TRYEXTENDLIMITEDACCESSPERMISSION_OFFSET UNITYSDK_OFFSET(0x143DAB70)
+
+inline static constexpr unsigned int NativeGallery_TypeDefinitionIndex = 61477;
+
+class NativeGallery : public ::System::Object
+{
+public:
+	// static const ::System::Boolean PermissionFreeMode = 0x1; // 0x0
+
+	static ::System::Void GetAudioFromGallery(::NativeGallery_BC642B43E18B1B5A* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_BC642B43E18B1B5A*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETAUDIOFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::Il2CppArray<::System::Byte>* GetTextureBytesFromCopy(::UnityEngine::Texture2D* B8D498C47B287F78, ::System::Boolean BEED2F15999FAA1D)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::UnityEngine::Texture2D*, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETTEXTUREBYTESFROMCOPY_OFFSET))(B8D498C47B287F78, BEED2F15999FAA1D);
+	}
+
+	static ::UnityEngine::Texture2D* GetVideoThumbnail(::System::String* E7F4B4CC8ADAB995, ::System::Int32 EB77BF5F7B84434E, ::System::Double AFC2278D992675E8, ::System::Boolean F1C14989B7FBC6C5, ::System::Boolean FB2499CF8644CB29, ::System::Boolean AA87A969DAA5E5D4)
+	{
+		return ((::UnityEngine::Texture2D*(*)(::System::String*, ::System::Int32, ::System::Double, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETVIDEOTHUMBNAIL_OFFSET))(E7F4B4CC8ADAB995, EB77BF5F7B84434E, AFC2278D992675E8, F1C14989B7FBC6C5, FB2499CF8644CB29, AA87A969DAA5E5D4);
+	}
+
+	static ::System::Void OpenSettings()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NATIVEGALLERY_OPENSETTINGS_OFFSET))();
+	}
+
+	static ::System::Void SaveAudioToGallery(::Il2CppArray<::System::Byte>* F44873D39A566CE6, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEAUDIOTOGALLERY_OFFSET))(F44873D39A566CE6, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::System::Void SaveToGallery(::System::String* F767F113020AEC43, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_MediaType B15A7E4167EA14CD, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::String*, ::System::String*, ::NativeGallery_MediaType, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVETOGALLERY_OFFSET))(F767F113020AEC43, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B15A7E4167EA14CD, B3D271288425E9AB);
+	}
+
+	static ::System::Void GetMediaFromGallery(::NativeGallery_BC642B43E18B1B5A* B3D271288425E9AB, ::NativeGallery_MediaType B15A7E4167EA14CD, ::System::String* E76AAA38A04BA068, ::System::String* FC0035E93CA39D72)
+	{
+		return ((::System::Void(*)(::NativeGallery_BC642B43E18B1B5A*, ::NativeGallery_MediaType, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETMEDIAFROMGALLERY_OFFSET))(B3D271288425E9AB, B15A7E4167EA14CD, E76AAA38A04BA068, FC0035E93CA39D72);
+	}
+
+	static ::System::Void SaveAudioToGallery_1(::System::String* F767F113020AEC43, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEAUDIOTOGALLERY_1_OFFSET))(F767F113020AEC43, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::System::String* GetTemporarySavePath(::System::String* E4C94691F5DEF2FB)
+	{
+		return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETTEMPORARYSAVEPATH_OFFSET))(E4C94691F5DEF2FB);
+	}
+
+	static ::System::Void GetVideoFromGallery(::NativeGallery_BC642B43E18B1B5A* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_BC642B43E18B1B5A*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETVIDEOFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::System::Void GetMixedMediaFromGallery(::NativeGallery_BC642B43E18B1B5A* B3D271288425E9AB, ::NativeGallery_MediaType F0FF25B7E517E3EF, ::System::String* FC0035E93CA39D72)
+	{
+		return ((::System::Void(*)(::NativeGallery_BC642B43E18B1B5A*, ::NativeGallery_MediaType, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETMIXEDMEDIAFROMGALLERY_OFFSET))(B3D271288425E9AB, F0FF25B7E517E3EF, FC0035E93CA39D72);
+	}
+
+	static ::System::Void SaveImageToGallery(::Il2CppArray<::System::Byte>* F44873D39A566CE6, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEIMAGETOGALLERY_OFFSET))(F44873D39A566CE6, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::System::Void SaveImageToGallery_1(::System::String* F767F113020AEC43, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEIMAGETOGALLERY_1_OFFSET))(F767F113020AEC43, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::System::Void TryExtendLimitedAccessPermission()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NATIVEGALLERY_TRYEXTENDLIMITEDACCESSPERMISSION_OFFSET))();
+	}
+
+	static ::System::Void GetMixedMediasFromGallery(::NativeGallery_B5C6709183375B89* B3D271288425E9AB, ::NativeGallery_MediaType F0FF25B7E517E3EF, ::System::String* FC0035E93CA39D72)
+	{
+		return ((::System::Void(*)(::NativeGallery_B5C6709183375B89*, ::NativeGallery_MediaType, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETMIXEDMEDIASFROMGALLERY_OFFSET))(B3D271288425E9AB, F0FF25B7E517E3EF, FC0035E93CA39D72);
+	}
+
+	static ::System::Boolean CanSelectMultipleMediaTypesFromGallery()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + NATIVEGALLERY_CANSELECTMULTIPLEMEDIATYPESFROMGALLERY_OFFSET))();
+	}
+
+	static ::NativeGallery_EAE7B3FF2CCA5283 GetImageProperties(::System::String* A5B9A7C5F01B7D46)
+	{
+		return ((::NativeGallery_EAE7B3FF2CCA5283(*)(::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETIMAGEPROPERTIES_OFFSET))(A5B9A7C5F01B7D46);
+	}
+
+	static ::System::Void SaveVideoToGallery(::Il2CppArray<::System::Byte>* F44873D39A566CE6, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEVIDEOTOGALLERY_OFFSET))(F44873D39A566CE6, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::NativeGallery_MediaType GetMediaTypeOfFile(::System::String* F3750C4E81B54C2E)
+	{
+		return ((::NativeGallery_MediaType(*)(::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETMEDIATYPEOFFILE_OFFSET))(F3750C4E81B54C2E);
+	}
+
+	static ::NativeGallery_E945B2097C1D1A7F GetVideoProperties(::System::String* E7F4B4CC8ADAB995)
+	{
+		return ((::NativeGallery_E945B2097C1D1A7F(*)(::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETVIDEOPROPERTIES_OFFSET))(E7F4B4CC8ADAB995);
+	}
+
+	static ::System::Void GetVideosFromGallery(::NativeGallery_B5C6709183375B89* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_B5C6709183375B89*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETVIDEOSFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::System::Void SaveToGallery_1(::Il2CppArray<::System::Byte>* F44873D39A566CE6, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_MediaType B15A7E4167EA14CD, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::System::String*, ::System::String*, ::NativeGallery_MediaType, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVETOGALLERY_1_OFFSET))(F44873D39A566CE6, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B15A7E4167EA14CD, B3D271288425E9AB);
+	}
+
+	static ::System::Boolean IsMediaPickerBusy()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + NATIVEGALLERY_ISMEDIAPICKERBUSY_OFFSET))();
+	}
+
+	static ::System::Boolean CheckPermission(::NativeGallery_PermissionType E320BE388F7C40E0, ::NativeGallery_MediaType F0FF25B7E517E3EF)
+	{
+		return ((::System::Boolean(*)(::NativeGallery_PermissionType, ::NativeGallery_MediaType))((::PBYTE)hIl2Cpp + NATIVEGALLERY_CHECKPERMISSION_OFFSET))(E320BE388F7C40E0, F0FF25B7E517E3EF);
+	}
+
+	static ::UnityEngine::Texture2D* LoadImageAtPath(::System::String* A5B9A7C5F01B7D46, ::System::Int32 EB77BF5F7B84434E, ::System::Boolean F1C14989B7FBC6C5, ::System::Boolean FB2499CF8644CB29, ::System::Boolean AA87A969DAA5E5D4)
+	{
+		return ((::UnityEngine::Texture2D*(*)(::System::String*, ::System::Int32, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_LOADIMAGEATPATH_OFFSET))(A5B9A7C5F01B7D46, EB77BF5F7B84434E, F1C14989B7FBC6C5, FB2499CF8644CB29, AA87A969DAA5E5D4);
+	}
+
+	static ::System::Void SaveToGalleryInternal(::System::String* F3750C4E81B54C2E, ::System::String* B9DBD3B5A53275BB, ::NativeGallery_MediaType B15A7E4167EA14CD, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::String*, ::NativeGallery_MediaType, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVETOGALLERYINTERNAL_OFFSET))(F3750C4E81B54C2E, B9DBD3B5A53275BB, B15A7E4167EA14CD, B3D271288425E9AB);
+	}
+
+	static ::System::Void GetAudiosFromGallery(::NativeGallery_B5C6709183375B89* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_B5C6709183375B89*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETAUDIOSFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::System::Threading::Tasks::Task_1<::UnityEngine::Texture2D*>* LoadImageAtPathAsync(::System::String* A5B9A7C5F01B7D46, ::System::Int32 EB77BF5F7B84434E, ::System::Boolean F1C14989B7FBC6C5)
+	{
+		return ((::System::Threading::Tasks::Task_1<::UnityEngine::Texture2D*>*(*)(::System::String*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_LOADIMAGEATPATHASYNC_OFFSET))(A5B9A7C5F01B7D46, EB77BF5F7B84434E, F1C14989B7FBC6C5);
+	}
+
+	static ::System::Threading::Tasks::Task_1<::System::Object*>* RequestPermissionAsync(::NativeGallery_PermissionType E320BE388F7C40E0, ::NativeGallery_MediaType F0FF25B7E517E3EF)
+	{
+		return ((::System::Threading::Tasks::Task_1<::System::Object*>*(*)(::NativeGallery_PermissionType, ::NativeGallery_MediaType))((::PBYTE)hIl2Cpp + NATIVEGALLERY_REQUESTPERMISSIONASYNC_OFFSET))(E320BE388F7C40E0, F0FF25B7E517E3EF);
+	}
+
+	static ::System::Void GetImagesFromGallery(::NativeGallery_B5C6709183375B89* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_B5C6709183375B89*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETIMAGESFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::System::Void SaveVideoToGallery_1(::System::String* F767F113020AEC43, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEVIDEOTOGALLERY_1_OFFSET))(F767F113020AEC43, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::System::Void GetMultipleMediaFromGallery(::NativeGallery_B5C6709183375B89* B3D271288425E9AB, ::NativeGallery_MediaType B15A7E4167EA14CD, ::System::String* E76AAA38A04BA068, ::System::String* FC0035E93CA39D72)
+	{
+		return ((::System::Void(*)(::NativeGallery_B5C6709183375B89*, ::NativeGallery_MediaType, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETMULTIPLEMEDIAFROMGALLERY_OFFSET))(B3D271288425E9AB, B15A7E4167EA14CD, E76AAA38A04BA068, FC0035E93CA39D72);
+	}
+
+	static ::System::Void RequestPermissionAsync_1(::NativeGallery_A9A85CA923D551FD* B3D271288425E9AB, ::NativeGallery_PermissionType E320BE388F7C40E0, ::NativeGallery_MediaType F0FF25B7E517E3EF)
+	{
+		return ((::System::Void(*)(::NativeGallery_A9A85CA923D551FD*, ::NativeGallery_PermissionType, ::NativeGallery_MediaType))((::PBYTE)hIl2Cpp + NATIVEGALLERY_REQUESTPERMISSIONASYNC_1_OFFSET))(B3D271288425E9AB, E320BE388F7C40E0, F0FF25B7E517E3EF);
+	}
+
+	static ::System::Boolean CanSelectMultipleFilesFromGallery()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + NATIVEGALLERY_CANSELECTMULTIPLEFILESFROMGALLERY_OFFSET))();
+	}
+
+	static ::System::Void GetImageFromGallery(::NativeGallery_BC642B43E18B1B5A* B3D271288425E9AB, ::System::String* FC0035E93CA39D72, ::System::String* E76AAA38A04BA068)
+	{
+		return ((::System::Void(*)(::NativeGallery_BC642B43E18B1B5A*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETIMAGEFROMGALLERY_OFFSET))(B3D271288425E9AB, FC0035E93CA39D72, E76AAA38A04BA068);
+	}
+
+	static ::System::Void SaveImageToGallery_2(::UnityEngine::Texture2D* A2276350E3AA26F4, ::System::String* B9DBD3B5A53275BB, ::System::String* E4C94691F5DEF2FB, ::NativeGallery_FD075717F2526D41* B3D271288425E9AB)
+	{
+		return ((::System::Void(*)(::UnityEngine::Texture2D*, ::System::String*, ::System::String*, ::NativeGallery_FD075717F2526D41*))((::PBYTE)hIl2Cpp + NATIVEGALLERY_SAVEIMAGETOGALLERY_2_OFFSET))(A2276350E3AA26F4, B9DBD3B5A53275BB, E4C94691F5DEF2FB, B3D271288425E9AB);
+	}
+
+	static ::NativeGallery_Permission ProcessPermission(::NativeGallery_Permission B77EF9728476584B)
+	{
+		return ((::NativeGallery_Permission(*)(::NativeGallery_Permission))((::PBYTE)hIl2Cpp + NATIVEGALLERY_PROCESSPERMISSION_OFFSET))(B77EF9728476584B);
+	}
+
+	static ::Il2CppArray<::System::Byte>* GetTextureBytes(::UnityEngine::Texture2D* B8D498C47B287F78, ::System::Boolean BEED2F15999FAA1D)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::UnityEngine::Texture2D*, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETTEXTUREBYTES_OFFSET))(B8D498C47B287F78, BEED2F15999FAA1D);
+	}
+
+	static ::System::Threading::Tasks::Task_1<::UnityEngine::Texture2D*>* GetVideoThumbnailAsync(::System::String* E7F4B4CC8ADAB995, ::System::Int32 EB77BF5F7B84434E, ::System::Double AFC2278D992675E8, ::System::Boolean F1C14989B7FBC6C5)
+	{
+		return ((::System::Threading::Tasks::Task_1<::UnityEngine::Texture2D*>*(*)(::System::String*, ::System::Int32, ::System::Double, ::System::Boolean))((::PBYTE)hIl2Cpp + NATIVEGALLERY_GETVIDEOTHUMBNAILASYNC_OFFSET))(E7F4B4CC8ADAB995, EB77BF5F7B84434E, AFC2278D992675E8, F1C14989B7FBC6C5);
+	}
+};

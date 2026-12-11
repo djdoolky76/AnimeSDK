@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace miHoYo::HYG::HLOD { class HLODAsset; }
+namespace miHoYo::HYG::HLOD { class HLODAsset_HLODClusterData; }
+
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xAB66F60)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xAB66F50)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xAB670D0)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xAB670A0)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_EC6CDBCEF09765A7_OFFSET UNITYSDK_OFFSET(0xAB67090)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_ECE4E00F4CA9E335_OFFSET UNITYSDK_OFFSET(0xAB67160)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_F852A793B280E40C_OFFSET UNITYSDK_OFFSET(0xAB670E0)
+#define MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071__CTOR_OFFSET UNITYSDK_OFFSET(0xAB66CD0)
+
+namespace miHoYo::HYG::HLOD
+{
+	inline static constexpr unsigned int HLODAsset_F7581B92C391C071_TypeDefinitionIndex = 4288;
+
+	class HLODAsset_F7581B92C391C071 : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Int32>* F9595AFD8D8A0C3B; // 0x10
+		::miHoYo::HYG::HLOD::HLODAsset_HLODClusterData* AC3EC705822FB9AD; // 0x18
+		::miHoYo::HYG::HLOD::HLODAsset* BC616BB28EA26010; // 0x20
+		::System::Int32 F3C4B6EF905370F5; // 0x28
+		::System::Int32 B63470F42D29D652; // 0x2C
+		::System::Int32 E4D79C9F8DCE8F33; // 0x30
+		::System::Int32 B04DF09193A4517F; // 0x34
+		::System::Int32 AEEBADD276552C85; // 0x38
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void AB9F6505FD7CB752()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_AB9F6505FD7CB752_OFFSET))(this);
+		}
+
+		::System::Boolean A5513C38E79C17FF()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_A5513C38E79C17FF_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::HLOD::HLODAsset_HLODClusterData* EC6CDBCEF09765A7()
+		{
+			return ((::miHoYo::HYG::HLOD::HLODAsset_HLODClusterData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_EC6CDBCEF09765A7_OFFSET))(this);
+		}
+
+		::System::Void BD5CD81D1E33F13B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_BD5CD81D1E33F13B_OFFSET))(this);
+		}
+
+		::System::Object* B7756E220A545CE7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_B7756E220A545CE7_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::System::Object*>* F852A793B280E40C()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_F852A793B280E40C_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* ECE4E00F4CA9E335()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HLOD_HLODASSET_F7581B92C391C071_ECE4E00F4CA9E335_OFFSET))(this);
+		}
+	};
+}

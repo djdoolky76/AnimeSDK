@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Newtonsoft::Json::Bson { class BsonString; }
+namespace Newtonsoft::Json::Bson { class BsonToken; }
+
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_NAME_OFFSET UNITYSDK_OFFSET(0x14488AD0)
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x14488AC0)
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x14488AB0)
+
+namespace Newtonsoft::Json::Bson
+{
+	inline static constexpr unsigned int BsonProperty_TypeDefinitionIndex = 55563;
+
+	class BsonProperty : public ::System::Object
+	{
+	public:
+		::Newtonsoft::Json::Bson::BsonString* _Name_k__BackingField; // 0x10
+		::Newtonsoft::Json::Bson::BsonToken* _Value_k__BackingField; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_BSON_BSONPROPERTY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_Value(::Newtonsoft::Json::Bson::BsonToken* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Newtonsoft::Json::Bson::BsonToken*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_VALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Name(::Newtonsoft::Json::Bson::BsonString* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Newtonsoft::Json::Bson::BsonString*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_NAME_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

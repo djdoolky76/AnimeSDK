@@ -1,0 +1,20 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class AE402ECAE2C0F1BC;
+
+#define E9EDA678710F1FC7_B12DA81B868C7A18__CTOR_OFFSET UNITYSDK_OFFSET(0xC6C72C0)
+
+inline static constexpr unsigned int E9EDA678710F1FC7_B12DA81B868C7A18_TypeDefinitionIndex = 13819;
+
+struct alignas(8) E9EDA678710F1FC7_B12DA81B868C7A18
+{
+	::AE402ECAE2C0F1BC* F5728CE21CE94926; // 0x10
+	::System::Int32 F21C805F1E2AEB70; // 0x18
+
+	::System::Void _ctor(::AE402ECAE2C0F1BC* BF26EA03752C66BC, ::System::Int32 F8F97812B37CE35D)
+	{
+		return ((::System::Void(*)(::PVOID, ::AE402ECAE2C0F1BC*, ::System::Int32))((::PBYTE)hIl2Cpp + E9EDA678710F1FC7_B12DA81B868C7A18__CTOR_OFFSET))(this, BF26EA03752C66BC, F8F97812B37CE35D);
+	}
+};

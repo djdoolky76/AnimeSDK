@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AFBDF972566F8714.h"
+
+class A56DA81467C31124;
+class B0D2D0DC8F08D983;
+class BCDA160A4A9E3F4B;
+class E05C3391E8C935EF;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define B5016997BC3F313D_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xA815CD0)
+#define B5016997BC3F313D_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xA815EF0)
+#define B5016997BC3F313D__CTOR_OFFSET UNITYSDK_OFFSET(0xA815F00)
+
+inline static constexpr unsigned int B5016997BC3F313D_TypeDefinitionIndex = 3094;
+
+class B5016997BC3F313D : public ::AFBDF972566F8714
+{
+public:
+	::E05C3391E8C935EF* A33E8DBDF4749056; // 0xA0
+	::B0D2D0DC8F08D983* F45935E6B06903B7; // 0xA8
+	::A56DA81467C31124* AC445CDE0857814D; // 0xB0
+	::BCDA160A4A9E3F4B* F5DF1973F78A10BC; // 0xB8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B5016997BC3F313D__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + B5016997BC3F313D_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + B5016997BC3F313D_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+};

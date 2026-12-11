@@ -1,0 +1,658 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/Config/GraphDynamicUIKeyType.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialManager_TutorialFinishReason.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialManager_TutorialTryRunResult.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialTrackingPoint.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialType.h"
+#include "unitysdk/miHoYo/HYG/GlobalManager.h"
+
+namespace Proto { class StoreNewbieGuideRsp; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class RectTransform; }
+namespace miHoYo::HYG::GameplayTags { class GameplayTagContainer; }
+namespace miHoYo::HYG::Tutorial { class RuntimeTutorialNodeBase; }
+namespace miHoYo::HYG::Tutorial { class TutorialGraph; }
+namespace miHoYo::HYG::Tutorial { class TutorialTrackingPointEntry; }
+namespace miHoYo::HYG::Tutorial::Config { class GraphDynamicUIKeyBase; }
+
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ADDTOPENDINGTRIGGER_OFFSET UNITYSDK_OFFSET(0x8D9D510)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKRAPIDEXITTHRESHOLD_OFFSET UNITYSDK_OFFSET(0x8D9A4D0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALDYNAMICKEYBYTAGS_OFFSET UNITYSDK_OFFSET(0x8DA0860)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALDYNAMICKEYBYUINT_OFFSET UNITYSDK_OFFSET(0x8DA4100)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALFILTER_OFFSET UNITYSDK_OFFSET(0x8D9DDC0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEARALLTUTORIAL_OFFSET UNITYSDK_OFFSET(0x8D9AE50)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0x8DA3790)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEAR_OFFSET UNITYSDK_OFFSET(0x8D9A880)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_COMPAREGRAPHTRIGGERPRIORITY_OFFSET UNITYSDK_OFFSET(0x8DA39A0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CONTAINSTRACKINGPOINT_OFFSET UNITYSDK_OFFSET(0x8D98B60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0x8D9A6D0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FINISH_OFFSET UNITYSDK_OFFSET(0x8D99B30)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FLUSHPENDINGREFRESHFILTER_OFFSET UNITYSDK_OFFSET(0x8D997A0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FORCEQUITTUTORIAL_OFFSET UNITYSDK_OFFSET(0x8D99A80)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETCURSHOWTUTORIALID_OFFSET UNITYSDK_OFFSET(0x8D9ADA0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETCURTUTORIALDYNAMICUIKEY_OFFSET UNITYSDK_OFFSET(0x8D9A420)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETTUTORIALDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x8DA05E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETTUTORIALUIELEMENT_OFFSET UNITYSDK_OFFSET(0x8D9C450)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_ACTIVETUTORIALDIC_OFFSET UNITYSDK_OFFSET(0x8DA4A80)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_CURRENTRUNNODEINDEX_OFFSET UNITYSDK_OFFSET(0x8D9F030)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_CURRENTTUTORIALID_OFFSET UNITYSDK_OFFSET(0x8D9C430)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_FILTERTUTORIALDIC_OFFSET UNITYSDK_OFFSET(0x8DA1A50)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_ISTUTORIALRUNNING_OFFSET UNITYSDK_OFFSET(0x8DA36D0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_SKIPGLOBALFINISHCONDITION_OFFSET UNITYSDK_OFFSET(0x8DA4F00)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_TUTORIALSHOWING_OFFSET UNITYSDK_OFFSET(0x8D9F730)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x8D9FD50)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_INTERNALRUN_OFFSET UNITYSDK_OFFSET(0x8D9F750)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ISCURRENTNODEUSINGUIKEY_OFFSET UNITYSDK_OFFSET(0x8DA1860)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ISTRACKINGPOINTDUPLICATE_OFFSET UNITYSDK_OFFSET(0x8D99360)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADALLGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9E180)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPHFROMFILE_OFFSET UNITYSDK_OFFSET(0x8D9DBB0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPH_1_OFFSET UNITYSDK_OFFSET(0x8DA23B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPH_OFFSET UNITYSDK_OFFSET(0x8DA22D0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_MAKEFLOODKEY_OFFSET UNITYSDK_OFFSET(0x8D992B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_NEEDCHECKINFINITELOOP_OFFSET UNITYSDK_OFFSET(0x8D9DB00)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONDAILYPROCESSEND_OFFSET UNITYSDK_OFFSET(0x8D9E0C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONGAMESCENEACTIVATE_OFFSET UNITYSDK_OFFSET(0x8DA4A90)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONLOADINGSTATE_OFFSET UNITYSDK_OFFSET(0x8DA0D30)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONPLAYERCOUNTCHANGE_OFFSET UNITYSDK_OFFSET(0x8DA43C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONRESETONLIGHTRECONNECTION_OFFSET UNITYSDK_OFFSET(0x8DA36E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONRESUMEONLIGHTRECONNECTION_OFFSET UNITYSDK_OFFSET(0x8D99EC0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONTASKSTATECHANGE_OFFSET UNITYSDK_OFFSET(0x8D9A2C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONTUTORIALCOMPLETEFROMSERVER_OFFSET UNITYSDK_OFFSET(0x8D9DE70)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_PROCESSTRIGGERGRAPHIMMEDIATE_OFFSET UNITYSDK_OFFSET(0x8D9CE10)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_PROCESSTRIGGERGRAPH_OFFSET UNITYSDK_OFFSET(0x8D99850)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHDICONSAVEDATAUPDATE_OFFSET UNITYSDK_OFFSET(0x8D9F070)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHFILTERINTERNAL_OFFSET UNITYSDK_OFFSET(0x8D9B0E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHFILTER_OFFSET UNITYSDK_OFFSET(0x8D9A010)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REGISTERMSGHANDLER_OFFSET UNITYSDK_OFFSET(0x8D9FEE0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REGISTERTUTORIALUIELEMENT_OFFSET UNITYSDK_OFFSET(0x8DA1CE0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADALLTUTORIAL_OFFSET UNITYSDK_OFFSET(0x8D9A630)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADGRAPH_1_OFFSET UNITYSDK_OFFSET(0x8DA4E60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADGRAPH_OFFSET UNITYSDK_OFFSET(0x8DA4640)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADOFFICIALTUTORIAL_OFFSET UNITYSDK_OFFSET(0x8DA2990)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADRES_OFFSET UNITYSDK_OFFSET(0x8DA3550)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REMOVEGRAPHFROMTRIGGERDIC_OFFSET UNITYSDK_OFFSET(0x8D9CC10)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REQUESTSAVETUTORIAL_OFFSET UNITYSDK_OFFSET(0x8D9C0F0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESETTRACKINGPOINTFLOODCHECK_OFFSET UNITYSDK_OFFSET(0x8DA00E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTDELAYEDQUEUEFORTRACKINGPOINT_OFFSET UNITYSDK_OFFSET(0x8DA14B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTPENDINGQUEUEFORTRACKINGPOINT_OFFSET UNITYSDK_OFFSET(0x8DA1090)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTQUEUESFORTRACKINGPOINT_OFFSET UNITYSDK_OFFSET(0x8D99930)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SET_SKIPGLOBALFINISHCONDITION_OFFSET UNITYSDK_OFFSET(0x8D9DE60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SKIP_OFFSET UNITYSDK_OFFSET(0x8D9C370)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SORTALL_OFFSET UNITYSDK_OFFSET(0x8DA2A40)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SORTTRIGGERGRAPHDICFORGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9F470)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKALLTRIGGERGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9B6C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKCURGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9BB80)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKDELAYEDTRIGGERS_OFFSET UNITYSDK_OFFSET(0x8D9B7C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKPENDINGTRIGGERS_OFFSET UNITYSDK_OFFSET(0x8D9B960)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKTRIGGERGRAPHBYTYPE_OFFSET UNITYSDK_OFFSET(0x8DA1A60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKTRIGGERONEGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9D2B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICK_OFFSET UNITYSDK_OFFSET(0x8D9AEF0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERPAGEOPENTRACKINGNEXTFRAME_OFFSET UNITYSDK_OFFSET(0x8D9A0B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHINTINTPARAM_OFFSET UNITYSDK_OFFSET(0x8D9C540)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHINTPARAM_OFFSET UNITYSDK_OFFSET(0x8DA4DA0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHUINTINTPARAM_OFFSET UNITYSDK_OFFSET(0x8DA4570)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHULONGPARAM_OFFSET UNITYSDK_OFFSET(0x8DA3610)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_10_OFFSET UNITYSDK_OFFSET(0x8D9C610)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_1_OFFSET UNITYSDK_OFFSET(0x8D9EA40)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_2_OFFSET UNITYSDK_OFFSET(0x8D9F820)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_3_OFFSET UNITYSDK_OFFSET(0x8DA28E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_4_OFFSET UNITYSDK_OFFSET(0x8DA1FC0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_5_OFFSET UNITYSDK_OFFSET(0x8D9E000)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_6_OFFSET UNITYSDK_OFFSET(0x8DA3B00)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_7_OFFSET UNITYSDK_OFFSET(0x8DA4BF0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_8_OFFSET UNITYSDK_OFFSET(0x8DA4CC0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_9_OFFSET UNITYSDK_OFFSET(0x8DA2F60)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_OFFSET UNITYSDK_OFFSET(0x8D98C90)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRYADDTODELAYEDTRIGGER_OFFSET UNITYSDK_OFFSET(0x8DA0B50)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRYRUNTUTORIAL_OFFSET UNITYSDK_OFFSET(0x8D9D700)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNLOADGRAPH_OFFSET UNITYSDK_OFFSET(0x8D9D090)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNREGISTERMSGHANDLER_OFFSET UNITYSDK_OFFSET(0x8D9ABB0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNREGISTERTUTORIALUIELEMENT_OFFSET UNITYSDK_OFFSET(0x8DA2080)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x8D999E0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x8DA0200)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0x8DA4D90)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_ONGAMESCENEACTIVATE_OFFSET UNITYSDK_OFFSET(0x8D9C530)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET UNITYSDK_OFFSET(0x8D9F740)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_TICK_OFFSET UNITYSDK_OFFSET(0x8DA3600)
+
+namespace miHoYo::HYG::Tutorial
+{
+	inline static constexpr unsigned int TutorialManager_TypeDefinitionIndex = 21266;
+
+	class TutorialManager : public ::miHoYo::HYG::GlobalManager
+	{
+	public:
+		static ::System::Collections::Generic::List_1<::System::UInt64>** StaticGet__expiredKeys()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt64>**)Il2CppClass::FromTypeDefinitionIndex(TutorialManager_TypeDefinitionIndex)->GetStaticField(0x7CF8, 2);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Int32>** StaticGet__trackingPointLastFrame()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(TutorialManager_TypeDefinitionIndex)->GetStaticField(0x7D00, 2);
+		}
+		// static const ::System::String* GraphFileDirPath; // 0x0
+		// static const ::System::Int32 MaxQuickNodeStepsPerFrame = 0x100; // 0x0
+		// static const ::System::Int32 TrackingPointDedupeFrameWindow = 0xA; // 0x0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* triggerGraphDic; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* _delayedResortChunk; // 0x20
+		::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tutorial::TutorialType, ::System::Collections::Generic::List_1<::miHoYo::HYG::Tutorial::TutorialGraph*>*>* tickGraphDic; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>* _activeTutorialDic; // 0x30
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* _rapidExitTutorialIds; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>* _filterTutorialDic; // 0x40
+		::miHoYo::HYG::Tutorial::TutorialGraph* _curGraph; // 0x48
+		::System::Collections::Generic::List_1<::System::Object*>* _delayedTriggerList; // 0x50
+		::System::Collections::Generic::List_1<::System::Object*>* _pendingTriggerList; // 0x58
+		::System::Collections::Generic::List_1<::System::Object*>* _pendingResortChunk; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::RectTransform*>* _tutorialUIElementDict; // 0x68
+		::System::Collections::Generic::List_1<::miHoYo::HYG::Tutorial::TutorialGraph*>* _graphCache; // 0x70
+		::System::Int32 starFrame; // 0x78
+		::System::Boolean _needRefreshFilter; // 0x7C
+		::System::Boolean _loadedAllTutorial; // 0x7D
+		::System::Boolean _skipGlobalFinishCondition_k__BackingField; // 0x7E
+		::System::Boolean _enableTutorial; // 0x7F
+		::System::Boolean _enableTutorialByRelogin; // 0x80
+		::System::Byte _padding0[0x3];
+		::System::Int32 _lastPlayerCount; // 0x84
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean ContainsTrackingPoint(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::System::UInt32 F7CE5DE2DA7E6BA3)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Tutorial::TutorialGraph*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CONTAINSTRACKINGPOINT_OFFSET))(B9480CA17D5C4EE5, F7CE5DE2DA7E6BA3);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint(::System::UInt32 A836C48337BBA8F3, ::System::UInt64 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Void ForceQuitTutorial()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FORCEQUITTUTORIAL_OFFSET))(this);
+		}
+
+		::System::Void OnResumeOnLightReconnection()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONRESUMEONLIGHTRECONNECTION_OFFSET))(this);
+		}
+
+		::System::Void TriggerPageOpenTrackingNextFrame(::System::Int32 B825DDAF69D108A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERPAGEOPENTRACKINGNEXTFRAME_OFFSET))(this, B825DDAF69D108A7);
+		}
+
+		::System::Void OnTaskStateChange(::System::UInt32 E4E28AFF57F21B8A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONTASKSTATECHANGE_OFFSET))(this, E4E28AFF57F21B8A);
+		}
+
+		::System::Collections::Generic::List_1<::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyBase*>* GetCurTutorialDynamicUIKey()
+		{
+			return ((::System::Collections::Generic::List_1<::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyBase*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETCURTUTORIALDYNAMICUIKEY_OFFSET))(this);
+		}
+
+		::System::Void RefreshFilter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHFILTER_OFFSET))(this);
+		}
+
+		::System::Boolean CheckRapidExitThreshold(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::System::Boolean ED9A97509E04406D, ::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::System::Boolean, ::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKRAPIDEXITTHRESHOLD_OFFSET))(this, B9480CA17D5C4EE5, ED9A97509E04406D, ABF0A19B81CAB3C5);
+		}
+
+		::System::Void ReloadAllTutorial()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADALLTUTORIAL_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_DESTROY_OFFSET))(this);
+		}
+
+		::System::UInt32 GetCurShowTutorialId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETCURSHOWTUTORIALID_OFFSET))(this);
+		}
+
+		::System::Void ClearAllTutorial()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEARALLTUTORIAL_OFFSET))(this);
+		}
+
+		::System::Void Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICK_OFFSET))(this);
+		}
+
+		::System::Void Skip()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SKIP_OFFSET))(this);
+		}
+
+		::System::UInt64 get_currentTutorialId()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_CURRENTTUTORIALID_OFFSET))(this);
+		}
+
+		::UnityEngine::RectTransform* GetTutorialUIElement(::System::UInt32 A4976DFCF4542F84)
+		{
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETTUTORIALUIELEMENT_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Void __iFixBaseProxy_OnGameSceneActivate(::System::Int32 BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_ONGAMESCENEACTIVATE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean TriggerTrackingPointWithIntIntParam(::System::UInt32 A836C48337BBA8F3, ::System::Int32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHINTINTPARAM_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+
+		::System::Void RemoveGraphFromTriggerDic(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REMOVEGRAPHFROMTRIGGERDIC_OFFSET))(this, B9480CA17D5C4EE5);
+		}
+
+		::System::Boolean ProcessTriggerGraphImmediate(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry* A835E29BF76A0789)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_PROCESSTRIGGERGRAPHIMMEDIATE_OFFSET))(this, B9480CA17D5C4EE5, A835E29BF76A0789);
+		}
+
+		::System::Void RequestSaveTutorial(::System::UInt64 F91819856C862CCF, ::System::Action_1<::Proto::StoreNewbieGuideRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Action_1<::Proto::StoreNewbieGuideRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REQUESTSAVETUTORIAL_OFFSET))(this, F91819856C862CCF, B3D271288425E9AB);
+		}
+
+		::System::Void Finish(::System::Boolean F26E7B06638D0199, ::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FINISH_OFFSET))(this, F26E7B06638D0199, ABF0A19B81CAB3C5);
+		}
+
+		::miHoYo::HYG::Tutorial::TutorialGraph* LoadGraphFromFile(::System::UInt64 F91819856C862CCF)
+		{
+			return ((::miHoYo::HYG::Tutorial::TutorialGraph*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPHFROMFILE_OFFSET))(this, F91819856C862CCF);
+		}
+
+		::System::Void CheckTutorialFilter(::System::UInt64 BB722E984DAB485F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALFILTER_OFFSET))(this, BB722E984DAB485F);
+		}
+
+		::System::Void set_skipGlobalFinishCondition(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SET_SKIPGLOBALFINISHCONDITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnTutorialCompleteFromServer(::System::UInt64 BB722E984DAB485F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONTUTORIALCOMPLETEFROMSERVER_OFFSET))(this, BB722E984DAB485F);
+		}
+
+		::System::Void OnDailyProcessEnd(::System::Object* EE977A3E50412A09)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONDAILYPROCESSEND_OFFSET))(this, EE977A3E50412A09);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_1(::System::UInt32 A836C48337BBA8F3, ::System::Int32 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_1_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Int32 get_currentRunNodeIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_CURRENTRUNNODEINDEX_OFFSET))(this);
+		}
+
+		::System::Void RefreshDicOnSaveDataUpdate(::System::UInt64 F91819856C862CCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHDICONSAVEDATAUPDATE_OFFSET))(this, F91819856C862CCF);
+		}
+
+		::System::Boolean get_tutorialShowing()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_TUTORIALSHOWING_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Tutorial::TutorialManager_TutorialTryRunResult TryRunTutorial(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5)
+		{
+			return ((::miHoYo::HYG::Tutorial::TutorialManager_TutorialTryRunResult(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRYRUNTUTORIAL_OFFSET))(this, B9480CA17D5C4EE5);
+		}
+
+		::System::Void InternalRun(::miHoYo::HYG::Tutorial::RuntimeTutorialNodeBase* E9AB802DBAFE506C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::RuntimeTutorialNodeBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_INTERNALRUN_OFFSET))(this, E9AB802DBAFE506C);
+		}
+
+		::System::Boolean NeedCheckInfiniteLoop(::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialManager_TutorialFinishReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_NEEDCHECKINFINITELOOP_OFFSET))(this, ABF0A19B81CAB3C5);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_2(::System::UInt32 A836C48337BBA8F3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_2_OFFSET))(this, A836C48337BBA8F3);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_INIT_OFFSET))(this);
+		}
+
+		static ::System::Void ResetTrackingPointFloodCheck()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESETTRACKINGPOINTFLOODCHECK_OFFSET))();
+		}
+
+		::System::String* GetTutorialDisplayName(::System::UInt64 BB722E984DAB485F)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GETTUTORIALDISPLAYNAME_OFFSET))(this, BB722E984DAB485F);
+		}
+
+		::System::UInt32 CheckTutorialDynamicKeyByTags(::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyType B0D7E73C2E4D0041, ::miHoYo::HYG::GameplayTags::GameplayTagContainer* F89EAA744BF856C3)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyType, ::miHoYo::HYG::GameplayTags::GameplayTagContainer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALDYNAMICKEYBYTAGS_OFFSET))(this, B0D7E73C2E4D0041, F89EAA744BF856C3);
+		}
+
+		::System::Boolean ProcessTriggerGraph(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry* A835E29BF76A0789)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_PROCESSTRIGGERGRAPH_OFFSET))(this, B9480CA17D5C4EE5, A835E29BF76A0789);
+		}
+
+		::System::Void OnLoadingState(::System::Object* EC1922BDBEEF30B2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONLOADINGSTATE_OFFSET))(this, EC1922BDBEEF30B2);
+		}
+
+		::System::Void ResortQueuesForTrackingPoint(::System::UInt32 F7CE5DE2DA7E6BA3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTQUEUESFORTRACKINGPOINT_OFFSET))(this, F7CE5DE2DA7E6BA3);
+		}
+
+		::System::Boolean IsCurrentNodeUsingUIKey(::System::UInt32 A4976DFCF4542F84)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ISCURRENTNODEUSINGUIKEY_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		static ::System::UInt64 MakeFloodKey(::System::UInt32 A836C48337BBA8F3, ::System::Int32 BCE301B4F1DAA536)
+		{
+			return ((::System::UInt64(*)(::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_MAKEFLOODKEY_OFFSET))(A836C48337BBA8F3, BCE301B4F1DAA536);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>* get_filterTutorialDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_FILTERTUTORIALDIC_OFFSET))(this);
+		}
+
+		::System::Void TickAllTriggerGraph()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKALLTRIGGERGRAPH_OFFSET))(this);
+		}
+
+		::System::Void RegisterTutorialUIElement(::System::UInt32 A4976DFCF4542F84, ::UnityEngine::RectTransform* FFD5C49C88DF03AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REGISTERTUTORIALUIELEMENT_OFFSET))(this, A4976DFCF4542F84, FFD5C49C88DF03AB);
+		}
+
+		::System::Void FlushPendingRefreshFilter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_FLUSHPENDINGREFRESHFILTER_OFFSET))(this);
+		}
+
+		::System::Void UnregisterTutorialUIElement(::System::UInt32 A4976DFCF4542F84, ::UnityEngine::RectTransform* FFD5C49C88DF03AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNREGISTERTUTORIALUIELEMENT_OFFSET))(this, A4976DFCF4542F84, FFD5C49C88DF03AB);
+		}
+
+		::System::Void LoadGraph(::System::UInt64 F91819856C862CCF, ::System::Boolean BA98E2E6D70024B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPH_OFFSET))(this, F91819856C862CCF, BA98E2E6D70024B3);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_3(::miHoYo::HYG::Tutorial::TutorialTrackingPoint A836C48337BBA8F3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialTrackingPoint))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_3_OFFSET))(this, A836C48337BBA8F3);
+		}
+
+		::System::Void ReloadOfficialTutorial(::System::UInt64 BB722E984DAB485F, ::System::Boolean F83CC51BFC8D05CF)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADOFFICIALTUTORIAL_OFFSET))(this, BB722E984DAB485F, F83CC51BFC8D05CF);
+		}
+
+		::System::Void SortAll()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SORTALL_OFFSET))(this);
+		}
+
+		::System::Boolean TickTriggerOneGraph(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKTRIGGERONEGRAPH_OFFSET))(this, B9480CA17D5C4EE5);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_4(::miHoYo::HYG::Tutorial::TutorialTrackingPoint A836C48337BBA8F3, ::System::UInt32 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialTrackingPoint, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_4_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Void RefreshFilterInternal()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REFRESHFILTERINTERNAL_OFFSET))(this);
+		}
+
+		::System::Void UnLoadGraph(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNLOADGRAPH_OFFSET))(this, B9480CA17D5C4EE5);
+		}
+
+		::System::Boolean TryAddToDelayedTrigger(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry* A835E29BF76A0789)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRYADDTODELAYEDTRIGGER_OFFSET))(this, B9480CA17D5C4EE5, A835E29BF76A0789);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_5(::miHoYo::HYG::Tutorial::TutorialTrackingPoint A836C48337BBA8F3, ::System::UInt64 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialTrackingPoint, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_5_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Void ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADRES_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_TICK_OFFSET))(this);
+		}
+
+		::System::Void SortTriggerGraphDicForGraph(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_SORTTRIGGERGRAPHDICFORGRAPH_OFFSET))(this, B9480CA17D5C4EE5);
+		}
+
+		::System::Boolean TriggerTrackingPointWithUlongParam(::System::UInt32 A836C48337BBA8F3, ::System::UInt64 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHULONGPARAM_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Boolean get_isTutorialRunning()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_ISTUTORIALRUNNING_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsTrackingPointDuplicate(::System::UInt64 E429BFD85F251D7A)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ISTRACKINGPOINTDUPLICATE_OFFSET))(E429BFD85F251D7A);
+		}
+
+		::System::Void OnResetOnLightReconnection()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONRESETONLIGHTRECONNECTION_OFFSET))(this);
+		}
+
+		::System::Void ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Void LoadAllGraph()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADALLGRAPH_OFFSET))(this);
+		}
+
+		::System::Void RegisterMsgHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_REGISTERMSGHANDLER_OFFSET))(this);
+		}
+
+		static ::System::Int32 CompareGraphTriggerPriority(::miHoYo::HYG::Tutorial::TutorialGraph* BF834F5665C88EA2, ::miHoYo::HYG::Tutorial::TutorialGraph* E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::miHoYo::HYG::Tutorial::TutorialGraph*, ::miHoYo::HYG::Tutorial::TutorialGraph*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_COMPAREGRAPHTRIGGERPRIORITY_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CLEAR_OFFSET))(this);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_6(::System::UInt32 A836C48337BBA8F3, ::System::UInt32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_6_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+
+		::System::UInt32 CheckTutorialDynamicKeyByUint(::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyType B0D7E73C2E4D0041, ::System::UInt32 BDB1B0C2BB1F3569)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::miHoYo::HYG::Tutorial::Config::GraphDynamicUIKeyType, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_CHECKTUTORIALDYNAMICKEYBYUINT_OFFSET))(this, B0D7E73C2E4D0041, BDB1B0C2BB1F3569);
+		}
+
+		::System::Void OnPlayerCountChange(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONPLAYERCOUNTCHANGE_OFFSET))(this, FACD45542242DFC4);
+		}
+
+		::System::Boolean TriggerTrackingPointWithUintIntParam(::System::UInt32 A836C48337BBA8F3, ::System::UInt32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHUINTINTPARAM_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+
+		::System::Void LoadGraph_1(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::System::Boolean BA98E2E6D70024B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_LOADGRAPH_1_OFFSET))(this, B9480CA17D5C4EE5, BA98E2E6D70024B3);
+		}
+
+		::System::Void ReloadGraph(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::System::Boolean E39E96CD2B20C123)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADGRAPH_OFFSET))(this, B9480CA17D5C4EE5, E39E96CD2B20C123);
+		}
+
+		::System::Void TickPendingTriggers()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKPENDINGTRIGGERS_OFFSET))(this);
+		}
+
+		::System::Void TickDelayedTriggers()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKDELAYEDTRIGGERS_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>* get_activeTutorialDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::Tutorial::TutorialGraph*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_ACTIVETUTORIALDIC_OFFSET))(this);
+		}
+
+		::System::Void OnGameSceneActivate(::System::Int32 A36DA081A8D8D37C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ONGAMESCENEACTIVATE_OFFSET))(this, A36DA081A8D8D37C);
+		}
+
+		::System::Boolean TickTriggerGraphByType(::miHoYo::HYG::Tutorial::TutorialType F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKTRIGGERGRAPHBYTYPE_OFFSET))(this, F001312809ED3B48);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_7(::miHoYo::HYG::Tutorial::TutorialTrackingPoint A836C48337BBA8F3, ::System::Int32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialTrackingPoint, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_7_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_8(::miHoYo::HYG::Tutorial::TutorialTrackingPoint A836C48337BBA8F3, ::System::UInt32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialTrackingPoint, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_8_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Boolean TriggerTrackingPointWithIntParam(::System::UInt32 A836C48337BBA8F3, ::System::Int32 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTRACKINGPOINTWITHINTPARAM_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Boolean TickCurGraph()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TICKCURGRAPH_OFFSET))(this);
+		}
+
+		::System::Void ResortDelayedQueueForTrackingPoint(::System::UInt32 F7CE5DE2DA7E6BA3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTDELAYEDQUEUEFORTRACKINGPOINT_OFFSET))(this, F7CE5DE2DA7E6BA3);
+		}
+
+		::System::Void ReloadGraph_1(::System::UInt64 BB722E984DAB485F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RELOADGRAPH_1_OFFSET))(this, BB722E984DAB485F);
+		}
+
+		::System::Void UnRegisterMsgHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_UNREGISTERMSGHANDLER_OFFSET))(this);
+		}
+
+		::System::Void ResortPendingQueueForTrackingPoint(::System::UInt32 F7CE5DE2DA7E6BA3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_RESORTPENDINGQUEUEFORTRACKINGPOINT_OFFSET))(this, F7CE5DE2DA7E6BA3);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_9(::System::UInt32 A836C48337BBA8F3, ::System::UInt32 BDB1B0C2BB1F3569)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_9_OFFSET))(this, A836C48337BBA8F3, BDB1B0C2BB1F3569);
+		}
+
+		::System::Boolean get_skipGlobalFinishCondition()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_GET_SKIPGLOBALFINISHCONDITION_OFFSET))(this);
+		}
+
+		::System::Void AddToPendingTrigger(::miHoYo::HYG::Tutorial::TutorialGraph* B9480CA17D5C4EE5, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry* A835E29BF76A0789)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tutorial::TutorialGraph*, ::miHoYo::HYG::Tutorial::TutorialTrackingPointEntry*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_ADDTOPENDINGTRIGGER_OFFSET))(this, B9480CA17D5C4EE5, A835E29BF76A0789);
+		}
+
+		::System::Boolean TriggerTutorialTrackingPoint_10(::System::UInt32 A836C48337BBA8F3, ::System::Int32 AB93684A7A97751E, ::System::Int32 E29EFD2335B6513F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALMANAGER_TRIGGERTUTORIALTRACKINGPOINT_10_OFFSET))(this, A836C48337BBA8F3, AB93684A7A97751E, E29EFD2335B6513F);
+		}
+	};
+}

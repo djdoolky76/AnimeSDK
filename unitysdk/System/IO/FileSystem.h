@@ -1,0 +1,275 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/IO/FileAttributes.h"
+#include "unitysdk/System/IO/FileMode.h"
+#include "unitysdk/System/IO/FileShare.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Interop_A4E5A4F758162146_AFF5537E50E13FC8.h"
+#include "unitysdk/Interop_A4E5A4F758162146_E8597DAAB065ACA1.h"
+#include "unitysdk/System/DateTimeOffset.h"
+
+namespace Microsoft::Win32::SafeHandles { class SafeFileHandle; }
+namespace Microsoft::Win32::SafeHandles { class SafeFindHandle; }
+namespace System { class String; }
+
+#define SYSTEM_IO_FILESYSTEM_BROKEREDCOPYFILE_OFFSET UNITYSDK_OFFSET(0x141F5450)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDCREATEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141F71F0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDDELETEFILE_OFFSET UNITYSDK_OFFSET(0x141F5440)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDFINDFIRSTFILE_OFFSET UNITYSDK_OFFSET(0x141F76F0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDFINDNEXTFILE_OFFSET UNITYSDK_OFFSET(0x141F73B0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDGETFILEATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x141F74C0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDMOVEFILE_OFFSET UNITYSDK_OFFSET(0x141F74A0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDOPENFILE_OFFSET UNITYSDK_OFFSET(0x141F74B0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDREMOVEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141F7410)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDSAFEFINDHANDLEDISPOSE_OFFSET UNITYSDK_OFFSET(0x141F76E0)
+#define SYSTEM_IO_FILESYSTEM_BROKEREDSETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x141F5460)
+#define SYSTEM_IO_FILESYSTEM_COPYFILE_OFFSET UNITYSDK_OFFSET(0x141F5470)
+#define SYSTEM_IO_FILESYSTEM_CREATEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141D2E00)
+#define SYSTEM_IO_FILESYSTEM_DELETEFILE_OFFSET UNITYSDK_OFFSET(0x141F7E60)
+#define SYSTEM_IO_FILESYSTEM_DIRECTORYEXISTS_1_OFFSET UNITYSDK_OFFSET(0x141F5840)
+#define SYSTEM_IO_FILESYSTEM_DIRECTORYEXISTS_OFFSET UNITYSDK_OFFSET(0x141D2A20)
+#define SYSTEM_IO_FILESYSTEM_FILEEXISTS_OFFSET UNITYSDK_OFFSET(0x141D2A60)
+#define SYSTEM_IO_FILESYSTEM_FILLATTRIBUTEINFO_OFFSET UNITYSDK_OFFSET(0x141F58F0)
+#define SYSTEM_IO_FILESYSTEM_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x141F7EA0)
+#define SYSTEM_IO_FILESYSTEM_GETFINDDATA_OFFSET UNITYSDK_OFFSET(0x141F7780)
+#define SYSTEM_IO_FILESYSTEM_GETLASTWRITETIME_OFFSET UNITYSDK_OFFSET(0x141F5890)
+#define SYSTEM_IO_FILESYSTEM_ISNAMESURROGATEREPARSEPOINT_OFFSET UNITYSDK_OFFSET(0x141F6EC0)
+#define SYSTEM_IO_FILESYSTEM_MOVEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141D2AA0)
+#define SYSTEM_IO_FILESYSTEM_MOVEFILE_OFFSET UNITYSDK_OFFSET(0x141F7680)
+#define SYSTEM_IO_FILESYSTEM_OPENHANDLE_OFFSET UNITYSDK_OFFSET(0x141F7B80)
+#define SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORYINTERNAL_OFFSET UNITYSDK_OFFSET(0x141F7100)
+#define SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORYRECURSIVE_OFFSET UNITYSDK_OFFSET(0x141F6110)
+#define SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141D2190)
+#define SYSTEM_IO_FILESYSTEM_REMOVEEXTENDEDPATHPREFIX_OFFSET UNITYSDK_OFFSET(0x141F53B0)
+#define SYSTEM_IO_FILESYSTEM_REPLACEFILE_OFFSET UNITYSDK_OFFSET(0x141F7700)
+#define SYSTEM_IO_FILESYSTEM_SETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x141F7580)
+#define SYSTEM_IO_FILESYSTEM_SETLASTWRITETIME_OFFSET UNITYSDK_OFFSET(0x141F7980)
+#define SYSTEM_IO_FILESYSTEM_UNITYCOPYFILE_OFFSET UNITYSDK_OFFSET(0x141F5770)
+#define SYSTEM_IO_FILESYSTEM_UNITYCREATEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141F57C0)
+#define SYSTEM_IO_FILESYSTEM_UNITYCREATEFILE_INTPTR_OFFSET UNITYSDK_OFFSET(0x141F74D0)
+#define SYSTEM_IO_FILESYSTEM_UNITYDELETEFILE_OFFSET UNITYSDK_OFFSET(0x141F5370)
+#define SYSTEM_IO_FILESYSTEM_UNITYFINDFIRSTFILE_OFFSET UNITYSDK_OFFSET(0x141F6B90)
+#define SYSTEM_IO_FILESYSTEM_UNITYFINDNEXTFILE_OFFSET UNITYSDK_OFFSET(0x141F6FD0)
+#define SYSTEM_IO_FILESYSTEM_UNITYGETFILEATTRIBUTESEX_OFFSET UNITYSDK_OFFSET(0x141F7200)
+#define SYSTEM_IO_FILESYSTEM_UNITYMOVEFILE_OFFSET UNITYSDK_OFFSET(0x141F7420)
+#define SYSTEM_IO_FILESYSTEM_UNITYREMOVEDIRECTORY_OFFSET UNITYSDK_OFFSET(0x141F6EE0)
+#define SYSTEM_IO_FILESYSTEM_UNITYSETFILEATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x141F7640)
+
+namespace System::IO
+{
+	inline static constexpr unsigned int FileSystem_TypeDefinitionIndex = 42153;
+
+	class FileSystem : public ::System::Object
+	{
+	public:
+		static ::System::Boolean UnityDeleteFile(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYDELETEFILE_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::System::Void BrokeredCopyFile(::System::String* F09D0AB7E4ED58F9, ::System::String* A3E1735A9F4FA8AA, ::System::Boolean E201835F471F7F94, ::System::Int32& BF2D9C596B514F72)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::String*, ::System::Boolean, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDCOPYFILE_OFFSET))(F09D0AB7E4ED58F9, A3E1735A9F4FA8AA, E201835F471F7F94, BF2D9C596B514F72);
+		}
+
+		static ::System::Boolean BrokeredSetAttributes(::System::String* F3750C4E81B54C2E, ::System::IO::FileAttributes E03CC094BC740EE9)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::IO::FileAttributes))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDSETATTRIBUTES_OFFSET))(F3750C4E81B54C2E, E03CC094BC740EE9);
+		}
+
+		static ::System::Void CopyFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C, ::System::Boolean E201835F471F7F94)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_COPYFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C, E201835F471F7F94);
+		}
+
+		static ::System::Void CreateDirectory(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_CREATEDIRECTORY_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::DateTimeOffset GetLastWriteTime(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::DateTimeOffset(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_GETLASTWRITETIME_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::Void RemoveDirectoryRecursive(::System::String* F11446DA1496EEDB, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1& BBD650DE2206E4DC, ::System::Boolean E4A181285E1CFD9C)
+		{
+			return ((::System::Void(*)(::System::String*, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1&, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORYRECURSIVE_OFFSET))(F11446DA1496EEDB, BBD650DE2206E4DC, E4A181285E1CFD9C);
+		}
+
+		static ::System::Boolean BrokeredCreateDirectory(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDCREATEDIRECTORY_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::System::Int32 FillAttributeInfo(::System::String* F3750C4E81B54C2E, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8& AB86B43DFE29D347, ::System::Boolean F62A820F4BD019A4)
+		{
+			return ((::System::Int32(*)(::System::String*, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8&, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_FILLATTRIBUTEINFO_OFFSET))(F3750C4E81B54C2E, AB86B43DFE29D347, F62A820F4BD019A4);
+		}
+
+		static ::System::Boolean BrokeredFindNextFile(::System::IntPtr E60C781D5FF2FD9B, ::System::String*& A118098ECF64E91F, ::System::UInt32& E03CC094BC740EE9)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::System::String*&, ::System::UInt32&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDFINDNEXTFILE_OFFSET))(E60C781D5FF2FD9B, A118098ECF64E91F, E03CC094BC740EE9);
+		}
+
+		static ::System::Boolean FileExists(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_FILEEXISTS_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::Int32 UnityCopyFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C, ::System::Boolean FA4A317B630746E1)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYCOPYFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C, FA4A317B630746E1);
+		}
+
+		static ::System::Boolean BrokeredRemoveDirectory(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDREMOVEDIRECTORY_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::System::Boolean UnityMoveFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYMOVEFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C);
+		}
+
+		static ::System::Boolean UnityFindNextFile(::Microsoft::Win32::SafeHandles::SafeFindHandle* E60C781D5FF2FD9B, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1& BBD650DE2206E4DC)
+		{
+			return ((::System::Boolean(*)(::Microsoft::Win32::SafeHandles::SafeFindHandle*, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYFINDNEXTFILE_OFFSET))(E60C781D5FF2FD9B, BBD650DE2206E4DC);
+		}
+
+		static ::System::Boolean UnityRemoveDirectory(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYREMOVEDIRECTORY_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::IntPtr BrokeredOpenFile(::System::String* E167AB7AD9E33FE4, ::System::Int32 ECEA9D3F1E5C5E0E, ::System::Int32 A74FD957D1047EDB, ::System::Int32 E8BA3560DC7DF907, ::System::Int32 F418D63D9B722383)
+		{
+			return ((::System::IntPtr(*)(::System::String*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDOPENFILE_OFFSET))(E167AB7AD9E33FE4, ECEA9D3F1E5C5E0E, A74FD957D1047EDB, E8BA3560DC7DF907, F418D63D9B722383);
+		}
+
+		static ::System::Boolean BrokeredGetFileAttributes(::System::String* F3750C4E81B54C2E, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8& AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDGETFILEATTRIBUTES_OFFSET))(F3750C4E81B54C2E, AB86B43DFE29D347);
+		}
+
+		static ::System::String* RemoveExtendedPathPrefix(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_REMOVEEXTENDEDPATHPREFIX_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::System::IntPtr UnityCreateFile_IntPtr(::System::String* E167AB7AD9E33FE4, ::System::Int32 ECEA9D3F1E5C5E0E, ::System::IO::FileShare A74FD957D1047EDB, ::System::IO::FileMode E8BA3560DC7DF907, ::System::Int32 F418D63D9B722383)
+		{
+			return ((::System::IntPtr(*)(::System::String*, ::System::Int32, ::System::IO::FileShare, ::System::IO::FileMode, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYCREATEFILE_INTPTR_OFFSET))(E167AB7AD9E33FE4, ECEA9D3F1E5C5E0E, A74FD957D1047EDB, E8BA3560DC7DF907, F418D63D9B722383);
+		}
+
+		static ::System::Void RemoveDirectoryInternal(::System::String* F11446DA1496EEDB, ::System::Boolean E4A181285E1CFD9C, ::System::Boolean EB00A1B78E644A49)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORYINTERNAL_OFFSET))(F11446DA1496EEDB, E4A181285E1CFD9C, EB00A1B78E644A49);
+		}
+
+		static ::System::Boolean IsNameSurrogateReparsePoint(::Interop_A4E5A4F758162146_E8597DAAB065ACA1& AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::Interop_A4E5A4F758162146_E8597DAAB065ACA1&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_ISNAMESURROGATEREPARSEPOINT_OFFSET))(AB86B43DFE29D347);
+		}
+
+		static ::System::Void MoveDirectory(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_MOVEDIRECTORY_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C);
+		}
+
+		static ::System::Boolean UnityGetFileAttributesEx(::System::String* F3750C4E81B54C2E, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8& AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::Interop_A4E5A4F758162146_AFF5537E50E13FC8&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYGETFILEATTRIBUTESEX_OFFSET))(F3750C4E81B54C2E, AB86B43DFE29D347);
+		}
+
+		static ::System::Void SetAttributes(::System::String* F11446DA1496EEDB, ::System::IO::FileAttributes E03CC094BC740EE9)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::IO::FileAttributes))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_SETATTRIBUTES_OFFSET))(F11446DA1496EEDB, E03CC094BC740EE9);
+		}
+
+		static ::System::Void MoveFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_MOVEFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C);
+		}
+
+		static ::System::Int32 BrokeredSafeFindHandleDispose(::System::IntPtr E60C781D5FF2FD9B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDSAFEFINDHANDLEDISPOSE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::IntPtr BrokeredFindFirstFile(::System::String* F2D51225FAEF72D2, ::System::String*& A118098ECF64E91F, ::System::UInt32& E03CC094BC740EE9)
+		{
+			return ((::System::IntPtr(*)(::System::String*, ::System::String*&, ::System::UInt32&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDFINDFIRSTFILE_OFFSET))(F2D51225FAEF72D2, A118098ECF64E91F, E03CC094BC740EE9);
+		}
+
+		static ::System::Void ReplaceFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C, ::System::String* A1366E3722604983, ::System::Boolean A3DCFE3AC181AA3E)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_REPLACEFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C, A1366E3722604983, A3DCFE3AC181AA3E);
+		}
+
+		static ::System::Boolean BrokeredMoveFile(::System::String* BAC2873102C14EEA, ::System::String* FC8E8FA13449798C)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDMOVEFILE_OFFSET))(BAC2873102C14EEA, FC8E8FA13449798C);
+		}
+
+		static ::System::Boolean DirectoryExists(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_DIRECTORYEXISTS_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::Boolean BrokeredDeleteFile(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_BROKEREDDELETEFILE_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::Microsoft::Win32::SafeHandles::SafeFindHandle* UnityFindFirstFile(::System::String* F3750C4E81B54C2E, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1& BBD650DE2206E4DC)
+		{
+			return ((::Microsoft::Win32::SafeHandles::SafeFindHandle*(*)(::System::String*, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYFINDFIRSTFILE_OFFSET))(F3750C4E81B54C2E, BBD650DE2206E4DC);
+		}
+
+		static ::System::Void RemoveDirectory(::System::String* F11446DA1496EEDB, ::System::Boolean F58C664FF64EDEAC)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_REMOVEDIRECTORY_OFFSET))(F11446DA1496EEDB, F58C664FF64EDEAC);
+		}
+
+		static ::System::Boolean UnityCreateDirectory(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYCREATEDIRECTORY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void SetLastWriteTime(::System::String* F11446DA1496EEDB, ::System::DateTimeOffset E593720934ACDA9A, ::System::Boolean ADFAF6CE8CFD5F2C)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::DateTimeOffset, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_SETLASTWRITETIME_OFFSET))(F11446DA1496EEDB, E593720934ACDA9A, ADFAF6CE8CFD5F2C);
+		}
+
+		static ::System::Void DeleteFile(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_DELETEFILE_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::IO::FileAttributes GetAttributes(::System::String* F11446DA1496EEDB)
+		{
+			return ((::System::IO::FileAttributes(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_GETATTRIBUTES_OFFSET))(F11446DA1496EEDB);
+		}
+
+		static ::System::Boolean UnitySetFileAttributes(::System::String* F11446DA1496EEDB, ::System::IO::FileAttributes E03CC094BC740EE9)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::IO::FileAttributes))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_UNITYSETFILEATTRIBUTES_OFFSET))(F11446DA1496EEDB, E03CC094BC740EE9);
+		}
+
+		static ::System::Void GetFindData(::System::String* F11446DA1496EEDB, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1& BBD650DE2206E4DC)
+		{
+			return ((::System::Void(*)(::System::String*, ::Interop_A4E5A4F758162146_E8597DAAB065ACA1&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_GETFINDDATA_OFFSET))(F11446DA1496EEDB, BBD650DE2206E4DC);
+		}
+
+		static ::Microsoft::Win32::SafeHandles::SafeFileHandle* OpenHandle(::System::String* F11446DA1496EEDB, ::System::Boolean ADFAF6CE8CFD5F2C)
+		{
+			return ((::Microsoft::Win32::SafeHandles::SafeFileHandle*(*)(::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_OPENHANDLE_OFFSET))(F11446DA1496EEDB, ADFAF6CE8CFD5F2C);
+		}
+
+		static ::System::Boolean DirectoryExists_1(::System::String* F3750C4E81B54C2E, ::System::Int32& B7F7447D3C081306)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_IO_FILESYSTEM_DIRECTORYEXISTS_1_OFFSET))(F3750C4E81B54C2E, B7F7447D3C081306);
+		}
+	};
+}

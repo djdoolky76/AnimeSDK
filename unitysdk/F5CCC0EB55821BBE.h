@@ -1,0 +1,161 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/BaseModule.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BRecipeCfg.h"
+
+namespace Proto { class LikeRecipeRsp; }
+namespace Proto { class RecipeAddRsp; }
+namespace Proto { class RecipeAllRsp; }
+namespace Proto { class RemoveRecipeNotify; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG { class RecipeData; }
+namespace miHoYo::HYG { class TrackingData; }
+namespace miHoYo::HYG { class TrackingNodeInfoBase; }
+
+#define F5CCC0EB55821BBE_A97AE1C32BA227F7_OFFSET UNITYSDK_OFFSET(0xBBAC1F0)
+#define F5CCC0EB55821BBE_A9F73424DAD201AB_OFFSET UNITYSDK_OFFSET(0xBBAB7C0)
+#define F5CCC0EB55821BBE_AE7C15B4617E2DB0_OFFSET UNITYSDK_OFFSET(0xBBAB930)
+#define F5CCC0EB55821BBE_B3F5649F905807A0_OFFSET UNITYSDK_OFFSET(0xBBAAB80)
+#define F5CCC0EB55821BBE_B4A4B68474EADA82_OFFSET UNITYSDK_OFFSET(0xBBAB240)
+#define F5CCC0EB55821BBE_B4E2D841665F0066_OFFSET UNITYSDK_OFFSET(0xBBA9610)
+#define F5CCC0EB55821BBE_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xBBAAB90)
+#define F5CCC0EB55821BBE_E174CFD1411E0310_OFFSET UNITYSDK_OFFSET(0xBBAB9F0)
+#define F5CCC0EB55821BBE_E34718C81C71749A_OFFSET UNITYSDK_OFFSET(0xBBAB880)
+#define F5CCC0EB55821BBE_E5949E494E5A5A58_OFFSET UNITYSDK_OFFSET(0xBBAB660)
+#define F5CCC0EB55821BBE_E784935E7B292001_OFFSET UNITYSDK_OFFSET(0xBBAC1D0)
+#define F5CCC0EB55821BBE_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xBBAB190)
+#define F5CCC0EB55821BBE_E9AEAD196980F5E7_OFFSET UNITYSDK_OFFSET(0xBBABA00)
+#define F5CCC0EB55821BBE_EDAF5130BA594F86_OFFSET UNITYSDK_OFFSET(0xBBAAC50)
+#define F5CCC0EB55821BBE_F1BF293C76F3BFEE_OFFSET UNITYSDK_OFFSET(0xBBAC120)
+#define F5CCC0EB55821BBE_F5919481E8BA8C5E_OFFSET UNITYSDK_OFFSET(0xBBAC1C0)
+#define F5CCC0EB55821BBE_FA084D976EF89721_OFFSET UNITYSDK_OFFSET(0xBBA96D0)
+#define F5CCC0EB55821BBE_FA7598F6D779BF1C_OFFSET UNITYSDK_OFFSET(0xBBAAB70)
+#define F5CCC0EB55821BBE_FA99DBD72AC2BD4F_OFFSET UNITYSDK_OFFSET(0xBBA9940)
+#define F5CCC0EB55821BBE_FB062502B51C8DCB_OFFSET UNITYSDK_OFFSET(0xBBAB0E0)
+#define F5CCC0EB55821BBE_FB62B34589A8EB43_OFFSET UNITYSDK_OFFSET(0xBBAB720)
+#define F5CCC0EB55821BBE_FEA54788F8FE34CD_OFFSET UNITYSDK_OFFSET(0xBBAC1E0)
+#define F5CCC0EB55821BBE__CTOR_OFFSET UNITYSDK_OFFSET(0xBBAB090)
+
+inline static constexpr unsigned int F5CCC0EB55821BBE_TypeDefinitionIndex = 10185;
+
+class F5CCC0EB55821BBE : public ::miHoYo::HYG::BaseModule
+{
+public:
+	::miHoYo::HYG::RecipeData* B228A06786E763C5; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B4E2D841665F0066(::Proto::RemoveRecipeNotify* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::RemoveRecipeNotify*))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_B4E2D841665F0066_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::miHoYo::HYG::TrackingData* FA084D976EF89721(::System::UInt32 AA449585BBD9EC6A)
+	{
+		return ((::miHoYo::HYG::TrackingData*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FA084D976EF89721_OFFSET))(this, AA449585BBD9EC6A);
+	}
+
+	::System::Void FA7598F6D779BF1C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FA7598F6D779BF1C_OFFSET))(this);
+	}
+
+	::System::Void B3F5649F905807A0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_B3F5649F905807A0_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::System::UInt32 FB062502B51C8DCB()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FB062502B51C8DCB_OFFSET))(this);
+	}
+
+	::System::Void E84542482F940AEF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E84542482F940AEF_OFFSET))(this);
+	}
+
+	::System::Void E5949E494E5A5A58(::Proto::LikeRecipeRsp* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::LikeRecipeRsp*))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E5949E494E5A5A58_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void FB62B34589A8EB43()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FB62B34589A8EB43_OFFSET))(this);
+	}
+
+	::System::Void A9F73424DAD201AB(::Proto::RecipeAllRsp* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::RecipeAllRsp*))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_A9F73424DAD201AB_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void EDAF5130BA594F86()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_EDAF5130BA594F86_OFFSET))(this);
+	}
+
+	::System::Void E34718C81C71749A(::System::Int32 A36DA081A8D8D37C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E34718C81C71749A_OFFSET))(this, A36DA081A8D8D37C);
+	}
+
+	::System::Void AE7C15B4617E2DB0(::System::UInt32 AA449585BBD9EC6A)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_AE7C15B4617E2DB0_OFFSET))(this, AA449585BBD9EC6A);
+	}
+
+	::System::Void B4A4B68474EADA82()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_B4A4B68474EADA82_OFFSET))(this);
+	}
+
+	::System::Void E174CFD1411E0310()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E174CFD1411E0310_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::List_1<::miHoYo::HYG::TrackingNodeInfoBase*>* FA99DBD72AC2BD4F(::miHoYo::HYG::ExcelData::BRecipeCfg FBB2852E4D2BC53B)
+	{
+		return ((::System::Collections::Generic::List_1<::miHoYo::HYG::TrackingNodeInfoBase*>*(*)(::PVOID, ::miHoYo::HYG::ExcelData::BRecipeCfg))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FA99DBD72AC2BD4F_OFFSET))(this, FBB2852E4D2BC53B);
+	}
+
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* E9AEAD196980F5E7(::miHoYo::HYG::ExcelData::BRecipeCfg FBB2852E4D2BC53B)
+	{
+		return ((::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>*(*)(::PVOID, ::miHoYo::HYG::ExcelData::BRecipeCfg))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E9AEAD196980F5E7_OFFSET))(this, FBB2852E4D2BC53B);
+	}
+
+	::System::Void F1BF293C76F3BFEE(::System::Int32 A36DA081A8D8D37C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_F1BF293C76F3BFEE_OFFSET))(this, A36DA081A8D8D37C);
+	}
+
+	::System::Void F5919481E8BA8C5E(::System::Int32 BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_F5919481E8BA8C5E_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void E784935E7B292001(::miHoYo::HYG::RecipeData* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RecipeData*))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_E784935E7B292001_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::miHoYo::HYG::RecipeData* FEA54788F8FE34CD()
+	{
+		return ((::miHoYo::HYG::RecipeData*(*)(::PVOID))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_FEA54788F8FE34CD_OFFSET))(this);
+	}
+
+	::System::Void A97AE1C32BA227F7(::Proto::RecipeAddRsp* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::RecipeAddRsp*))((::PBYTE)hIl2Cpp + F5CCC0EB55821BBE_A97AE1C32BA227F7_OFFSET))(this, AB86B43DFE29D347);
+	}
+};

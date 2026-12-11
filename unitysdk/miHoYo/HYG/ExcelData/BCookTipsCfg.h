@@ -1,0 +1,392 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_COOKRECIPENAME_EQUALS_OFFSET UNITYSDK_OFFSET(0x8054570)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_COOKRECIPENAME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052980)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x8052DB0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_FIRSTTIMETIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8052850)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_FIRSTTIMETIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80526D0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x8053360)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x8053170)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_COOKRECIPEID_OFFSET UNITYSDK_OFFSET(0x80532C0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_COOKRECIPENAME_OFFSET UNITYSDK_OFFSET(0x8052C40)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_FIRSTTIMETIPS_OFFSET UNITYSDK_OFFSET(0x8051BC0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_LEARNEDNORMALTIPS_OFFSET UNITYSDK_OFFSET(0x8052560)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_LEARNEDTIPS_OFFSET UNITYSDK_OFFSET(0x8053D10)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_NONCONDIMENTTIPS_OFFSET UNITYSDK_OFFSET(0x8054530)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_OVERCOOKEDTIPS_OFFSET UNITYSDK_OFFSET(0x8052C00)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_PERFECTTIPS_OFFSET UNITYSDK_OFFSET(0x8052E80)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_PROCESSTIPS_OFFSET UNITYSDK_OFFSET(0x8051EB0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_RIGHTCONDIMENTTIPS_OFFSET UNITYSDK_OFFSET(0x8052520)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_SKILLEDTIPS_OFFSET UNITYSDK_OFFSET(0x8052B00)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_STARUP_OFFSET UNITYSDK_OFFSET(0x8051B40)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_TASTELESSTIPS_OFFSET UNITYSDK_OFFSET(0x8051EF0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_UNLEARNEDTIPS_OFFSET UNITYSDK_OFFSET(0x8054360)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_WEIRDTIPS_OFFSET UNITYSDK_OFFSET(0x8053EC0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_WRONGCONDIMENTTIPS_OFFSET UNITYSDK_OFFSET(0x8051B80)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x80546A0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x8053F00)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x8051F30)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x80547E0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDNORMALTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x80525A0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDNORMALTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8051950)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8054230)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052270)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_NONCONDIMENTTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8053FD0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_NONCONDIMENTTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052B40)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80543A0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x8053D50)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80534F0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x8052070)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OVERCOOKEDTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8051A10)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OVERCOOKEDTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8051FB0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PERFECTTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x80523F0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PERFECTTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052EC0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PROCESSTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8054100)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PROCESSTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052330)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_RIGHTCONDIMENTTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x80546B0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_RIGHTCONDIMENTTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80530B0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_SKILLEDTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8052C80)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_SKILLEDTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052790)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_STARUP_EQUALS_OFFSET UNITYSDK_OFFSET(0x8053BE0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_STARUP_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8053430)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_TASTELESSTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8052140)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_TASTELESSTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8051C00)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_UNLEARNEDTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8051D80)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_UNLEARNEDTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8051CC0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WEIRDTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8052F80)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WEIRDTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8052A40)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WRONGCONDIMENTTIPS_EQUALS_OFFSET UNITYSDK_OFFSET(0x8053AB0)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WRONGCONDIMENTTIPS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x8054470)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x8053920)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___INIT_OFFSET UNITYSDK_OFFSET(0x8053F10)
+#define MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x8053660)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BCookTipsCfg_TypeDefinitionIndex = 40485;
+
+	struct alignas(4) BCookTipsCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean learnednormaltips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDNORMALTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean overcookedtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OVERCOOKEDTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_starup()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_STARUP_OFFSET))(this);
+		}
+
+		::System::String* get_wrongcondimenttips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_WRONGCONDIMENTTIPS_OFFSET))(this);
+		}
+
+		::System::String* get_firsttimetips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_FIRSTTIMETIPS_OFFSET))(this);
+		}
+
+		::System::Boolean tastelesstips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_TASTELESSTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean unlearnedtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_UNLEARNEDTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean unlearnedtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_UNLEARNEDTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_processtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_PROCESSTIPS_OFFSET))(this);
+		}
+
+		::System::String* get_tastelesstips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_TASTELESSTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean overcookedtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OVERCOOKEDTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BCookTipsCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCookTipsCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCookTipsCfg, ::miHoYo::HYG::ExcelData::BCookTipsCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean tastelesstips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_TASTELESSTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean learnedtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean processtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PROCESSTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean perfecttips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PERFECTTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_rightcondimenttips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_RIGHTCONDIMENTTIPS_OFFSET))(this);
+		}
+
+		::System::String* get_learnednormaltips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_LEARNEDNORMALTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean learnednormaltips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDNORMALTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean firsttimetips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_FIRSTTIMETIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean skilledtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_SKILLEDTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean firsttimetips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_FIRSTTIMETIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean cookrecipename_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_COOKRECIPENAME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean weirdtips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WEIRDTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_skilledtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_SKILLEDTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean noncondimenttips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_NONCONDIMENTTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_overcookedtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_OVERCOOKEDTIPS_OFFSET))(this);
+		}
+
+		::System::String* get_cookrecipename()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_COOKRECIPENAME_OFFSET))(this);
+		}
+
+		::System::Boolean skilledtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_SKILLEDTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::String* get_perfecttips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_PERFECTTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean perfecttips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PERFECTTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean weirdtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WEIRDTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean rightcondimenttips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_RIGHTCONDIMENTTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean starup_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_STARUP_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BCookTipsCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCookTipsCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCookTipsCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCookTipsCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BCookTipsCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 A19188F76857832A, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCookTipsCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, A19188F76857832A, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean wrongcondimenttips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WRONGCONDIMENTTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_cookrecipeid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_COOKRECIPEID_OFFSET))(this);
+		}
+
+		::System::Boolean starup_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_STARUP_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_learnedtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_LEARNEDTIPS_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BCookTipsCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCookTipsCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCookTipsCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCookTipsCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_weirdtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_WEIRDTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BCookTipsCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCookTipsCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean noncondimenttips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_NONCONDIMENTTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean processtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_PROCESSTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean learnedtips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_LEARNEDTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_unlearnedtips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_UNLEARNEDTIPS_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BCookTipsCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCookTipsCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCookTipsCfg, ::miHoYo::HYG::ExcelData::BCookTipsCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean wrongcondimenttips_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_WRONGCONDIMENTTIPS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_noncondimenttips()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET_NONCONDIMENTTIPS_OFFSET))(this);
+		}
+
+		::System::Boolean cookrecipename_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_COOKRECIPENAME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean rightcondimenttips_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_RIGHTCONDIMENTTIPS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCOOKTIPSCFG_GET___POS_OFFSET))(this);
+		}
+	};
+}

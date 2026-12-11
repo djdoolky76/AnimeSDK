@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/PlayerOpType.h"
+#include "unitysdk/miHoYo/HYG/Entities/Interaction/ConstraintBase.h"
+#include "unitysdk/EE00818FF6CA6467.h"
+#include "unitysdk/EFDC89E3C0D5BF0F.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_CHECK_1_OFFSET UNITYSDK_OFFSET(0xD2E1520)
+#define MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_CHECK_OFFSET UNITYSDK_OFFSET(0xD2E1420)
+#define MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD2E1320)
+#define MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT__CTOR_OFFSET UNITYSDK_OFFSET(0xD2E1610)
+#define MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD2E1310)
+
+namespace miHoYo::HYG::Entities::Interaction
+{
+	inline static constexpr unsigned int MultiplayerPermissionConstraint_TypeDefinitionIndex = 17975;
+
+	class MultiplayerPermissionConstraint : public ::miHoYo::HYG::Entities::Interaction::ConstraintBase
+	{
+	public:
+		::Proto::PlayerOpType playerOpType; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean Check(::EFDC89E3C0D5BF0F E4E69992E0B03454)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::EFDC89E3C0D5BF0F))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_CHECK_OFFSET))(this, E4E69992E0B03454);
+		}
+
+		::System::Boolean Check_1(::EE00818FF6CA6467 E4E69992E0B03454)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::EE00818FF6CA6467))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_INTERACTION_MULTIPLAYERPERMISSIONCONSTRAINT_CHECK_1_OFFSET))(this, E4E69992E0B03454);
+		}
+	};
+}

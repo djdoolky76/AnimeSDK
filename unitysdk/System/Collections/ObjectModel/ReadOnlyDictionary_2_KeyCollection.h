@@ -1,0 +1,18 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections::Generic { template <typename T> class ICollection_1; }
+
+namespace System::Collections::ObjectModel
+{
+	inline static constexpr unsigned int ReadOnlyDictionary_2_KeyCollection_TypeDefinitionIndex = 41871;
+
+	template <typename T1, typename T2>
+	class ReadOnlyDictionary_2_KeyCollection : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::ICollection_1<T1>* _collection; // 0x0
+		::System::Object* _syncRoot; // 0x0
+	};
+}

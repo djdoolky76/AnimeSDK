@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A5C9816B2A0C1341.h"
+#include "unitysdk/E4A25B992F484852.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+class F6429FF4ABB25BC3;
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define B42E7C9BB36BF205_A4F867F0AE665D79_OFFSET UNITYSDK_OFFSET(0x8D652F0)
+#define B42E7C9BB36BF205_A90D75934349D706_OFFSET UNITYSDK_OFFSET(0x8D65BA0)
+#define B42E7C9BB36BF205_AC92A9D00DA9824D_OFFSET UNITYSDK_OFFSET(0x8D65980)
+#define B42E7C9BB36BF205_ADE38EC411BFBA15_OFFSET UNITYSDK_OFFSET(0x8D65650)
+#define B42E7C9BB36BF205_B6207BABE572728D_OFFSET UNITYSDK_OFFSET(0x8D658E0)
+#define B42E7C9BB36BF205_BA150B8C21E1FD39_OFFSET UNITYSDK_OFFSET(0x8D65700)
+#define B42E7C9BB36BF205_BDE71FF488D382D6_OFFSET UNITYSDK_OFFSET(0x8D655A0)
+#define B42E7C9BB36BF205__CCTOR_OFFSET UNITYSDK_OFFSET(0x8D65910)
+#define B42E7C9BB36BF205__CTOR_OFFSET UNITYSDK_OFFSET(0x8D65940)
+
+inline static constexpr unsigned int B42E7C9BB36BF205_TypeDefinitionIndex = 21175;
+
+class B42E7C9BB36BF205
+{
+public:
+	static ::B42E7C9BB36BF205** StaticGet_F8D7A7D9B4CE8287()
+	{
+		return (::B42E7C9BB36BF205**)Il2CppClass::FromTypeDefinitionIndex(B42E7C9BB36BF205_TypeDefinitionIndex)->GetStaticField(0x6450, 2);
+	}
+	::F6429FF4ABB25BC3* E01047C372FDEDC5; // 0x10
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + B42E7C9BB36BF205__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A4F867F0AE665D79(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262, ::miHoYo::HYG::GameplayTags::GameplayTag& E195662459BB85EA, ::A5C9816B2A0C1341& FD4CDA86898B9264)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::miHoYo::HYG::GameplayTags::GameplayTag&, ::A5C9816B2A0C1341&))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_A4F867F0AE665D79_OFFSET))(this, B8025DF1FB0FB262, E195662459BB85EA, FD4CDA86898B9264);
+	}
+
+	::System::Void BA150B8C21E1FD39(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4, ::miHoYo::HYG::GameplayTags::GameplayTag E195662459BB85EA, ::System::Boolean AAD91E54DAF8FD06)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::miHoYo::HYG::GameplayTags::GameplayTag, ::System::Boolean))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_BA150B8C21E1FD39_OFFSET))(this, B3A520062982CAA4, E195662459BB85EA, AAD91E54DAF8FD06);
+	}
+
+	::System::Int32 B6207BABE572728D()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_B6207BABE572728D_OFFSET))(this);
+	}
+
+	static ::System::UInt64 BDE71FF488D382D6(::System::UInt32 FB421A126CA35979)
+	{
+		return ((::System::UInt64(*)(::System::UInt32))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_BDE71FF488D382D6_OFFSET))(FB421A126CA35979);
+	}
+
+	static ::System::UInt32 ADE38EC411BFBA15(::System::UInt64 EA22924C70403BEB)
+	{
+		return ((::System::UInt32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_ADE38EC411BFBA15_OFFSET))(EA22924C70403BEB);
+	}
+
+	::System::Boolean AC92A9D00DA9824D(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::miHoYo::HYG::GameplayTags::GameplayTag ECDDFC3D05167075, ::E4A25B992F484852& FD4CDA86898B9264)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::miHoYo::HYG::GameplayTags::GameplayTag, ::E4A25B992F484852&))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_AC92A9D00DA9824D_OFFSET))(this, F54CE100B945EAEA, ECDDFC3D05167075, FD4CDA86898B9264);
+	}
+
+	::System::Void A90D75934349D706(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4, ::miHoYo::HYG::GameplayTags::GameplayTag& E195662459BB85EA, ::System::Boolean AC3D11E0BF43D5FE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::miHoYo::HYG::GameplayTags::GameplayTag&, ::System::Boolean))((::PBYTE)hIl2Cpp + B42E7C9BB36BF205_A90D75934349D706_OFFSET))(this, B3A520062982CAA4, E195662459BB85EA, AC3D11E0BF43D5FE);
+	}
+};

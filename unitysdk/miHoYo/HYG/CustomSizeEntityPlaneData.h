@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/EntityPlaneData.h"
+#include "unitysdk/PVector3.h"
+
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_HEIGHT_OFFSET UNITYSDK_OFFSET(0xBDA60A0)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_PIVOTWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xBDA6210)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_WIDTH_OFFSET UNITYSDK_OFFSET(0xBDA6670)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_HEIGHT_OFFSET UNITYSDK_OFFSET(0xBDA6660)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_PIVOTWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xBDA6070)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_WIDTH_OFFSET UNITYSDK_OFFSET(0xBDA6200)
+#define MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xBDA61F0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CustomSizeEntityPlaneData_TypeDefinitionIndex = 10785;
+
+	class CustomSizeEntityPlaneData : public ::miHoYo::HYG::EntityPlaneData
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_pivotWorldPosition(::PVector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::PVector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_PIVOTWORLDPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_height()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_HEIGHT_OFFSET))(this);
+		}
+
+		::System::Void set_width(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_WIDTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::PVector3 get_pivotWorldPosition()
+		{
+			return ((::PVector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_PIVOTWORLDPOSITION_OFFSET))(this);
+		}
+
+		::System::Void set_height(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_SET_HEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_width()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUSTOMSIZEENTITYPLANEDATA_GET_WIDTH_OFFSET))(this);
+		}
+	};
+}

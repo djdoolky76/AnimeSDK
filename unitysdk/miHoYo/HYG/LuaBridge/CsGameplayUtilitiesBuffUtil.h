@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/BuffRemoveReason.h"
+
+namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::Entities { class BuffConfig; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_APPLYBUFF_OFFSET UNITYSDK_OFFSET(0xB488DB0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETBUFFCONFIG_OFFSET UNITYSDK_OFFSET(0xB488AD0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERBUFFREMAININGTIME_OFFSET UNITYSDK_OFFSET(0xB488E80)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERBUFFSTACKCOUNT_OFFSET UNITYSDK_OFFSET(0xB488F20)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERSHOWACTIVEBUFFS_OFFSET UNITYSDK_OFFSET(0xB488A30)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFAPPLIED_OFFSET UNITYSDK_OFFSET(0xB488B70)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFREMOVED_OFFSET UNITYSDK_OFFSET(0xB488D00)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFSTACKCOUNTCHANGED_OFFSET UNITYSDK_OFFSET(0xB488980)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REMOVEBUFF_OFFSET UNITYSDK_OFFSET(0xB488C20)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xB4885B0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsGameplayUtilitiesBuffUtil_TypeDefinitionIndex = 7667;
+
+	class CsGameplayUtilitiesBuffUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::miHoYo::HYG::Entities::BuffConfig* GetBuffConfig(::System::UInt32 E435C00CCFADDA43)
+		{
+			return ((::miHoYo::HYG::Entities::BuffConfig*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETBUFFCONFIG_OFFSET))(E435C00CCFADDA43);
+		}
+
+		static ::System::Single GetPlayerBuffRemainingTime(::System::UInt32 E435C00CCFADDA43)
+		{
+			return ((::System::Single(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERBUFFREMAININGTIME_OFFSET))(E435C00CCFADDA43);
+		}
+
+		static ::System::Void ApplyBuff(::System::UInt64 E436AE464A35D3CF, ::System::UInt32 E435C00CCFADDA43, ::System::UInt64 ACC53A83FEF545E7, ::System::Int32 AA94F7F39D0314CD)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_APPLYBUFF_OFFSET))(E436AE464A35D3CF, E435C00CCFADDA43, ACC53A83FEF545E7, AA94F7F39D0314CD);
+		}
+
+		static ::System::Void RegisterOnPlayerBuffStackCountChanged(::System::Boolean FDACC0109E60A5E9, ::System::Action_2<::System::UInt32, ::System::Int32>* FB24A3D5CE80D662)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Action_2<::System::UInt32, ::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFSTACKCOUNTCHANGED_OFFSET))(FDACC0109E60A5E9, FB24A3D5CE80D662);
+		}
+
+		static ::System::Int32 GetPlayerBuffStackCount(::System::UInt32 E435C00CCFADDA43)
+		{
+			return ((::System::Int32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERBUFFSTACKCOUNT_OFFSET))(E435C00CCFADDA43);
+		}
+
+		static ::System::Void RegisterOnPlayerBuffApplied(::System::Boolean FDACC0109E60A5E9, ::System::Action_3<::System::UInt32, ::System::UInt64, ::System::Int32>* FB24A3D5CE80D662)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Action_3<::System::UInt32, ::System::UInt64, ::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFAPPLIED_OFFSET))(FDACC0109E60A5E9, FB24A3D5CE80D662);
+		}
+
+		static ::System::Void RegisterOnPlayerBuffRemoved(::System::Boolean FDACC0109E60A5E9, ::System::Action_2<::System::UInt32, ::miHoYo::HYG::Entities::BuffRemoveReason>* FB24A3D5CE80D662)
+		{
+			return ((::System::Void(*)(::System::Boolean, ::System::Action_2<::System::UInt32, ::miHoYo::HYG::Entities::BuffRemoveReason>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REGISTERONPLAYERBUFFREMOVED_OFFSET))(FDACC0109E60A5E9, FB24A3D5CE80D662);
+		}
+
+		static ::System::Void RemoveBuff(::System::UInt64 E436AE464A35D3CF, ::System::UInt32 E435C00CCFADDA43, ::System::UInt64 ACC53A83FEF545E7, ::System::Int32 AA94F7F39D0314CD, ::System::Boolean ED8D134779EB4EE1)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::System::UInt64, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_REMOVEBUFF_OFFSET))(E436AE464A35D3CF, E435C00CCFADDA43, ACC53A83FEF545E7, AA94F7F39D0314CD, ED8D134779EB4EE1);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* GetPlayerShowActiveBuffs()
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESBUFFUTIL_GETPLAYERSHOWACTIVEBUFFS_OFFSET))();
+		}
+	};
+}

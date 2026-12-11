@@ -1,0 +1,165 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf { template <typename T> class FieldCodec_1; }
+namespace Google::Protobuf::Collections { template <typename T> class RepeatedField_1; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_GETEXPIREDITEMSREQ_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x66F3C40)
+#define PROTO_GETEXPIREDITEMSREQ_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x66F3BA0)
+#define PROTO_GETEXPIREDITEMSREQ_CLEAR_OFFSET UNITYSDK_OFFSET(0x66F3580)
+#define PROTO_GETEXPIREDITEMSREQ_CLONE_OFFSET UNITYSDK_OFFSET(0x66F3330)
+#define PROTO_GETEXPIREDITEMSREQ_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x66F3640)
+#define PROTO_GETEXPIREDITEMSREQ_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x66F3A80)
+#define PROTO_GETEXPIREDITEMSREQ_EQUALS_OFFSET UNITYSDK_OFFSET(0x66F3A60)
+#define PROTO_GETEXPIREDITEMSREQ_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x66F3900)
+#define PROTO_GETEXPIREDITEMSREQ_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x66F3A20)
+#define PROTO_GETEXPIREDITEMSREQ_GET_TAGLIST_OFFSET UNITYSDK_OFFSET(0x66F3A70)
+#define PROTO_GETEXPIREDITEMSREQ_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x66F3DE0)
+#define PROTO_GETEXPIREDITEMSREQ_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x66F3DB0)
+#define PROTO_GETEXPIREDITEMSREQ_ONCLONE_OFFSET UNITYSDK_OFFSET(0x66F33A0)
+#define PROTO_GETEXPIREDITEMSREQ_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x66F3740)
+#define PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x66F3800)
+#define PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x66F3D30)
+#define PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x66F38C0)
+#define PROTO_GETEXPIREDITEMSREQ_TOSTRING_OFFSET UNITYSDK_OFFSET(0x66F3B70)
+#define PROTO_GETEXPIREDITEMSREQ_WRITETO_OFFSET UNITYSDK_OFFSET(0x66F3C10)
+#define PROTO_GETEXPIREDITEMSREQ__CCTOR_OFFSET UNITYSDK_OFFSET(0x66F3C50)
+#define PROTO_GETEXPIREDITEMSREQ__CTOR_1_OFFSET UNITYSDK_OFFSET(0x66F3790)
+#define PROTO_GETEXPIREDITEMSREQ__CTOR_OFFSET UNITYSDK_OFFSET(0x66F34F0)
+
+namespace Proto
+{
+	inline static constexpr unsigned int GetExpiredItemsReq_TypeDefinitionIndex = 31167;
+
+	class GetExpiredItemsReq : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(GetExpiredItemsReq_TypeDefinitionIndex)->GetStaticField(0x16620, 2);
+		}
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet__repeated_tagList_codec()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GetExpiredItemsReq_TypeDefinitionIndex)->GetStaticField(0x16628, 2);
+		}
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* tagList_; // 0x20
+
+		::System::Void _ctor(::Proto::GetExpiredItemsReq* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetExpiredItemsReq*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ__CTOR_1_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ__CCTOR_OFFSET))();
+		}
+
+		::Proto::GetExpiredItemsReq* Clone()
+		{
+			return ((::Proto::GetExpiredItemsReq*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_CLONE_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::Proto::GetExpiredItemsReq* CreateInstance()
+		{
+			return ((::Proto::GetExpiredItemsReq*(*)())((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::GetExpiredItemsReq*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::GetExpiredItemsReq*&))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_GET_PARSER_OFFSET))();
+		}
+
+		::System::Boolean Equals(::Proto::GetExpiredItemsReq* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::GetExpiredItemsReq*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* get_TagList()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_GET_TAGLIST_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::Proto::GetExpiredItemsReq*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetExpiredItemsReq*&))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::Proto::GetExpiredItemsReq* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetExpiredItemsReq*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void MergeFrom(::Proto::GetExpiredItemsReq* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetExpiredItemsReq*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_GETEXPIREDITEMSREQ_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+	};
+}

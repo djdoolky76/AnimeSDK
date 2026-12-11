@@ -1,0 +1,147 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/CppRepDataKeyable.h"
+
+class A6A5E571A1E9A66E;
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace System::IO { class MemoryStream; }
+namespace miHoYo::HYG { class CppRepData; }
+
+#define MIHOYO_HYG_CPPREPDATAOBJECT_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xC868600)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_EQUALS_OFFSET UNITYSDK_OFFSET(0xC868910)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xC8691E0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_GET_ISCOMPACT_OFFSET UNITYSDK_OFFSET(0xC868900)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_GET_TYPECODE_OFFSET UNITYSDK_OFFSET(0xC868C80)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGECLASSFIELDDELTA_1_OFFSET UNITYSDK_OFFSET(0xC869590)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGECLASSFIELDDELTA_OFFSET UNITYSDK_OFFSET(0xC868DE0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTABITS_OFFSET UNITYSDK_OFFSET(0xC8689E0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAFIELDS_OFFSET UNITYSDK_OFFSET(0xC868C90)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAINLINE_1_OFFSET UNITYSDK_OFFSET(0xC8692F0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAINLINE_OFFSET UNITYSDK_OFFSET(0xC8687A0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTA_1_OFFSET UNITYSDK_OFFSET(0xC869660)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xC8693E0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDIRTYFIELDDELTA_OFFSET UNITYSDK_OFFSET(0xC868B30)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_RESET_OFFSET UNITYSDK_OFFSET(0xC8697B0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xC868F30)
+#define MIHOYO_HYG_CPPREPDATAOBJECT__CTOR_1_OFFSET UNITYSDK_OFFSET(0xC869240)
+#define MIHOYO_HYG_CPPREPDATAOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0xC869130)
+#define MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTAINLINE_1_OFFSET UNITYSDK_OFFSET(0xC8697A0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTAINLINE_OFFSET UNITYSDK_OFFSET(0xC8689D0)
+#define MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xC8689C0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CppRepDataObject_TypeDefinitionIndex = 14551;
+
+	class CppRepDataObject : public ::miHoYo::HYG::CppRepDataKeyable
+	{
+	public:
+		::System::Collections::Generic::List_1<::miHoYo::HYG::CppRepData*>* fields; // 0x18
+
+		::System::Void _ctor(::System::Int32 AF861BD530DB4C30)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT__CTOR_OFFSET))(this, AF861BD530DB4C30);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void Deserialize(::System::IO::MemoryStream* EB30153A0677D6FC)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::MemoryStream*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_DESERIALIZE_OFFSET))(this, EB30153A0677D6FC);
+		}
+
+		::miHoYo::HYG::CppRepData* MergeDeltaInline(::A6A5E571A1E9A66E* B3A520062982CAA4, ::System::Byte& EAF8AEB86F0E9464, ::System::Int32& B968EA81E1463445)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::A6A5E571A1E9A66E*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAINLINE_OFFSET))(this, B3A520062982CAA4, EAF8AEB86F0E9464, B968EA81E1463445);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::miHoYo::HYG::CppRepData* __iFixBaseProxy_MergeDelta(::A6A5E571A1E9A66E* BB578268137759BE)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::A6A5E571A1E9A66E*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::miHoYo::HYG::CppRepData* __iFixBaseProxy_MergeDeltaInline(::System::IO::MemoryStream* BB578268137759BE, ::System::Byte& E69A57FE9294A46A, ::System::Int32& F2529F2A3B190D25)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTAINLINE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25);
+		}
+
+		::miHoYo::HYG::CppRepData* MergeDeltaBits(::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Byte& E1B1F2DCC6396E9C, ::System::Int32& B9B68312A21BC9E3)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTABITS_OFFSET))(this, EB30153A0677D6FC, E1B1F2DCC6396E9C, B9B68312A21BC9E3);
+		}
+
+		static ::miHoYo::HYG::CppRepData* MergeDirtyFieldDelta(::miHoYo::HYG::CppRepData* A5906A059DB2B4FE, ::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Byte& E1B1F2DCC6396E9C, ::System::Int32& B9B68312A21BC9E3)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::miHoYo::HYG::CppRepData*, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDIRTYFIELDDELTA_OFFSET))(A5906A059DB2B4FE, EB30153A0677D6FC, E1B1F2DCC6396E9C, B9B68312A21BC9E3);
+		}
+
+		::System::Int32 get_TypeCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_GET_TYPECODE_OFFSET))(this);
+		}
+
+		::System::Void MergeDeltaFields(::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Byte& E1B1F2DCC6396E9C, ::System::Int32& B9B68312A21BC9E3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAFIELDS_OFFSET))(this, EB30153A0677D6FC, E1B1F2DCC6396E9C, B9B68312A21BC9E3);
+		}
+
+		::System::Boolean get_IsCompact()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_GET_ISCOMPACT_OFFSET))(this);
+		}
+
+		static ::miHoYo::HYG::CppRepData* MergeClassFieldDelta(::miHoYo::HYG::CppRepDataObject* F49BF2385245BF1F, ::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Byte& E1B1F2DCC6396E9C, ::System::Int32& B9B68312A21BC9E3)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::miHoYo::HYG::CppRepDataObject*, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGECLASSFIELDDELTA_OFFSET))(F49BF2385245BF1F, EB30153A0677D6FC, E1B1F2DCC6396E9C, B9B68312A21BC9E3);
+		}
+
+		::System::Void Serialize(::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Boolean E8228BBE86C2D784)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::MemoryStream*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_SERIALIZE_OFFSET))(this, EB30153A0677D6FC, E8228BBE86C2D784);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_GETHASHCODE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::CppRepData* MergeDeltaInline_1(::System::IO::MemoryStream* EB30153A0677D6FC, ::System::Byte& EAF8AEB86F0E9464, ::System::Int32& B968EA81E1463445)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::System::IO::MemoryStream*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTAINLINE_1_OFFSET))(this, EB30153A0677D6FC, EAF8AEB86F0E9464, B968EA81E1463445);
+		}
+
+		::miHoYo::HYG::CppRepData* MergeDelta(::System::IO::MemoryStream* EB30153A0677D6FC)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::System::IO::MemoryStream*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTA_OFFSET))(this, EB30153A0677D6FC);
+		}
+
+		::miHoYo::HYG::CppRepData* MergeDelta_1(::A6A5E571A1E9A66E* B3A520062982CAA4)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::A6A5E571A1E9A66E*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGEDELTA_1_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::miHoYo::HYG::CppRepData* __iFixBaseProxy_MergeDeltaInline_1(::A6A5E571A1E9A66E* BB578268137759BE, ::System::Byte& E69A57FE9294A46A, ::System::Int32& F2529F2A3B190D25)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::PVOID, ::A6A5E571A1E9A66E*, ::System::Byte&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT___IFIXBASEPROXY_MERGEDELTAINLINE_1_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25);
+		}
+
+		static ::miHoYo::HYG::CppRepData* MergeClassFieldDelta_1(::miHoYo::HYG::CppRepDataObject* F49BF2385245BF1F, ::System::IO::MemoryStream* EB30153A0677D6FC)
+		{
+			return ((::miHoYo::HYG::CppRepData*(*)(::miHoYo::HYG::CppRepDataObject*, ::System::IO::MemoryStream*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_MERGECLASSFIELDDELTA_1_OFFSET))(F49BF2385245BF1F, EB30153A0677D6FC);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CPPREPDATAOBJECT_RESET_OFFSET))(this);
+		}
+	};
+}

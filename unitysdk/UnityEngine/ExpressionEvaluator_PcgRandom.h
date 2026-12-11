@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_GETUINT_OFFSET UNITYSDK_OFFSET(0x1503D500)
+#define UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_ROTATERIGHT_OFFSET UNITYSDK_OFFSET(0x1503D5E0)
+#define UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_STEP_OFFSET UNITYSDK_OFFSET(0x1503D5A0)
+#define UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_XSHRR_OFFSET UNITYSDK_OFFSET(0x1503D5C0)
+#define UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1503CDF0)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int ExpressionEvaluator_PcgRandom_TypeDefinitionIndex = 52080;
+
+	struct alignas(4) ExpressionEvaluator_PcgRandom
+	{
+		::System::UInt64 increment; // 0x10
+		::System::UInt64 state; // 0x18
+
+		::System::Void _ctor(::System::UInt64 E4A1E691C4AF0F81, ::System::UInt64 A4FF82E8EFEACC43)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM__CTOR_OFFSET))(this, E4A1E691C4AF0F81, A4FF82E8EFEACC43);
+		}
+
+		::System::UInt32 GetUInt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_GETUINT_OFFSET))(this);
+		}
+
+		static ::System::UInt32 RotateRight(::System::UInt32 EA22924C70403BEB, ::System::Int32 F4C7D247EFCF8BA4)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_ROTATERIGHT_OFFSET))(EA22924C70403BEB, F4C7D247EFCF8BA4);
+		}
+
+		static ::System::UInt32 XshRr(::System::UInt64 F26414C46C419C55)
+		{
+			return ((::System::UInt32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_XSHRR_OFFSET))(F26414C46C419C55);
+		}
+
+		::System::Void Step()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPRESSIONEVALUATOR_PCGRANDOM_STEP_OFFSET))(this);
+		}
+	};
+}

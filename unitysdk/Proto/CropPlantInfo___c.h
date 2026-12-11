@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Google::Protobuf { class IMessage; }
+
+#define PROTO_CROPPLANTINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x6BB1400)
+#define PROTO_CROPPLANTINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x6BB1420)
+#define PROTO_CROPPLANTINFO___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x6BB1430)
+
+namespace Proto
+{
+	inline static constexpr unsigned int CropPlantInfo___c_TypeDefinitionIndex = 33530;
+
+	class CropPlantInfo___c : public ::System::Object
+	{
+	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CropPlantInfo___c_TypeDefinitionIndex)->GetStaticField(0x19648, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_CROPPLANTINFO___C__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_CROPPLANTINFO___C__CTOR_OFFSET))(this);
+		}
+
+		::Google::Protobuf::IMessage* __cctor_b__73_0()
+		{
+			return ((::Google::Protobuf::IMessage*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_CROPPLANTINFO___C___CCTOR_B__73_0_OFFSET))(this);
+		}
+	};
+}

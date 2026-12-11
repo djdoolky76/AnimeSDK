@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/UIElements/StyleSheets/StyleSheetCache_SheetHandleKey.h"
+
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x152D0F40)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x152D0F50)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x152D0F30)
+
+namespace UnityEngine::UIElements::StyleSheets
+{
+	inline static constexpr unsigned int StyleSheetCache_SheetHandleKeyComparer_TypeDefinitionIndex = 49248;
+
+	class StyleSheetCache_SheetHandleKeyComparer : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey EFF1A49B2A0B062F, ::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey, ::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER_EQUALS_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+
+		::System::Int32 GetHashCode(::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey A4976DFCF4542F84)
+		{
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKey))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_SHEETHANDLEKEYCOMPARER_GETHASHCODE_OFFSET))(this, A4976DFCF4542F84);
+		}
+	};
+}

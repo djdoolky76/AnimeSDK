@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MiHoYo/SDK/Win32Dll_PROCESS_MEMORY_COUNTERS.h"
+#include "unitysdk/MiHoYo/SDK/Win32Dll_THREADENTRY32.h"
+
+#define MIHOYO_SDK_WIN32DLL_CLOSEHANDLE_OFFSET UNITYSDK_OFFSET(0x13EDFA90)
+#define MIHOYO_SDK_WIN32DLL_CREATETOOLHELP32SNAPSHOT_OFFSET UNITYSDK_OFFSET(0x13EDF9D0)
+#define MIHOYO_SDK_WIN32DLL_GETPROCESSMEMORYINFO_OFFSET UNITYSDK_OFFSET(0x13EDFB50)
+#define MIHOYO_SDK_WIN32DLL_OPENPROCESS_OFFSET UNITYSDK_OFFSET(0x13EDFDC0)
+#define MIHOYO_SDK_WIN32DLL_THREAD32FIRST_OFFSET UNITYSDK_OFFSET(0x13EDFCF0)
+#define MIHOYO_SDK_WIN32DLL_THREAD32NEXT_OFFSET UNITYSDK_OFFSET(0x13EDFC20)
+#define MIHOYO_SDK_WIN32DLL__CTOR_OFFSET UNITYSDK_OFFSET(0x13EDF9C0)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int Win32Dll_TypeDefinitionIndex = 44229;
+
+	class Win32Dll : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::IntPtr CreateToolhelp32Snapshot(::System::UInt32 A76A036667422A9C, ::System::UInt32 B81CED9B409D0AEA)
+		{
+			return ((::System::IntPtr(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_CREATETOOLHELP32SNAPSHOT_OFFSET))(A76A036667422A9C, B81CED9B409D0AEA);
+		}
+
+		static ::System::Boolean CloseHandle(::System::IntPtr ECB4A28FC57BB2B6)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_CLOSEHANDLE_OFFSET))(ECB4A28FC57BB2B6);
+		}
+
+		static ::System::Boolean GetProcessMemoryInfo(::System::IntPtr BA1367262EDA4AC5, ::MiHoYo::SDK::Win32Dll_PROCESS_MEMORY_COUNTERS& A3A8D26EB48D0032, ::System::UInt32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::MiHoYo::SDK::Win32Dll_PROCESS_MEMORY_COUNTERS&, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_GETPROCESSMEMORYINFO_OFFSET))(BA1367262EDA4AC5, A3A8D26EB48D0032, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Boolean Thread32Next(::System::IntPtr A636AE0EB3067608, ::MiHoYo::SDK::Win32Dll_THREADENTRY32& F1458DF222EE789D)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::MiHoYo::SDK::Win32Dll_THREADENTRY32&))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_THREAD32NEXT_OFFSET))(A636AE0EB3067608, F1458DF222EE789D);
+		}
+
+		static ::System::Boolean Thread32First(::System::IntPtr A636AE0EB3067608, ::MiHoYo::SDK::Win32Dll_THREADENTRY32& F1458DF222EE789D)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::MiHoYo::SDK::Win32Dll_THREADENTRY32&))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_THREAD32FIRST_OFFSET))(A636AE0EB3067608, F1458DF222EE789D);
+		}
+
+		static ::System::IntPtr OpenProcess(::System::UInt32 ECEA9D3F1E5C5E0E, ::System::Boolean F35FE1B942988CC2, ::System::Int32 A8954104235E713D)
+		{
+			return ((::System::IntPtr(*)(::System::UInt32, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN32DLL_OPENPROCESS_OFFSET))(ECEA9D3F1E5C5E0E, F35FE1B942988CC2, A8954104235E713D);
+		}
+	};
+}

@@ -1,0 +1,289 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf { template <typename T> class FieldCodec_1; }
+namespace Google::Protobuf::Collections { template <typename T> class RepeatedField_1; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace Proto { class OffsetPos2; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x64C0BC0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x64C13B0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CLEAR_OFFSET UNITYSDK_OFFSET(0x64C1020)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CLONE_OFFSET UNITYSDK_OFFSET(0x64C26E0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x64C27F0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x64C0C80)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_EQUALS_OFFSET UNITYSDK_OFFSET(0x64C2FF0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_CFGID_OFFSET UNITYSDK_OFFSET(0x64C29F0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x64C2CB0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0x64C1A00)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_FRUITITEMID_OFFSET UNITYSDK_OFFSET(0x64C2DD0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_FRUITNUM_OFFSET UNITYSDK_OFFSET(0x64C1A30)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_NPCCFGID_OFFSET UNITYSDK_OFFSET(0x64C0A30)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_OFFSETLIST_OFFSET UNITYSDK_OFFSET(0x64C3020)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_OFFSET_OFFSET UNITYSDK_OFFSET(0x64C2FE0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x64C18B0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SCENEENTITYCFGID_OFFSET UNITYSDK_OFFSET(0x64C1A20)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x64C18A0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SEEDCONFIGID_OFFSET UNITYSDK_OFFSET(0x64C2DE0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x64C2E10)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x64C2A00)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_ONCLONE_OFFSET UNITYSDK_OFFSET(0x64C1AF0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x64C12D0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x64C1C20)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x64C1EF0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x64C2BD0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_CFGID_OFFSET UNITYSDK_OFFSET(0x64C1EE0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0x64C1C10)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_FRUITITEMID_OFFSET UNITYSDK_OFFSET(0x64C0A20)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_FRUITNUM_OFFSET UNITYSDK_OFFSET(0x64C2DF0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_NPCCFGID_OFFSET UNITYSDK_OFFSET(0x64C3010)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_OFFSET_OFFSET UNITYSDK_OFFSET(0x64C3000)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SCENEENTITYCFGID_OFFSET UNITYSDK_OFFSET(0x64C0760)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SCENEID_OFFSET UNITYSDK_OFFSET(0x64C1A10)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SEEDCONFIGID_OFFSET UNITYSDK_OFFSET(0x64C0C70)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x64C1A40)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_WRITETO_OFFSET UNITYSDK_OFFSET(0x64C0A40)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x64C18F0)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x64C0950)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x64C0770)
+#define HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x64C2E00)
+
+namespace HYGProtoTool
+{
+	inline static constexpr unsigned int CreateGridEntityNearByEntity_TypeDefinitionIndex = 29819;
+
+	class CreateGridEntityNearByEntity : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::FieldCodec_1<::Proto::OffsetPos2*>** StaticGet__repeated_offsetList_codec()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::Proto::OffsetPos2*>**)Il2CppClass::FromTypeDefinitionIndex(CreateGridEntityNearByEntity_TypeDefinitionIndex)->GetStaticField(0x14390, 2);
+		}
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(CreateGridEntityNearByEntity_TypeDefinitionIndex)->GetStaticField(0x14398, 2);
+		}
+		::Google::Protobuf::Collections::RepeatedField_1<::Proto::OffsetPos2*>* offsetList_; // 0x20
+		::Proto::OffsetPos2* offset_; // 0x28
+		::System::UInt32 sceneEntityCfgId_; // 0x30
+		::System::UInt32 seedConfigId_; // 0x34
+		::System::UInt32 sceneId_; // 0x38
+		::System::UInt32 editorGuid_; // 0x3C
+		::System::UInt32 cfgId_; // 0x40
+		::System::UInt32 fruitNum_; // 0x44
+		::System::UInt32 npcCfgId_; // 0x48
+		::System::UInt32 fruitItemId_; // 0x4C
+
+		::System::Void _ctor(::HYGProtoTool::CreateGridEntityNearByEntity* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void set_SceneEntityCfgId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SCENEENTITYCFGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FruitItemId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_FRUITITEMID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_NpcCfgId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_NPCCFGID_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_SeedConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SEEDCONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::CreateGridEntityNearByEntity* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::CreateGridEntityNearByEntity*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::CreateGridEntityNearByEntity*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_SceneId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SCENEID_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_PARSER_OFFSET))();
+		}
+
+		::System::UInt32 get_EditorGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_EDITORGUID_OFFSET))(this);
+		}
+
+		::System::Void set_SceneId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_SCENEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_SceneEntityCfgId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SCENEENTITYCFGID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_FruitNum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_FRUITNUM_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::CreateGridEntityNearByEntity*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void set_EditorGuid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_EDITORGUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_CfgId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_CFGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::HYGProtoTool::CreateGridEntityNearByEntity* Clone()
+		{
+			return ((::HYGProtoTool::CreateGridEntityNearByEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CLONE_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::CreateGridEntityNearByEntity* CreateInstance()
+		{
+			return ((::HYGProtoTool::CreateGridEntityNearByEntity*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::UInt32 get_CfgId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_CFGID_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::UInt32 get_FruitItemId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_FRUITITEMID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_SeedConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_SEEDCONFIGID_OFFSET))(this);
+		}
+
+		::System::Void set_FruitNum(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_FRUITNUM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::CreateGridEntityNearByEntity* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Proto::OffsetPos2* get_Offset()
+		{
+			return ((::Proto::OffsetPos2*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_OFFSET_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::CreateGridEntityNearByEntity* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::CreateGridEntityNearByEntity*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_Offset(::Proto::OffsetPos2* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::OffsetPos2*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_OFFSET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcCfgId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_SET_NPCCFGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::Proto::OffsetPos2*>* get_OffsetList()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::Proto::OffsetPos2*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEGRIDENTITYNEARBYENTITY_GET_OFFSETLIST_OFFSET))(this);
+		}
+	};
+}

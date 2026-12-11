@@ -1,0 +1,119 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+
+namespace Amazon::S3 { class ChecksumAlgorithm; }
+namespace Amazon::S3::Model { class PublicAccessBlockConfiguration; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6C4610)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6C45B0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6C4600)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6C45F0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_PUBLICACCESSBLOCKCONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD6C45E0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6C4660)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETCHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6BAAF0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETCONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6C45C0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6BABA0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETPUBLICACCESSBLOCKCONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD6C4650)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6C4590)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6C4670)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6C45A0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6C4620)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_PUBLICACCESSBLOCKCONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD6C45D0)
+#define AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD6C4630)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int PutPublicAccessBlockRequest_TypeDefinitionIndex = 53168;
+
+	class PutPublicAccessBlockRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* bucketName; // 0x40
+		::System::String* expectedBucketOwner; // 0x48
+		::Amazon::S3::Model::PublicAccessBlockConfiguration* publicAccessBlockConfiguration; // 0x50
+		::System::String* contentMD5; // 0x58
+		::Amazon::S3::ChecksumAlgorithm* _checksumAlgorithm; // 0x60
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ContentMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_CONTENTMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::ChecksumAlgorithm* get_ChecksumAlgorithm()
+		{
+			return ((::Amazon::S3::ChecksumAlgorithm*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_CHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetContentMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETCONTENTMD5_OFFSET))(this);
+		}
+
+		::System::Void set_PublicAccessBlockConfiguration(::Amazon::S3::Model::PublicAccessBlockConfiguration* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::PublicAccessBlockConfiguration*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_PUBLICACCESSBLOCKCONFIGURATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::Model::PublicAccessBlockConfiguration* get_PublicAccessBlockConfiguration()
+		{
+			return ((::Amazon::S3::Model::PublicAccessBlockConfiguration*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_PUBLICACCESSBLOCKCONFIGURATION_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::String* get_ContentMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_CONTENTMD5_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETCHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetPublicAccessBlockConfiguration()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETPUBLICACCESSBLOCKCONFIGURATION_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumAlgorithm(::Amazon::S3::ChecksumAlgorithm* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumAlgorithm*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTPUBLICACCESSBLOCKREQUEST_SET_CHECKSUMALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

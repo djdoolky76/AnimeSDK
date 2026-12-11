@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/Internal/InternalConfiguration.h"
+
+namespace Amazon::Runtime::Internal::Util { class Logger; }
+namespace System { class String; }
+
+#define AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETCLIENTAPPIDENVIRONMENTVARIABLE_OFFSET UNITYSDK_OFFSET(0xD6620A0)
+#define AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETEC2METADATAENDPOINTENVIRONMENTVARIABLE_OFFSET UNITYSDK_OFFSET(0xD661D80)
+#define AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETENVIRONMENTVARIABLE_1_OFFSET UNITYSDK_OFFSET(0xD661EC0)
+#define AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_TRYGETENVIRONMENTVARIABLE_OFFSET UNITYSDK_OFFSET(0xD662290)
+#define AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION__CTOR_OFFSET UNITYSDK_OFFSET(0xD661BC0)
+
+namespace Amazon::Runtime::Internal
+{
+	inline static constexpr unsigned int EnvironmentVariableInternalConfiguration_TypeDefinitionIndex = 41612;
+
+	class EnvironmentVariableInternalConfiguration : public ::Amazon::Runtime::Internal::InternalConfiguration
+	{
+	public:
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_ENABLE_ENDPOINT_DISCOVERY; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_MAX_ATTEMPTS; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_RETRY_MODE; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_EC2_METADATA_SERVICE_ENDPOINT; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_EC2_METADATA_SERVICE_ENDPOINT_MODE; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_EC2_METADATA_V1_DISABLED; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_USE_DUALSTACK_ENDPOINT; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_USE_FIPS_ENDPOINT; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_IGNORE_CONFIGURED_ENDPOINT_URLS; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_DISABLE_REQUEST_COMPRESSION; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_REQUEST_MIN_COMPRESSION_SIZE_BYTES; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_SDK_UA_APP_ID; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARAIBLE_AWS_ACCOUNT_ID_ENDPOINT_MODE; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_REQUEST_CHECKSUM_CALCULATION; // 0x0
+		// static const ::System::String* ENVIRONMENT_VARIABLE_AWS_RESPONSE_CHECKSUM_VALIDATION; // 0x0
+		// static const ::System::Int32 AWS_SDK_UA_APP_ID_MAX_LENGTH = 0x32; // 0x0
+		::Amazon::Runtime::Internal::Util::Logger* _logger; // 0x78
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean TryGetEnvironmentVariable(::System::String* B27EA252EBA4C1F8, ::System::String*& E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::String*&))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_TRYGETENVIRONMENTVARIABLE_OFFSET))(this, B27EA252EBA4C1F8, E195662459BB85EA);
+		}
+
+		::System::String* GetEC2MetadataEndpointEnvironmentVariable()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETEC2METADATAENDPOINTENVIRONMENTVARIABLE_OFFSET))(this);
+		}
+
+		::System::String* GetClientAppIdEnvironmentVariable()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETCLIENTAPPIDENVIRONMENTVARIABLE_OFFSET))(this);
+		}
+
+		::System::Boolean GetEnvironmentVariable_1(::System::String* E72BDBB74FF9E4A2, ::System::Boolean B4A7C8BA7EECA1DB)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_ENVIRONMENTVARIABLEINTERNALCONFIGURATION_GETENVIRONMENTVARIABLE_1_OFFSET))(this, E72BDBB74FF9E4A2, B4A7C8BA7EECA1DB);
+		}
+	};
+}

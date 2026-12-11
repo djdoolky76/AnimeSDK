@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class F63EA244733699B3;
+
+#define MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xB28D730)
+#define MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_REGISTERDATASOURCE_OFFSET UNITYSDK_OFFSET(0xB28D860)
+#define MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_UNREGISTERDATASOURCE_OFFSET UNITYSDK_OFFSET(0xB28D9A0)
+#define MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xB28D720)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsSphereLandManagerUtil_TypeDefinitionIndex = 6883;
+
+	class CsSphereLandManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Void RegisterDataSource(::F63EA244733699B3* B618FC0ABB1D8BBF)
+		{
+			return ((::System::Void(*)(::F63EA244733699B3*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_REGISTERDATASOURCE_OFFSET))(B618FC0ABB1D8BBF);
+		}
+
+		static ::System::Void UnregisterDataSource(::F63EA244733699B3* B618FC0ABB1D8BBF, ::System::Boolean A9FD4BFED2EEC258)
+		{
+			return ((::System::Void(*)(::F63EA244733699B3*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPHERELANDMANAGERUTIL_UNREGISTERDATASOURCE_OFFSET))(B618FC0ABB1D8BBF, A9FD4BFED2EEC258);
+		}
+	};
+}

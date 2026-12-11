@@ -1,0 +1,155 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CriVip/NativePlayer_RendererResource.h"
+#include "unitysdk/CriVip/NativePlayer_RendererResource_RendererType.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+
+namespace CriVip { class FrameInfo; }
+namespace System { class Object; }
+namespace UnityEngine { class Material; }
+namespace UnityEngine { class Shader; }
+
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ATTACHTOPLAYER_OFFSET UNITYSDK_OFFSET(0x84782D0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_CONTINUEPREPARING_OFFSET UNITYSDK_OFFSET(0x8478150)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_CREATETEXTURE_OFFSET UNITYSDK_OFFSET(0x8478AA0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_DESTROYTEXTURES_OFFSET UNITYSDK_OFFSET(0x8478130)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_DESTROYTEXTURE_OFFSET UNITYSDK_OFFSET(0x8478EE0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GETRENDERERTYPE_OFFSET UNITYSDK_OFFSET(0x84793F0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GET_ISEDITOR_OFFSET UNITYSDK_OFFSET(0x8478090)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GET_NUMTEXTURESETS_OFFSET UNITYSDK_OFFSET(0x8477F70)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ISNEEDREBUILDTEXTURE_OFFSET UNITYSDK_OFFSET(0x84789C0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ISPREPARED_OFFSET UNITYSDK_OFFSET(0x8478140)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONDISPOSEMANAGED_OFFSET UNITYSDK_OFFSET(0x8478080)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONDISPOSEUNMANAGED_OFFSET UNITYSDK_OFFSET(0x84780A0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONPLAYERSTOPFORSEEK_OFFSET UNITYSDK_OFFSET(0x84782C0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_SETAPPLYTARGETALPHA_OFFSET UNITYSDK_OFFSET(0x8478160)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEFRAME_OFFSET UNITYSDK_OFFSET(0x8478470)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0x8478690)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEMOVIETEXTUREST_OFFSET UNITYSDK_OFFSET(0x8477F80)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATETEXTURES_OFFSET UNITYSDK_OFFSET(0x84792F0)
+#define CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT__CTOR_OFFSET UNITYSDK_OFFSET(0x8476CF0)
+
+namespace CriVip
+{
+	inline static constexpr unsigned int NativePlayer_RendererResourceEditorDefault_TypeDefinitionIndex = 46551;
+
+	class NativePlayer_RendererResourceEditorDefault : public ::CriVip::NativePlayer_RendererResource
+	{
+	public:
+		::UnityEngine::Material* currentMaterial; // 0x18
+		::UnityEngine::Shader* shader; // 0x20
+		::Il2CppArray<::System::Object*>* textureSet; // 0x28
+		::UnityEngine::Vector4 movieTextureST; // 0x30
+		::System::Boolean useUserShader; // 0x40
+		::System::Boolean areTexturesUpdated; // 0x41
+		::System::Boolean additive; // 0x42
+		::System::Boolean applyTargetAlpha; // 0x43
+		::System::Int32 height; // 0x44
+		::UnityEngine::Vector4 movieChromaTextureST; // 0x48
+		::System::Int32 widthHalf; // 0x58
+		::System::Int32 drawTextureSet; // 0x5C
+		::System::Int32 heightHalf; // 0x60
+		::System::Int32 dstBlendMode; // 0x64
+		::System::Boolean isFrameAvailable; // 0x68
+		::System::Byte _padding0[0x3];
+		::System::Int32 currentTextureSet; // 0x6C
+		::System::Int32 playerId; // 0x70
+		::System::Int32 srcBlendMode; // 0x74
+		::System::Int32 width; // 0x78
+
+		::System::Void _ctor(::System::Int32 AD040102897ED5CE, ::System::Boolean B37C6C1BC296251F, ::UnityEngine::Shader* FE66230C389912C3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean, ::UnityEngine::Shader*))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT__CTOR_OFFSET))(this, AD040102897ED5CE, B37C6C1BC296251F, FE66230C389912C3);
+		}
+
+		static ::System::Int32 get_NumTextureSets()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GET_NUMTEXTURESETS_OFFSET))();
+		}
+
+		::System::Void OnDisposeManaged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONDISPOSEMANAGED_OFFSET))(this);
+		}
+
+		static ::System::Boolean get_IsEditor()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GET_ISEDITOR_OFFSET))();
+		}
+
+		::System::Void OnDisposeUnmanaged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONDISPOSEUNMANAGED_OFFSET))(this);
+		}
+
+		::System::Boolean IsPrepared()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ISPREPARED_OFFSET))(this);
+		}
+
+		::System::Boolean ContinuePreparing()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_CONTINUEPREPARING_OFFSET))(this);
+		}
+
+		::System::Void SetApplyTargetAlpha(::System::Boolean BD376B44B1454F54)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_SETAPPLYTARGETALPHA_OFFSET))(this, BD376B44B1454F54);
+		}
+
+		::System::Boolean OnPlayerStopForSeek()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ONPLAYERSTOPFORSEEK_OFFSET))(this);
+		}
+
+		::System::Void AttachToPlayer(::System::Int32 AD040102897ED5CE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ATTACHTOPLAYER_OFFSET))(this, AD040102897ED5CE);
+		}
+
+		::System::Boolean UpdateFrame(::System::Int32 AD040102897ED5CE, ::CriVip::FrameInfo* A40D3180E21A22BE, ::System::Boolean& F7FFA56795CB5B78)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::CriVip::FrameInfo*, ::System::Boolean&))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEFRAME_OFFSET))(this, AD040102897ED5CE, A40D3180E21A22BE, F7FFA56795CB5B78);
+		}
+
+		::System::Boolean UpdateMaterial(::UnityEngine::Material* B81365029BF3C26C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEMATERIAL_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		::System::Void UpdateMovieTextureST(::System::Int32 BE440FA9DBA61CB9, ::System::Int32 B5B129A20C796F54)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATEMOVIETEXTUREST_OFFSET))(this, BE440FA9DBA61CB9, B5B129A20C796F54);
+		}
+
+		::System::Boolean IsNeedRebuildTexture(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::System::Int32 B3851F917B499A71)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_ISNEEDREBUILDTEXTURE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B3851F917B499A71);
+		}
+
+		::System::Void CreateTexture(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::System::Int32 B3851F917B499A71)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_CREATETEXTURE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B3851F917B499A71);
+		}
+
+		::System::Void DestroyTextures()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_DESTROYTEXTURES_OFFSET))(this);
+		}
+
+		::System::Void DestroyTexture(::System::Int32 B3851F917B499A71)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_DESTROYTEXTURE_OFFSET))(this, B3851F917B499A71);
+		}
+
+		::System::Void UpdateTextures()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_UPDATETEXTURES_OFFSET))(this);
+		}
+
+		::CriVip::NativePlayer_RendererResource_RendererType GetRendererType()
+		{
+			return ((::CriVip::NativePlayer_RendererResource_RendererType(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIVIP_NATIVEPLAYER_RENDERERRESOURCEEDITORDEFAULT_GETRENDERERTYPE_OFFSET))(this);
+		}
+	};
+}

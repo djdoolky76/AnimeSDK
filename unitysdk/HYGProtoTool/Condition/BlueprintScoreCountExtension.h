@@ -1,0 +1,171 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x8E09C10)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x8E09F90)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0x8E08ED0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0x8E09130)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8E093A0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x8E097D0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0x8E09DA0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_BLUEPRINTCONFIGID_OFFSET UNITYSDK_OFFSET(0x8E099C0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8E099D0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x8E09CC0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x8E0A0B0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x8E09DC0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0x8E09240)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8E094A0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x8E09010)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x8E095A0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8E09CF0)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_SET_BLUEPRINTCONFIGID_OFFSET UNITYSDK_OFFSET(0x8E09120)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8E08E20)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0x8E09A90)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0x8E09730)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x8E09580)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x8E09360)
+#define HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8E09DB0)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int BlueprintScoreCountExtension_TypeDefinitionIndex = 21386;
+
+	class BlueprintScoreCountExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(BlueprintScoreCountExtension_TypeDefinitionIndex)->GetStaticField(0x7DF8, 2);
+		}
+		::System::UInt32 blueprintConfigId_; // 0x20
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor(::HYGProtoTool::Condition::BlueprintScoreCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION__CTOR_1_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_BlueprintConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_SET_BLUEPRINTCONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BlueprintScoreCountExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintScoreCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::Condition::BlueprintScoreCountExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintScoreCountExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::BlueprintScoreCountExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::UInt32 get_BlueprintConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_BLUEPRINTCONFIGID_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::BlueprintScoreCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::BlueprintScoreCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::BlueprintScoreCountExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::BlueprintScoreCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::Condition::BlueprintScoreCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_BLUEPRINTSCORECOUNTEXTENSION_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+	};
+}

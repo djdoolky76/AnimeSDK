@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/Runtime/Serialization/StreamingContext.h"
+
+namespace Newtonsoft::Json::Serialization { class ErrorContext; }
+namespace System::Reflection { class MethodInfo; }
+
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONCONTRACT___C__DISPLAYCLASS58_0__CREATESERIALIZATIONERRORCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x143DF670)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONCONTRACT___C__DISPLAYCLASS58_0__CTOR_OFFSET UNITYSDK_OFFSET(0x143DE860)
+
+namespace Newtonsoft::Json::Serialization
+{
+	inline static constexpr unsigned int JsonContract___c__DisplayClass58_0_TypeDefinitionIndex = 55307;
+
+	class JsonContract___c__DisplayClass58_0 : public ::System::Object
+	{
+	public:
+		::System::Reflection::MethodInfo* callbackMethodInfo; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_SERIALIZATION_JSONCONTRACT___C__DISPLAYCLASS58_0__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _CreateSerializationErrorCallback_b__0(::System::Object* F16C4ECA8B1113D9, ::System::Runtime::Serialization::StreamingContext EFF8DE3240CAF48C, ::Newtonsoft::Json::Serialization::ErrorContext* E5F7E1561CD78669)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Runtime::Serialization::StreamingContext, ::Newtonsoft::Json::Serialization::ErrorContext*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_SERIALIZATION_JSONCONTRACT___C__DISPLAYCLASS58_0__CREATESERIALIZATIONERRORCALLBACK_B__0_OFFSET))(this, F16C4ECA8B1113D9, EFF8DE3240CAF48C, E5F7E1561CD78669);
+		}
+	};
+}

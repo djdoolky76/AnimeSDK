@@ -1,0 +1,133 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BCreatureTankCfg.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6E219B0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6E22180)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GETROWS_OFFSET UNITYSDK_OFFSET(0x6E224A0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET_ROWSLENGTH_OFFSET UNITYSDK_OFFSET(0x6E220A0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___BB_OFFSET UNITYSDK_OFFSET(0x6E21AD0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x6E22490)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6E21A50)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___POS_OFFSET UNITYSDK_OFFSET(0x6E220D0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ISMULTIMAP_OFFSET UNITYSDK_OFFSET(0x6E220E0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6E22250)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x6E21AE0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6E223C0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6E21D30)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ROWSBYKEY_OFFSET UNITYSDK_OFFSET(0x6E21BB0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ROWS_OFFSET UNITYSDK_OFFSET(0x6E21EA0)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6E21760)
+#define MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE___INIT_OFFSET UNITYSDK_OFFSET(0x6E218F0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BCreatureTankCfgTable_TypeDefinitionIndex = 34723;
+
+	struct alignas(4) BCreatureTankCfgTable
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		/*
+		::miHoYo::HYG::ExcelData::BCreatureTankCfgTable __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCreatureTankCfgTable(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCreatureTankCfgTable B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable, ::miHoYo::HYG::ExcelData::BCreatureTankCfgTable))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::miHoYo::HYG::ExcelData::BCreatureTankCfg RowsByKey(::System::UInt32 F91819856C862CCF)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCreatureTankCfg(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ROWSBYKEY_OFFSET))(this, F91819856C862CCF);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___INVALID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfgTable> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfgTable>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::miHoYo::HYG::ExcelData::BCreatureTankCfg Rows(::System::Int32 E529A3C82D2B0608)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCreatureTankCfg(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ROWS_OFFSET))(this, E529A3C82D2B0608);
+		}
+
+		::System::Int32 get_RowsLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET_ROWSLENGTH_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean IsMultiMap()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_ISMULTIMAP_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfgTable> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfgTable>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCreatureTankCfgTable B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCreatureTankCfgTable, ::miHoYo::HYG::ExcelData::BCreatureTankCfgTable))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfg>* GetRows()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::miHoYo::HYG::ExcelData::BCreatureTankCfg>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCREATURETANKCFGTABLE_GETROWS_OFFSET))(this);
+		}
+	};
+}

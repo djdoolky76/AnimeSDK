@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A5C9816B2A0C1341.h"
+#include "unitysdk/E4A25B992F484852.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define FE2487EDA150F10E_A4F867F0AE665D79_OFFSET UNITYSDK_OFFSET(0x679BD60)
+#define FE2487EDA150F10E_A90D75934349D706_OFFSET UNITYSDK_OFFSET(0x679A3E0)
+#define FE2487EDA150F10E_AC92A9D00DA9824D_OFFSET UNITYSDK_OFFSET(0x679AB70)
+#define FE2487EDA150F10E_B6207BABE572728D_OFFSET UNITYSDK_OFFSET(0x679B960)
+#define FE2487EDA150F10E_BA150B8C21E1FD39_OFFSET UNITYSDK_OFFSET(0x679B970)
+#define FE2487EDA150F10E__CCTOR_OFFSET UNITYSDK_OFFSET(0x679C170)
+#define FE2487EDA150F10E__CTOR_OFFSET UNITYSDK_OFFSET(0x679B950)
+
+inline static constexpr unsigned int FE2487EDA150F10E_TypeDefinitionIndex = 31591;
+
+class FE2487EDA150F10E
+{
+public:
+	static ::FE2487EDA150F10E** StaticGet_F8D7A7D9B4CE8287()
+	{
+		return (::FE2487EDA150F10E**)Il2CppClass::FromTypeDefinitionIndex(FE2487EDA150F10E_TypeDefinitionIndex)->GetStaticField(0x93C0, 2);
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FE2487EDA150F10E__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + FE2487EDA150F10E__CCTOR_OFFSET))();
+	}
+
+	::System::Void A90D75934349D706(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4, ::System::Int64& E195662459BB85EA, ::System::Boolean AC3D11E0BF43D5FE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::System::Int64&, ::System::Boolean))((::PBYTE)hIl2Cpp + FE2487EDA150F10E_A90D75934349D706_OFFSET))(this, B3A520062982CAA4, E195662459BB85EA, AC3D11E0BF43D5FE);
+	}
+
+	::System::Boolean AC92A9D00DA9824D(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Int64 ECDDFC3D05167075, ::E4A25B992F484852& FD4CDA86898B9264)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Int64, ::E4A25B992F484852&))((::PBYTE)hIl2Cpp + FE2487EDA150F10E_AC92A9D00DA9824D_OFFSET))(this, F54CE100B945EAEA, ECDDFC3D05167075, FD4CDA86898B9264);
+	}
+
+	::System::Int32 B6207BABE572728D()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FE2487EDA150F10E_B6207BABE572728D_OFFSET))(this);
+	}
+
+	::System::Void BA150B8C21E1FD39(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4, ::System::Int64 E195662459BB85EA, ::System::Boolean AAD91E54DAF8FD06)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::System::Int64, ::System::Boolean))((::PBYTE)hIl2Cpp + FE2487EDA150F10E_BA150B8C21E1FD39_OFFSET))(this, B3A520062982CAA4, E195662459BB85EA, AAD91E54DAF8FD06);
+	}
+
+	::System::Void A4F867F0AE665D79(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262, ::System::Int64& E195662459BB85EA, ::A5C9816B2A0C1341& FD4CDA86898B9264)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*, ::System::Int64&, ::A5C9816B2A0C1341&))((::PBYTE)hIl2Cpp + FE2487EDA150F10E_A4F867F0AE665D79_OFFSET))(this, B8025DF1FB0FB262, E195662459BB85EA, FD4CDA86898B9264);
+	}
+};

@@ -1,0 +1,131 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class IFormatProvider; }
+namespace System { class String; }
+namespace System::IO { class StringWriter; }
+
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_CREATESTRINGWRITER_OFFSET UNITYSDK_OFFSET(0x143FFD60)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ENDSWITH_OFFSET UNITYSDK_OFFSET(0x144118B0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_1_OFFSET UNITYSDK_OFFSET(0x143DCDC0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_2_OFFSET UNITYSDK_OFFSET(0x143F61B0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_3_OFFSET UNITYSDK_OFFSET(0x143EEBD0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_4_OFFSET UNITYSDK_OFFSET(0x143F5FA0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_OFFSET UNITYSDK_OFFSET(0x14428590)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_INDEXOF_OFFSET UNITYSDK_OFFSET(0x144081A0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISHIGHSURROGATE_OFFSET UNITYSDK_OFFSET(0x14428A70)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISLOWSURROGATE_OFFSET UNITYSDK_OFFSET(0x14428F70)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISNULLOREMPTY_OFFSET UNITYSDK_OFFSET(0x143E22E0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_STARTSWITH_OFFSET UNITYSDK_OFFSET(0x143E97C0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOCAMELCASE_OFFSET UNITYSDK_OFFSET(0x144285F0)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOCHARASUNICODE_OFFSET UNITYSDK_OFFSET(0x14401220)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOKEBABCASE_OFFSET UNITYSDK_OFFSET(0x14428F90)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOLOWER_OFFSET UNITYSDK_OFFSET(0x14428A60)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOSEPARATEDCASE_OFFSET UNITYSDK_OFFSET(0x14428A80)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOSNAKECASE_OFFSET UNITYSDK_OFFSET(0x14428F80)
+#define NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TRIM_OFFSET UNITYSDK_OFFSET(0x14428E00)
+
+namespace Newtonsoft::Json::Utilities
+{
+	inline static constexpr unsigned int StringUtils_TypeDefinitionIndex = 55458;
+
+	class StringUtils : public ::System::Object
+	{
+	public:
+		static ::System::String* FormatWith(::System::String* FE25F91B8C8E97FF, ::System::IFormatProvider* B6C1F58957DAAAF5, ::Il2CppArray<::System::Object*>* B16B01AD73B7A9C7)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::IFormatProvider*, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_OFFSET))(FE25F91B8C8E97FF, B6C1F58957DAAAF5, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int32 IndexOf(::System::String* F26414C46C419C55, ::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_INDEXOF_OFFSET))(F26414C46C419C55, A9CF98C4ADA39894);
+		}
+
+		static ::System::String* FormatWith_1(::System::String* FE25F91B8C8E97FF, ::System::IFormatProvider* B6C1F58957DAAAF5, ::System::Object* F5A81944913D1A65)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::IFormatProvider*, ::System::Object*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_1_OFFSET))(FE25F91B8C8E97FF, B6C1F58957DAAAF5, F5A81944913D1A65);
+		}
+
+		static ::System::Boolean EndsWith(::System::String* FF234AD3F764F6AB, ::System::Char E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ENDSWITH_OFFSET))(FF234AD3F764F6AB, E195662459BB85EA);
+		}
+
+		static ::System::String* ToCamelCase(::System::String* F26414C46C419C55)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOCAMELCASE_OFFSET))(F26414C46C419C55);
+		}
+
+		static ::System::String* FormatWith_2(::System::String* FE25F91B8C8E97FF, ::System::IFormatProvider* B6C1F58957DAAAF5, ::System::Object* F5A81944913D1A65, ::System::Object* FB604118208BF797, ::System::Object* EC4B10177A612A06)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::IFormatProvider*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_2_OFFSET))(FE25F91B8C8E97FF, B6C1F58957DAAAF5, F5A81944913D1A65, FB604118208BF797, EC4B10177A612A06);
+		}
+
+		static ::System::String* FormatWith_3(::System::String* FE25F91B8C8E97FF, ::System::IFormatProvider* B6C1F58957DAAAF5, ::System::Object* F5A81944913D1A65, ::System::Object* FB604118208BF797)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::IFormatProvider*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_3_OFFSET))(FE25F91B8C8E97FF, B6C1F58957DAAAF5, F5A81944913D1A65, FB604118208BF797);
+		}
+
+		static ::System::Void ToCharAsUnicode(::System::Char A9CF98C4ADA39894, ::Il2CppArray<::System::Char>* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::System::Char, ::Il2CppArray<::System::Char>*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOCHARASUNICODE_OFFSET))(A9CF98C4ADA39894, BB05D173188559F3);
+		}
+
+		static ::System::Boolean IsHighSurrogate(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISHIGHSURROGATE_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::Boolean IsNullOrEmpty(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISNULLOREMPTY_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Char ToLower(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Char(*)(::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOLOWER_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::String* FormatWith_4(::System::String* FE25F91B8C8E97FF, ::System::IFormatProvider* B6C1F58957DAAAF5, ::System::Object* F5A81944913D1A65, ::System::Object* FB604118208BF797, ::System::Object* EC4B10177A612A06, ::System::Object* BE32C012FAEE7077)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::IFormatProvider*, ::System::Object*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_FORMATWITH_4_OFFSET))(FE25F91B8C8E97FF, B6C1F58957DAAAF5, F5A81944913D1A65, FB604118208BF797, EC4B10177A612A06, BE32C012FAEE7077);
+		}
+
+		static ::System::Boolean StartsWith(::System::String* FF234AD3F764F6AB, ::System::Char E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_STARTSWITH_OFFSET))(FF234AD3F764F6AB, E195662459BB85EA);
+		}
+
+		static ::System::String* ToSeparatedCase(::System::String* F26414C46C419C55, ::System::Char E4ED45A279B62AB2)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOSEPARATEDCASE_OFFSET))(F26414C46C419C55, E4ED45A279B62AB2);
+		}
+
+		static ::System::String* Trim(::System::String* F26414C46C419C55, ::System::Int32 BE821AEA28752116, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TRIM_OFFSET))(F26414C46C419C55, BE821AEA28752116, A766843D968F3F74);
+		}
+
+		static ::System::Boolean IsLowSurrogate(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_ISLOWSURROGATE_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::String* ToSnakeCase(::System::String* F26414C46C419C55)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOSNAKECASE_OFFSET))(F26414C46C419C55);
+		}
+
+		static ::System::IO::StringWriter* CreateStringWriter(::System::Int32 FA172B34FBD2D791)
+		{
+			return ((::System::IO::StringWriter*(*)(::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_CREATESTRINGWRITER_OFFSET))(FA172B34FBD2D791);
+		}
+
+		static ::System::String* ToKebabCase(::System::String* F26414C46C419C55)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_STRINGUTILS_TOKEBABCASE_OFFSET))(F26414C46C419C55);
+		}
+	};
+}

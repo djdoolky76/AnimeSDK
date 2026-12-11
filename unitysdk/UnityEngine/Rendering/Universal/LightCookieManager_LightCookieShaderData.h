@@ -1,0 +1,102 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/LightCookieManager_ShaderBitArray.h"
+#include "unitysdk/UnityEngine/Matrix4x4.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+
+namespace UnityEngine { class ComputeBuffer; }
+namespace UnityEngine::Rendering { class CommandBuffer; }
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_CLEAR_1_OFFSET UNITYSDK_OFFSET(0x14D58EC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_CLEAR_OFFSET UNITYSDK_OFFSET(0x14D57E20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14D57F20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_ATLASUVRECTS_OFFSET UNITYSDK_OFFSET(0x14D58E80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_COOKIEENABLEBITS_OFFSET UNITYSDK_OFFSET(0x14D58E70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_ISUPLOADED_OFFSET UNITYSDK_OFFSET(0x14D58EA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_LIGHTTYPES_OFFSET UNITYSDK_OFFSET(0x14D58E90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_WORLDTOLIGHTS_OFFSET UNITYSDK_OFFSET(0x14D58E60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_RESIZE_OFFSET UNITYSDK_OFFSET(0x14D56070)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_SET_ISUPLOADED_OFFSET UNITYSDK_OFFSET(0x14D58EB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_UPLOAD_OFFSET UNITYSDK_OFFSET(0x14D562B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14D56EE0)
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int LightCookieManager_LightCookieShaderData_TypeDefinitionIndex = 47414;
+
+	class LightCookieManager_LightCookieShaderData : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::UnityEngine::Matrix4x4>* m_WorldToLightCpuData; // 0x10
+		::UnityEngine::ComputeBuffer* m_AtlasUVRectBuffer; // 0x18
+		::UnityEngine::ComputeBuffer* m_WorldToLightBuffer; // 0x20
+		::Il2CppArray<::System::Single>* m_LightTypeCpuData; // 0x28
+		::Il2CppArray<::UnityEngine::Vector4>* m_AtlasUVRectCpuData; // 0x30
+		::UnityEngine::ComputeBuffer* m_LightTypeBuffer; // 0x38
+		::UnityEngine::Rendering::Universal::LightCookieManager_ShaderBitArray m_CookieEnableBitsCpuData; // 0x40
+		::System::Int32 m_Size; // 0x48
+		::System::Boolean m_UseStructuredBuffer; // 0x4C
+		::System::Boolean _isUploaded_k__BackingField; // 0x4D
+
+		::System::Void _ctor(::System::Int32 F0C4195D45FF4AC5, ::System::Boolean A9A33243854F4407)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA__CTOR_OFFSET))(this, F0C4195D45FF4AC5, A9A33243854F4407);
+		}
+
+		::Il2CppArray<::UnityEngine::Matrix4x4>* get_worldToLights()
+		{
+			return ((::Il2CppArray<::UnityEngine::Matrix4x4>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_WORLDTOLIGHTS_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::LightCookieManager_ShaderBitArray get_cookieEnableBits()
+		{
+			return ((::UnityEngine::Rendering::Universal::LightCookieManager_ShaderBitArray(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_COOKIEENABLEBITS_OFFSET))(this);
+		}
+
+		::Il2CppArray<::UnityEngine::Vector4>* get_atlasUVRects()
+		{
+			return ((::Il2CppArray<::UnityEngine::Vector4>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_ATLASUVRECTS_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Single>* get_lightTypes()
+		{
+			return ((::Il2CppArray<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_LIGHTTYPES_OFFSET))(this);
+		}
+
+		::System::Boolean get_isUploaded()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_GET_ISUPLOADED_OFFSET))(this);
+		}
+
+		::System::Void set_isUploaded(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_SET_ISUPLOADED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void Resize(::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_RESIZE_OFFSET))(this, F0C4195D45FF4AC5);
+		}
+
+		::System::Void Upload(::UnityEngine::Rendering::CommandBuffer* BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::CommandBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_UPLOAD_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void Clear(::UnityEngine::Rendering::CommandBuffer* BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::CommandBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_CLEAR_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void Clear_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_LIGHTCOOKIEMANAGER_LIGHTCOOKIESHADERDATA_CLEAR_1_OFFSET))(this);
+		}
+	};
+}

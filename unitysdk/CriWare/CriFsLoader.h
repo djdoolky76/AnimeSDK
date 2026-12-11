@@ -1,0 +1,154 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CriWare/CriDisposable.h"
+#include "unitysdk/CriWare/CriFsLoader_Status.h"
+#include "unitysdk/System/Runtime/InteropServices/GCHandle.h"
+
+namespace CriWare { class CriFsBinder; }
+namespace System { class String; }
+
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_CREATE_OFFSET UNITYSDK_OFFSET(0xD8EC950)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_DECOMPRESSDATA_OFFSET UNITYSDK_OFFSET(0xD8EC5C0)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_DESTROY_OFFSET UNITYSDK_OFFSET(0xD8ED3D0)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_GETSTATUS_OFFSET UNITYSDK_OFFSET(0xD8ECAD0)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADBYID_OFFSET UNITYSDK_OFFSET(0xD8ECB50)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADWITHOUTDECOMPRESSIONBYID_OFFSET UNITYSDK_OFFSET(0xD8ECD20)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADWITHOUTDECOMPRESSION_OFFSET UNITYSDK_OFFSET(0xD8EC660)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_LOAD_OFFSET UNITYSDK_OFFSET(0xD8ED1D0)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_SETREADUNITSIZE_OFFSET UNITYSDK_OFFSET(0xD8ECA50)
+#define CRIWARE_CRIFSLOADER_CRIFSLOADER_STOP_OFFSET UNITYSDK_OFFSET(0xD8ED450)
+#define CRIWARE_CRIFSLOADER_DECOMPRESSDATA_OFFSET UNITYSDK_OFFSET(0xD8EC4D0)
+#define CRIWARE_CRIFSLOADER_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0xD8ECF80)
+#define CRIWARE_CRIFSLOADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD8ECF20)
+#define CRIWARE_CRIFSLOADER_FINALIZE_OFFSET UNITYSDK_OFFSET(0xD8ED0D0)
+#define CRIWARE_CRIFSLOADER_GETSTATUS_OFFSET UNITYSDK_OFFSET(0xD8ECDE0)
+#define CRIWARE_CRIFSLOADER_LOADBYID_OFFSET UNITYSDK_OFFSET(0xD8ED4D0)
+#define CRIWARE_CRIFSLOADER_LOADWITHOUTDECOMPRESSIONBYID_OFFSET UNITYSDK_OFFSET(0xD8ECC10)
+#define CRIWARE_CRIFSLOADER_LOADWITHOUTDECOMPRESSION_OFFSET UNITYSDK_OFFSET(0xD8ED2B0)
+#define CRIWARE_CRIFSLOADER_LOAD_OFFSET UNITYSDK_OFFSET(0xD8ED5E0)
+#define CRIWARE_CRIFSLOADER_SETREADUNITSIZE_OFFSET UNITYSDK_OFFSET(0xD8EC9D0)
+#define CRIWARE_CRIFSLOADER_STOP_OFFSET UNITYSDK_OFFSET(0xD8ED700)
+#define CRIWARE_CRIFSLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0xD8EC740)
+
+namespace CriWare
+{
+	inline static constexpr unsigned int CriFsLoader_TypeDefinitionIndex = 57250;
+
+	class CriFsLoader : public ::CriWare::CriDisposable
+	{
+	public:
+		::System::Runtime::InteropServices::GCHandle srcGch; // 0x20
+		::System::Runtime::InteropServices::GCHandle dstGch; // 0x28
+		::System::IntPtr handle; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void DecompressData(::System::Int64 F7370FBA077CE29C, ::Il2CppArray<::System::Byte>* B85F8CF976611E16, ::System::Int64 A61A3F9B1B541F3C, ::Il2CppArray<::System::Byte>* E3853DBA381B55F2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64, ::Il2CppArray<::System::Byte>*, ::System::Int64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_DECOMPRESSDATA_OFFSET))(this, F7370FBA077CE29C, B85F8CF976611E16, A61A3F9B1B541F3C, E3853DBA381B55F2);
+		}
+
+		static ::System::Int32 criFsLoader_LoadWithoutDecompression(::System::IntPtr BD0655FBA11007E5, ::System::IntPtr F1A182D74335DC43, ::System::String* F3750C4E81B54C2E, ::System::Int64 A9B543FB0CE9D405, ::System::Int64 EF702DC426703B20, ::System::IntPtr BB05D173188559F3, ::System::Int64 E1AB996D5C319D1B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::String*, ::System::Int64, ::System::Int64, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADWITHOUTDECOMPRESSION_OFFSET))(BD0655FBA11007E5, F1A182D74335DC43, F3750C4E81B54C2E, A9B543FB0CE9D405, EF702DC426703B20, BB05D173188559F3, E1AB996D5C319D1B);
+		}
+
+		::System::Void SetReadUnitSize(::System::Int32 F0A3B7634BBD0775)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_SETREADUNITSIZE_OFFSET))(this, F0A3B7634BBD0775);
+		}
+
+		static ::System::Int32 criFsLoader_DecompressData(::System::IntPtr BD0655FBA11007E5, ::System::IntPtr FB7E3A88246FD4A5, ::System::Int64 AA7A542D51BF3CE0, ::System::IntPtr A096B8638B8E9B9C, ::System::Int64 BB04C2C34D6810A6)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::Int64, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_DECOMPRESSDATA_OFFSET))(BD0655FBA11007E5, FB7E3A88246FD4A5, AA7A542D51BF3CE0, A096B8638B8E9B9C, BB04C2C34D6810A6);
+		}
+
+		static ::System::Int32 criFsLoader_GetStatus(::System::IntPtr BD0655FBA11007E5, ::CriWare::CriFsLoader_Status& B2712A33F3B58580)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::CriWare::CriFsLoader_Status&))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_GETSTATUS_OFFSET))(BD0655FBA11007E5, B2712A33F3B58580);
+		}
+
+		static ::System::Int32 criFsLoader_LoadById(::System::IntPtr BD0655FBA11007E5, ::System::IntPtr F1A182D74335DC43, ::System::Int32 F91819856C862CCF, ::System::Int64 A9B543FB0CE9D405, ::System::Int64 EF702DC426703B20, ::System::IntPtr BB05D173188559F3, ::System::Int64 E1AB996D5C319D1B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::Int32, ::System::Int64, ::System::Int64, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADBYID_OFFSET))(BD0655FBA11007E5, F1A182D74335DC43, F91819856C862CCF, A9B543FB0CE9D405, EF702DC426703B20, BB05D173188559F3, E1AB996D5C319D1B);
+		}
+
+		::System::Void LoadWithoutDecompressionById(::CriWare::CriFsBinder* F1A182D74335DC43, ::System::Int32 F91819856C862CCF, ::System::Int64 B26361C4FE52E218, ::System::Int64 F122C405523582E6, ::Il2CppArray<::System::Byte>* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::CriWare::CriFsBinder*, ::System::Int32, ::System::Int64, ::System::Int64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_LOADWITHOUTDECOMPRESSIONBYID_OFFSET))(this, F1A182D74335DC43, F91819856C862CCF, B26361C4FE52E218, F122C405523582E6, BB05D173188559F3);
+		}
+
+		::CriWare::CriFsLoader_Status GetStatus()
+		{
+			return ((::CriWare::CriFsLoader_Status(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_GETSTATUS_OFFSET))(this);
+		}
+
+		static ::System::Int32 criFsLoader_LoadWithoutDecompressionById(::System::IntPtr BD0655FBA11007E5, ::System::IntPtr F1A182D74335DC43, ::System::Int32 F91819856C862CCF, ::System::Int64 A9B543FB0CE9D405, ::System::Int64 EF702DC426703B20, ::System::IntPtr BB05D173188559F3, ::System::Int64 E1AB996D5C319D1B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::Int32, ::System::Int64, ::System::Int64, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_LOADWITHOUTDECOMPRESSIONBYID_OFFSET))(BD0655FBA11007E5, F1A182D74335DC43, F91819856C862CCF, A9B543FB0CE9D405, EF702DC426703B20, BB05D173188559F3, E1AB996D5C319D1B);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void Finalize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_FINALIZE_OFFSET))(this);
+		}
+
+		static ::System::Int32 criFsLoader_Load(::System::IntPtr BD0655FBA11007E5, ::System::IntPtr F1A182D74335DC43, ::System::String* F3750C4E81B54C2E, ::System::Int64 A9B543FB0CE9D405, ::System::Int64 EF702DC426703B20, ::System::IntPtr BB05D173188559F3, ::System::Int64 E1AB996D5C319D1B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::String*, ::System::Int64, ::System::Int64, ::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_LOAD_OFFSET))(BD0655FBA11007E5, F1A182D74335DC43, F3750C4E81B54C2E, A9B543FB0CE9D405, EF702DC426703B20, BB05D173188559F3, E1AB996D5C319D1B);
+		}
+
+		::System::Void LoadWithoutDecompression(::CriWare::CriFsBinder* F1A182D74335DC43, ::System::String* F3750C4E81B54C2E, ::System::Int64 B26361C4FE52E218, ::System::Int64 F122C405523582E6, ::Il2CppArray<::System::Byte>* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::CriWare::CriFsBinder*, ::System::String*, ::System::Int64, ::System::Int64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_LOADWITHOUTDECOMPRESSION_OFFSET))(this, F1A182D74335DC43, F3750C4E81B54C2E, B26361C4FE52E218, F122C405523582E6, BB05D173188559F3);
+		}
+
+		static ::System::Int32 criFsLoader_Destroy(::System::IntPtr BD0655FBA11007E5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_DESTROY_OFFSET))(BD0655FBA11007E5);
+		}
+
+		static ::System::Int32 criFsLoader_Stop(::System::IntPtr BD0655FBA11007E5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_STOP_OFFSET))(BD0655FBA11007E5);
+		}
+
+		::System::Void LoadById(::CriWare::CriFsBinder* F1A182D74335DC43, ::System::Int32 F91819856C862CCF, ::System::Int64 B26361C4FE52E218, ::System::Int64 F122C405523582E6, ::Il2CppArray<::System::Byte>* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::CriWare::CriFsBinder*, ::System::Int32, ::System::Int64, ::System::Int64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_LOADBYID_OFFSET))(this, F1A182D74335DC43, F91819856C862CCF, B26361C4FE52E218, F122C405523582E6, BB05D173188559F3);
+		}
+
+		static ::System::Int32 criFsLoader_Create(::System::IntPtr& BD0655FBA11007E5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr&))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_CREATE_OFFSET))(BD0655FBA11007E5);
+		}
+
+		::System::Void Load(::CriWare::CriFsBinder* F1A182D74335DC43, ::System::String* F3750C4E81B54C2E, ::System::Int64 B26361C4FE52E218, ::System::Int64 F122C405523582E6, ::Il2CppArray<::System::Byte>* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::CriWare::CriFsBinder*, ::System::String*, ::System::Int64, ::System::Int64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_LOAD_OFFSET))(this, F1A182D74335DC43, F3750C4E81B54C2E, B26361C4FE52E218, F122C405523582E6, BB05D173188559F3);
+		}
+
+		static ::System::Int32 criFsLoader_SetReadUnitSize(::System::IntPtr BD0655FBA11007E5, ::System::Int64 F0A3B7634BBD0775)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int64))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_CRIFSLOADER_SETREADUNITSIZE_OFFSET))(BD0655FBA11007E5, F0A3B7634BBD0775);
+		}
+
+		::System::Void Stop()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_STOP_OFFSET))(this);
+		}
+
+		::System::Void Dispose_1(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADER_DISPOSE_1_OFFSET))(this, F11C664A89D48698);
+		}
+	};
+}

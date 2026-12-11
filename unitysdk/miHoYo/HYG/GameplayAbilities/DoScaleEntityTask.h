@@ -1,0 +1,168 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/DoScaleEntityTask_EaseType.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTask.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTaskDeactivationReason.h"
+#include "unitysdk/BCD90F8D9F27B09A.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+class AF2008D5CF2D06C9;
+namespace System::Collections { class IEnumerator; }
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_APPLYEASING_OFFSET UNITYSDK_OFFSET(0xC765BA0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_APPLYSCALE_OFFSET UNITYSDK_OFFSET(0xC7661F0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_BOUNCEEASE_OFFSET UNITYSDK_OFFSET(0xC765A30)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xC7663E0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ELASTICEASE_OFFSET UNITYSDK_OFFSET(0xC765340)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GENDELTA_OFFSET UNITYSDK_OFFSET(0xC7650D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GETCURRENTSCALE_OFFSET UNITYSDK_OFFSET(0xC766490)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GET_ONCOMPLETE_OFFSET UNITYSDK_OFFSET(0xC765070)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GET_ONEND_OFFSET UNITYSDK_OFFSET(0xC765010)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ISSCALING_OFFSET UNITYSDK_OFFSET(0xC766070)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xC765FB0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ONACTIVATE_OFFSET UNITYSDK_OFFSET(0xC766140)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xC765840)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_RESETSTATE_OFFSET UNITYSDK_OFFSET(0xC764DC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_SCALECOROUTINE_OFFSET UNITYSDK_OFFSET(0xC764F50)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xC765290)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_STARTSCALEANIMATION_OFFSET UNITYSDK_OFFSET(0xC7654D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK__CTOR_OFFSET UNITYSDK_OFFSET(0xC7659D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xC765B90)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0xC766110)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xC765FA0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xC764F40)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int DoScaleEntityTask_TypeDefinitionIndex = 14086;
+
+	class DoScaleEntityTask : public ::miHoYo::HYG::GameplayTasks::GameplayTask
+	{
+	public:
+		::AF2008D5CF2D06C9* _onEnd; // 0x30
+		::AF2008D5CF2D06C9* _onComplete; // 0x38
+		::System::Single duration; // 0x40
+		::miHoYo::HYG::GameplayAbilities::DoScaleEntityTask_EaseType easeType; // 0x44
+		::System::Single fromScale; // 0x48
+		::System::Int32 _scaleCoroutine; // 0x4C
+		::System::Boolean fromCurrentScale; // 0x50
+		::System::Boolean _isScaling; // 0x51
+		::System::Byte _padding0[0x2];
+		::System::Single _startScale; // 0x54
+		::miHoYo::HYG::Entities::Entity targetEntity; // 0x58
+		::System::Single _currentScale; // 0x68
+		::System::Single targetScale; // 0x6C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ResetState()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_RESETSTATE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Collections::IEnumerator* ScaleCoroutine()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_SCALECOROUTINE_OFFSET))(this);
+		}
+
+		::BCD90F8D9F27B09A get_OnEnd()
+		{
+			return ((::BCD90F8D9F27B09A(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GET_ONEND_OFFSET))(this);
+		}
+
+		::BCD90F8D9F27B09A get_OnComplete()
+		{
+			return ((::BCD90F8D9F27B09A(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GET_ONCOMPLETE_OFFSET))(this);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Single ElasticEase(::System::Single E3528DD04464D710)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ELASTICEASE_OFFSET))(this, E3528DD04464D710);
+		}
+
+		::System::Void StartScaleAnimation()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_STARTSCALEANIMATION_OFFSET))(this);
+		}
+
+		::System::Void OnDeactivate(::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ONDEACTIVATE_OFFSET))(this, ABF0A19B81CAB3C5);
+		}
+
+		::System::Single BounceEase(::System::Single E3528DD04464D710)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_BOUNCEEASE_OFFSET))(this, E3528DD04464D710);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Single ApplyEasing(::System::Single E3528DD04464D710, ::miHoYo::HYG::GameplayAbilities::DoScaleEntityTask_EaseType A301B254E19913A3)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::miHoYo::HYG::GameplayAbilities::DoScaleEntityTask_EaseType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_APPLYEASING_OFFSET))(this, E3528DD04464D710, A301B254E19913A3);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Boolean IsScaling()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ISSCALING_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void OnActivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_ONACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void ApplyScale(::System::Single BE6B880A8A179B1B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_APPLYSCALE_OFFSET))(this, BE6B880A8A179B1B);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Single GetCurrentScale()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_DOSCALEENTITYTASK_GETCURRENTSCALE_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+namespace System { class String; }
+
+#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPINTRINSICCASTTYPEATTRIBUTE_SET_NATIVETYPE_OFFSET UNITYSDK_OFFSET(0x15026550)
+#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPINTRINSICCASTTYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x15026560)
+
+namespace Unity::IL2CPP::CompilerServices
+{
+	inline static constexpr unsigned int Il2CppIntrinsicCastTypeAttribute_TypeDefinitionIndex = 51925;
+
+	class Il2CppIntrinsicCastTypeAttribute : public ::System::Attribute
+	{
+	public:
+		::System::String* _NativeType_k__BackingField; // 0x10
+
+		::System::Void _ctor(::System::String* A886CF1833911FB9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITY_IL2CPP_COMPILERSERVICES_IL2CPPINTRINSICCASTTYPEATTRIBUTE__CTOR_OFFSET))(this, A886CF1833911FB9);
+		}
+
+		::System::Void set_NativeType(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITY_IL2CPP_COMPILERSERVICES_IL2CPPINTRINSICCASTTYPEATTRIBUTE_SET_NATIVETYPE_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

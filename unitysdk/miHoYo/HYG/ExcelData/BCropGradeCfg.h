@@ -1,0 +1,278 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5BF70)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EXTRARANKWEIGHTLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5CB80)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EXTRARANKWEIGHTLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5C950)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6A5C470)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x6A5ADC0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ALIENWEIGHT_OFFSET UNITYSDK_OFFSET(0x6A5C540)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_EXTRARANKWEIGHTLIST_OFFSET UNITYSDK_OFFSET(0x6A5C680)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GIANTWEIGHT_OFFSET UNITYSDK_OFFSET(0x6A5C100)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEINDEXPOLICY_OFFSET UNITYSDK_OFFSET(0x6A5C840)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEINDEX_OFFSET UNITYSDK_OFFSET(0x6A5BB50)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEOPERATOR_OFFSET UNITYSDK_OFFSET(0x6A5B340)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x6A5AF10)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_INSECTPOINT_OFFSET UNITYSDK_OFFSET(0x6A5C5E0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ISNECESSARYFORGIANT_OFFSET UNITYSDK_OFFSET(0x6A5B110)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ISNECESSARYFORKING_OFFSET UNITYSDK_OFFSET(0x6A5C1A0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_KINGWEIGHT_OFFSET UNITYSDK_OFFSET(0x6A5C790)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_PARAMSTR_OFFSET UNITYSDK_OFFSET(0x6A5CB40)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_QUANTITYPOINT_OFFSET UNITYSDK_OFFSET(0x6A5AFB0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_RANKPOINT_OFFSET UNITYSDK_OFFSET(0x6A5BAB0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_SELFCONDITION_OFFSET UNITYSDK_OFFSET(0x6A5CD70)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x6A5C940)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5C830)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6A5B380)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x6A5BD00)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEXPOLICY_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5B530)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEXPOLICY_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5C880)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEX_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5BD10)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEX_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5CCB0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEOPERATOR_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5CA10)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEOPERATOR_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5B1B0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6A5C300)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x6A5B270)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6A5C6C0)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6A5BB90)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_PARAMSTR_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5B400)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_PARAMSTR_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5C240)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_SELFCONDITION_EQUALS_OFFSET UNITYSDK_OFFSET(0x6A5BE40)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_SELFCONDITION_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6A5B050)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6A5B920)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___INIT_OFFSET UNITYSDK_OFFSET(0x6A5C040)
+#define MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x6A5B660)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BCropGradeCfg_TypeDefinitionIndex = 33014;
+
+	struct alignas(4) BCropGradeCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Int32 get_quantitypoint()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_QUANTITYPOINT_OFFSET))(this);
+		}
+
+		::System::Boolean selfcondition_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_SELFCONDITION_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_isnecessaryforgiant()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ISNECESSARYFORGIANT_OFFSET))(this);
+		}
+
+		::System::Boolean gradeoperator_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEOPERATOR_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BCropGradeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCropGradeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCropGradeCfg, ::miHoYo::HYG::ExcelData::BCropGradeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_gradeoperator()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEOPERATOR_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean paramstr_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_PARAMSTR_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean gradeindexpolicy_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEXPOLICY_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BCropGradeCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCropGradeCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Int32 get_rankpoint()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_RANKPOINT_OFFSET))(this);
+		}
+
+		::System::String* get_gradeindex()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEINDEX_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BCropGradeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCropGradeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCropGradeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCropGradeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean gradeindex_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEX_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean selfcondition_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_SELFCONDITION_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BCropGradeCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BCropGradeCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Int32 get_giantweight()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GIANTWEIGHT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_isnecessaryforking()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ISNECESSARYFORKING_OFFSET))(this);
+		}
+
+		::System::Boolean paramstr_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_PARAMSTR_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BCropGradeCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCropGradeCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCropGradeCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BCropGradeCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Int32 get_alienweight()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_ALIENWEIGHT_OFFSET))(this);
+		}
+
+		::System::Int32 get_insectpoint()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_INSECTPOINT_OFFSET))(this);
+		}
+
+		::System::String* get_extrarankweightlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_EXTRARANKWEIGHTLIST_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BCropGradeCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BCropGradeCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BCropGradeCfg, ::miHoYo::HYG::ExcelData::BCropGradeCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_kingweight()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_KINGWEIGHT_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::String* get_gradeindexpolicy()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_GRADEINDEXPOLICY_OFFSET))(this);
+		}
+
+		::System::Boolean gradeindexpolicy_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEXPOLICY_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean extrarankweightlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EXTRARANKWEIGHTLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean gradeoperator_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEOPERATOR_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_paramstr()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_PARAMSTR_OFFSET))(this);
+		}
+
+		::System::Boolean extrarankweightlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_EXTRARANKWEIGHTLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean gradeindex_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GRADEINDEX_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_selfcondition()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCROPGRADECFG_GET_SELFCONDITION_OFFSET))(this);
+		}
+	};
+}

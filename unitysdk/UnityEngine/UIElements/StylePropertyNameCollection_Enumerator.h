@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/UIElements/StylePropertyName.h"
+
+namespace System { class Object; }
+
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x151B9860)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x151B97F0)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x151B9760)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x151B9850)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x151B9800)
+#define UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x151B96D0)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int StylePropertyNameCollection_Enumerator_TypeDefinitionIndex = 48512;
+
+	struct alignas(8) StylePropertyNameCollection_Enumerator
+	{
+		::System::Object* m_Enumerator; // 0x10
+
+		::System::Void _ctor(::System::Object* EEE233DF2B159D6B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR__CTOR_OFFSET))(this, EEE233DF2B159D6B);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_MOVENEXT_OFFSET))(this);
+		}
+
+		::UnityEngine::UIElements::StylePropertyName get_Current()
+		{
+			return ((::UnityEngine::UIElements::StylePropertyName(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_STYLEPROPERTYNAMECOLLECTION_ENUMERATOR_DISPOSE_OFFSET))(this);
+		}
+	};
+}

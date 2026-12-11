@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class F0C8BF79E83793D8;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define F2387A7C05ECFD5B_BA549BE5ADD61C9E__CTOR_OFFSET UNITYSDK_OFFSET(0x145A2DE0)
+
+inline static constexpr unsigned int F2387A7C05ECFD5B_BA549BE5ADD61C9E_TypeDefinitionIndex = 55021;
+
+class F2387A7C05ECFD5B_BA549BE5ADD61C9E : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::System::Object*>* E5FFD912608F88D5; // 0x10
+	::F2387A7C05ECFD5B_BA549BE5ADD61C9E* A80CEB9816C1918D; // 0x18
+	::F0C8BF79E83793D8* EDD50BA680F29FFC; // 0x20
+	::System::Int32 FFB86C725ABFD310; // 0x28
+	::System::Int32 B973BED23CE36160; // 0x2C
+
+	::System::Void _ctor(::F0C8BF79E83793D8* E9F4670E528A9D98, ::System::Int32 BE821AEA28752116, ::F2387A7C05ECFD5B_BA549BE5ADD61C9E* EF161BAA3C9EB0E2)
+	{
+		return ((::System::Void(*)(::PVOID, ::F0C8BF79E83793D8*, ::System::Int32, ::F2387A7C05ECFD5B_BA549BE5ADD61C9E*))((::PBYTE)hIl2Cpp + F2387A7C05ECFD5B_BA549BE5ADD61C9E__CTOR_OFFSET))(this, E9F4670E528A9D98, BE821AEA28752116, EF161BAA3C9EB0E2);
+	}
+};

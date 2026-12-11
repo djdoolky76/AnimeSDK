@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B0C15D335FC8D8ED.h"
+
+class EADD547BFCB0537C;
+namespace miHoYo::HYG::LevelFlow { class CfgFlowBase; }
+
+#define B3F085F569981C0F_BB9B9FC7EE8992F7_OFFSET UNITYSDK_OFFSET(0xBAA54F0)
+#define B3F085F569981C0F_F5D837E72102428B_OFFSET UNITYSDK_OFFSET(0xBAA5420)
+#define B3F085F569981C0F__CTOR_OFFSET UNITYSDK_OFFSET(0xBAA5410)
+
+inline static constexpr unsigned int B3F085F569981C0F_TypeDefinitionIndex = 9803;
+
+class B3F085F569981C0F : public ::B0C15D335FC8D8ED
+{
+public:
+	::System::Void _ctor(::miHoYo::HYG::LevelFlow::CfgFlowBase* A9FF222B598023D1, ::EADD547BFCB0537C* B809A3C0F078FED2)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::LevelFlow::CfgFlowBase*, ::EADD547BFCB0537C*))((::PBYTE)hIl2Cpp + B3F085F569981C0F__CTOR_OFFSET))(this, A9FF222B598023D1, B809A3C0F078FED2);
+	}
+
+	::System::Void F5D837E72102428B(::System::Int32 E91F01FEA1CA6C2C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + B3F085F569981C0F_F5D837E72102428B_OFFSET))(this, E91F01FEA1CA6C2C);
+	}
+
+	::System::Void BB9B9FC7EE8992F7(::System::Int32 BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + B3F085F569981C0F_BB9B9FC7EE8992F7_OFFSET))(this, BB578268137759BE);
+	}
+};

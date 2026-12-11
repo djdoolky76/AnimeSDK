@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLBlockInfo.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLEndInfo.h"
+
+class F74A3FA348029E26;
+namespace System { class Action; }
+
+#define F74A3FA348029E26_E4F94BFFC76084F1_EF5CB61127D01E64_OFFSET UNITYSDK_OFFSET(0x8EAA8A0)
+#define F74A3FA348029E26_E4F94BFFC76084F1_FDC802D590FDB75B_OFFSET UNITYSDK_OFFSET(0x8EAA850)
+#define F74A3FA348029E26_E4F94BFFC76084F1__CTOR_OFFSET UNITYSDK_OFFSET(0x8EAA4A0)
+
+inline static constexpr unsigned int F74A3FA348029E26_E4F94BFFC76084F1_TypeDefinitionIndex = 21662;
+
+class F74A3FA348029E26_E4F94BFFC76084F1 : public ::System::Object
+{
+public:
+	::F74A3FA348029E26* BC616BB28EA26010; // 0x10
+	::System::Action* E75A9DFA70ED8BE3; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F74A3FA348029E26_E4F94BFFC76084F1__CTOR_OFFSET))(this);
+	}
+
+	::System::Void FDC802D590FDB75B(::System::UInt64 FFBE49A82BA1ACC4, ::miHoYo::HYG::ATL::ATLBlockInfo E964CBD06976B19C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::miHoYo::HYG::ATL::ATLBlockInfo))((::PBYTE)hIl2Cpp + F74A3FA348029E26_E4F94BFFC76084F1_FDC802D590FDB75B_OFFSET))(this, FFBE49A82BA1ACC4, E964CBD06976B19C);
+	}
+
+	::System::Void EF5CB61127D01E64(::miHoYo::HYG::ATL::ATLEndInfo FFBE49A82BA1ACC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::ATL::ATLEndInfo))((::PBYTE)hIl2Cpp + F74A3FA348029E26_E4F94BFFC76084F1_EF5CB61127D01E64_OFFSET))(this, FFBE49A82BA1ACC4);
+	}
+};

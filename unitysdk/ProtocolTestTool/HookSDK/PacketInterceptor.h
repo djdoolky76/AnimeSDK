@@ -1,0 +1,265 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ProtocolTestTool/HookSDK/Models/PacketDirection.h"
+#include "unitysdk/ProtocolTestTool/HookSDK/PacketInterceptor_ReceiveDelayAction.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/BD61BA4E647DFE93.h"
+#include "unitysdk/System/Nullable_1.h"
+
+class E34A69A088F0FC5A;
+class F0DEC767047ED33D;
+namespace BC377341F8DB492E { class BF841C36B149767F; }
+namespace ProtocolTestTool::HookSDK { class MockEngine; }
+namespace ProtocolTestTool::HookSDK { class TestServerClient; }
+namespace ProtocolTestTool::HookSDK::Models { class CommandMessage; }
+namespace ProtocolTestTool::HookSDK::Models { class PacketInfo; }
+namespace System { class String; }
+namespace System { template <typename T> class Func_1; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class Queue_1; }
+
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_APPLYCUSTOMHEADIFNEEDED_OFFSET UNITYSDK_OFFSET(0xB1B9260)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DELAYRECEIVEANDUPLOAD_OFFSET UNITYSDK_OFFSET(0xB1BB780)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DELAYSEND_OFFSET UNITYSDK_OFFSET(0xB1C08B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DISPATCHINJECTEDPACKET_OFFSET UNITYSDK_OFFSET(0xB1BD790)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GETBODYBYTES_OFFSET UNITYSDK_OFFSET(0xB1BF5B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GETRECEIVEDELAYACTION_OFFSET UNITYSDK_OFFSET(0xB1BB580)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GET_ISENABLED_OFFSET UNITYSDK_OFFSET(0xB1B9AD0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLECLEARMOCKCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BCD70)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLECOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BB8D0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYCLEARCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BD3E0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYREMOVECOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BD1B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYSETCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BCF40)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEMOCKCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BC960)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEPUSHCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BC5C0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLERESENDCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BC110)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLESENDCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1BC1C0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HOOKRECEIVEHANDLER_OFFSET UNITYSDK_OFFSET(0xB1BDD40)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xB1BFE10)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ISHOOKVALID_OFFSET UNITYSDK_OFFSET(0xB1BFB20)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_NORMALIZEDIRECTION_OFFSET UNITYSDK_OFFSET(0xB1BFA20)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xB1BFC60)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONPACKETRECEIVED_OFFSET UNITYSDK_OFFSET(0xB1B94C0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONPACKETSEND_OFFSET UNITYSDK_OFFSET(0xB1C09C0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_PARSEPACKET_1_OFFSET UNITYSDK_OFFSET(0xB1B9B30)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_PARSEPACKET_OFFSET UNITYSDK_OFFSET(0xB1BDF20)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REGISTERCOMMANDHANDLERS_OFFSET UNITYSDK_OFFSET(0xB1BF850)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REHOOK_OFFSET UNITYSDK_OFFSET(0xB1BDB30)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REMOVEDELAYRULE_OFFSET UNITYSDK_OFFSET(0xB1BF6D0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_SETDELAYRULE_OFFSET UNITYSDK_OFFSET(0xB1C00A0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_SET_ISENABLED_OFFSET UNITYSDK_OFFSET(0xB1BF9B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMCOMMAND_OFFSET UNITYSDK_OFFSET(0xB1B8880)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMHEX_OFFSET UNITYSDK_OFFSET(0xB1B8FF0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMJSON_OFFSET UNITYSDK_OFFSET(0xB1B89F0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYGETDELAY_OFFSET UNITYSDK_OFFSET(0xB1BFF70)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYHANDLESENDDELAY_OFFSET UNITYSDK_OFFSET(0xB1C03B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_UPDATECLIENT_OFFSET UNITYSDK_OFFSET(0xB1BD9B0)
+#define PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR__CTOR_OFFSET UNITYSDK_OFFSET(0xB1C0250)
+
+namespace ProtocolTestTool::HookSDK
+{
+	inline static constexpr unsigned int PacketInterceptor_TypeDefinitionIndex = 6592;
+
+	class PacketInterceptor : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::E34A69A088F0FC5A* _originalClient; // 0x20
+		::BC377341F8DB492E::BF841C36B149767F* _originalOnPacketStruct; // 0x28
+		::ProtocolTestTool::HookSDK::TestServerClient* _testServerClient; // 0x30
+		::ProtocolTestTool::HookSDK::MockEngine* _mockEngine; // 0x38
+		::System::Collections::Generic::HashSet_1<::System::Int32>* _parseFailedCmdIds; // 0x40
+		::System::Collections::Generic::Queue_1<::System::Int32>* _toolSendPendingCmdIds; // 0x48
+		::System::Boolean _isToolSendContext; // 0x50
+		::System::Byte _padding0[0x7];
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* _delayClientToServer; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* _delayServerToClient; // 0x60
+		::System::Boolean _isInitialized; // 0x68
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean TryBuildPacketFromCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1, ::F0DEC767047ED33D*& B6CE35BBFE411141, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*, ::F0DEC767047ED33D*&, ::System::String*&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMCOMMAND_OFFSET))(this, A1EA4D8F84478ED1, B6CE35BBFE411141, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TryBuildPacketFromJson(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1, ::F0DEC767047ED33D*& B6CE35BBFE411141, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*, ::F0DEC767047ED33D*&, ::System::String*&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMJSON_OFFSET))(this, A1EA4D8F84478ED1, B6CE35BBFE411141, BF2D9C596B514F72);
+		}
+
+		::System::Boolean OnPacketReceived(::BD61BA4E647DFE93 B6CE35BBFE411141)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::BD61BA4E647DFE93))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONPACKETRECEIVED_OFFSET))(this, B6CE35BBFE411141);
+		}
+
+		::System::Void HandleCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLECOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Void ApplyCustomHeadIfNeeded(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1, ::F0DEC767047ED33D* B6CE35BBFE411141, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*, ::F0DEC767047ED33D*, ::System::String*&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_APPLYCUSTOMHEADIFNEEDED_OFFSET))(this, A1EA4D8F84478ED1, B6CE35BBFE411141, BF2D9C596B514F72);
+		}
+
+		::System::Boolean get_IsEnabled()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GET_ISENABLED_OFFSET))(this);
+		}
+
+		static ::System::Void DispatchInjectedPacket(::F0DEC767047ED33D* B6CE35BBFE411141)
+		{
+			return ((::System::Void(*)(::F0DEC767047ED33D*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DISPATCHINJECTEDPACKET_OFFSET))(B6CE35BBFE411141);
+		}
+
+		::System::Void UpdateClient(::E34A69A088F0FC5A* BBEC68D804580E1E)
+		{
+			return ((::System::Void(*)(::PVOID, ::E34A69A088F0FC5A*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_UPDATECLIENT_OFFSET))(this, BBEC68D804580E1E);
+		}
+
+		::ProtocolTestTool::HookSDK::Models::PacketInfo* ParsePacket(::F0DEC767047ED33D* B6CE35BBFE411141, ::ProtocolTestTool::HookSDK::Models::PacketDirection EB43923D60F530A4)
+		{
+			return ((::ProtocolTestTool::HookSDK::Models::PacketInfo*(*)(::PVOID, ::F0DEC767047ED33D*, ::ProtocolTestTool::HookSDK::Models::PacketDirection))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_PARSEPACKET_OFFSET))(this, B6CE35BBFE411141, EB43923D60F530A4);
+		}
+
+		::System::Void RemoveDelayRule(::ProtocolTestTool::HookSDK::Models::PacketDirection EB43923D60F530A4, ::System::Int32 BEB3EB1483920924)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::PacketDirection, ::System::Int32))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REMOVEDELAYRULE_OFFSET))(this, EB43923D60F530A4, BEB3EB1483920924);
+		}
+
+		::System::Void HandleResendCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLERESENDCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Void HandleSendCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLESENDCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Void RegisterCommandHandlers()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REGISTERCOMMANDHANDLERS_OFFSET))(this);
+		}
+
+		::System::Void set_IsEnabled(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_SET_ISENABLED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HandleDelayRemoveCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYREMOVECOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		static ::Il2CppArray<::System::Byte>* GetBodyBytes(::F0DEC767047ED33D* B6CE35BBFE411141)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::F0DEC767047ED33D*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GETBODYBYTES_OFFSET))(B6CE35BBFE411141);
+		}
+
+		::System::Nullable_1<::ProtocolTestTool::HookSDK::Models::PacketDirection> NormalizeDirection(::System::Int32 EB43923D60F530A4)
+		{
+			return ((::System::Nullable_1<::ProtocolTestTool::HookSDK::Models::PacketDirection>(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_NORMALIZEDIRECTION_OFFSET))(this, EB43923D60F530A4);
+		}
+
+		::System::Void HookReceiveHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HOOKRECEIVEHANDLER_OFFSET))(this);
+		}
+
+		::System::Boolean IsHookValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ISHOOKVALID_OFFSET))(this);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void ReHook()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_REHOOK_OFFSET))(this);
+		}
+
+		::System::Void HandleClearMockCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLECLEARMOCKCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Void Initialize(::E34A69A088F0FC5A* BE7004F1B335E218, ::ProtocolTestTool::HookSDK::TestServerClient* E7EE145A96D4EC8A, ::ProtocolTestTool::HookSDK::MockEngine* A3C58CA83E0023B4)
+		{
+			return ((::System::Void(*)(::PVOID, ::E34A69A088F0FC5A*, ::ProtocolTestTool::HookSDK::TestServerClient*, ::ProtocolTestTool::HookSDK::MockEngine*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_INITIALIZE_OFFSET))(this, BE7004F1B335E218, E7EE145A96D4EC8A, A3C58CA83E0023B4);
+		}
+
+		::System::Collections::IEnumerator* DelayReceiveAndUpload(::System::Single F9ECB18276E254E1, ::BD61BA4E647DFE93 B6CE35BBFE411141, ::ProtocolTestTool::HookSDK::Models::PacketInfo* B71B8E9CFED4AEFD)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Single, ::BD61BA4E647DFE93, ::ProtocolTestTool::HookSDK::Models::PacketInfo*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DELAYRECEIVEANDUPLOAD_OFFSET))(this, F9ECB18276E254E1, B6CE35BBFE411141, B71B8E9CFED4AEFD);
+		}
+
+		::ProtocolTestTool::HookSDK::PacketInterceptor_ReceiveDelayAction GetReceiveDelayAction(::System::Int32 BEB3EB1483920924, ::System::Single& F9ECB18276E254E1)
+		{
+			return ((::ProtocolTestTool::HookSDK::PacketInterceptor_ReceiveDelayAction(*)(::PVOID, ::System::Int32, ::System::Single&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_GETRECEIVEDELAYACTION_OFFSET))(this, BEB3EB1483920924, F9ECB18276E254E1);
+		}
+
+		::System::Void SetDelayRule(::ProtocolTestTool::HookSDK::Models::PacketDirection EB43923D60F530A4, ::System::Int32 BEB3EB1483920924, ::System::Single F9ECB18276E254E1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::PacketDirection, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_SETDELAYRULE_OFFSET))(this, EB43923D60F530A4, BEB3EB1483920924, F9ECB18276E254E1);
+		}
+
+		::System::Void HandleMockCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEMOCKCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Void HandleDelaySetCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYSETCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::ProtocolTestTool::HookSDK::Models::PacketInfo* ParsePacket_1(::BD61BA4E647DFE93 B6CE35BBFE411141, ::ProtocolTestTool::HookSDK::Models::PacketDirection EB43923D60F530A4)
+		{
+			return ((::ProtocolTestTool::HookSDK::Models::PacketInfo*(*)(::PVOID, ::BD61BA4E647DFE93, ::ProtocolTestTool::HookSDK::Models::PacketDirection))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_PARSEPACKET_1_OFFSET))(this, B6CE35BBFE411141, EB43923D60F530A4);
+		}
+
+		::System::Boolean TryHandleSendDelay(::F0DEC767047ED33D* B6CE35BBFE411141, ::System::Func_1<::System::Boolean>* E1BE7AB76D7B9891)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::F0DEC767047ED33D*, ::System::Func_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYHANDLESENDDELAY_OFFSET))(this, B6CE35BBFE411141, E1BE7AB76D7B9891);
+		}
+
+		::System::Void OnPacketSend(::F0DEC767047ED33D* B6CE35BBFE411141)
+		{
+			return ((::System::Void(*)(::PVOID, ::F0DEC767047ED33D*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_ONPACKETSEND_OFFSET))(this, B6CE35BBFE411141);
+		}
+
+		::System::Void HandlePushCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEPUSHCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+
+		::System::Boolean TryBuildPacketFromHex(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1, ::F0DEC767047ED33D*& B6CE35BBFE411141, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*, ::F0DEC767047ED33D*&, ::System::String*&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYBUILDPACKETFROMHEX_OFFSET))(this, A1EA4D8F84478ED1, B6CE35BBFE411141, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TryGetDelay(::ProtocolTestTool::HookSDK::Models::PacketDirection EB43923D60F530A4, ::System::Int32 BEB3EB1483920924, ::System::Single& F9ECB18276E254E1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::PacketDirection, ::System::Int32, ::System::Single&))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_TRYGETDELAY_OFFSET))(this, EB43923D60F530A4, BEB3EB1483920924, F9ECB18276E254E1);
+		}
+
+		::System::Collections::IEnumerator* DelaySend(::System::Single F9ECB18276E254E1, ::System::Func_1<::System::Boolean>* E1BE7AB76D7B9891, ::System::Int32 BEB3EB1483920924)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Single, ::System::Func_1<::System::Boolean>*, ::System::Int32))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_DELAYSEND_OFFSET))(this, F9ECB18276E254E1, E1BE7AB76D7B9891, BEB3EB1483920924);
+		}
+
+		::System::Void HandleDelayClearCommand(::ProtocolTestTool::HookSDK::Models::CommandMessage* A1EA4D8F84478ED1)
+		{
+			return ((::System::Void(*)(::PVOID, ::ProtocolTestTool::HookSDK::Models::CommandMessage*))((::PBYTE)hIl2Cpp + PROTOCOLTESTTOOL_HOOKSDK_PACKETINTERCEPTOR_HANDLEDELAYCLEARCOMMAND_OFFSET))(this, A1EA4D8F84478ED1);
+		}
+	};
+}

@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/FD9BFB33736BB40D.h"
+
+namespace miHoYo::HYG::UGC::Region { class Region; }
+
+#define A7EEA6181762B52D_A7AD1C96B837BD55_OFFSET UNITYSDK_OFFSET(0xD206F90)
+#define A7EEA6181762B52D_BBC7E6278DF71DE0_OFFSET UNITYSDK_OFFSET(0xD206DB0)
+#define A7EEA6181762B52D_F4B9F41B68E4F3BE_OFFSET UNITYSDK_OFFSET(0xD206E70)
+#define A7EEA6181762B52D__CTOR_OFFSET UNITYSDK_OFFSET(0xD206DA0)
+
+inline static constexpr unsigned int A7EEA6181762B52D_TypeDefinitionIndex = 17620;
+
+class A7EEA6181762B52D : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A7EEA6181762B52D__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BBC7E6278DF71DE0(::miHoYo::HYG::UGC::Region::Region* A222199C001ABD4D, ::FD9BFB33736BB40D& AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::Region::Region*, ::FD9BFB33736BB40D&))((::PBYTE)hIl2Cpp + A7EEA6181762B52D_BBC7E6278DF71DE0_OFFSET))(this, A222199C001ABD4D, AB86B43DFE29D347);
+	}
+
+	::System::Void A7AD1C96B837BD55(::miHoYo::HYG::UGC::Region::Region* A222199C001ABD4D)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::Region::Region*))((::PBYTE)hIl2Cpp + A7EEA6181762B52D_A7AD1C96B837BD55_OFFSET))(this, A222199C001ABD4D);
+	}
+
+	::System::Void F4B9F41B68E4F3BE(::miHoYo::HYG::UGC::Region::Region* A222199C001ABD4D, ::FD9BFB33736BB40D& AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::Region::Region*, ::FD9BFB33736BB40D&))((::PBYTE)hIl2Cpp + A7EEA6181762B52D_F4B9F41B68E4F3BE_OFFSET))(this, A222199C001ABD4D, AB86B43DFE29D347);
+	}
+};

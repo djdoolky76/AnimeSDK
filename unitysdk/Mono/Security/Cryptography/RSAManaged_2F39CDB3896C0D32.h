@@ -1,0 +1,110 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Security/Cryptography/RSA.h"
+#include "unitysdk/System/Security/Cryptography/RSAParameters.h"
+
+namespace Mono::Math { class BigInteger_821B0E592E34FD96; }
+namespace Mono::Security::Cryptography { class RSAManaged_2F39CDB3896C0D32_KeyGeneratedEventHandler; }
+namespace System { class String; }
+
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_DECRYPTVALUE_OFFSET UNITYSDK_OFFSET(0x14137E30)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14137500)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_ENCRYPTVALUE_OFFSET UNITYSDK_OFFSET(0x14138910)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_EXPORTPARAMETERS_OFFSET UNITYSDK_OFFSET(0x14136D10)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_FINALIZE_OFFSET UNITYSDK_OFFSET(0x14138AD0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GENERATEKEYPAIR_OFFSET UNITYSDK_OFFSET(0x14136FE0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GETPADDEDVALUE_OFFSET UNITYSDK_OFFSET(0x14137480)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GET_KEYSIZE_OFFSET UNITYSDK_OFFSET(0x14138B40)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GET_PUBLICONLY_OFFSET UNITYSDK_OFFSET(0x141383B0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_IMPORTPARAMETERS_OFFSET UNITYSDK_OFFSET(0x14137980)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_TOXMLSTRING_OFFSET UNITYSDK_OFFSET(0x141383F0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1412FF20)
+#define MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32__CTOR_OFFSET UNITYSDK_OFFSET(0x14137900)
+
+namespace Mono::Security::Cryptography
+{
+	inline static constexpr unsigned int RSAManaged_2F39CDB3896C0D32_TypeDefinitionIndex = 58991;
+
+	class RSAManaged_2F39CDB3896C0D32 : public ::System::Security::Cryptography::RSA
+	{
+	public:
+		::Mono::Math::BigInteger_821B0E592E34FD96* dp; // 0x20
+		::Mono::Security::Cryptography::RSAManaged_2F39CDB3896C0D32_KeyGeneratedEventHandler* KeyGenerated; // 0x28
+		::Mono::Math::BigInteger_821B0E592E34FD96* q; // 0x30
+		::Mono::Math::BigInteger_821B0E592E34FD96* e; // 0x38
+		::Mono::Math::BigInteger_821B0E592E34FD96* p; // 0x40
+		::Mono::Math::BigInteger_821B0E592E34FD96* qInv; // 0x48
+		::Mono::Math::BigInteger_821B0E592E34FD96* n; // 0x50
+		::Mono::Math::BigInteger_821B0E592E34FD96* dq; // 0x58
+		::Mono::Math::BigInteger_821B0E592E34FD96* d; // 0x60
+		::System::Boolean keyBlinding; // 0x68
+		::System::Boolean keypairGenerated; // 0x69
+		::System::Boolean m_disposed; // 0x6A
+		::System::Boolean isCRTpossible; // 0x6B
+
+		::System::Void _ctor(::System::Int32 FF7745840AD0F297)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32__CTOR_OFFSET))(this, FF7745840AD0F297);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Security::Cryptography::RSAParameters ExportParameters(::System::Boolean A7C48507265A7F63)
+		{
+			return ((::System::Security::Cryptography::RSAParameters(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_EXPORTPARAMETERS_OFFSET))(this, A7C48507265A7F63);
+		}
+
+		::System::Void Dispose(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_DISPOSE_OFFSET))(this, F11C664A89D48698);
+		}
+
+		::System::Void ImportParameters(::System::Security::Cryptography::RSAParameters ADEAA7EFA6EC9F9F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Security::Cryptography::RSAParameters))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_IMPORTPARAMETERS_OFFSET))(this, ADEAA7EFA6EC9F9F);
+		}
+
+		::Il2CppArray<::System::Byte>* DecryptValue(::Il2CppArray<::System::Byte>* B58190FA35C7C5EF)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_DECRYPTVALUE_OFFSET))(this, B58190FA35C7C5EF);
+		}
+
+		::System::String* ToXmlString(::System::Boolean A7C48507265A7F63)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_TOXMLSTRING_OFFSET))(this, A7C48507265A7F63);
+		}
+
+		::System::Void GenerateKeyPair()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GENERATEKEYPAIR_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* EncryptValue(::Il2CppArray<::System::Byte>* B58190FA35C7C5EF)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_ENCRYPTVALUE_OFFSET))(this, B58190FA35C7C5EF);
+		}
+
+		::System::Void Finalize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_FINALIZE_OFFSET))(this);
+		}
+
+		::System::Int32 get_KeySize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GET_KEYSIZE_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* GetPaddedValue(::Mono::Math::BigInteger_821B0E592E34FD96* E195662459BB85EA, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Mono::Math::BigInteger_821B0E592E34FD96*, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GETPADDEDVALUE_OFFSET))(this, E195662459BB85EA, A766843D968F3F74);
+		}
+
+		::System::Boolean get_PublicOnly()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_RSAMANAGED_2F39CDB3896C0D32_GET_PUBLICONLY_OFFSET))(this);
+		}
+	};
+}

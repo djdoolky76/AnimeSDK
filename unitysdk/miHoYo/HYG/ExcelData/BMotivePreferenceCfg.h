@@ -1,0 +1,212 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x64B7AC0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x64B69F0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x64B7190)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETSUBKEY_OFFSET UNITYSDK_OFFSET(0x64B6AC0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND1_OFFSET UNITYSDK_OFFSET(0x64B7B90)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND2_OFFSET UNITYSDK_OFFSET(0x64B74E0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND3_OFFSET UNITYSDK_OFFSET(0x64B7C30)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND4_OFFSET UNITYSDK_OFFSET(0x64B7960)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND5_OFFSET UNITYSDK_OFFSET(0x64B6950)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND6_OFFSET UNITYSDK_OFFSET(0x64B78C0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND7_OFFSET UNITYSDK_OFFSET(0x64B7780)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND8_OFFSET UNITYSDK_OFFSET(0x64B7820)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_GOALINDEX_OFFSET UNITYSDK_OFFSET(0x64B6C10)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_GOALTYPE_OFFSET UNITYSDK_OFFSET(0x64B8060)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x64B70F0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x64B6CB0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x64B7CD0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x64B7460)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x64B72E0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GOALTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x64B7650)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GOALTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x64B8410)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x64B84D0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x64B8340)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x64B7580)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x64B72F0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x64B6F60)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___INIT_OFFSET UNITYSDK_OFFSET(0x64B7A00)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x64B7CE0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x64B6CC0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x64B80A0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BMotivePreferenceCfg_TypeDefinitionIndex = 29794;
+
+	struct alignas(4) BMotivePreferenceCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Single get_friend5()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND5_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetSubKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETSUBKEY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___BB_OFFSET))(this);
+		}
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___POS_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotivePreferenceCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotivePreferenceCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_goalindex()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_GOALINDEX_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Single get_friend2()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND2_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMotivePreferenceCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg, ::miHoYo::HYG::ExcelData::BMotivePreferenceCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean goaltype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GOALTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Single get_friend7()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND7_OFFSET))(this);
+		}
+
+		::System::Single get_friend8()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND8_OFFSET))(this);
+		}
+
+		::System::Single get_friend6()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND6_OFFSET))(this);
+		}
+
+		::System::Single get_friend4()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND4_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BMotivePreferenceCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMotivePreferenceCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Single get_friend1()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND1_OFFSET))(this);
+		}
+
+		::System::Single get_friend3()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_FRIEND3_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BMotivePreferenceCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::System::UInt32 ED551406831D13B7, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMotivePreferenceCfg(*)(::System::Int32, ::System::UInt32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, ED551406831D13B7, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::String* get_goaltype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_GOALTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_npcid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMotivePreferenceCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg, ::miHoYo::HYG::ExcelData::BMotivePreferenceCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean goaltype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_GOALTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotivePreferenceCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotivePreferenceCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotivePreferenceCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVEPREFERENCECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+	};
+}

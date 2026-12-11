@@ -1,0 +1,18 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+#define UNITYENGINE_UI_COROUTINETWEEN_COLORTWEEN_COLORTWEENCALLBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x15188220)
+
+namespace UnityEngine::UI::CoroutineTween
+{
+	inline static constexpr unsigned int ColorTween_ColorTweenCallback_TypeDefinitionIndex = 57680;
+
+	class ColorTween_ColorTweenCallback
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UI_COROUTINETWEEN_COLORTWEEN_COLORTWEENCALLBACK__CTOR_OFFSET))(this);
+		}
+	};
+}

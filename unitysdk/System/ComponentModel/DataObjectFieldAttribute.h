@@ -1,0 +1,80 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+namespace System { class Object; }
+
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_EQUALS_OFFSET UNITYSDK_OFFSET(0x149EE290)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x149EE230)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_ISIDENTITY_OFFSET UNITYSDK_OFFSET(0x149EE200)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_ISNULLABLE_OFFSET UNITYSDK_OFFSET(0x149EE210)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_LENGTH_OFFSET UNITYSDK_OFFSET(0x149EE220)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_PRIMARYKEY_OFFSET UNITYSDK_OFFSET(0x149EE280)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x149EE310)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x149EE330)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x149EE260)
+#define SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x149EE240)
+
+namespace System::ComponentModel
+{
+	inline static constexpr unsigned int DataObjectFieldAttribute_TypeDefinitionIndex = 49804;
+
+	class DataObjectFieldAttribute : public ::System::Attribute
+	{
+	public:
+		::System::Int32 _Length_k__BackingField; // 0x10
+		::System::Boolean _IsIdentity_k__BackingField; // 0x14
+		::System::Boolean _IsNullable_k__BackingField; // 0x15
+		::System::Boolean _PrimaryKey_k__BackingField; // 0x16
+
+		::System::Void _ctor(::System::Boolean B6695BB453EAF166)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_OFFSET))(this, B6695BB453EAF166);
+		}
+
+		::System::Void _ctor_1(::System::Boolean B6695BB453EAF166, ::System::Boolean FD1C4FC4109247F7, ::System::Boolean A422F3A1095DB7F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_1_OFFSET))(this, B6695BB453EAF166, FD1C4FC4109247F7, A422F3A1095DB7F3);
+		}
+
+		::System::Void _ctor_2(::System::Boolean B6695BB453EAF166, ::System::Boolean FD1C4FC4109247F7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_2_OFFSET))(this, B6695BB453EAF166, FD1C4FC4109247F7);
+		}
+
+		::System::Void _ctor_3(::System::Boolean B6695BB453EAF166, ::System::Boolean FD1C4FC4109247F7, ::System::Boolean A422F3A1095DB7F3, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE__CTOR_3_OFFSET))(this, B6695BB453EAF166, FD1C4FC4109247F7, A422F3A1095DB7F3, A766843D968F3F74);
+		}
+
+		::System::Boolean get_IsIdentity()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_ISIDENTITY_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNullable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_ISNULLABLE_OFFSET))(this);
+		}
+
+		::System::Int32 get_Length()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_LENGTH_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean get_PrimaryKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_GET_PRIMARYKEY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DATAOBJECTFIELDATTRIBUTE_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+	};
+}

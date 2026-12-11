@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_FAIL_OFFSET UNITYSDK_OFFSET(0xD481AC0)
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_GET_NODERESULTWHENINITIALIZATIONFAILED_OFFSET UNITYSDK_OFFSET(0xD481D80)
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_GET_SUCCEEDED_OFFSET UNITYSDK_OFFSET(0xD481D60)
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SET_NODERESULTWHENINITIALIZATIONFAILED_OFFSET UNITYSDK_OFFSET(0xD481D90)
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SET_SUCCEEDED_OFFSET UNITYSDK_OFFSET(0xD481D70)
+#define MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SUCCEED_OFFSET UNITYSDK_OFFSET(0xD481B60)
+
+namespace miHoYo::HYG::AI::BT
+{
+	inline static constexpr unsigned int BTWaitAbilityAIResultNode_InitializationResult_TypeDefinitionIndex = 18600;
+
+	struct alignas(4) BTWaitAbilityAIResultNode_InitializationResult
+	{
+		::System::Boolean _Succeeded_k__BackingField; // 0x10
+		::System::Boolean _NodeResultWhenInitializationFailed_k__BackingField; // 0x11
+
+		::System::Boolean get_Succeeded()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_GET_SUCCEEDED_OFFSET))(this);
+		}
+
+		::System::Void set_Succeeded(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SET_SUCCEEDED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_NodeResultWhenInitializationFailed()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_GET_NODERESULTWHENINITIALIZATIONFAILED_OFFSET))(this);
+		}
+
+		::System::Void set_NodeResultWhenInitializationFailed(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SET_NODERESULTWHENINITIALIZATIONFAILED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		/*
+		static ::miHoYo::HYG::AI::BT::BTWaitAbilityAIResultNode_InitializationResult Succeed()
+		{
+			return ((::miHoYo::HYG::AI::BT::BTWaitAbilityAIResultNode_InitializationResult(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_SUCCEED_OFFSET))();
+		}
+		*/
+
+		/*
+		static ::miHoYo::HYG::AI::BT::BTWaitAbilityAIResultNode_InitializationResult Fail(::System::Boolean B67DD20357B6A9FC)
+		{
+			return ((::miHoYo::HYG::AI::BT::BTWaitAbilityAIResultNode_InitializationResult(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_BT_BTWAITABILITYAIRESULTNODE_INITIALIZATIONRESULT_FAIL_OFFSET))(B67DD20357B6A9FC);
+		}
+		*/
+	};
+}

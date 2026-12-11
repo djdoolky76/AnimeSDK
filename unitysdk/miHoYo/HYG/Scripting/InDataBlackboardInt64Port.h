@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA09EA50)
+#define MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_MIHOYO_HYG_SCRIPTING_IPORTWITHBLACKBOARDKEY_GET_SERIALIZEDKEYNAME_OFFSET UNITYSDK_OFFSET(0xA09E9B0)
+#define MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_MIHOYO_HYG_SCRIPTING_IPORTWITHBLACKBOARDKEY_SET_SERIALIZEDKEYNAME_OFFSET UNITYSDK_OFFSET(0xA09E900)
+#define MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT__CTOR_OFFSET UNITYSDK_OFFSET(0xA09EB70)
+#define MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA09EB80)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int InDataBlackboardInt64Port_TypeDefinitionIndex = 2578;
+
+	class InDataBlackboardInt64Port
+	{
+	public:
+		::System::String* _serializedKeyName; // 0x38
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void miHoYo_HYG_Scripting_IPortWithBlackboardKey_set_SerializedKeyName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_MIHOYO_HYG_SCRIPTING_IPORTWITHBLACKBOARDKEY_SET_SERIALIZEDKEYNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* miHoYo_HYG_Scripting_IPortWithBlackboardKey_get_SerializedKeyName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_MIHOYO_HYG_SCRIPTING_IPORTWITHBLACKBOARDKEY_GET_SERIALIZEDKEYNAME_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_INDATABLACKBOARDINT64PORT___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

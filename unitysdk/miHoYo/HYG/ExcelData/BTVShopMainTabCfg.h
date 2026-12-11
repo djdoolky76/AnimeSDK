@@ -1,0 +1,249 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_COLORLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F82410)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_COLORLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7F826D0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_ENDTIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F82940)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_ENDTIME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7F82540)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F83530)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7F82600)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7F82140)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ACTIVITYSCHEDULEID_OFFSET UNITYSDK_OFFSET(0x7F81C30)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_COLORLIST_OFFSET UNITYSDK_OFFSET(0x7F81CD0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x7F82D30)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x7F82290)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_OPENTIME_OFFSET UNITYSDK_OFFSET(0x7F83030)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_SCENEPATH_OFFSET UNITYSDK_OFFSET(0x7F81BF0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_STAMPPATH_OFFSET UNITYSDK_OFFSET(0x7F82900)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TABINDEX_OFFSET UNITYSDK_OFFSET(0x7F83270)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TABNAME_OFFSET UNITYSDK_OFFSET(0x7F82000)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TEXTID_TABNAME_OFFSET UNITYSDK_OFFSET(0x7F820C0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TOKENID_OFFSET UNITYSDK_OFFSET(0x7F81E80)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_UITYPE_OFFSET UNITYSDK_OFFSET(0x7F83310)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7F81FF0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7F82330)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x7F81AB0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7F81F20)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OPENTIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F81980)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OPENTIME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7F83470)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7F83070)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7F81D10)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7F82790)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x7F82340)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_SCENEPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F82C00)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_SCENEPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7F81B30)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_STAMPPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F83140)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_STAMPPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7F833B0)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7F82A70)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7F81F30)
+#define MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7F82D70)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BTVShopMainTabCfg_TypeDefinitionIndex = 39999;
+
+	struct alignas(4) BTVShopMainTabCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean opentime_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OPENTIME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean scenepath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_SCENEPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_scenepath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_SCENEPATH_OFFSET))(this);
+		}
+
+		::System::UInt32 get_activityscheduleid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ACTIVITYSCHEDULEID_OFFSET))(this);
+		}
+
+		::System::String* get_colorlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_COLORLIST_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTVShopMainTabCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTVShopMainTabCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_tokenid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TOKENID_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::String* get_tabname()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TABNAME_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BTVShopMainTabCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg, ::miHoYo::HYG::ExcelData::BTVShopMainTabCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean colorlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_COLORLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean endtime_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_ENDTIME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean colorlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_COLORLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_tabname()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TEXTID_TABNAME_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTVShopMainTabCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTVShopMainTabCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_stamppath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_STAMPPATH_OFFSET))(this);
+		}
+
+		::System::Boolean endtime_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_ENDTIME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BTVShopMainTabCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BTVShopMainTabCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean scenepath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_SCENEPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_endtime()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_ENDTIME_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BTVShopMainTabCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BTVShopMainTabCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::String* get_opentime()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_OPENTIME_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BTVShopMainTabCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTVShopMainTabCfg, ::miHoYo::HYG::ExcelData::BTVShopMainTabCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean stamppath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_STAMPPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_tabindex()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_TABINDEX_OFFSET))(this);
+		}
+
+		::System::UInt32 get_uitype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_GET_UITYPE_OFFSET))(this);
+		}
+
+		::System::Boolean stamppath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_STAMPPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean opentime_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_OPENTIME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTVSHOPMAINTABCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+	};
+}

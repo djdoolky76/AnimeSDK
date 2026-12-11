@@ -1,0 +1,96 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/Internal/Util/WrapperStream.h"
+#include "unitysdk/System/IO/SeekOrigin.h"
+#include "unitysdk/System/Threading/CancellationToken.h"
+
+namespace System::IO { class Stream; }
+namespace System::Threading::Tasks { class Task; }
+
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_FLUSHASYNC_OFFSET UNITYSDK_OFFSET(0xD5B2FE0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_FLUSH_OFFSET UNITYSDK_OFFSET(0xD5B2E10)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANREAD_OFFSET UNITYSDK_OFFSET(0xD5B2E00)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANSEEK_OFFSET UNITYSDK_OFFSET(0xD5B2E70)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANWRITE_OFFSET UNITYSDK_OFFSET(0xD5B2FD0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_LENGTH_OFFSET UNITYSDK_OFFSET(0xD5B2DD0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xD5B2DA0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SEEK_OFFSET UNITYSDK_OFFSET(0xD5B2F40)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SETLENGTH_OFFSET UNITYSDK_OFFSET(0xD5B2FA0)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SET_POSITION_OFFSET UNITYSDK_OFFSET(0xD5B2F70)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_WRITEASYNC_OFFSET UNITYSDK_OFFSET(0xD5B2E40)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_WRITE_OFFSET UNITYSDK_OFFSET(0xD5B2F10)
+#define AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM__CTOR_OFFSET UNITYSDK_OFFSET(0xD5B2E80)
+
+namespace Amazon::Runtime::Internal::Util
+{
+	inline static constexpr unsigned int ReadOnlyWrapperStream_TypeDefinitionIndex = 41110;
+
+	class ReadOnlyWrapperStream : public ::Amazon::Runtime::Internal::Util::WrapperStream
+	{
+	public:
+		::System::Void _ctor(::System::IO::Stream* E9A8843FBD08F1CB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::Stream*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM__CTOR_OFFSET))(this, E9A8843FBD08F1CB);
+		}
+
+		::System::Int64 get_Position()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_POSITION_OFFSET))(this);
+		}
+
+		::System::Int64 get_Length()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_LENGTH_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanRead()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANREAD_OFFSET))(this);
+		}
+
+		::System::Void Flush()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_FLUSH_OFFSET))(this);
+		}
+
+		::System::Threading::Tasks::Task* WriteAsync(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245, ::System::Threading::CancellationToken F1DBA2B15F6F3AC5)
+		{
+			return ((::System::Threading::Tasks::Task*(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_WRITEASYNC_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245, F1DBA2B15F6F3AC5);
+		}
+
+		::System::Boolean get_CanSeek()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANSEEK_OFFSET))(this);
+		}
+
+		::System::Void Write(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_WRITE_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+
+		::System::Int64 Seek(::System::Int64 A9B543FB0CE9D405, ::System::IO::SeekOrigin A1E9FC52BB90CAF8)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int64, ::System::IO::SeekOrigin))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SEEK_OFFSET))(this, A9B543FB0CE9D405, A1E9FC52BB90CAF8);
+		}
+
+		::System::Void set_Position(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SET_POSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetLength(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_SETLENGTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_CanWrite()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_GET_CANWRITE_OFFSET))(this);
+		}
+
+		::System::Threading::Tasks::Task* FlushAsync(::System::Threading::CancellationToken F1DBA2B15F6F3AC5)
+		{
+			return ((::System::Threading::Tasks::Task*(*)(::PVOID, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_UTIL_READONLYWRAPPERSTREAM_FLUSHASYNC_OFFSET))(this, F1DBA2B15F6F3AC5);
+		}
+	};
+}

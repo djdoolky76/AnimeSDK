@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLBlockInfo.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLEndInfo.h"
+
+class BFEE1946D05663B1;
+
+#define BFEE1946D05663B1_BF28AD475A07F190_AD97AE8003AAE9B4_OFFSET UNITYSDK_OFFSET(0xAAA3340)
+#define BFEE1946D05663B1_BF28AD475A07F190_BF1A9F5B6136AC42_OFFSET UNITYSDK_OFFSET(0xAAA3310)
+#define BFEE1946D05663B1_BF28AD475A07F190__CTOR_OFFSET UNITYSDK_OFFSET(0xAAA1D50)
+
+inline static constexpr unsigned int BFEE1946D05663B1_BF28AD475A07F190_TypeDefinitionIndex = 3998;
+
+class BFEE1946D05663B1_BF28AD475A07F190 : public ::System::Object
+{
+public:
+	::BFEE1946D05663B1* BC616BB28EA26010; // 0x10
+	::miHoYo::HYG::GameplayTags::GameplayTag A347ACE44B95EAEE; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFEE1946D05663B1_BF28AD475A07F190__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BF1A9F5B6136AC42(::System::UInt64 A3DFFE34416F5618, ::miHoYo::HYG::ATL::ATLBlockInfo B3024CD6CFE45067)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::miHoYo::HYG::ATL::ATLBlockInfo))((::PBYTE)hIl2Cpp + BFEE1946D05663B1_BF28AD475A07F190_BF1A9F5B6136AC42_OFFSET))(this, A3DFFE34416F5618, B3024CD6CFE45067);
+	}
+
+	::System::Void AD97AE8003AAE9B4(::miHoYo::HYG::ATL::ATLEndInfo B3024CD6CFE45067)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::ATL::ATLEndInfo))((::PBYTE)hIl2Cpp + BFEE1946D05663B1_BF28AD475A07F190_AD97AE8003AAE9B4_OFFSET))(this, B3024CD6CFE45067);
+	}
+};

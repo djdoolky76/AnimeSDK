@@ -1,0 +1,200 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_DESCRIPTION_EQUALS_OFFSET UNITYSDK_OFFSET(0x80FB580)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_DESCRIPTION_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80FB6B0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x80FA5D0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x80FB0F0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x80FB200)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0x80FB540)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_ICON_OFFSET UNITYSDK_OFFSET(0x80FA590)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x80FAF20)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TASKDESCRIPTION_OFFSET UNITYSDK_OFFSET(0x80FBB90)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TASKNAME_OFFSET UNITYSDK_OFFSET(0x80FB1C0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TRACKERID_OFFSET UNITYSDK_OFFSET(0x80FA890)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x80FBBE0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x80FA4C0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x80FA6A0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x80FBBD0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_ICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x80FBA60)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_ICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80FB9A0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80FAA00)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x80FA720)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x80FB770)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x80FA930)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKDESCRIPTION_EQUALS_OFFSET UNITYSDK_OFFSET(0x80FB350)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKDESCRIPTION_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80FB480)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKNAME_EQUALS_OFFSET UNITYSDK_OFFSET(0x80FAFC0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKNAME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x80FB8E0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x80FAD90)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___INIT_OFFSET UNITYSDK_OFFSET(0x80FA4D0)
+#define MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x80FAAD0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BMarketStartUpTaskCfg_TypeDefinitionIndex = 40786;
+
+	struct alignas(4) BMarketStartUpTaskCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::String* get_icon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_ICON_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_trackerid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TRACKERID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg, ::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg, ::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean taskname_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKNAME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::String* get_taskname()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TASKNAME_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean taskdescription_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKDESCRIPTION_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean taskdescription_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKDESCRIPTION_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_description()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_DESCRIPTION_OFFSET))(this);
+		}
+
+		::System::Boolean description_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_DESCRIPTION_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean description_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_DESCRIPTION_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMarketStartUpTaskCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean taskname_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_TASKNAME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean icon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_ICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean icon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_ICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::String* get_taskdescription()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET_TASKDESCRIPTION_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___POS_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMARKETSTARTUPTASKCFG_GET___BB_OFFSET))(this);
+		}
+	};
+}

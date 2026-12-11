@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/E00B08D5FFCAA342_B6EACC07B95C51AB.h"
+#include "unitysdk/System/Object.h"
+
+class E00B08D5FFCAA342;
+namespace Proto { class HairDyeGradientDyeRsp; }
+
+#define E00B08D5FFCAA342_B9B2A9896D38B75C_E6C8478C7965E998_OFFSET UNITYSDK_OFFSET(0xBB0FDC0)
+#define E00B08D5FFCAA342_B9B2A9896D38B75C__CTOR_OFFSET UNITYSDK_OFFSET(0xBB0FDB0)
+
+inline static constexpr unsigned int E00B08D5FFCAA342_B9B2A9896D38B75C_TypeDefinitionIndex = 9930;
+
+class E00B08D5FFCAA342_B9B2A9896D38B75C : public ::System::Object
+{
+public:
+	::E00B08D5FFCAA342* BC616BB28EA26010; // 0x10
+	::E00B08D5FFCAA342_B6EACC07B95C51AB EFF8DE3240CAF48C; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E00B08D5FFCAA342_B9B2A9896D38B75C__CTOR_OFFSET))(this);
+	}
+
+	::System::Void E6C8478C7965E998(::Proto::HairDyeGradientDyeRsp* B211F7802949BF11)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::HairDyeGradientDyeRsp*))((::PBYTE)hIl2Cpp + E00B08D5FFCAA342_B9B2A9896D38B75C_E6C8478C7965E998_OFFSET))(this, B211F7802949BF11);
+	}
+};

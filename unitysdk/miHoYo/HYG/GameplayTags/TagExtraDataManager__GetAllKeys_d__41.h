@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Type; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xAA34310)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_UINT32__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xAA34580)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_UINT32__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xAA34520)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xAA34600)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xAA34560)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xAA34530)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xAA342F0)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41__CTOR_OFFSET UNITYSDK_OFFSET(0xAA32F90)
+#define MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0xAA34510)
+
+namespace miHoYo::HYG::GameplayTags
+{
+	inline static constexpr unsigned int TagExtraDataManager__GetAllKeys_d__41_TypeDefinitionIndex = 3800;
+
+	class TagExtraDataManager__GetAllKeys_d__41 : public ::System::Object
+	{
+	public:
+		::System::Type* type; // 0x10
+		::System::Type* __3__type; // 0x18
+		::System::Object* __7__wrap1; // 0x20
+		::System::Byte _padding0[0x10];
+		::System::Int32 __l__initialThreadId; // 0x38
+		::System::Int32 __1__state; // 0x3C
+		::System::UInt32 __2__current; // 0x40
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Void __m__Finally1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41___M__FINALLY1_OFFSET))(this);
+		}
+
+		::System::UInt32 System_Collections_Generic_IEnumerator_System_UInt32__get_Current()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_UINT32__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::System::UInt32>* System_Collections_Generic_IEnumerable_System_UInt32__GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_UINT32__GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_TAGEXTRADATAMANAGER__GETALLKEYS_D__41_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+	};
+}

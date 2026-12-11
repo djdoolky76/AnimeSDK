@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Proto { class MainSceneCompanionStarRsp; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ADDSTAR_OFFSET UNITYSDK_OFFSET(0x8C877D0)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_HIDEALLSTAR_OFFSET UNITYSDK_OFFSET(0x8C87530)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ISINSTARLIST_OFFSET UNITYSDK_OFFSET(0x8C87AF0)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0x8C879A0)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_REMOVESTAR_OFFSET UNITYSDK_OFFSET(0x8C87610)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_SHOWALLSTAR_OFFSET UNITYSDK_OFFSET(0x8C876F0)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_TICKARCHPORDROP_OFFSET UNITYSDK_OFFSET(0x8C878C0)
+#define MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x8C87AE0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsCompanionStarManagerUtil_TypeDefinitionIndex = 20830;
+
+	class CsCompanionStarManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void HideAllStar()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_HIDEALLSTAR_OFFSET))();
+		}
+
+		static ::System::Void RemoveStar(::System::UInt32 BEBEE30ED7FDF57E)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_REMOVESTAR_OFFSET))(BEBEE30ED7FDF57E);
+		}
+
+		static ::System::Void ShowAllStar()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_SHOWALLSTAR_OFFSET))();
+		}
+
+		static ::System::Void AddStar(::System::UInt32 BEBEE30ED7FDF57E, ::System::Action_1<::Proto::MainSceneCompanionStarRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::Proto::MainSceneCompanionStarRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ADDSTAR_OFFSET))(BEBEE30ED7FDF57E, B3D271288425E9AB);
+		}
+
+		static ::System::Void TickArchporDrop()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_TICKARCHPORDROP_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Boolean IsInStarList(::System::UInt32 BEBEE30ED7FDF57E)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSCOMPANIONSTARMANAGERUTIL_ISINSTARLIST_OFFSET))(BEBEE30ED7FDF57E);
+		}
+	};
+}

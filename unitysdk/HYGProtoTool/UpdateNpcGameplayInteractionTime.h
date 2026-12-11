@@ -1,0 +1,184 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x66C0520)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x66C0BE0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CLEAR_OFFSET UNITYSDK_OFFSET(0x66C0EB0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CLONE_OFFSET UNITYSDK_OFFSET(0x66C1480)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x66C05D0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x66C16E0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x66C1290)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x66C0AA0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_DIFFSECONDS_OFFSET UNITYSDK_OFFSET(0x66C0BC0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_NPCCFGID_OFFSET UNITYSDK_OFFSET(0x66C0BD0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x66C0980)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x66C18D0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x66C12A0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_ONCLONE_OFFSET UNITYSDK_OFFSET(0x66C15B0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x66C0700)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x66C1990)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x66C0FF0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x66C09C0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_SET_DIFFSECONDS_OFFSET UNITYSDK_OFFSET(0x66C1280)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_SET_NPCCFGID_OFFSET UNITYSDK_OFFSET(0x66C1470)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_TOSTRING_OFFSET UNITYSDK_OFFSET(0x66C0470)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_WRITETO_OFFSET UNITYSDK_OFFSET(0x66C0800)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CCTOR_OFFSET UNITYSDK_OFFSET(0x66C0DE0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CTOR_1_OFFSET UNITYSDK_OFFSET(0x66C07E0)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x66C0D90)
+#define HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x66C16D0)
+
+namespace HYGProtoTool
+{
+	inline static constexpr unsigned int UpdateNpcGameplayInteractionTime_TypeDefinitionIndex = 31045;
+
+	class UpdateNpcGameplayInteractionTime : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(UpdateNpcGameplayInteractionTime_TypeDefinitionIndex)->GetStaticField(0x15FF0, 2);
+		}
+		::System::UInt32 npcCfgId_; // 0x20
+		::System::Int32 diffSeconds_; // 0x24
+
+		::System::Void _ctor(::HYGProtoTool::UpdateNpcGameplayInteractionTime* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME__CTOR_1_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::HYGProtoTool::UpdateNpcGameplayInteractionTime* CreateInstance()
+		{
+			return ((::HYGProtoTool::UpdateNpcGameplayInteractionTime*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_PARSER_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Int32 get_DiffSeconds()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_DIFFSECONDS_OFFSET))(this);
+		}
+
+		::System::UInt32 get_NpcCfgId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_GET_NPCCFGID_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_DiffSeconds(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_SET_DIFFSECONDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::UpdateNpcGameplayInteractionTime* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_NpcCfgId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_SET_NPCCFGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::UpdateNpcGameplayInteractionTime* Clone()
+		{
+			return ((::HYGProtoTool::UpdateNpcGameplayInteractionTime*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_CLONE_OFFSET))(this);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::UpdateNpcGameplayInteractionTime*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::UpdateNpcGameplayInteractionTime*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::UpdateNpcGameplayInteractionTime*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::UpdateNpcGameplayInteractionTime* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::UpdateNpcGameplayInteractionTime* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::UpdateNpcGameplayInteractionTime*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_UPDATENPCGAMEPLAYINTERACTIONTIME_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+	};
+}

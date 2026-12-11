@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/ProtoRef_1.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace Proto { class RepEntityDelta; }
+namespace Proto { class RepEntitySnapshot; }
+namespace System { class String; }
+
+#define BAD060EE94229B7A_A3B2AC290CF6DAFE_OFFSET UNITYSDK_OFFSET(0xA851E00)
+#define BAD060EE94229B7A_A5B474D623569209_OFFSET UNITYSDK_OFFSET(0xA851B80)
+#define BAD060EE94229B7A_E81590A78A75CD1B_OFFSET UNITYSDK_OFFSET(0xA852100)
+#define BAD060EE94229B7A_E9704F0AE7A959E9_OFFSET UNITYSDK_OFFSET(0xA851CD0)
+#define BAD060EE94229B7A_F1A43C2CB67EAE83_OFFSET UNITYSDK_OFFSET(0xA852030)
+#define BAD060EE94229B7A_F50FA0F78711FA2F_OFFSET UNITYSDK_OFFSET(0xA851FB0)
+
+inline static constexpr unsigned int BAD060EE94229B7A_TypeDefinitionIndex = 3266;
+
+struct alignas(8) BAD060EE94229B7A
+{
+	::System::Single F1B503AB51B61CF7; // 0x10
+	::System::UInt32 EA4571B110FCB982; // 0x14
+	::HYGProtoTool::ProtoRef_1<::Proto::RepEntitySnapshot*> F518F42E16694A65; // 0x18
+	::System::Byte _padding0[0x8];
+	::HYGProtoTool::ProtoRef_1<::Proto::RepEntityDelta*> E0E92A3B01CEB5B4; // 0x28
+
+	/*
+	static ::BAD060EE94229B7A A5B474D623569209(::System::Single F1B503AB51B61CF7, ::Proto::RepEntityDelta* E31D7B77C2E4D63C, ::System::UInt32 EA4571B110FCB982)
+	{
+		return ((::BAD060EE94229B7A(*)(::System::Single, ::Proto::RepEntityDelta*, ::System::UInt32))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_A5B474D623569209_OFFSET))(F1B503AB51B61CF7, E31D7B77C2E4D63C, EA4571B110FCB982);
+	}
+	*/
+
+	::System::Void E9704F0AE7A959E9()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_E9704F0AE7A959E9_OFFSET))(this);
+	}
+
+	::System::String* A3B2AC290CF6DAFE()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_A3B2AC290CF6DAFE_OFFSET))(this);
+	}
+
+	::System::String* F50FA0F78711FA2F()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_F50FA0F78711FA2F_OFFSET))(this);
+	}
+
+	/*
+	static ::BAD060EE94229B7A F1A43C2CB67EAE83(::System::Single F1B503AB51B61CF7, ::System::UInt32 EA4571B110FCB982)
+	{
+		return ((::BAD060EE94229B7A(*)(::System::Single, ::System::UInt32))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_F1A43C2CB67EAE83_OFFSET))(F1B503AB51B61CF7, EA4571B110FCB982);
+	}
+	*/
+
+	/*
+	static ::BAD060EE94229B7A E81590A78A75CD1B(::System::Single F1B503AB51B61CF7, ::Proto::RepEntitySnapshot* A546F8ECDE6F0EBB, ::System::UInt32 EA4571B110FCB982)
+	{
+		return ((::BAD060EE94229B7A(*)(::System::Single, ::Proto::RepEntitySnapshot*, ::System::UInt32))((::PBYTE)hIl2Cpp + BAD060EE94229B7A_E81590A78A75CD1B_OFFSET))(F1B503AB51B61CF7, A546F8ECDE6F0EBB, EA4571B110FCB982);
+	}
+	*/
+};

@@ -1,0 +1,291 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ABS_OFFSET UNITYSDK_OFFSET(0xC511600)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ADD_OFFSET UNITYSDK_OFFSET(0xC511370)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_AVERAGEOFINT32ARRAY_OFFSET UNITYSDK_OFFSET(0xC511650)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CEILTOINT_OFFSET UNITYSDK_OFFSET(0xC511610)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CEIL_OFFSET UNITYSDK_OFFSET(0xC5111A0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CLAMP01_OFFSET UNITYSDK_OFFSET(0xC511120)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CLAMP_OFFSET UNITYSDK_OFFSET(0xC5118B0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_DIVIDE_OFFSET UNITYSDK_OFFSET(0xC511330)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_EQUAL_OFFSET UNITYSDK_OFFSET(0xC5118F0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_EXP_OFFSET UNITYSDK_OFFSET(0xC511100)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FLOORTOINT_OFFSET UNITYSDK_OFFSET(0xC5114B0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FLOOR_OFFSET UNITYSDK_OFFSET(0xC5112F0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FRACTION_OFFSET UNITYSDK_OFFSET(0xC5114D0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_GREATEREQUAL_OFFSET UNITYSDK_OFFSET(0xC511110)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_GREATERTHAN_OFFSET UNITYSDK_OFFSET(0xC5114C0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_INRANGE_OFFSET UNITYSDK_OFFSET(0xC5119C0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LERPUNCLAMPED_OFFSET UNITYSDK_OFFSET(0xC511380)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LERP_OFFSET UNITYSDK_OFFSET(0xC511880)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LESSEQUAL_OFFSET UNITYSDK_OFFSET(0xC511390)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LESSTHAN_OFFSET UNITYSDK_OFFSET(0xC511140)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LN_OFFSET UNITYSDK_OFFSET(0xC5113F0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LOG10_OFFSET UNITYSDK_OFFSET(0xC511750)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LOG_OFFSET UNITYSDK_OFFSET(0xC5111E0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAKELITERAL_OFFSET UNITYSDK_OFFSET(0xC5111B0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAPRANGEUNCLAMPED_OFFSET UNITYSDK_OFFSET(0xC511620)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAPRANGE_OFFSET UNITYSDK_OFFSET(0xC511150)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAXOFINT32ARRAY_OFFSET UNITYSDK_OFFSET(0xC5114E0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAX_OFFSET UNITYSDK_OFFSET(0xC511290)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MINOFINT32ARRAY_OFFSET UNITYSDK_OFFSET(0xC511760)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MIN_OFFSET UNITYSDK_OFFSET(0xC5112A0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MODULO_OFFSET UNITYSDK_OFFSET(0xC5118D0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MULTIPLY_OFFSET UNITYSDK_OFFSET(0xC511320)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_NOTEQUAL_OFFSET UNITYSDK_OFFSET(0xC511340)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_POW_OFFSET UNITYSDK_OFFSET(0xC5118E0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ROUNDTOINT_OFFSET UNITYSDK_OFFSET(0xC511400)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ROUND_OFFSET UNITYSDK_OFFSET(0xC511910)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SAFEDIVIDE_OFFSET UNITYSDK_OFFSET(0xC511300)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SELECT_OFFSET UNITYSDK_OFFSET(0xC5112E0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SIGN_OFFSET UNITYSDK_OFFSET(0xC5112B0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SQRT_OFFSET UNITYSDK_OFFSET(0xC511350)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SQUARE_OFFSET UNITYSDK_OFFSET(0xC511900)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SUBTRACT_OFFSET UNITYSDK_OFFSET(0xC5111C0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_TRUNCATETOINT_OFFSET UNITYSDK_OFFSET(0xC5113E0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_TRUNCATE_OFFSET UNITYSDK_OFFSET(0xC5111D0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_UNLERPUNCLAMPED_OFFSET UNITYSDK_OFFSET(0xC5119F0)
+#define MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_UNLERP_OFFSET UNITYSDK_OFFSET(0xC5113A0)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int FloatLibrary_TypeDefinitionIndex = 1375;
+
+	class FloatLibrary : public ::System::Object
+	{
+	public:
+		static ::System::Single Exp(::System::Single BDB9F4A6F31EC6D2)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_EXP_OFFSET))(BDB9F4A6F31EC6D2);
+		}
+
+		static ::System::Boolean GreaterEqual(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_GREATEREQUAL_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Clamp01(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CLAMP01_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean LessThan(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LESSTHAN_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single MapRange(::System::Single E195662459BB85EA, ::System::Single BC2CF30F62092035, ::System::Single E4F2BEB249AE3012, ::System::Single B223C18C63205D48, ::System::Single FC1B96A4788E1AA1)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAPRANGE_OFFSET))(E195662459BB85EA, BC2CF30F62092035, E4F2BEB249AE3012, B223C18C63205D48, FC1B96A4788E1AA1);
+		}
+
+		static ::System::Single Ceil(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CEIL_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single MakeLiteral(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAKELITERAL_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Subtract(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SUBTRACT_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Truncate(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_TRUNCATE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Log(::System::Single E195662459BB85EA, ::System::Single FF53698EBDB4FD70)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LOG_OFFSET))(E195662459BB85EA, FF53698EBDB4FD70);
+		}
+
+		static ::System::Single Max(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAX_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Min(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MIN_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Sign(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SIGN_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Select(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0, ::System::Boolean AB9F44252F946B09)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SELECT_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, AB9F44252F946B09);
+		}
+
+		static ::System::Single Floor(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FLOOR_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single SafeDivide(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SAFEDIVIDE_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Multiply(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MULTIPLY_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Divide(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_DIVIDE_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Boolean NotEqual(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_NOTEQUAL_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Sqrt(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SQRT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Add(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ADD_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single LerpUnclamped(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0, ::System::Single E3528DD04464D710)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LERPUNCLAMPED_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, E3528DD04464D710);
+		}
+
+		static ::System::Boolean LessEqual(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LESSEQUAL_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Unlerp(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0, ::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_UNLERP_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, E195662459BB85EA);
+		}
+
+		static ::System::Int32 TruncateToInt(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Int32(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_TRUNCATETOINT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Ln(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LN_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Int32 RoundToInt(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Int32(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ROUNDTOINT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Int32 FloorToInt(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Int32(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FLOORTOINT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean GreaterThan(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_GREATERTHAN_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Fraction(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_FRACTION_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void MaxOfInt32Array(::System::Collections::Generic::List_1<::System::Single>* E59ACB20668AB767, ::System::Single& F6D3B1062B12E2BC, ::System::Single& E4E3FB031173C8B4)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::Single>*, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAXOFINT32ARRAY_OFFSET))(E59ACB20668AB767, F6D3B1062B12E2BC, E4E3FB031173C8B4);
+		}
+
+		static ::System::Single Abs(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ABS_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Int32 CeilToInt(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Int32(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CEILTOINT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single MapRangeUnclamped(::System::Single E195662459BB85EA, ::System::Single BC2CF30F62092035, ::System::Single E4F2BEB249AE3012, ::System::Single B223C18C63205D48, ::System::Single FC1B96A4788E1AA1)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MAPRANGEUNCLAMPED_OFFSET))(E195662459BB85EA, BC2CF30F62092035, E4F2BEB249AE3012, B223C18C63205D48, FC1B96A4788E1AA1);
+		}
+
+		static ::System::Single AverageOfInt32Array(::System::Collections::Generic::List_1<::System::Single>* E59ACB20668AB767)
+		{
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::System::Single>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_AVERAGEOFINT32ARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Single Log10(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LOG10_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void MinOfInt32Array(::System::Collections::Generic::List_1<::System::Single>* E59ACB20668AB767, ::System::Single& E4A4BF77DFE9CEEE, ::System::Single& F9A4B8BE36964FBB)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::Single>*, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MINOFINT32ARRAY_OFFSET))(E59ACB20668AB767, E4A4BF77DFE9CEEE, F9A4B8BE36964FBB);
+		}
+
+		static ::System::Single Lerp(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0, ::System::Single E3528DD04464D710)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_LERP_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, E3528DD04464D710);
+		}
+
+		static ::System::Single Clamp(::System::Single E195662459BB85EA, ::System::Single B04B9FAB8C0083C9, ::System::Single BE5CF0C79E86B7E6)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_CLAMP_OFFSET))(E195662459BB85EA, B04B9FAB8C0083C9, BE5CF0C79E86B7E6);
+		}
+
+		static ::System::Single Modulo(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_MODULO_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Pow(::System::Single E195662459BB85EA, ::System::Single EAF19D4D056BEEFA)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_POW_OFFSET))(E195662459BB85EA, EAF19D4D056BEEFA);
+		}
+
+		static ::System::Boolean Equal(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_EQUAL_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		static ::System::Single Square(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_SQUARE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single Round(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_ROUND_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean InRange(::System::Single E195662459BB85EA, ::System::Single B04B9FAB8C0083C9, ::System::Single BE5CF0C79E86B7E6, ::System::Boolean B9F41B181D1A4E8A, ::System::Boolean A7077DEED441F1D5)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single, ::System::Single, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_INRANGE_OFFSET))(E195662459BB85EA, B04B9FAB8C0083C9, BE5CF0C79E86B7E6, B9F41B181D1A4E8A, A7077DEED441F1D5);
+		}
+
+		static ::System::Single UnlerpUnclamped(::System::Single BF834F5665C88EA2, ::System::Single E127E220E7FA5ED0, ::System::Single E195662459BB85EA)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_FLOATLIBRARY_UNLERPUNCLAMPED_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, E195662459BB85EA);
+		}
+	};
+}

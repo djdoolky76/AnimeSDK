@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/WorldEdit/WorldDataModuleKind.h"
+
+class EB7C6979378D610E;
+
+#define BA100BAA496B005F_A1348E229CCFC584_OFFSET UNITYSDK_OFFSET(0xB5AF1E0)
+#define BA100BAA496B005F_A500DEB78BB5265E_OFFSET UNITYSDK_OFFSET(0xB5AF4D0)
+#define BA100BAA496B005F_A79D27F5592A2819_OFFSET UNITYSDK_OFFSET(0xB5AFC50)
+#define BA100BAA496B005F_B629189BA2DF58E9_OFFSET UNITYSDK_OFFSET(0xB5AF590)
+#define BA100BAA496B005F_BA7154ED87947444_OFFSET UNITYSDK_OFFSET(0xB5B0120)
+#define BA100BAA496B005F_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xB5AFAF0)
+#define BA100BAA496B005F_FC5747194839FD53_1_OFFSET UNITYSDK_OFFSET(0xB5AFFB0)
+#define BA100BAA496B005F_FC5747194839FD53_OFFSET UNITYSDK_OFFSET(0xB5AFA30)
+
+inline static constexpr unsigned int BA100BAA496B005F_TypeDefinitionIndex = 8050;
+
+class BA100BAA496B005F : public ::System::Object
+{
+public:
+	static ::Il2CppArray<::System::Byte>* A1348E229CCFC584(::EB7C6979378D610E* A5AE515108DA4743)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::EB7C6979378D610E*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_A1348E229CCFC584_OFFSET))(A5AE515108DA4743);
+	}
+
+	static ::Il2CppArray<::System::Byte>* A500DEB78BB5265E(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::Il2CppArray<::System::Byte>* E3FEC88589E9A39C)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_A500DEB78BB5265E_OFFSET))(E5BF7136563FAB18, E3FEC88589E9A39C);
+	}
+
+	static ::Il2CppArray<::System::Byte>* FC5747194839FD53(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::System::UInt64 F6F7CA45D55A34BB, ::Il2CppArray<::System::Byte>* A4B9D9E250027540)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::System::UInt64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_FC5747194839FD53_OFFSET))(E5BF7136563FAB18, F6F7CA45D55A34BB, A4B9D9E250027540);
+	}
+
+	static ::System::Void A79D27F5592A2819(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::EB7C6979378D610E* A5AE515108DA4743)
+	{
+		return ((::System::Void(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::EB7C6979378D610E*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_A79D27F5592A2819_OFFSET))(E5BF7136563FAB18, A5AE515108DA4743);
+	}
+
+	static ::Il2CppArray<::System::Byte>* FC5747194839FD53_1(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::System::Int32 A3DA66FCB9554937, ::System::UInt64 F6F7CA45D55A34BB, ::Il2CppArray<::System::Byte>* A4B9D9E250027540)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::System::Int32, ::System::UInt64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_FC5747194839FD53_1_OFFSET))(E5BF7136563FAB18, A3DA66FCB9554937, F6F7CA45D55A34BB, A4B9D9E250027540);
+	}
+
+	static ::EB7C6979378D610E* E84542482F940AEF(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::System::UInt64 F6F7CA45D55A34BB, ::Il2CppArray<::System::Byte>* A4B9D9E250027540)
+	{
+		return ((::EB7C6979378D610E*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::System::UInt64, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_E84542482F940AEF_OFFSET))(E5BF7136563FAB18, F6F7CA45D55A34BB, A4B9D9E250027540);
+	}
+
+	static ::Il2CppArray<::System::Byte>* BA7154ED87947444(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::Il2CppArray<::System::Byte>* E3FEC88589E9A39C)
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_BA7154ED87947444_OFFSET))(E5BF7136563FAB18, E3FEC88589E9A39C);
+	}
+
+	static ::EB7C6979378D610E* B629189BA2DF58E9(::miHoYo::HYG::WorldEdit::WorldDataModuleKind E5BF7136563FAB18, ::Il2CppArray<::System::Byte>* E3FEC88589E9A39C)
+	{
+		return ((::EB7C6979378D610E*(*)(::miHoYo::HYG::WorldEdit::WorldDataModuleKind, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + BA100BAA496B005F_B629189BA2DF58E9_OFFSET))(E5BF7136563FAB18, E3FEC88589E9A39C);
+	}
+};

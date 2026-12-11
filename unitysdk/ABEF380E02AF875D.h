@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Kcp/KcpEvent.h"
+#include "unitysdk/Kcp/KcpEventType.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/Kcp/Packet.h"
+
+#define ABEF380E02AF875D_A5FA9CF9AFB8891B_OFFSET UNITYSDK_OFFSET(0x9E5E970)
+#define ABEF380E02AF875D_A7B5DC528D7A9EC3_OFFSET UNITYSDK_OFFSET(0x9E5E810)
+#define ABEF380E02AF875D_AB5F8DB6C540BB16_OFFSET UNITYSDK_OFFSET(0x9E5E990)
+#define ABEF380E02AF875D_AFBF4A61A5A56C07_OFFSET UNITYSDK_OFFSET(0x9E5E980)
+#define ABEF380E02AF875D_F1B304E66804104C_OFFSET UNITYSDK_OFFSET(0x9E5E840)
+#define ABEF380E02AF875D_F74A7715F515AD48_OFFSET UNITYSDK_OFFSET(0x9E5E820)
+
+inline static constexpr unsigned int ABEF380E02AF875D_TypeDefinitionIndex = 23193;
+
+struct alignas(4) ABEF380E02AF875D
+{
+	::Kcp::KcpEvent EFB37EE2CB155FAA; // 0x10
+
+	::System::UInt32 A7B5DC528D7A9EC3()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_A7B5DC528D7A9EC3_OFFSET))(this);
+	}
+
+	::Kcp::KcpEvent F74A7715F515AD48()
+	{
+		return ((::Kcp::KcpEvent(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_F74A7715F515AD48_OFFSET))(this);
+	}
+
+	::System::Void F1B304E66804104C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_F1B304E66804104C_OFFSET))(this);
+	}
+
+	::System::UInt32 A5FA9CF9AFB8891B()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_A5FA9CF9AFB8891B_OFFSET))(this);
+	}
+
+	::Kcp::Packet AFBF4A61A5A56C07()
+	{
+		return ((::Kcp::Packet(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_AFBF4A61A5A56C07_OFFSET))(this);
+	}
+
+	::Kcp::KcpEventType AB5F8DB6C540BB16()
+	{
+		return ((::Kcp::KcpEventType(*)(::PVOID))((::PBYTE)hIl2Cpp + ABEF380E02AF875D_AB5F8DB6C540BB16_OFFSET))(this);
+	}
+};

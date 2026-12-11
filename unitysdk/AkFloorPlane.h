@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int AkFloorPlane_TypeDefinitionIndex = 55883;
+
+enum class AkFloorPlane : ::System::Int32
+{
+	AkFloorPlane_XZ = 0,
+	AkFloorPlane_XY = 1,
+	AkFloorPlane_YZ = 2,
+	AkFloorPlane_Last = 3,
+	AkFloorPlane_Default = 0,
+};

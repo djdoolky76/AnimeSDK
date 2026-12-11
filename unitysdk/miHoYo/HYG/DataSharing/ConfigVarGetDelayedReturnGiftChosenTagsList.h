@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/DataSharing/ConfigVarUInt32Array.h"
+
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0x9F146A0)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST_REFRESHIMPL_OFFSET UNITYSDK_OFFSET(0x9F144C0)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x9F14740)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0x9F14600)
+
+namespace miHoYo::HYG::DataSharing
+{
+	inline static constexpr unsigned int ConfigVarGetDelayedReturnGiftChosenTagsList_TypeDefinitionIndex = 23388;
+
+	class ConfigVarGetDelayedReturnGiftChosenTagsList : public ::miHoYo::HYG::DataSharing::ConfigVarUInt32Array
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST__CTOR_OFFSET))(this);
+		}
+
+		::System::Void RefreshImpl(::miHoYo::HYG::DataSharing::ConfigVarContext* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DataSharing::ConfigVarContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST_REFRESHIMPL_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+
+		::System::Void __iFixBaseProxy_ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET))(this);
+		}
+
+		::System::Void ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETDELAYEDRETURNGIFTCHOSENTAGSLIST_CLEARRECURSIVE_OFFSET))(this);
+		}
+	};
+}

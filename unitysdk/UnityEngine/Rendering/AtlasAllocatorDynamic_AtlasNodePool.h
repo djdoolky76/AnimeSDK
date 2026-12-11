@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_ATLASNODECREATE_OFFSET UNITYSDK_OFFSET(0x14D06300)
+#define UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_ATLASNODEFREE_OFFSET UNITYSDK_OFFSET(0x14D06E20)
+#define UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_CLEAR_OFFSET UNITYSDK_OFFSET(0x14D062F0)
+#define UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14D06DE0)
+#define UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x14D06D50)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int AtlasAllocatorDynamic_AtlasNodePool_TypeDefinitionIndex = 54543;
+
+	class AtlasAllocatorDynamic_AtlasNodePool : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Object*>* m_Nodes; // 0x10
+		::System::Int16 m_Next; // 0x18
+		::System::Int16 m_FreelistHead; // 0x1A
+
+		::System::Void _ctor(::System::Int16 FA172B34FBD2D791)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL__CTOR_OFFSET))(this, FA172B34FBD2D791);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_CLEAR_OFFSET))(this);
+		}
+
+		::System::Int16 AtlasNodeCreate(::System::Int16 EF161BAA3C9EB0E2)
+		{
+			return ((::System::Int16(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_ATLASNODECREATE_OFFSET))(this, EF161BAA3C9EB0E2);
+		}
+
+		::System::Void AtlasNodeFree(::System::Int16 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_ATLASALLOCATORDYNAMIC_ATLASNODEPOOL_ATLASNODEFREE_OFFSET))(this, A49D34EC4D431153);
+		}
+	};
+}

@@ -1,0 +1,341 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/Span_1.h"
+#include "unitysdk/UnityEngine/jvalue.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_ANDROIDJNISAFE_CALLBOOLEANMETHOD_OFFSET UNITYSDK_OFFSET(0x15014CD0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLCHARMETHOD_OFFSET UNITYSDK_OFFSET(0x15015E40)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLDOUBLEMETHOD_OFFSET UNITYSDK_OFFSET(0x15014D80)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLFLOATMETHOD_OFFSET UNITYSDK_OFFSET(0x15014E40)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLINTMETHOD_OFFSET UNITYSDK_OFFSET(0x15014C30)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLLONGMETHOD_OFFSET UNITYSDK_OFFSET(0x150159A0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLOBJECTMETHOD_OFFSET UNITYSDK_OFFSET(0x150152F0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSBYTEMETHOD_OFFSET UNITYSDK_OFFSET(0x15015CF0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSHORTMETHOD_OFFSET UNITYSDK_OFFSET(0x15016640)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICBOOLEANMETHOD_OFFSET UNITYSDK_OFFSET(0x15016590)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICCHARMETHOD_OFFSET UNITYSDK_OFFSET(0x15015B90)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICDOUBLEMETHOD_OFFSET UNITYSDK_OFFSET(0x15016050)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICFLOATMETHOD_OFFSET UNITYSDK_OFFSET(0x15015F90)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICINTMETHOD_OFFSET UNITYSDK_OFFSET(0x15015590)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICLONGMETHOD_OFFSET UNITYSDK_OFFSET(0x150158F0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICOBJECTMETHOD_1_OFFSET UNITYSDK_OFFSET(0x15015630)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICOBJECTMETHOD_OFFSET UNITYSDK_OFFSET(0x150153A0)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSBYTEMETHOD_OFFSET UNITYSDK_OFFSET(0x15015060)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSHORTMETHOD_OFFSET UNITYSDK_OFFSET(0x15015C40)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSTRINGMETHOD_OFFSET UNITYSDK_OFFSET(0x15014F00)
+#define UNITYENGINE_ANDROIDJNISAFE_CALLSTRINGMETHOD_OFFSET UNITYSDK_OFFSET(0x15015790)
+#define UNITYENGINE_ANDROIDJNISAFE_CHECKEXCEPTION_OFFSET UNITYSDK_OFFSET(0x15016120)
+#define UNITYENGINE_ANDROIDJNISAFE_DELETELOCALREF_OFFSET UNITYSDK_OFFSET(0x1500DC80)
+#define UNITYENGINE_ANDROIDJNISAFE_DELETEWEAKGLOBALREF_OFFSET UNITYSDK_OFFSET(0x15016110)
+#define UNITYENGINE_ANDROIDJNISAFE_FINDCLASS_OFFSET UNITYSDK_OFFSET(0x150117E0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMBOOLEANARRAY_OFFSET UNITYSDK_OFFSET(0x15015DA0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x15014FB0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMCHARARRAY_OFFSET UNITYSDK_OFFSET(0x15015110)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMDOUBLEARRAY_OFFSET UNITYSDK_OFFSET(0x150151B0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMFLOATARRAY_OFFSET UNITYSDK_OFFSET(0x15016450)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMINTARRAY_OFFSET UNITYSDK_OFFSET(0x150154F0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMLONGARRAY_OFFSET UNITYSDK_OFFSET(0x150164F0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMREFLECTEDMETHOD_OFFSET UNITYSDK_OFFSET(0x1500FEE0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMSBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x15015EF0)
+#define UNITYENGINE_ANDROIDJNISAFE_FROMSHORTARRAY_OFFSET UNITYSDK_OFFSET(0x15015AF0)
+#define UNITYENGINE_ANDROIDJNISAFE_GETARRAYLENGTH_OFFSET UNITYSDK_OFFSET(0x15015A50)
+#define UNITYENGINE_ANDROIDJNISAFE_GETMETHODID_OFFSET UNITYSDK_OFFSET(0x1500DA40)
+#define UNITYENGINE_ANDROIDJNISAFE_GETOBJECTARRAYELEMENT_OFFSET UNITYSDK_OFFSET(0x15015250)
+#define UNITYENGINE_ANDROIDJNISAFE_GETOBJECTCLASS_OFFSET UNITYSDK_OFFSET(0x15015450)
+#define UNITYENGINE_ANDROIDJNISAFE_GETSTATICMETHODID_OFFSET UNITYSDK_OFFSET(0x1500DAE0)
+#define UNITYENGINE_ANDROIDJNISAFE_GETSTRINGCHARS_OFFSET UNITYSDK_OFFSET(0x150156F0)
+#define UNITYENGINE_ANDROIDJNISAFE_NEWOBJECT_OFFSET UNITYSDK_OFFSET(0x15015840)
+#define UNITYENGINE_ANDROIDJNISAFE_NEWSTRING_OFFSET UNITYSDK_OFFSET(0x15011890)
+#define UNITYENGINE_ANDROIDJNISAFE_QUEUEDELETEGLOBALREF_OFFSET UNITYSDK_OFFSET(0x15015050)
+#define UNITYENGINE_ANDROIDJNISAFE_TOBOOLEANARRAY_OFFSET UNITYSDK_OFFSET(0x15011280)
+#define UNITYENGINE_ANDROIDJNISAFE_TOBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x15011320)
+#define UNITYENGINE_ANDROIDJNISAFE_TOCHARARRAY_OFFSET UNITYSDK_OFFSET(0x15011730)
+#define UNITYENGINE_ANDROIDJNISAFE_TODOUBLEARRAY_OFFSET UNITYSDK_OFFSET(0x15011680)
+#define UNITYENGINE_ANDROIDJNISAFE_TOFLOATARRAY_OFFSET UNITYSDK_OFFSET(0x150115D0)
+#define UNITYENGINE_ANDROIDJNISAFE_TOINTARRAY_OFFSET UNITYSDK_OFFSET(0x150111D0)
+#define UNITYENGINE_ANDROIDJNISAFE_TOLONGARRAY_OFFSET UNITYSDK_OFFSET(0x15011520)
+#define UNITYENGINE_ANDROIDJNISAFE_TOOBJECTARRAY_OFFSET UNITYSDK_OFFSET(0x15011950)
+#define UNITYENGINE_ANDROIDJNISAFE_TOSBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x150113C0)
+#define UNITYENGINE_ANDROIDJNISAFE_TOSHORTARRAY_OFFSET UNITYSDK_OFFSET(0x15011470)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int AndroidJNISafe_TypeDefinitionIndex = 60694;
+
+	class AndroidJNISafe : public ::System::Object
+	{
+	public:
+		static ::System::Int32 CallIntMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLINTMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr ToSByteArray(::Il2CppArray<::System::SByte>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::SByte>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOSBYTEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Boolean CallBooleanMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLBOOLEANMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr FromReflectedMethod(::System::IntPtr AD05005E012642A1)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMREFLECTEDMETHOD_OFFSET))(AD05005E012642A1);
+		}
+
+		static ::System::Double CallDoubleMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Double(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLDOUBLEMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Single CallFloatMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Single(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLFLOATMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::String* CallStaticStringMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::String*(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSTRINGMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::Il2CppArray<::System::Byte>* FromByteArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMBYTEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Void QueueDeleteGlobalRef(::System::IntPtr E270176318DAAB02)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_QUEUEDELETEGLOBALREF_OFFSET))(E270176318DAAB02);
+		}
+
+		static ::System::SByte CallStaticSByteMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::SByte(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSBYTEMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::Il2CppArray<::System::Char>* FromCharArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Char>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMCHARARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::Il2CppArray<::System::Double>* FromDoubleArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Double>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMDOUBLEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr ToBooleanArray(::Il2CppArray<::System::Boolean>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Boolean>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOBOOLEANARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr ToDoubleArray(::Il2CppArray<::System::Double>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Double>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TODOUBLEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr GetObjectArrayElement(::System::IntPtr E59ACB20668AB767, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETOBJECTARRAYELEMENT_OFFSET))(E59ACB20668AB767, A49D34EC4D431153);
+		}
+
+		static ::System::IntPtr NewString(::System::String* E301D22FEF806267)
+		{
+			return ((::System::IntPtr(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_NEWSTRING_OFFSET))(E301D22FEF806267);
+		}
+
+		static ::System::IntPtr CallObjectMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLOBJECTMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr CallStaticObjectMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICOBJECTMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr ToByteArray(::Il2CppArray<::System::Byte>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOBYTEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr GetObjectClass(::System::IntPtr B1A3E144B1059284)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETOBJECTCLASS_OFFSET))(B1A3E144B1059284);
+		}
+
+		static ::System::IntPtr FindClass(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::IntPtr(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FINDCLASS_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::Il2CppArray<::System::Int32>* FromIntArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Int32>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMINTARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Int32 CallStaticIntMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICINTMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr CallStaticObjectMethod_1(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::Il2CppArray<::UnityEngine::jvalue>* B16B01AD73B7A9C7)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::IntPtr, ::Il2CppArray<::UnityEngine::jvalue>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICOBJECTMETHOD_1_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr ToCharArray(::Il2CppArray<::System::Char>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Char>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOCHARARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Void DeleteLocalRef(::System::IntPtr E206EBE089A254CA)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_DELETELOCALREF_OFFSET))(E206EBE089A254CA);
+		}
+
+		static ::System::IntPtr ToShortArray(::Il2CppArray<::System::Int16>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Int16>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOSHORTARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::String* GetStringChars(::System::IntPtr B672955B96487E21)
+		{
+			return ((::System::String*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETSTRINGCHARS_OFFSET))(B672955B96487E21);
+		}
+
+		static ::System::String* CallStringMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::String*(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTRINGMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr ToFloatArray(::Il2CppArray<::System::Single>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Single>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOFLOATARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr ToIntArray(::Il2CppArray<::System::Int32>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Int32>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOINTARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr NewObject(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_NEWOBJECT_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int64 CallStaticLongMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int64(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICLONGMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int64 CallLongMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int64(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLLONGMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int32 GetArrayLength(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETARRAYLENGTH_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::Il2CppArray<::System::Int16>* FromShortArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Int16>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMSHORTARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Char CallStaticCharMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Char(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICCHARMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int16 CallStaticShortMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int16(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICSHORTMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::SByte CallSByteMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::SByte(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSBYTEMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::IntPtr GetMethodID(::System::IntPtr E6305A864FEE47A4, ::System::String* E72BDBB74FF9E4A2, ::System::String* A3115FF402907849)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETMETHODID_OFFSET))(E6305A864FEE47A4, E72BDBB74FF9E4A2, A3115FF402907849);
+		}
+
+		static ::System::IntPtr ToObjectArray(::Il2CppArray<::System::IntPtr>* E59ACB20668AB767, ::System::IntPtr F001312809ED3B48)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::IntPtr>*, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOOBJECTARRAY_OFFSET))(E59ACB20668AB767, F001312809ED3B48);
+		}
+
+		static ::Il2CppArray<::System::Boolean>* FromBooleanArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Boolean>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMBOOLEANARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Char CallCharMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Char(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLCHARMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::Il2CppArray<::System::SByte>* FromSByteArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::SByte>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMSBYTEARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Single CallStaticFloatMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Single(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICFLOATMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Double CallStaticDoubleMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Double(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICDOUBLEMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Void DeleteWeakGlobalRef(::System::IntPtr E270176318DAAB02)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_DELETEWEAKGLOBALREF_OFFSET))(E270176318DAAB02);
+		}
+
+		static ::System::IntPtr GetStaticMethodID(::System::IntPtr A946BA0910E82830, ::System::String* E72BDBB74FF9E4A2, ::System::String* A3115FF402907849)
+		{
+			return ((::System::IntPtr(*)(::System::IntPtr, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_GETSTATICMETHODID_OFFSET))(A946BA0910E82830, E72BDBB74FF9E4A2, A3115FF402907849);
+		}
+
+		static ::System::Void CheckException()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CHECKEXCEPTION_OFFSET))();
+		}
+
+		static ::Il2CppArray<::System::Single>* FromFloatArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Single>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMFLOATARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::Il2CppArray<::System::Int64>* FromLongArray(::System::IntPtr E59ACB20668AB767)
+		{
+			return ((::Il2CppArray<::System::Int64>*(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_FROMLONGARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::IntPtr ToLongArray(::Il2CppArray<::System::Int64>* E59ACB20668AB767)
+		{
+			return ((::System::IntPtr(*)(::Il2CppArray<::System::Int64>*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_TOLONGARRAY_OFFSET))(E59ACB20668AB767);
+		}
+
+		static ::System::Boolean CallStaticBooleanMethod(::System::IntPtr A946BA0910E82830, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Boolean(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSTATICBOOLEANMETHOD_OFFSET))(A946BA0910E82830, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+
+		static ::System::Int16 CallShortMethod(::System::IntPtr E6305A864FEE47A4, ::System::IntPtr AFC5AEFF83DBD510, ::System::Span_1<::UnityEngine::jvalue> B16B01AD73B7A9C7)
+		{
+			return ((::System::Int16(*)(::System::IntPtr, ::System::IntPtr, ::System::Span_1<::UnityEngine::jvalue>))((::PBYTE)hIl2Cpp + UNITYENGINE_ANDROIDJNISAFE_CALLSHORTMETHOD_OFFSET))(E6305A864FEE47A4, AFC5AEFF83DBD510, B16B01AD73B7A9C7);
+		}
+	};
+}

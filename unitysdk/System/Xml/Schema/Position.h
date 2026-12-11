@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+
+#define SYSTEM_XML_SCHEMA_POSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x148DB6C0)
+
+namespace System::Xml::Schema
+{
+	inline static constexpr unsigned int Position_TypeDefinitionIndex = 51055;
+
+	struct alignas(8) Position
+	{
+		::System::Int32 symbol; // 0x10
+		::System::Byte _padding0[0x4];
+		::System::Object* particle; // 0x18
+
+		::System::Void _ctor(::System::Int32 FAD8A926E015AB3A, ::System::Object* BE06697397A5DF46)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_POSITION__CTOR_OFFSET))(this, FAD8A926E015AB3A, BE06697397A5DF46);
+		}
+	};
+}

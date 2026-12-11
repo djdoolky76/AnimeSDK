@@ -1,0 +1,444 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Cinemachine/CinemachineCore_Stage.h"
+#include "unitysdk/Cinemachine/CinemachineVirtualCameraBase_BlendHint.h"
+#include "unitysdk/Cinemachine/CinemachineVirtualCameraBase_StandbyUpdateMode.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/Cinemachine/CameraState.h"
+#include "unitysdk/Cinemachine/CinemachineBlendDefinition.h"
+#include "unitysdk/Cinemachine/LensSettings.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace Cinemachine { class AxisState_IInputAxisProvider; }
+namespace Cinemachine { class CinemachineBlend; }
+namespace Cinemachine { class CinemachineExtension; }
+namespace Cinemachine { class ICinemachineCamera; }
+namespace Cinemachine { class ICinemachineTargetGroup; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class Transform; }
+
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ADDEXTENSION_OFFSET UNITYSDK_OFFSET(0xD85B9D0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_APPLYPOSITIONBLENDMETHOD_OFFSET UNITYSDK_OFFSET(0xD85C0B0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_CREATEBLEND_OFFSET UNITYSDK_OFFSET(0xD85C920)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_1_OFFSET UNITYSDK_OFFSET(0xD848760)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_2_OFFSET UNITYSDK_OFFSET(0xD8488F0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_OFFSET UNITYSDK_OFFSET(0xD84D200)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_1_OFFSET UNITYSDK_OFFSET(0xD85C710)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_2_OFFSET UNITYSDK_OFFSET(0xD851440)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_OFFSET UNITYSDK_OFFSET(0xD85C100)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ENSURESTARTED_OFFSET UNITYSDK_OFFSET(0xD85BF90)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_FORCECAMERAPOSITION_OFFSET UNITYSDK_OFFSET(0xD85BB30)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETINHERITPOSITION_OFFSET UNITYSDK_OFFSET(0xD85CDD0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETINPUTAXISPROVIDER_OFFSET UNITYSDK_OFFSET(0xD85D4F0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETMAXDAMPTIME_OFFSET UNITYSDK_OFFSET(0xD85D460)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ABSTRACTFOLLOWTARGETGROUP_OFFSET UNITYSDK_OFFSET(0xD85D5B0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ABSTRACTLOOKATTARGETGROUP_OFFSET UNITYSDK_OFFSET(0xD85C0A0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0xD85D0D0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_FOLLOWTARGETASVCAM_OFFSET UNITYSDK_OFFSET(0xD85B460)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_FOLLOWTARGETCHANGED_OFFSET UNITYSDK_OFFSET(0xD85C880)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0xD85CE70)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_LOOKATTARGETASVCAM_OFFSET UNITYSDK_OFFSET(0xD85D450)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_LOOKATTARGETCHANGED_OFFSET UNITYSDK_OFFSET(0xD85C0E0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_MEXTENSIONS_OFFSET UNITYSDK_OFFSET(0xD85C0D0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_NAME_OFFSET UNITYSDK_OFFSET(0xD85C070)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PARENTCAMERA_OFFSET UNITYSDK_OFFSET(0xD85B1C0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PREVIOUSSTATEISVALID_OFFSET UNITYSDK_OFFSET(0xD85C890)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0xD85C060)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_VALIDATINGSTREAMVERSION_OFFSET UNITYSDK_OFFSET(0xD85D570)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_VIRTUALCAMERAGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0xD85CFC0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVALIDATECACHEDTARGETS_OFFSET UNITYSDK_OFFSET(0xD85CFA0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEONTRANSITIONINEXTENSIONS_OFFSET UNITYSDK_OFFSET(0xD85C360)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEPOSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0xD85D5C0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEPREPIPELINEMUTATECAMERASTATECALLBACK_OFFSET UNITYSDK_OFFSET(0xD85B200)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ISLIVECHILD_OFFSET UNITYSDK_OFFSET(0xD85D0E0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_LEGACYUPGRADE_OFFSET UNITYSDK_OFFSET(0xD85D0F0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_MOVETOTOPOFPRIORITYSUBQUEUE_OFFSET UNITYSDK_OFFSET(0xD85D440)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0xD85D0C0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD85C320)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xD85DAE0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD85D870)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTARGETOBJECTWARPED_OFFSET UNITYSDK_OFFSET(0xD85CEF0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTRANSFORMPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0xD85BD30)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTRANSITIONFROMCAMERA_OFFSET UNITYSDK_OFFSET(0xD85C830)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0xD85BCF0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_PULLSTATEFROMVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0xD85B470)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_REMOVEEXTENSION_OFFSET UNITYSDK_OFFSET(0xD85C6B0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_REQUIRESUSERINPUT_OFFSET UNITYSDK_OFFSET(0xD85BBF0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_RESOLVEFOLLOW_OFFSET UNITYSDK_OFFSET(0xD85B060)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_RESOLVELOOKAT_OFFSET UNITYSDK_OFFSET(0xD85C550)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_FOLLOWTARGETCHANGED_OFFSET UNITYSDK_OFFSET(0xD85C310)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_LOOKATTARGETCHANGED_OFFSET UNITYSDK_OFFSET(0xD85C540)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_MEXTENSIONS_OFFSET UNITYSDK_OFFSET(0xD85D430)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_PREVIOUSSTATEISVALID_OFFSET UNITYSDK_OFFSET(0xD85CE60)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_PRIORITY_OFFSET UNITYSDK_OFFSET(0xD85C0F0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_VALIDATINGSTREAMVERSION_OFFSET UNITYSDK_OFFSET(0xD85C8A0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_START_OFFSET UNITYSDK_OFFSET(0xD85DAD0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0xD85C8B0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0xD85B040)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATECAMERASTATE_OFFSET UNITYSDK_OFFSET(0xD85C2A0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATESLAVESTATUS_OFFSET UNITYSDK_OFFSET(0xD85BDC0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATETARGETCACHE_OFFSET UNITYSDK_OFFSET(0xD85D100)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATEVCAMPOOLSTATUS_OFFSET UNITYSDK_OFFSET(0xD85BE70)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATE_OFFSET UNITYSDK_OFFSET(0xD85CEE0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE__CTOR_OFFSET UNITYSDK_OFFSET(0xD85D040)
+
+namespace Cinemachine
+{
+	inline static constexpr unsigned int CinemachineVirtualCameraBase_TypeDefinitionIndex = 56999;
+
+	class CinemachineVirtualCameraBase : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::Il2CppArray<::System::String*>* m_ExcludedPropertiesInInspector; // 0x20
+		::Il2CppArray<::System::Object*>* m_LockStageInInspector; // 0x28
+		::System::Int32 m_ValidatingStreamVersion; // 0x30
+		::System::Boolean m_OnValidateCalled; // 0x34
+		::System::Byte _padding0[0x3];
+		::System::Int32 m_StreamingVersion; // 0x38
+		::System::Int32 m_Priority; // 0x3C
+		::System::Int32 m_ActivationId; // 0x40
+		::System::Single FollowTargetAttachment; // 0x44
+		::System::Single LookAtTargetAttachment; // 0x48
+		::Cinemachine::CinemachineVirtualCameraBase_StandbyUpdateMode m_StandbyUpdate; // 0x4C
+		::System::Collections::Generic::List_1<::Cinemachine::CinemachineExtension*>* _mExtensions_k__BackingField; // 0x50
+		::System::Boolean _PreviousStateIsValid_k__BackingField; // 0x58
+		::System::Boolean m_WasStarted; // 0x59
+		::System::Boolean mSlaveStatusUpdated; // 0x5A
+		::System::Byte _padding1[0x5];
+		::Cinemachine::CinemachineVirtualCameraBase* m_parentVcam; // 0x60
+		::System::Int32 m_QueuePriority; // 0x68
+		::System::Single m_blendStartPosition; // 0x6C
+		::UnityEngine::Transform* m_CachedFollowTarget; // 0x70
+		::Cinemachine::CinemachineVirtualCameraBase* m_CachedFollowTargetVcam; // 0x78
+		::Cinemachine::ICinemachineTargetGroup* m_CachedFollowTargetGroup; // 0x80
+		::UnityEngine::Transform* m_CachedLookAtTarget; // 0x88
+		::Cinemachine::CinemachineVirtualCameraBase* m_CachedLookAtTargetVcam; // 0x90
+		::Cinemachine::ICinemachineTargetGroup* m_CachedLookAtTargetGroup; // 0x98
+		::System::Boolean _FollowTargetChanged_k__BackingField; // 0xA0
+		::System::Boolean _LookAtTargetChanged_k__BackingField; // 0xA1
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONBEFORESERIALIZE_OFFSET))(this);
+		}
+
+		::UnityEngine::Transform* ResolveFollow(::UnityEngine::Transform* A228CF2C1619C3F1)
+		{
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_RESOLVEFOLLOW_OFFSET))(this, A228CF2C1619C3F1);
+		}
+
+		::System::Void InvokePrePipelineMutateCameraStateCallback(::Cinemachine::CinemachineVirtualCameraBase* A563857400C60671, ::Cinemachine::CameraState& FF2A715A4DACEA3A, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineVirtualCameraBase*, ::Cinemachine::CameraState&, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEPREPIPELINEMUTATECAMERASTATECALLBACK_OFFSET))(this, A563857400C60671, FF2A715A4DACEA3A, E137857F053F828C);
+		}
+
+		::Cinemachine::CinemachineVirtualCameraBase* get_FollowTargetAsVcam()
+		{
+			return ((::Cinemachine::CinemachineVirtualCameraBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_FOLLOWTARGETASVCAM_OFFSET))(this);
+		}
+
+		::Cinemachine::CameraState PullStateFromVirtualCamera(::UnityEngine::Vector3 A7FCCE7403D6C6C0, ::Cinemachine::LensSettings& B46F6AC14FAD00C8)
+		{
+			return ((::Cinemachine::CameraState(*)(::PVOID, ::UnityEngine::Vector3, ::Cinemachine::LensSettings&))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_PULLSTATEFROMVIRTUALCAMERA_OFFSET))(this, A7FCCE7403D6C6C0, B46F6AC14FAD00C8);
+		}
+
+		::System::Void AddExtension(::Cinemachine::CinemachineExtension* A545D80FE659219B)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineExtension*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ADDEXTENSION_OFFSET))(this, A545D80FE659219B);
+		}
+
+		::UnityEngine::Vector3 DetachedFollowTargetDamp(::UnityEngine::Vector3 E821470AEB3B729A, ::System::Single EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void ForceCameraPosition(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_FORCECAMERAPOSITION_OFFSET))(this, AF78CCBDE604A425, F4C7D247EFCF8BA4);
+		}
+
+		::System::Boolean RequiresUserInput()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_REQUIRESUSERINPUT_OFFSET))(this);
+		}
+
+		::System::Void OnValidate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONVALIDATE_OFFSET))(this);
+		}
+
+		::System::Void OnTransformParentChanged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTRANSFORMPARENTCHANGED_OFFSET))(this);
+		}
+
+		::System::Void EnsureStarted()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ENSURESTARTED_OFFSET))(this);
+		}
+
+		::System::Int32 get_Priority()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PRIORITY_OFFSET))(this);
+		}
+
+		::System::Void UpdateSlaveStatus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATESLAVESTATUS_OFFSET))(this);
+		}
+
+		::System::String* get_Name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_NAME_OFFSET))(this);
+		}
+
+		::Cinemachine::ICinemachineTargetGroup* get_AbstractLookAtTargetGroup()
+		{
+			return ((::Cinemachine::ICinemachineTargetGroup*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ABSTRACTLOOKATTARGETGROUP_OFFSET))(this);
+		}
+
+		::System::Void ApplyPositionBlendMethod(::Cinemachine::CameraState& E4A1E691C4AF0F81, ::Cinemachine::CinemachineVirtualCameraBase_BlendHint FF63D2ABC94DF4BA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CameraState&, ::Cinemachine::CinemachineVirtualCameraBase_BlendHint))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_APPLYPOSITIONBLENDMETHOD_OFFSET))(this, E4A1E691C4AF0F81, FF63D2ABC94DF4BA);
+		}
+
+		::System::Collections::Generic::List_1<::Cinemachine::CinemachineExtension*>* get_mExtensions()
+		{
+			return ((::System::Collections::Generic::List_1<::Cinemachine::CinemachineExtension*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_MEXTENSIONS_OFFSET))(this);
+		}
+
+		::System::Boolean get_LookAtTargetChanged()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_LOOKATTARGETCHANGED_OFFSET))(this);
+		}
+
+		::System::Void set_Priority(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_PRIORITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 DetachedLookAtTargetDamp(::UnityEngine::Vector3 E821470AEB3B729A, ::System::Single EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void UpdateCameraState(::UnityEngine::Vector3 A7FCCE7403D6C6C0, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATECAMERASTATE_OFFSET))(this, A7FCCE7403D6C6C0, E137857F053F828C);
+		}
+
+		::UnityEngine::Vector3 DetachedFollowTargetDamp_1(::UnityEngine::Vector3 E821470AEB3B729A, ::UnityEngine::Vector3 EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_1_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void set_FollowTargetChanged(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_FOLLOWTARGETCHANGED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Boolean InvokeOnTransitionInExtensions(::Cinemachine::ICinemachineCamera* ED55C0F16625EC47, ::UnityEngine::Vector3 A7FCCE7403D6C6C0, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEONTRANSITIONINEXTENSIONS_OFFSET))(this, ED55C0F16625EC47, A7FCCE7403D6C6C0, E137857F053F828C);
+		}
+
+		::System::Void set_LookAtTargetChanged(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_LOOKATTARGETCHANGED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Transform* ResolveLookAt(::UnityEngine::Transform* FC2EBAD359E81C56)
+		{
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_RESOLVELOOKAT_OFFSET))(this, FC2EBAD359E81C56);
+		}
+
+		::System::Void RemoveExtension(::Cinemachine::CinemachineExtension* A545D80FE659219B)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineExtension*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_REMOVEEXTENSION_OFFSET))(this, A545D80FE659219B);
+		}
+
+		::UnityEngine::Vector3 DetachedLookAtTargetDamp_1(::UnityEngine::Vector3 E821470AEB3B729A, ::UnityEngine::Vector3 EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_1_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void OnTransitionFromCamera(::Cinemachine::ICinemachineCamera* ED55C0F16625EC47, ::UnityEngine::Vector3 A7FCCE7403D6C6C0, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTRANSITIONFROMCAMERA_OFFSET))(this, ED55C0F16625EC47, A7FCCE7403D6C6C0, E137857F053F828C);
+		}
+
+		::System::Boolean get_FollowTargetChanged()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_FOLLOWTARGETCHANGED_OFFSET))(this);
+		}
+
+		::System::Boolean get_PreviousStateIsValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PREVIOUSSTATEISVALID_OFFSET))(this);
+		}
+
+		::System::Void set_ValidatingStreamVersion(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_VALIDATINGSTREAMVERSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single DetachedFollowTargetDamp_2(::System::Single E821470AEB3B729A, ::System::Single EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDFOLLOWTARGETDAMP_2_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONAFTERDESERIALIZE_OFFSET))(this);
+		}
+
+		::Cinemachine::CinemachineBlend* CreateBlend(::Cinemachine::ICinemachineCamera* EF0568989728C70C, ::Cinemachine::ICinemachineCamera* A03EAC2C0BDB128B, ::Cinemachine::CinemachineBlendDefinition EA657C5B129A8B17, ::Cinemachine::CinemachineBlend* BB895B3194E3916C)
+		{
+			return ((::Cinemachine::CinemachineBlend*(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::Cinemachine::ICinemachineCamera*, ::Cinemachine::CinemachineBlendDefinition, ::Cinemachine::CinemachineBlend*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_CREATEBLEND_OFFSET))(this, EF0568989728C70C, A03EAC2C0BDB128B, EA657C5B129A8B17, BB895B3194E3916C);
+		}
+
+		::System::Void set_PreviousStateIsValid(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_PREVIOUSSTATEISVALID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ISVALID_OFFSET))(this);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATE_OFFSET))(this);
+		}
+
+		::System::Single DetachedLookAtTargetDamp_2(::System::Single E821470AEB3B729A, ::System::Single EEE8B68D5B3A39AA, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_DETACHEDLOOKATTARGETDAMP_2_OFFSET))(this, E821470AEB3B729A, EEE8B68D5B3A39AA, E137857F053F828C);
+		}
+
+		::System::Void OnTargetObjectWarped(::UnityEngine::Transform* A729875DF9D84702, ::UnityEngine::Vector3 A047882B4BBAC1FB)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONTARGETOBJECTWARPED_OFFSET))(this, A729875DF9D84702, A047882B4BBAC1FB);
+		}
+
+		::System::Void InvalidateCachedTargets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVALIDATECACHEDTARGETS_OFFSET))(this);
+		}
+
+		::UnityEngine::GameObject* get_VirtualCameraGameObject()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_VIRTUALCAMERAGAMEOBJECT_OFFSET))(this);
+		}
+
+		::System::Void UpdateVcamPoolStatus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATEVCAMPOOLSTATUS_OFFSET))(this);
+		}
+
+		::System::Void OnBeforeSerialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONBEFORESERIALIZE_OFFSET))(this);
+		}
+
+		::System::String* get_Description()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_DESCRIPTION_OFFSET))(this);
+		}
+
+		::System::Boolean IsLiveChild(::Cinemachine::ICinemachineCamera* A563857400C60671, ::System::Boolean B4A0FEE5F91A859E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::System::Boolean))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ISLIVECHILD_OFFSET))(this, A563857400C60671, B4A0FEE5F91A859E);
+		}
+
+		::System::Boolean GetInheritPosition(::Cinemachine::ICinemachineCamera* A28C0032EBE9726B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Cinemachine::ICinemachineCamera*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETINHERITPOSITION_OFFSET))(this, A28C0032EBE9726B);
+		}
+
+		::System::Void LegacyUpgrade(::System::Int32 B8F36368BCE5D28F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_LEGACYUPGRADE_OFFSET))(this, B8F36368BCE5D28F);
+		}
+
+		::System::Void UpdateTargetCache()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_UPDATETARGETCACHE_OFFSET))(this);
+		}
+
+		::System::Void set_mExtensions(::System::Collections::Generic::List_1<::Cinemachine::CinemachineExtension*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Cinemachine::CinemachineExtension*>*))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_SET_MEXTENSIONS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MoveToTopOfPrioritySubqueue()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_MOVETOTOPOFPRIORITYSUBQUEUE_OFFSET))(this);
+		}
+
+		::Cinemachine::CinemachineVirtualCameraBase* get_LookAtTargetAsVcam()
+		{
+			return ((::Cinemachine::CinemachineVirtualCameraBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_LOOKATTARGETASVCAM_OFFSET))(this);
+		}
+
+		::System::Single GetMaxDampTime()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETMAXDAMPTIME_OFFSET))(this);
+		}
+
+		::Cinemachine::AxisState_IInputAxisProvider* GetInputAxisProvider()
+		{
+			return ((::Cinemachine::AxisState_IInputAxisProvider*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GETINPUTAXISPROVIDER_OFFSET))(this);
+		}
+
+		::System::Int32 get_ValidatingStreamVersion()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_VALIDATINGSTREAMVERSION_OFFSET))(this);
+		}
+
+		::Cinemachine::ICinemachineTargetGroup* get_AbstractFollowTargetGroup()
+		{
+			return ((::Cinemachine::ICinemachineTargetGroup*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_ABSTRACTFOLLOWTARGETGROUP_OFFSET))(this);
+		}
+
+		::System::Void InvokePostPipelineStageCallback(::Cinemachine::CinemachineVirtualCameraBase* A563857400C60671, ::Cinemachine::CinemachineCore_Stage B419F9428D2BF167, ::Cinemachine::CameraState& FF2A715A4DACEA3A, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineVirtualCameraBase*, ::Cinemachine::CinemachineCore_Stage, ::Cinemachine::CameraState&, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_INVOKEPOSTPIPELINESTAGECALLBACK_OFFSET))(this, A563857400C60671, B419F9428D2BF167, FF2A715A4DACEA3A, E137857F053F828C);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONENABLE_OFFSET))(this);
+		}
+
+		::Cinemachine::ICinemachineCamera* get_ParentCamera()
+		{
+			return ((::Cinemachine::ICinemachineCamera*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_GET_PARENTCAMERA_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_START_OFFSET))(this);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEVIRTUALCAMERABASE_ONDISABLE_OFFSET))(this);
+		}
+	};
+}

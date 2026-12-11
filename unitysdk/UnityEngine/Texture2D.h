@@ -1,0 +1,497 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/DefaultFormat.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/GraphicsFormat.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/TextureCreationFlags.h"
+#include "unitysdk/UnityEngine/Texture.h"
+#include "unitysdk/UnityEngine/TextureColorSpace.h"
+#include "unitysdk/UnityEngine/TextureFormat.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/Color32.h"
+#include "unitysdk/UnityEngine/Rect.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_TEXTURE2D_APPLYIMPL_OFFSET UNITYSDK_OFFSET(0x15039A00)
+#define UNITYENGINE_TEXTURE2D_APPLY_1_OFFSET UNITYSDK_OFFSET(0x1503AAC0)
+#define UNITYENGINE_TEXTURE2D_APPLY_2_OFFSET UNITYSDK_OFFSET(0x15039DB0)
+#define UNITYENGINE_TEXTURE2D_APPLY_OFFSET UNITYSDK_OFFSET(0x15039D60)
+#define UNITYENGINE_TEXTURE2D_CLEARMINIMUMMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x15039400)
+#define UNITYENGINE_TEXTURE2D_CLEARREQUESTEDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503AB20)
+#define UNITYENGINE_TEXTURE2D_COMPUTETEXTUREMEMORY_INTERNAL_OFFSET UNITYSDK_OFFSET(0x15039E10)
+#define UNITYENGINE_TEXTURE2D_CREATEEXTERNALTEXTURE_OFFSET UNITYSDK_OFFSET(0x1503A2D0)
+#define UNITYENGINE_TEXTURE2D_GETPIXELBILINEARIMPL_INJECTED_OFFSET UNITYSDK_OFFSET(0x15039930)
+#define UNITYENGINE_TEXTURE2D_GETPIXELBILINEARIMPL_OFFSET UNITYSDK_OFFSET(0x150398E0)
+#define UNITYENGINE_TEXTURE2D_GETPIXELBILINEAR_OFFSET UNITYSDK_OFFSET(0x1503A1A0)
+#define UNITYENGINE_TEXTURE2D_GETPIXELIMPL_INJECTED_OFFSET UNITYSDK_OFFSET(0x15039490)
+#define UNITYENGINE_TEXTURE2D_GETPIXELIMPL_OFFSET UNITYSDK_OFFSET(0x15039440)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS32_1_OFFSET UNITYSDK_OFFSET(0x1503AB10)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS32_OFFSET UNITYSDK_OFFSET(0x1503A730)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS_1_OFFSET UNITYSDK_OFFSET(0x1503A6B0)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS_2_OFFSET UNITYSDK_OFFSET(0x1503A970)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS_3_OFFSET UNITYSDK_OFFSET(0x15039430)
+#define UNITYENGINE_TEXTURE2D_GETPIXELS_OFFSET UNITYSDK_OFFSET(0x15039410)
+#define UNITYENGINE_TEXTURE2D_GETPIXEL_OFFSET UNITYSDK_OFFSET(0x1503A780)
+#define UNITYENGINE_TEXTURE2D_GETRAWIMAGEDATASIZE_OFFSET UNITYSDK_OFFSET(0x1503A770)
+#define UNITYENGINE_TEXTURE2D_GETRAWTEXTUREDATA_OFFSET UNITYSDK_OFFSET(0x15039140)
+#define UNITYENGINE_TEXTURE2D_GETWRITABLEIMAGEDATA_OFFSET UNITYSDK_OFFSET(0x1503A8F0)
+#define UNITYENGINE_TEXTURE2D_GET_BLACKTEXTURE_OFFSET UNITYSDK_OFFSET(0x1503A8A0)
+#define UNITYENGINE_TEXTURE2D_GET_CALCULATEDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503A3C0)
+#define UNITYENGINE_TEXTURE2D_GET_DESIREDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503A190)
+#define UNITYENGINE_TEXTURE2D_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x1503A750)
+#define UNITYENGINE_TEXTURE2D_GET_ISREADABLE_OFFSET UNITYSDK_OFFSET(0x1503A720)
+#define UNITYENGINE_TEXTURE2D_GET_LOADALLMIPS_OFFSET UNITYSDK_OFFSET(0x15039130)
+#define UNITYENGINE_TEXTURE2D_GET_LOADEDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x15039150)
+#define UNITYENGINE_TEXTURE2D_GET_LOADINGMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x150394A0)
+#define UNITYENGINE_TEXTURE2D_GET_MINIMUMMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503A800)
+#define UNITYENGINE_TEXTURE2D_GET_REQUESTEDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503A740)
+#define UNITYENGINE_TEXTURE2D_GET_STREAMINGINDEX_OFFSET UNITYSDK_OFFSET(0x1503A160)
+#define UNITYENGINE_TEXTURE2D_GET_STREAMINGMIPMAPSPRIORITY_OFFSET UNITYSDK_OFFSET(0x15039120)
+#define UNITYENGINE_TEXTURE2D_GET_STREAMINGMIPMAPS_OFFSET UNITYSDK_OFFSET(0x15039690)
+#define UNITYENGINE_TEXTURE2D_GET_TEXTUREMEMORY_OFFSET UNITYSDK_OFFSET(0x15039E00)
+#define UNITYENGINE_TEXTURE2D_GET_WHITETEXTURE_OFFSET UNITYSDK_OFFSET(0x150398D0)
+#define UNITYENGINE_TEXTURE2D_INTERNAL_CREATEIMPL_OFFSET UNITYSDK_OFFSET(0x15039BD0)
+#define UNITYENGINE_TEXTURE2D_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x15039B40)
+#define UNITYENGINE_TEXTURE2D_ISREQUESTEDMIPMAPLEVELLOADED_OFFSET UNITYSDK_OFFSET(0x1503AB30)
+#define UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATAIMPLARRAY_OFFSET UNITYSDK_OFFSET(0x150393E0)
+#define UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATAIMPL_OFFSET UNITYSDK_OFFSET(0x15039680)
+#define UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATA_1_OFFSET UNITYSDK_OFFSET(0x150395C0)
+#define UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATA_OFFSET UNITYSDK_OFFSET(0x15039160)
+#define UNITYENGINE_TEXTURE2D_READPIXELSIMPL_INJECTED_OFFSET UNITYSDK_OFFSET(0x150395B0)
+#define UNITYENGINE_TEXTURE2D_READPIXELSIMPL_OFFSET UNITYSDK_OFFSET(0x15039BE0)
+#define UNITYENGINE_TEXTURE2D_READPIXELS_1_OFFSET UNITYSDK_OFFSET(0x15039530)
+#define UNITYENGINE_TEXTURE2D_READPIXELS_OFFSET UNITYSDK_OFFSET(0x150394C0)
+#define UNITYENGINE_TEXTURE2D_REINITIALIZEIMPL_OFFSET UNITYSDK_OFFSET(0x150396F0)
+#define UNITYENGINE_TEXTURE2D_REINITIALIZEWITHTEXTUREFORMATIMPL_OFFSET UNITYSDK_OFFSET(0x15039710)
+#define UNITYENGINE_TEXTURE2D_REINITIALIZE_1_OFFSET UNITYSDK_OFFSET(0x15039700)
+#define UNITYENGINE_TEXTURE2D_REINITIALIZE_OFFSET UNITYSDK_OFFSET(0x150396A0)
+#define UNITYENGINE_TEXTURE2D_SETALLPIXELS32_OFFSET UNITYSDK_OFFSET(0x150394B0)
+#define UNITYENGINE_TEXTURE2D_SETPIXELDATAIMPL_OFFSET UNITYSDK_OFFSET(0x150393F0)
+#define UNITYENGINE_TEXTURE2D_SETPIXELIMPL_INJECTED_OFFSET UNITYSDK_OFFSET(0x1503A180)
+#define UNITYENGINE_TEXTURE2D_SETPIXELIMPL_OFFSET UNITYSDK_OFFSET(0x1503A8B0)
+#define UNITYENGINE_TEXTURE2D_SETPIXELS32_1_OFFSET UNITYSDK_OFFSET(0x1503A170)
+#define UNITYENGINE_TEXTURE2D_SETPIXELS32_OFFSET UNITYSDK_OFFSET(0x1503A140)
+#define UNITYENGINE_TEXTURE2D_SETPIXELSIMPL_OFFSET UNITYSDK_OFFSET(0x150399F0)
+#define UNITYENGINE_TEXTURE2D_SETPIXELS_1_OFFSET UNITYSDK_OFFSET(0x1503A810)
+#define UNITYENGINE_TEXTURE2D_SETPIXELS_2_OFFSET UNITYSDK_OFFSET(0x1503A8C0)
+#define UNITYENGINE_TEXTURE2D_SETPIXELS_OFFSET UNITYSDK_OFFSET(0x15039970)
+#define UNITYENGINE_TEXTURE2D_SETPIXEL_OFFSET UNITYSDK_OFFSET(0x1503A900)
+#define UNITYENGINE_TEXTURE2D_SET_MINIMUMMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x1503A150)
+#define UNITYENGINE_TEXTURE2D_SET_REQUESTEDMIPMAPLEVEL_OFFSET UNITYSDK_OFFSET(0x150395A0)
+#define UNITYENGINE_TEXTURE2D_UPDATEEXTERNALTEXTURE_OFFSET UNITYSDK_OFFSET(0x1503A760)
+#define UNITYENGINE_TEXTURE2D_VALIDATEFORMAT_1_OFFSET UNITYSDK_OFFSET(0x1503A440)
+#define UNITYENGINE_TEXTURE2D_VALIDATEFORMAT_OFFSET UNITYSDK_OFFSET(0x15039A30)
+#define UNITYENGINE_TEXTURE2D__CTOR_1_OFFSET UNITYSDK_OFFSET(0x15039940)
+#define UNITYENGINE_TEXTURE2D__CTOR_2_OFFSET UNITYSDK_OFFSET(0x15039790)
+#define UNITYENGINE_TEXTURE2D__CTOR_3_OFFSET UNITYSDK_OFFSET(0x15039E20)
+#define UNITYENGINE_TEXTURE2D__CTOR_4_OFFSET UNITYSDK_OFFSET(0x15039EA0)
+#define UNITYENGINE_TEXTURE2D__CTOR_5_OFFSET UNITYSDK_OFFSET(0x1503A100)
+#define UNITYENGINE_TEXTURE2D__CTOR_6_OFFSET UNITYSDK_OFFSET(0x1503A230)
+#define UNITYENGINE_TEXTURE2D__CTOR_7_OFFSET UNITYSDK_OFFSET(0x1503A3D0)
+#define UNITYENGINE_TEXTURE2D__CTOR_8_OFFSET UNITYSDK_OFFSET(0x15039F30)
+#define UNITYENGINE_TEXTURE2D__CTOR_9_OFFSET UNITYSDK_OFFSET(0x1503AA40)
+#define UNITYENGINE_TEXTURE2D__CTOR_OFFSET UNITYSDK_OFFSET(0x15039720)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int Texture2D_TypeDefinitionIndex = 52069;
+
+	class Texture2D : public ::UnityEngine::Texture
+	{
+	public:
+		::System::Void _ctor(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::UnityEngine::Experimental::Rendering::TextureCreationFlags))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, A7D557BFE69CBB13);
+		}
+
+		::System::Void _ctor_1(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::System::Int32 A9319F94484B7320, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::System::Int32, ::UnityEngine::Experimental::Rendering::TextureCreationFlags))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_1_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, A9319F94484B7320, A7D557BFE69CBB13);
+		}
+
+		::System::Void _ctor_2(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13, ::System::Int32 A9319F94484B7320, ::System::IntPtr B34605C44070BCDB, ::System::String* F146C7048BC64B46)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::UnityEngine::Experimental::Rendering::TextureCreationFlags, ::System::Int32, ::System::IntPtr, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_2_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, A7D557BFE69CBB13, A9319F94484B7320, B34605C44070BCDB, F146C7048BC64B46);
+		}
+
+		::System::Void _ctor_3(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::Experimental::Rendering::DefaultFormat FE25F91B8C8E97FF, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::DefaultFormat, ::UnityEngine::Experimental::Rendering::TextureCreationFlags))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_3_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, A7D557BFE69CBB13);
+		}
+
+		::System::Void _ctor_4(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Boolean E912A13BE8E00F67, ::System::Boolean A90F66E83271CB46)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_4_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, E912A13BE8E00F67, A90F66E83271CB46);
+		}
+
+		::System::Void _ctor_5(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Int32 A9319F94484B7320, ::System::Boolean A90F66E83271CB46)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_5_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, A9319F94484B7320, A90F66E83271CB46);
+		}
+
+		::System::Void _ctor_6(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Boolean E912A13BE8E00F67, ::System::Boolean A90F66E83271CB46, ::System::Boolean E2E29DFAED9C035E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_6_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, E912A13BE8E00F67, A90F66E83271CB46, E2E29DFAED9C035E);
+		}
+
+		::System::Void _ctor_7(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_7_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Void _ctor_8(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Int32 A9319F94484B7320, ::System::Boolean A90F66E83271CB46, ::System::IntPtr B34605C44070BCDB, ::System::Boolean E2E29DFAED9C035E, ::System::Boolean E4080924AD46F50E, ::System::String* F146C7048BC64B46)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Int32, ::System::Boolean, ::System::IntPtr, ::System::Boolean, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_8_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, A9319F94484B7320, A90F66E83271CB46, B34605C44070BCDB, E2E29DFAED9C035E, E4080924AD46F50E, F146C7048BC64B46);
+		}
+
+		::System::Void _ctor_9(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Boolean E912A13BE8E00F67)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D__CTOR_9_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, E912A13BE8E00F67);
+		}
+
+		::System::Int32 get_streamingMipmapsPriority()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_STREAMINGMIPMAPSPRIORITY_OFFSET))(this);
+		}
+
+		::System::Boolean get_loadAllMips()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_LOADALLMIPS_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* GetRawTextureData()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETRAWTEXTUREDATA_OFFSET))(this);
+		}
+
+		::System::Int32 get_loadedMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_LOADEDMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::System::Void LoadRawTextureData(::Il2CppArray<::System::Byte>* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATA_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		::System::Boolean SetPixelDataImpl(::System::IntPtr AB86B43DFE29D347, ::System::Int32 F8D3A41A1B105795, ::System::Int32 A478C64C439E1B82, ::System::Int32 AC71111F26AFA834, ::System::Int32 FAD1C3D7C10825B0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::IntPtr, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELDATAIMPL_OFFSET))(this, AB86B43DFE29D347, F8D3A41A1B105795, A478C64C439E1B82, AC71111F26AFA834, FAD1C3D7C10825B0);
+		}
+
+		::System::Void ClearMinimumMipmapLevel()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_CLEARMINIMUMMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::Il2CppArray<::UnityEngine::Color>* GetPixels(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::System::Int32 F06D282986B5493F, ::System::Int32 EF2DE6CE91DD0191)
+		{
+			return ((::Il2CppArray<::UnityEngine::Color>*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, F06D282986B5493F, EF2DE6CE91DD0191);
+		}
+
+		::UnityEngine::Color GetPixelImpl(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELIMPL_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+
+		::System::Int32 get_loadingMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_LOADINGMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::System::Void SetAllPixels32(::Il2CppArray<::UnityEngine::Color32>* F9854C9EC14173F7, ::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Color32>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETALLPIXELS32_OFFSET))(this, F9854C9EC14173F7, E75AC99F6C3A48E5);
+		}
+
+		::System::Void ReadPixels(::UnityEngine::Rect FF234AD3F764F6AB, ::System::Int32 FCE949B4C95B047D, ::System::Int32 A36BA3D2AC2490D4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_READPIXELS_OFFSET))(this, FF234AD3F764F6AB, FCE949B4C95B047D, A36BA3D2AC2490D4);
+		}
+
+		::System::Void set_requestedMipmapLevel(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SET_REQUESTEDMIPMAPLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ReadPixelsImpl_Injected(::UnityEngine::Rect& FF234AD3F764F6AB, ::System::Int32 FCE949B4C95B047D, ::System::Int32 A36BA3D2AC2490D4, ::System::Boolean F47358C7275D26D1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect&, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_READPIXELSIMPL_INJECTED_OFFSET))(this, FF234AD3F764F6AB, FCE949B4C95B047D, A36BA3D2AC2490D4, F47358C7275D26D1);
+		}
+
+		::System::Void LoadRawTextureData_1(::System::IntPtr AB86B43DFE29D347, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATA_1_OFFSET))(this, AB86B43DFE29D347, F0C4195D45FF4AC5);
+		}
+
+		::System::Boolean get_streamingMipmaps()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_STREAMINGMIPMAPS_OFFSET))(this);
+		}
+
+		::System::Boolean Reinitialize(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_REINITIALIZE_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Boolean Reinitialize_1(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat FE25F91B8C8E97FF, ::System::Boolean F4A3D748E7B13A14)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_REINITIALIZE_1_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, F4A3D748E7B13A14);
+		}
+
+		static ::UnityEngine::Texture2D* get_whiteTexture()
+		{
+			return ((::UnityEngine::Texture2D*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_WHITETEXTURE_OFFSET))();
+		}
+
+		::UnityEngine::Color GetPixelBilinearImpl(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Single B5A0EA7A5F9F4908, ::System::Single EA22924C70403BEB)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELBILINEARIMPL_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, B5A0EA7A5F9F4908, EA22924C70403BEB);
+		}
+
+		::System::Boolean LoadRawTextureDataImplArray(::Il2CppArray<::System::Byte>* AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATAIMPLARRAY_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		::System::Void SetPixels(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::System::Int32 F06D282986B5493F, ::System::Int32 EF2DE6CE91DD0191, ::Il2CppArray<::UnityEngine::Color>* F9854C9EC14173F7, ::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::Il2CppArray<::UnityEngine::Color>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELS_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, F06D282986B5493F, EF2DE6CE91DD0191, F9854C9EC14173F7, E75AC99F6C3A48E5);
+		}
+
+		::System::Void ApplyImpl(::System::Boolean A15C9E34E2D1BE37, ::System::Boolean F1631FBF4892CA55)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_APPLYIMPL_OFFSET))(this, A15C9E34E2D1BE37, F1631FBF4892CA55);
+		}
+
+		static ::System::Boolean Internal_CreateImpl(::UnityEngine::Texture2D* F55F3E36BAFF58B8, ::System::Int32 FA30CB9475971A48, ::System::Int32 A9F7604FD12BE911, ::System::Int32 A9319F94484B7320, ::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::UnityEngine::TextureColorSpace A8268DCB59E325DF, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13, ::System::IntPtr B34605C44070BCDB, ::System::String* F146C7048BC64B46, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Texture2D*, ::System::Int32, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::UnityEngine::TextureColorSpace, ::UnityEngine::Experimental::Rendering::TextureCreationFlags, ::System::IntPtr, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_INTERNAL_CREATEIMPL_OFFSET))(F55F3E36BAFF58B8, FA30CB9475971A48, A9F7604FD12BE911, A9319F94484B7320, FE25F91B8C8E97FF, A8268DCB59E325DF, A7D557BFE69CBB13, B34605C44070BCDB, F146C7048BC64B46, E72BDBB74FF9E4A2);
+		}
+
+		::System::Boolean ReinitializeWithTextureFormatImpl(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat B8A7EBA3D5BFF566, ::System::Boolean F4A3D748E7B13A14)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_REINITIALIZEWITHTEXTUREFORMATIMPL_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B8A7EBA3D5BFF566, F4A3D748E7B13A14);
+		}
+
+		::System::Void ReadPixels_1(::UnityEngine::Rect FF234AD3F764F6AB, ::System::Int32 FCE949B4C95B047D, ::System::Int32 A36BA3D2AC2490D4, ::System::Boolean F47358C7275D26D1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_READPIXELS_1_OFFSET))(this, FF234AD3F764F6AB, FCE949B4C95B047D, A36BA3D2AC2490D4, F47358C7275D26D1);
+		}
+
+		::System::Boolean ValidateFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_VALIDATEFORMAT_OFFSET))(this, FE25F91B8C8E97FF, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Void Apply(::System::Boolean A15C9E34E2D1BE37)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_APPLY_OFFSET))(this, A15C9E34E2D1BE37);
+		}
+
+		::System::Int32 get_textureMemory()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_TEXTUREMEMORY_OFFSET))(this);
+		}
+
+		::System::Void SetPixels32(::Il2CppArray<::UnityEngine::Color32>* F9854C9EC14173F7, ::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Color32>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELS32_OFFSET))(this, F9854C9EC14173F7, E75AC99F6C3A48E5);
+		}
+
+		::System::Void ReadPixelsImpl(::UnityEngine::Rect FF234AD3F764F6AB, ::System::Int32 FCE949B4C95B047D, ::System::Int32 A36BA3D2AC2490D4, ::System::Boolean F47358C7275D26D1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_READPIXELSIMPL_OFFSET))(this, FF234AD3F764F6AB, FCE949B4C95B047D, A36BA3D2AC2490D4, F47358C7275D26D1);
+		}
+
+		::System::Void set_minimumMipmapLevel(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SET_MINIMUMMIPMAPLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_streamingIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_STREAMINGINDEX_OFFSET))(this);
+		}
+
+		::System::Void SetPixels32_1(::Il2CppArray<::UnityEngine::Color32>* F9854C9EC14173F7)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Color32>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELS32_1_OFFSET))(this, F9854C9EC14173F7);
+		}
+
+		::System::Void SetPixelImpl_Injected(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::UnityEngine::Color& E82EDB15B6C516A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::UnityEngine::Color&))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELIMPL_INJECTED_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, E82EDB15B6C516A7);
+		}
+
+		::System::Int32 get_desiredMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_DESIREDMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::UnityEngine::Color GetPixelBilinear(::System::Single B5A0EA7A5F9F4908, ::System::Single EA22924C70403BEB)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELBILINEAR_OFFSET))(this, B5A0EA7A5F9F4908, EA22924C70403BEB);
+		}
+
+		static ::UnityEngine::Texture2D* CreateExternalTexture(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::UnityEngine::TextureFormat FE25F91B8C8E97FF, ::System::Boolean E912A13BE8E00F67, ::System::Boolean A90F66E83271CB46, ::System::IntPtr B34605C44070BCDB)
+		{
+			return ((::UnityEngine::Texture2D*(*)(::System::Int32, ::System::Int32, ::UnityEngine::TextureFormat, ::System::Boolean, ::System::Boolean, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_CREATEEXTERNALTEXTURE_OFFSET))(A3E33A54D93E6797, FD358CE667466C93, FE25F91B8C8E97FF, E912A13BE8E00F67, A90F66E83271CB46, B34605C44070BCDB);
+		}
+
+		::System::Int32 get_calculatedMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_CALCULATEDMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::System::Boolean ValidateFormat_1(::UnityEngine::TextureFormat FE25F91B8C8E97FF, ::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::TextureFormat, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_VALIDATEFORMAT_1_OFFSET))(this, FE25F91B8C8E97FF, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::Il2CppArray<::UnityEngine::Color>* GetPixels_1(::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::Il2CppArray<::UnityEngine::Color>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS_1_OFFSET))(this, E75AC99F6C3A48E5);
+		}
+
+		::System::Void GetPixelBilinearImpl_Injected(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Single B5A0EA7A5F9F4908, ::System::Single EA22924C70403BEB, ::UnityEngine::Color& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Single, ::System::Single, ::UnityEngine::Color&))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELBILINEARIMPL_INJECTED_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, B5A0EA7A5F9F4908, EA22924C70403BEB, B8B007D6F7F41854);
+		}
+
+		::System::Boolean get_isReadable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_ISREADABLE_OFFSET))(this);
+		}
+
+		::Il2CppArray<::UnityEngine::Color32>* GetPixels32(::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::Il2CppArray<::UnityEngine::Color32>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS32_OFFSET))(this, E75AC99F6C3A48E5);
+		}
+
+		::System::Int32 get_requestedMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_REQUESTEDMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::UnityEngine::TextureFormat get_format()
+		{
+			return ((::UnityEngine::TextureFormat(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_FORMAT_OFFSET))(this);
+		}
+
+		::System::Void UpdateExternalTexture(::System::IntPtr B34605C44070BCDB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_UPDATEEXTERNALTEXTURE_OFFSET))(this, B34605C44070BCDB);
+		}
+
+		::System::Void SetPixelsImpl(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::System::Int32 FA30CB9475971A48, ::System::Int32 A9F7604FD12BE911, ::Il2CppArray<::UnityEngine::Color>* FB0BCE4BAF8D39FB, ::System::Int32 E75AC99F6C3A48E5, ::System::Int32 F5DF2CCC7A82976F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::Il2CppArray<::UnityEngine::Color>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELSIMPL_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, FA30CB9475971A48, A9F7604FD12BE911, FB0BCE4BAF8D39FB, E75AC99F6C3A48E5, F5DF2CCC7A82976F);
+		}
+
+		::System::UInt64 GetRawImageDataSize()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETRAWIMAGEDATASIZE_OFFSET))(this);
+		}
+
+		::UnityEngine::Color GetPixel(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXEL_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+
+		::System::Int32 get_minimumMipmapLevel()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_MINIMUMMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::System::Void SetPixels_1(::Il2CppArray<::UnityEngine::Color>* F9854C9EC14173F7)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELS_1_OFFSET))(this, F9854C9EC14173F7);
+		}
+
+		static ::UnityEngine::Texture2D* get_blackTexture()
+		{
+			return ((::UnityEngine::Texture2D*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GET_BLACKTEXTURE_OFFSET))();
+		}
+
+		::System::Void GetPixelImpl_Injected(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::UnityEngine::Color& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::UnityEngine::Color&))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELIMPL_INJECTED_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, B8B007D6F7F41854);
+		}
+
+		::System::Void SetPixelImpl(::System::Int32 A2276350E3AA26F4, ::System::Int32 B232B7D7C5636964, ::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::UnityEngine::Color E82EDB15B6C516A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELIMPL_OFFSET))(this, A2276350E3AA26F4, B232B7D7C5636964, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, E82EDB15B6C516A7);
+		}
+
+		::System::Void SetPixels_2(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::System::Int32 F06D282986B5493F, ::System::Int32 EF2DE6CE91DD0191, ::Il2CppArray<::UnityEngine::Color>* F9854C9EC14173F7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::Il2CppArray<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXELS_2_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, F06D282986B5493F, EF2DE6CE91DD0191, F9854C9EC14173F7);
+		}
+
+		static ::System::Int32 ComputeTextureMemory_Internal(::UnityEngine::Texture2D* F9EA9852BE79F52C)
+		{
+			return ((::System::Int32(*)(::UnityEngine::Texture2D*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_COMPUTETEXTUREMEMORY_INTERNAL_OFFSET))(F9EA9852BE79F52C);
+		}
+
+		::System::Boolean LoadRawTextureDataImpl(::System::IntPtr AB86B43DFE29D347, ::System::UInt64 F0C4195D45FF4AC5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::IntPtr, ::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_LOADRAWTEXTUREDATAIMPL_OFFSET))(this, AB86B43DFE29D347, F0C4195D45FF4AC5);
+		}
+
+		::System::Boolean ReinitializeImpl(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_REINITIALIZEIMPL_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		static ::System::Void Internal_Create(::UnityEngine::Texture2D* F55F3E36BAFF58B8, ::System::Int32 FA30CB9475971A48, ::System::Int32 A9F7604FD12BE911, ::System::Int32 A9319F94484B7320, ::UnityEngine::Experimental::Rendering::GraphicsFormat FE25F91B8C8E97FF, ::UnityEngine::TextureColorSpace A8268DCB59E325DF, ::UnityEngine::Experimental::Rendering::TextureCreationFlags A7D557BFE69CBB13, ::System::IntPtr B34605C44070BCDB, ::System::String* F146C7048BC64B46)
+		{
+			return ((::System::Void(*)(::UnityEngine::Texture2D*, ::System::Int32, ::System::Int32, ::System::Int32, ::UnityEngine::Experimental::Rendering::GraphicsFormat, ::UnityEngine::TextureColorSpace, ::UnityEngine::Experimental::Rendering::TextureCreationFlags, ::System::IntPtr, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_INTERNAL_CREATE_OFFSET))(F55F3E36BAFF58B8, FA30CB9475971A48, A9F7604FD12BE911, A9319F94484B7320, FE25F91B8C8E97FF, A8268DCB59E325DF, A7D557BFE69CBB13, B34605C44070BCDB, F146C7048BC64B46);
+		}
+
+		::System::IntPtr GetWritableImageData(::System::Int32 F5DF2CCC7A82976F)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETWRITABLEIMAGEDATA_OFFSET))(this, F5DF2CCC7A82976F);
+		}
+
+		::System::Void SetPixel(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::UnityEngine::Color E82EDB15B6C516A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_SETPIXEL_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, E82EDB15B6C516A7);
+		}
+
+		::Il2CppArray<::UnityEngine::Color>* GetPixels_2()
+		{
+			return ((::Il2CppArray<::UnityEngine::Color>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS_2_OFFSET))(this);
+		}
+
+		::System::Void Apply_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_APPLY_1_OFFSET))(this);
+		}
+
+		::Il2CppArray<::UnityEngine::Color32>* GetPixels32_1()
+		{
+			return ((::Il2CppArray<::UnityEngine::Color32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS32_1_OFFSET))(this);
+		}
+
+		::System::Void ClearRequestedMipmapLevel()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_CLEARREQUESTEDMIPMAPLEVEL_OFFSET))(this);
+		}
+
+		::System::Boolean IsRequestedMipmapLevelLoaded()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_ISREQUESTEDMIPMAPLEVELLOADED_OFFSET))(this);
+		}
+
+		::System::Void Apply_2(::System::Boolean A15C9E34E2D1BE37, ::System::Boolean F1631FBF4892CA55)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_APPLY_2_OFFSET))(this, A15C9E34E2D1BE37, F1631FBF4892CA55);
+		}
+
+		::Il2CppArray<::UnityEngine::Color>* GetPixels_3(::System::Int32 EFF1A49B2A0B062F, ::System::Int32 B2FA2A8D8BA6CCE4, ::System::Int32 F06D282986B5493F, ::System::Int32 EF2DE6CE91DD0191, ::System::Int32 E75AC99F6C3A48E5)
+		{
+			return ((::Il2CppArray<::UnityEngine::Color>*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TEXTURE2D_GETPIXELS_3_OFFSET))(this, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, F06D282986B5493F, EF2DE6CE91DD0191, E75AC99F6C3A48E5);
+		}
+	};
+}

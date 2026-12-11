@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace UnityEngine { class Sprite; }
+
+#define F1D7BC31754E80A0_B87D3E3772993883_E9704F0AE7A959E9_OFFSET UNITYSDK_OFFSET(0xC7F8840)
+#define F1D7BC31754E80A0_B87D3E3772993883_EC27C977D3474438_OFFSET UNITYSDK_OFFSET(0xC7F81B0)
+#define F1D7BC31754E80A0_B87D3E3772993883__CTOR_OFFSET UNITYSDK_OFFSET(0xC7F8250)
+
+inline static constexpr unsigned int F1D7BC31754E80A0_B87D3E3772993883_TypeDefinitionIndex = 14364;
+
+class F1D7BC31754E80A0_B87D3E3772993883 : public ::System::Object
+{
+public:
+	::UnityEngine::Sprite* E6FC202C970E78C9; // 0x10
+	::System::Int32 FB55DBDB3A61C56A; // 0x18
+	::System::UInt32 E60C781D5FF2FD9B; // 0x1C
+
+	::System::Void _ctor(::UnityEngine::Sprite* E6FC202C970E78C9, ::System::UInt32 E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Sprite*, ::System::UInt32))((::PBYTE)hIl2Cpp + F1D7BC31754E80A0_B87D3E3772993883__CTOR_OFFSET))(this, E6FC202C970E78C9, E60C781D5FF2FD9B);
+	}
+
+	::System::Void EC27C977D3474438()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F1D7BC31754E80A0_B87D3E3772993883_EC27C977D3474438_OFFSET))(this);
+	}
+
+	::System::Void E9704F0AE7A959E9()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F1D7BC31754E80A0_B87D3E3772993883_E9704F0AE7A959E9_OFFSET))(this);
+	}
+};

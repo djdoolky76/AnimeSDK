@@ -1,0 +1,421 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B0C429E281FA5BB2.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraSphericalControl_AxisKind.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraSphericalControl_AxisLerpTask.h"
+#include "unitysdk/miHoYo/HYG/Input/CamValFrom.h"
+#include "unitysdk/A65049DC272E3E68.h"
+#include "unitysdk/B4FAC54A1B61F0D5.h"
+#include "unitysdk/BCE37DA97673C9C9.h"
+#include "unitysdk/E97B936C1A184CD6.h"
+#include "unitysdk/EA47E902D7BE018E.h"
+#include "unitysdk/EF6BF2385026338A.h"
+#include "unitysdk/F64314AAAE1383BE.h"
+#include "unitysdk/FA43B302A73D6839.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class EC7A04654BB9B029;
+namespace Cinemachine { class CinemachineTransposer; }
+namespace Cinemachine { class CinemachineVirtualCamera; }
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class AnimationCurve; }
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_APPLYAXISVALUE_OFFSET UNITYSDK_OFFSET(0xCFA24C0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_APPLYCAMOFFSET_OFFSET UNITYSDK_OFFSET(0xCFA4720)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_CANCELAXISTASKS_OFFSET UNITYSDK_OFFSET(0xCFA2860)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_CLEARINPUT_OFFSET UNITYSDK_OFFSET(0xCFA2B80)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_FINISHSPHERETASK_OFFSET UNITYSDK_OFFSET(0xCFA27B0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GETCAMAXIS_OFFSET UNITYSDK_OFFSET(0xCFA5940)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GETCAMOFFSET_OFFSET UNITYSDK_OFFSET(0xCFA3230)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRAXISX_OFFSET UNITYSDK_OFFSET(0xCFA6B20)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRAXISY_OFFSET UNITYSDK_OFFSET(0xCFA2C30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRLEN_OFFSET UNITYSDK_OFFSET(0xCFA2C40)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRTARGETOFFSET_OFFSET UNITYSDK_OFFSET(0xCFA6E70)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_LASTTARGETOFFSET_OFFSET UNITYSDK_OFFSET(0xCFA6510)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_SPHERICALDIRECTION_OFFSET UNITYSDK_OFFSET(0xCFA5DA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_ZOOMRANGE_OFFSET UNITYSDK_OFFSET(0xCFA6C80)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLEINPUT_OFFSET UNITYSDK_OFFSET(0xCFA29E0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETLEN_OFFSET UNITYSDK_OFFSET(0xCFA66D0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETX_OFFSET UNITYSDK_OFFSET(0xCFA55C0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETY_OFFSET UNITYSDK_OFFSET(0xCFA6D60)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLEZOOM_OFFSET UNITYSDK_OFFSET(0xCFA3000)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xCFA3F90)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_INHERITHANDLE_OFFSET UNITYSDK_OFFSET(0xCFA5770)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_INIT_OFFSET UNITYSDK_OFFSET(0xCFA3CD0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_LOCKINPUT_OFFSET UNITYSDK_OFFSET(0xCFA5B80)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_LOCKZOOM_OFFSET UNITYSDK_OFFSET(0xCFA5CF0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONLEVELPREPARE_OFFSET UNITYSDK_OFFSET(0xCFA6B30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONMERGEDSUBDONE_OFFSET UNITYSDK_OFFSET(0xCFA3BB0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xCFA3690)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xCFA4180)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xCFA5AC0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_PREUPDATEDATA_OFFSET UNITYSDK_OFFSET(0xCFA6010)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_QUERYAXISY_OFFSET UNITYSDK_OFFSET(0xCFA5C30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_RETURNROT_OFFSET UNITYSDK_OFFSET(0xCFA7030)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_RETURNZOOM_OFFSET UNITYSDK_OFFSET(0xCFA2AB0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXISX_OFFSET UNITYSDK_OFFSET(0xCFA5F40)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXISY_OFFSET UNITYSDK_OFFSET(0xCFA6C90)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXIS_OFFSET UNITYSDK_OFFSET(0xCFA30B0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETEXTERNALDRIVEN_OFFSET UNITYSDK_OFFSET(0xCFA6460)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETLENANDAPPLY_OFFSET UNITYSDK_OFFSET(0xCFA33D0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SPHERELERPTASK_OFFSET UNITYSDK_OFFSET(0xCFA67E0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_STARTAXISTASK_OFFSET UNITYSDK_OFFSET(0xCFA4EA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_TICKAXISTASKS_OFFSET UNITYSDK_OFFSET(0xCFA5250)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_TICKONEAXISTASK_OFFSET UNITYSDK_OFFSET(0xCFA22C0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_UPDATEROT_OFFSET UNITYSDK_OFFSET(0xCFA2C50)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_UPDATEZOOM_OFFSET UNITYSDK_OFFSET(0xCFA3E60)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_WRAPAROUNDX_OFFSET UNITYSDK_OFFSET(0xCFA2F20)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL__CCTOR_OFFSET UNITYSDK_OFFSET(0xCFA3210)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0xCFA3190)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xCFA2B70)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xCFA3E30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xCFA5AB0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xCFA3E50)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xCFA5CE0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_PREUPDATEDATA_OFFSET UNITYSDK_OFFSET(0xCFA3E40)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraSphericalControl_TypeDefinitionIndex = 17035;
+
+	class HYGCameraSphericalControl : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		static ::UnityEngine::Vector2* StaticGet_AxisYRange()
+		{
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(HYGCameraSphericalControl_TypeDefinitionIndex)->GetStaticField(0x9118, 1);
+		}
+		static ::UnityEngine::Vector2* StaticGet_AxisXRange()
+		{
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(HYGCameraSphericalControl_TypeDefinitionIndex)->GetStaticField(0x9120, 1);
+		}
+		::System::Nullable_1<::B0C429E281FA5BB2> _activeSphereTask; // 0x18
+		::System::Byte _padding0[0x28];
+		::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask _xTask; // 0x48
+		::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask _lenTask; // 0x78
+		::System::Action_1<::System::Boolean>* _mergedCallback; // 0xA8
+		::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask _yTask; // 0xB0
+		::System::Action* OnRotateCallback; // 0xE0
+		::Cinemachine::CinemachineTransposer* _transposer; // 0xE8
+		::Cinemachine::CinemachineVirtualCamera* _vcam; // 0xF0
+		::System::Action* OnZoomCallback; // 0xF8
+		::System::Single _lastZoomVelocity; // 0x100
+		::System::Single defaultEnterX; // 0x104
+		::System::Single _sphereTaskElapsed; // 0x108
+		::UnityEngine::Vector2 zoomRange; // 0x10C
+		::System::Single _axisXVelocity; // 0x114
+		::System::Single _sphereTaskStartX; // 0x118
+		::System::Single cameraLen; // 0x11C
+		::System::Single axisYSen; // 0x120
+		::System::Single _currX; // 0x124
+		::System::Single _lastTargetX; // 0x128
+		::System::Single axisXSmoothTime; // 0x12C
+		::System::Single _targetX; // 0x130
+		::System::Single golbalSensitivity; // 0x134
+		::System::Single axisYSmoothTime; // 0x138
+		::System::Boolean lockYAxis; // 0x13C
+		::System::Boolean _firstEnter; // 0x13D
+		::System::Boolean shouldClampX; // 0x13E
+		::System::Boolean _externalDriven; // 0x13F
+		::System::Int32 _mergedRemaining; // 0x140
+		::System::Boolean lockXAxis; // 0x144
+		::System::Boolean shouldClampY; // 0x145
+		::System::Boolean enableZoom; // 0x146
+		::System::Boolean _lockInput; // 0x147
+		::System::Single _targetLen; // 0x148
+		::System::Single _lastTargetY; // 0x14C
+		::System::Single _targetY; // 0x150
+		::System::Single zoomSmoothTime; // 0x154
+		::System::Single _currLen; // 0x158
+		::System::Single _sphereTaskStartLen; // 0x15C
+		::System::Boolean _lockZoom; // 0x160
+		::System::Boolean inverseYAxis; // 0x161
+		::System::Boolean inverseXAxis; // 0x162
+		::System::Boolean useDefaultEnter; // 0x163
+		::UnityEngine::Vector2 axisXRange; // 0x164
+		::System::Single _zoomInput; // 0x16C
+		::System::Single _sphereTaskStartY; // 0x170
+		::System::Single _lastAxisXVelocity; // 0x174
+		::System::Single axisXSen; // 0x178
+		::System::Single _currY; // 0x17C
+		::System::Single defaultEnterY; // 0x180
+		::UnityEngine::Vector2 axisYRange; // 0x184
+		::System::Single _lastTargetLen; // 0x18C
+		::miHoYo::HYG::Input::CamValFrom camValType; // 0x190
+		::System::Single _lastAxisYVelocity; // 0x194
+		::System::Single zoomSen; // 0x198
+		::UnityEngine::Vector2 _axisInput; // 0x19C
+		::System::Single _axisYVelocity; // 0x1A4
+		::System::Single _zoomVelocity; // 0x1A8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL__CCTOR_OFFSET))();
+		}
+
+		::System::Void TickOneAxisTask(::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask& E97321418604C9E7)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_TICKONEAXISTASK_OFFSET))(this, E97321418604C9E7);
+		}
+
+		::System::Void FinishSphereTask(::System::Boolean B43ACA30C7AD4716)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_FINISHSPHERETASK_OFFSET))(this, B43ACA30C7AD4716);
+		}
+
+		::System::Void HandleInput(::EF6BF2385026338A ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::EF6BF2385026338A))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLEINPUT_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void ReturnZoom()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_RETURNZOOM_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void ClearInput()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_CLEARINPUT_OFFSET))(this);
+		}
+
+		::System::Single get_CurrAxisY()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRAXISY_OFFSET))(this);
+		}
+
+		::System::Single get_CurrLen()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRLEN_OFFSET))(this);
+		}
+
+		::System::Void UpdateRot(::UnityEngine::Vector2 ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_UPDATEROT_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void HandleZoom(::A65049DC272E3E68 E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::A65049DC272E3E68))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLEZOOM_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Void SetAxis(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXIS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 GetCamOffset(::System::Single E728BD88A54752D9, ::System::Single F5E974121A1BE4DD, ::System::Single E79DE4D13BA0C0E0)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GETCAMOFFSET_OFFSET))(this, E728BD88A54752D9, F5E974121A1BE4DD, E79DE4D13BA0C0E0);
+		}
+
+		::System::Void SetLenAndApply(::System::Single E79DE4D13BA0C0E0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETLENANDAPPLY_OFFSET))(this, E79DE4D13BA0C0E0);
+		}
+
+		::System::Void OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnMergedSubDone(::System::Boolean B43ACA30C7AD4716)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONMERGEDSUBDONE_OFFSET))(this, B43ACA30C7AD4716);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_INIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Void ApplyAxisValue(::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisKind E5BF7136563FAB18, ::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisKind, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_APPLYAXISVALUE_OFFSET))(this, E5BF7136563FAB18, E195662459BB85EA);
+		}
+
+		::System::Void __iFixBaseProxy_PreUpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_PREUPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void UpdateZoom(::System::Single ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_UPDATEZOOM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void CancelAxisTasks(::System::Boolean B43ACA30C7AD4716)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_CANCELAXISTASKS_OFFSET))(this, B43ACA30C7AD4716);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void StartAxisTask(::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask& E97321418604C9E7, ::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisKind E5BF7136563FAB18, ::System::Single BE821AEA28752116, ::System::Single A729875DF9D84702, ::System::Single AFD5C6E23FE127FA, ::UnityEngine::AnimationCurve* FF7CBD80374EBF06, ::System::Boolean E9CE0386E0C67A52, ::System::Action_1<::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisLerpTask&, ::miHoYo::HYG::HYGCamera::HYGCameraSphericalControl_AxisKind, ::System::Single, ::System::Single, ::System::Single, ::UnityEngine::AnimationCurve*, ::System::Boolean, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_STARTAXISTASK_OFFSET))(this, E97321418604C9E7, E5BF7136563FAB18, BE821AEA28752116, A729875DF9D84702, AFD5C6E23FE127FA, FF7CBD80374EBF06, E9CE0386E0C67A52, B3D271288425E9AB);
+		}
+
+		::System::Void TickAxisTasks()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_TICKAXISTASKS_OFFSET))(this);
+		}
+
+		::System::Void HandleSetX(::EA47E902D7BE018E BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::EA47E902D7BE018E))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETX_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void InheritHandle(::EC7A04654BB9B029* EBECF2E1FE95D48D)
+		{
+			return ((::System::Void(*)(::PVOID, ::EC7A04654BB9B029*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_INHERITHANDLE_OFFSET))(this, EBECF2E1FE95D48D);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONSTATEENTER_OFFSET))(this);
+		}
+
+		::System::Void LockInput(::FA43B302A73D6839 E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::FA43B302A73D6839))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_LOCKINPUT_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean QueryAxisY(::B4FAC54A1B61F0D5& B8F6AA2B7F58BE14)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::B4FAC54A1B61F0D5&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_QUERYAXISY_OFFSET))(this, B8F6AA2B7F58BE14);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL___IFIXBASEPROXY_ONSTATEENTER_OFFSET))(this);
+		}
+
+		::System::Void LockZoom(::F64314AAAE1383BE E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::F64314AAAE1383BE))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_LOCKZOOM_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::UnityEngine::Vector3 get_SphericalDirection()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_SPHERICALDIRECTION_OFFSET))(this);
+		}
+
+		::System::Void SetAxisX(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXISX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void PreUpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_PREUPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Void SetExternalDriven(::System::Boolean A3183AB39F190222)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETEXTERNALDRIVEN_OFFSET))(this, A3183AB39F190222);
+		}
+
+		::System::Void WrapAroundX(::System::Single& EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_WRAPAROUNDX_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+
+		::System::Void GetCamAxis(::UnityEngine::Vector3 A9B543FB0CE9D405, ::System::Single& E728BD88A54752D9, ::System::Single& F5E974121A1BE4DD, ::System::Single& E79DE4D13BA0C0E0)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single&, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GETCAMAXIS_OFFSET))(this, A9B543FB0CE9D405, E728BD88A54752D9, F5E974121A1BE4DD, E79DE4D13BA0C0E0);
+		}
+
+		::System::Void ApplyCamOffset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_APPLYCAMOFFSET_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 get_LastTargetOffset()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_LASTTARGETOFFSET_OFFSET))(this);
+		}
+
+		::System::Void HandleSetLen(::BCE37DA97673C9C9 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::BCE37DA97673C9C9))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETLEN_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void SphereLerpTask(::B0C429E281FA5BB2 E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::B0C429E281FA5BB2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SPHERELERPTASK_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Single get_CurrAxisX()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRAXISX_OFFSET))(this);
+		}
+
+		::System::Void OnLevelPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_ONLEVELPREPARE_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 get_ZoomRange()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_ZOOMRANGE_OFFSET))(this);
+		}
+
+		::System::Void SetAxisY(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_SETAXISY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HandleSetY(::E97B936C1A184CD6 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::E97B936C1A184CD6))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_HANDLESETY_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::UnityEngine::Vector3 get_CurrTargetOffset()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_GET_CURRTARGETOFFSET_OFFSET))(this);
+		}
+
+		::System::Void ReturnRot()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERICALCONTROL_RETURNROT_OFFSET))(this);
+		}
+	};
+}

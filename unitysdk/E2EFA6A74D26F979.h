@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B3A31D5198D183A5.h"
+
+class BDE749BA80E11781;
+namespace miHoYo::HYG::Entities { class LCInteractionSlot; }
+
+#define E2EFA6A74D26F979_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0x8DDBBA0)
+#define E2EFA6A74D26F979_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0x8DDBEA0)
+#define E2EFA6A74D26F979_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0x8DDBBB0)
+#define E2EFA6A74D26F979_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0x8DDBDF0)
+#define E2EFA6A74D26F979__CTOR_OFFSET UNITYSDK_OFFSET(0x8DDBEB0)
+
+inline static constexpr unsigned int E2EFA6A74D26F979_TypeDefinitionIndex = 21331;
+
+class E2EFA6A74D26F979 : public ::B3A31D5198D183A5
+{
+public:
+	::miHoYo::HYG::Entities::LCInteractionSlot* AAA915DA1FFDDC97; // 0xA0
+	::BDE749BA80E11781* A92565F5B52E14C2; // 0xA8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFA6A74D26F979__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFA6A74D26F979_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFA6A74D26F979_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFA6A74D26F979_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFA6A74D26F979_B733EEAA29E5306F_OFFSET))(this);
+	}
+};

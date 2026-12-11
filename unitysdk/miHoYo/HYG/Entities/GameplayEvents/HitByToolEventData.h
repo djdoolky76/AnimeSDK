@@ -1,0 +1,109 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayEvents/IGameplayEventCustomData.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x883E6D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_GENDELTA_OFFSET UNITYSDK_OFFSET(0x883E8A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x883EE70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x883E130)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_RESET_OFFSET UNITYSDK_OFFSET(0x883E530)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x883EF60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x883EE40)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x883F0F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x883E880)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0x883E100)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x883EE60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x883F110)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x883E890)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___INITREPSERIALIZER_OFFSET UNITYSDK_OFFSET(0x883E5D0)
+
+namespace miHoYo::HYG::Entities::GameplayEvents
+{
+	inline static constexpr unsigned int HitByToolEventData_TypeDefinitionIndex = 19354;
+
+	class HitByToolEventData : public ::miHoYo::HYG::Entities::GameplayEvents::IGameplayEventCustomData
+	{
+	public:
+		static ::System::Boolean* StaticGet___repRegistered()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(HitByToolEventData_TypeDefinitionIndex)->GetStaticField(0x566A, 1);
+		}
+		::miHoYo::HYG::Entities::Entity CallerEntityGuid; // 0x10
+		::miHoYo::HYG::Entities::Entity CalleeEntityGuid; // 0x20
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_RESET_OFFSET))(this);
+		}
+
+		static ::System::Boolean __InitRepSerializer()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___INITREPSERIALIZER_OFFSET))();
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_HITBYTOOLEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

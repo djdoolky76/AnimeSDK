@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/NpcDailyEventTrackingNodeInfo.h"
+
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_ISFINISH_OFFSET UNITYSDK_OFFSET(0xCB03840)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_REFRESHISPLAYFINISHANIM_OFFSET UNITYSDK_OFFSET(0xCB03930)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_REFRESHTRIGGERCOUNT_OFFSET UNITYSDK_OFFSET(0xCB03560)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xCB037E0)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_ISFINISH_OFFSET UNITYSDK_OFFSET(0xCB03920)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHISPLAYFINISHANIM_OFFSET UNITYSDK_OFFSET(0xCB03830)
+#define MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHTRIGGERCOUNT_OFFSET UNITYSDK_OFFSET(0xCB03550)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int NpcFeastTrackingNodeInfo_TypeDefinitionIndex = 15375;
+
+	class NpcFeastTrackingNodeInfo : public ::miHoYo::HYG::NpcDailyEventTrackingNodeInfo
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_RefreshTriggerCount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHTRIGGERCOUNT_OFFSET))(this);
+		}
+
+		::System::Void RefreshTriggerCount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_REFRESHTRIGGERCOUNT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_RefreshIsPlayFinishAnim()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_REFRESHISPLAYFINISHANIM_OFFSET))(this);
+		}
+
+		::System::Boolean IsFinish()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_ISFINISH_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsFinish()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO___IFIXBASEPROXY_ISFINISH_OFFSET))(this);
+		}
+
+		::System::Void RefreshIsPlayFinishAnim()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NPCFEASTTRACKINGNODEINFO_REFRESHISPLAYFINISHANIM_OFFSET))(this);
+		}
+	};
+}

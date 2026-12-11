@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0x8E4F270)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC_REFRESHIMPL_OFFSET UNITYSDK_OFFSET(0x8E4F320)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC__CTOR_OFFSET UNITYSDK_OFFSET(0x8E4F310)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0x8E4F1D0)
+
+namespace miHoYo::HYG::DataSharing
+{
+	inline static constexpr unsigned int ConfigVarGetNpcAffairStepSubmitDesc_TypeDefinitionIndex = 21513;
+
+	class ConfigVarGetNpcAffairStepSubmitDesc
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET))(this);
+		}
+
+		::System::Void ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC_CLEARRECURSIVE_OFFSET))(this);
+		}
+
+		::System::Void RefreshImpl(::miHoYo::HYG::DataSharing::ConfigVarContext* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DataSharing::ConfigVarContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETNPCAFFAIRSTEPSUBMITDESC_REFRESHIMPL_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+	};
+}

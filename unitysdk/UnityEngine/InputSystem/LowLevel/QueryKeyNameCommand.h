@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/InputDeviceCommand.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/QueryKeyNameCommand__nameBuffer_e__FixedBuffer.h"
+#include "unitysdk/UnityEngine/InputSystem/Key.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_CREATE_OFFSET UNITYSDK_OFFSET(0x14C33240)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_GET_TYPESTATIC_OFFSET UNITYSDK_OFFSET(0x14C332C0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x14C33280)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_READKEYNAME_OFFSET UNITYSDK_OFFSET(0x14C33290)
+
+namespace UnityEngine::InputSystem::LowLevel
+{
+	inline static constexpr unsigned int QueryKeyNameCommand_TypeDefinitionIndex = 51756;
+
+	struct alignas(4) QueryKeyNameCommand
+	{
+		// static const ::System::Int32 kMaxNameLength = 0x100; // 0x0
+		// static const ::System::Int32 kSize = 0x10C; // 0x0
+		::UnityEngine::InputSystem::LowLevel::InputDeviceCommand baseCommand; // 0x10
+		::System::Int32 scanOrKeyCode; // 0x18
+		::UnityEngine::InputSystem::LowLevel::QueryKeyNameCommand__nameBuffer_e__FixedBuffer nameBuffer; // 0x1C
+
+		/*
+		static ::UnityEngine::InputSystem::LowLevel::QueryKeyNameCommand Create(::UnityEngine::InputSystem::Key A4976DFCF4542F84)
+		{
+			return ((::UnityEngine::InputSystem::LowLevel::QueryKeyNameCommand(*)(::UnityEngine::InputSystem::Key))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_CREATE_OFFSET))(A4976DFCF4542F84);
+		}
+		*/
+
+		::System::String* ReadKeyName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_READKEYNAME_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::FourCC get_typeStatic()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::FourCC(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_GET_TYPESTATIC_OFFSET))(this);
+		}
+
+		static ::UnityEngine::InputSystem::Utilities::FourCC get_Type()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::FourCC(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_QUERYKEYNAMECOMMAND_GET_TYPE_OFFSET))();
+		}
+	};
+}

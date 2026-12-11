@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/DataSharing/ConfigVarUInt32.h"
+
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0xB8B1320)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID_REFRESHIMPL_OFFSET UNITYSDK_OFFSET(0xB8B1230)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID__CTOR_OFFSET UNITYSDK_OFFSET(0xB8B13C0)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET UNITYSDK_OFFSET(0xB8B13D0)
+
+namespace miHoYo::HYG::DataSharing
+{
+	inline static constexpr unsigned int ConfigVarGetLastGiftCheckBackItemConfigId_TypeDefinitionIndex = 9284;
+
+	class ConfigVarGetLastGiftCheckBackItemConfigId : public ::miHoYo::HYG::DataSharing::ConfigVarUInt32
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID__CTOR_OFFSET))(this);
+		}
+
+		::System::Void RefreshImpl(::miHoYo::HYG::DataSharing::ConfigVarContext* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DataSharing::ConfigVarContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID_REFRESHIMPL_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+
+		::System::Void ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID_CLEARRECURSIVE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARGETLASTGIFTCHECKBACKITEMCONFIGID___IFIXBASEPROXY_CLEARRECURSIVE_OFFSET))(this);
+		}
+	};
+}

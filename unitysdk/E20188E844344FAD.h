@@ -1,0 +1,84 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BArchporActionCfg.h"
+
+class E9C32C6D28775F2A;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG { class AqiSpherePos; }
+
+#define E20188E844344FAD_A25EC17EA60BFAE6_OFFSET UNITYSDK_OFFSET(0xC015B10)
+#define E20188E844344FAD_A51771A5D43816A9_OFFSET UNITYSDK_OFFSET(0xC015990)
+#define E20188E844344FAD_AB22AC2BDB618914_OFFSET UNITYSDK_OFFSET(0xC015150)
+#define E20188E844344FAD_B9D7A474BBE6207D_OFFSET UNITYSDK_OFFSET(0xC015E90)
+#define E20188E844344FAD_E6DB3531AA0133C1_OFFSET UNITYSDK_OFFSET(0xC0155D0)
+#define E20188E844344FAD_EA2E150D967CF9A5_OFFSET UNITYSDK_OFFSET(0xC015750)
+#define E20188E844344FAD_EC8C9CAE95A39D1E_OFFSET UNITYSDK_OFFSET(0xC015000)
+#define E20188E844344FAD_F9191019FF073AD1_OFFSET UNITYSDK_OFFSET(0xC015CC0)
+#define E20188E844344FAD_FDB18CB7F102E382_OFFSET UNITYSDK_OFFSET(0xC015450)
+#define E20188E844344FAD_FE5F99BDDF7E0FA7_OFFSET UNITYSDK_OFFSET(0xC0152D0)
+#define E20188E844344FAD__CTOR_OFFSET UNITYSDK_OFFSET(0xC015920)
+
+inline static constexpr unsigned int E20188E844344FAD_TypeDefinitionIndex = 11301;
+
+class E20188E844344FAD : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::E9C32C6D28775F2A*>* B062B0B5B4F550D9; // 0x10
+	::miHoYo::HYG::AqiSpherePos* E8F687916143F937; // 0x18
+
+	::System::Void _ctor(::miHoYo::HYG::AqiSpherePos* AF78CCBDE604A425)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AqiSpherePos*))((::PBYTE)hIl2Cpp + E20188E844344FAD__CTOR_OFFSET))(this, AF78CCBDE604A425);
+	}
+
+	::System::Void EC8C9CAE95A39D1E(::System::Single E137857F053F828C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + E20188E844344FAD_EC8C9CAE95A39D1E_OFFSET))(this, E137857F053F828C);
+	}
+
+	::System::Void AB22AC2BDB618914()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_AB22AC2BDB618914_OFFSET))(this);
+	}
+
+	::System::Void FE5F99BDDF7E0FA7(::System::Boolean F640D4A0E765E77E)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + E20188E844344FAD_FE5F99BDDF7E0FA7_OFFSET))(this, F640D4A0E765E77E);
+	}
+
+	::System::Void FDB18CB7F102E382()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_FDB18CB7F102E382_OFFSET))(this);
+	}
+
+	::System::Void E6DB3531AA0133C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_E6DB3531AA0133C1_OFFSET))(this);
+	}
+
+	::System::Void EA2E150D967CF9A5()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_EA2E150D967CF9A5_OFFSET))(this);
+	}
+
+	::System::Void A51771A5D43816A9(::System::UInt32 BEA61E7EF018DA85)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + E20188E844344FAD_A51771A5D43816A9_OFFSET))(this, BEA61E7EF018DA85);
+	}
+
+	::System::Void A25EC17EA60BFAE6()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_A25EC17EA60BFAE6_OFFSET))(this);
+	}
+
+	::System::Void F9191019FF073AD1(::Il2CppArray<::miHoYo::HYG::ExcelData::BArchporActionCfg>* B85192AAB79E29C3)
+	{
+		return ((::System::Void(*)(::PVOID, ::Il2CppArray<::miHoYo::HYG::ExcelData::BArchporActionCfg>*))((::PBYTE)hIl2Cpp + E20188E844344FAD_F9191019FF073AD1_OFFSET))(this, B85192AAB79E29C3);
+	}
+
+	::System::Void B9D7A474BBE6207D()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E20188E844344FAD_B9D7A474BBE6207D_OFFSET))(this);
+	}
+};

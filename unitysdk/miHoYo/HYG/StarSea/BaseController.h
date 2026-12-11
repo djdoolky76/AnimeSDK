@@ -1,0 +1,315 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+namespace UnityEngine { class Collider; }
+namespace UnityEngine { class Rigidbody; }
+namespace UnityEngine { class Transform; }
+
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONDOWN_OFFSET UNITYSDK_OFFSET(0xC835710)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONPRESSED_OFFSET UNITYSDK_OFFSET(0xC8349C0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONRELEASED_OFFSET UNITYSDK_OFFSET(0xC835070)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_AWAKE_OFFSET UNITYSDK_OFFSET(0xC834D00)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_DISABLECONTROLS_OFFSET UNITYSDK_OFFSET(0xC834B00)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_DOWNPRESSED_OFFSET UNITYSDK_OFFSET(0xC834A60)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_DOWNRELEASED_OFFSET UNITYSDK_OFFSET(0xC834BC0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ENABLECONTROLS_OFFSET UNITYSDK_OFFSET(0xC835C00)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTGASPEDALAMOUNT_OFFSET UNITYSDK_OFFSET(0xC835160)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTLAP_OFFSET UNITYSDK_OFFSET(0xC835DD0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTSTEERINGAMOUNT_OFFSET UNITYSDK_OFFSET(0xC835110)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_DISTANCETONEXTWAYPOINT_OFFSET UNITYSDK_OFFSET(0xC835F30)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_FINALRANK_OFFSET UNITYSDK_OFFSET(0xC834FC0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISGROUNDED_OFFSET UNITYSDK_OFFSET(0xC835370)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISONSPEEDBOOST_OFFSET UNITYSDK_OFFSET(0xC834FB0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISPLAYING_OFFSET UNITYSDK_OFFSET(0xC835380)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_SCORE_OFFSET UNITYSDK_OFFSET(0xC835860)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_SPEED_OFFSET UNITYSDK_OFFSET(0xC835CD0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_HASJUSTFINISHED_OFFSET UNITYSDK_OFFSET(0xC834F10)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_HORIZONTALPOSITION_OFFSET UNITYSDK_OFFSET(0xC834E60)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_LEFTPRESSED_OFFSET UNITYSDK_OFFSET(0xC836A10)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_LEFTRELEASED_OFFSET UNITYSDK_OFFSET(0xC836100)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONDOWN_OFFSET UNITYSDK_OFFSET(0xC834920)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONPRESSED_OFFSET UNITYSDK_OFFSET(0xC834FD0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONRELEASED_OFFSET UNITYSDK_OFFSET(0xC8352D0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_MOBILEJOYSTICKPOSITION_OFFSET UNITYSDK_OFFSET(0xC836970)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0xC835920)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0xC835390)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGERSTAY_OFFSET UNITYSDK_OFFSET(0xC8361A0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONDOWN_OFFSET UNITYSDK_OFFSET(0xC834C60)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONPRESSED_OFFSET UNITYSDK_OFFSET(0xC836050)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONRELEASED_OFFSET UNITYSDK_OFFSET(0xC835DF0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWN_OFFSET UNITYSDK_OFFSET(0xC8357C0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RIGHTPRESSED_OFFSET UNITYSDK_OFFSET(0xC835E90)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_RIGHTRELEASED_OFFSET UNITYSDK_OFFSET(0xC835D30)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTGASPEDALAMOUNT_OFFSET UNITYSDK_OFFSET(0xC835DE0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTLAP_OFFSET UNITYSDK_OFFSET(0xC836AC0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTSTEERINGAMOUNT_OFFSET UNITYSDK_OFFSET(0xC835170)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISGROUNDED_OFFSET UNITYSDK_OFFSET(0xC836AB0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISONSPEEDBOOST_OFFSET UNITYSDK_OFFSET(0xC8357B0)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISPLAYING_OFFSET UNITYSDK_OFFSET(0xC835700)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_START_OFFSET UNITYSDK_OFFSET(0xC835880)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_UPPRESSED_OFFSET UNITYSDK_OFFSET(0xC835180)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_UPRELEASED_OFFSET UNITYSDK_OFFSET(0xC834880)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER_VERTICALPOSITION_OFFSET UNITYSDK_OFFSET(0xC835220)
+#define MIHOYO_HYG_STARSEA_BASECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0xC835120)
+
+namespace miHoYo::HYG::StarSea
+{
+	inline static constexpr unsigned int BaseController_TypeDefinitionIndex = 14486;
+
+	class BaseController : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::System::Single BoostForce; // 0x20
+		::System::Single RigidBodyDragInLoop; // 0x24
+		::System::Single SteeringSpeed; // 0x28
+		::System::Boolean AutoForward; // 0x2C
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Rigidbody* _rigidbody; // 0x30
+		::UnityEngine::Collider* _collider; // 0x38
+		::Il2CppArray<::UnityEngine::Transform*>* _checkpoints; // 0x40
+		::System::Int32 _currentWaypoint; // 0x48
+		::System::Int32 _lastWaypointCrossed; // 0x4C
+		::System::Single _defaultDrag; // 0x50
+		::System::Int32 _controllerId; // 0x54
+		::System::Int32 _finisherPosition; // 0x58
+		::System::Int32 _CurrentLap_k__BackingField; // 0x5C
+		::System::Single _CurrentSteeringAmount_k__BackingField; // 0x60
+		::System::Single _currentGasPedalAmount; // 0x64
+		::System::Boolean _IsPlaying_k__BackingField; // 0x68
+		::System::Boolean _IsGrounded_k__BackingField; // 0x69
+		::System::Boolean _IsOnSpeedBoost_k__BackingField; // 0x6A
+		::System::Boolean needMannualRot; // 0x6B
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void UpReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_UPRELEASED_OFFSET))(this);
+		}
+
+		::System::Void MainActionDown()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONDOWN_OFFSET))(this);
+		}
+
+		::System::Void AltActionPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONPRESSED_OFFSET))(this);
+		}
+
+		::System::Void DownPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_DOWNPRESSED_OFFSET))(this);
+		}
+
+		::System::Void DisableControls()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_DISABLECONTROLS_OFFSET))(this);
+		}
+
+		::System::Void DownReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_DOWNRELEASED_OFFSET))(this);
+		}
+
+		::System::Void RespawnActionDown()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONDOWN_OFFSET))(this);
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_AWAKE_OFFSET))(this);
+		}
+
+		::System::Void HorizontalPosition(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_HORIZONTALPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean HasJustFinished(::System::Int32 ADE55781453209E5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_HASJUSTFINISHED_OFFSET))(this, ADE55781453209E5);
+		}
+
+		::System::Boolean get_IsOnSpeedBoost()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISONSPEEDBOOST_OFFSET))(this);
+		}
+
+		::System::Int32 get_FinalRank()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_FINALRANK_OFFSET))(this);
+		}
+
+		::System::Void MainActionPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONPRESSED_OFFSET))(this);
+		}
+
+		::System::Void AltActionReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONRELEASED_OFFSET))(this);
+		}
+
+		::System::Single get_CurrentSteeringAmount()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTSTEERINGAMOUNT_OFFSET))(this);
+		}
+
+		::System::Single get_CurrentGasPedalAmount()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTGASPEDALAMOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CurrentSteeringAmount(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTSTEERINGAMOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UpPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_UPPRESSED_OFFSET))(this);
+		}
+
+		::System::Void VerticalPosition(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_VERTICALPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MainActionReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_MAINACTIONRELEASED_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsGrounded()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISGROUNDED_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsPlaying()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_ISPLAYING_OFFSET))(this);
+		}
+
+		::System::Void OnTriggerExit(::UnityEngine::Collider* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGEREXIT_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_IsPlaying(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISPLAYING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void AltActionDown()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ALTACTIONDOWN_OFFSET))(this);
+		}
+
+		::System::Void set_IsOnSpeedBoost(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISONSPEEDBOOST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Respawn()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWN_OFFSET))(this);
+		}
+
+		::System::Int32 get_Score()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_SCORE_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_START_OFFSET))(this);
+		}
+
+		::System::Void OnTriggerEnter(::UnityEngine::Collider* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGERENTER_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void EnableControls(::System::Int32 F71AD711D122B92D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ENABLECONTROLS_OFFSET))(this, F71AD711D122B92D);
+		}
+
+		::System::Single get_Speed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_SPEED_OFFSET))(this);
+		}
+
+		::System::Void RightReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RIGHTRELEASED_OFFSET))(this);
+		}
+
+		::System::Int32 get_CurrentLap()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_CURRENTLAP_OFFSET))(this);
+		}
+
+		::System::Void set_CurrentGasPedalAmount(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTGASPEDALAMOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void RespawnActionReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONRELEASED_OFFSET))(this);
+		}
+
+		::System::Void RightPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RIGHTPRESSED_OFFSET))(this);
+		}
+
+		::System::Single get_DistanceToNextWaypoint()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_GET_DISTANCETONEXTWAYPOINT_OFFSET))(this);
+		}
+
+		::System::Void RespawnActionPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_RESPAWNACTIONPRESSED_OFFSET))(this);
+		}
+
+		::System::Void LeftReleased()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_LEFTRELEASED_OFFSET))(this);
+		}
+
+		::System::Void OnTriggerStay(::UnityEngine::Collider* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_ONTRIGGERSTAY_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MobileJoystickPosition(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_MOBILEJOYSTICKPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void LeftPressed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_LEFTPRESSED_OFFSET))(this);
+		}
+
+		::System::Void set_IsGrounded(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_ISGROUNDED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CurrentLap(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_BASECONTROLLER_SET_CURRENTLAP_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

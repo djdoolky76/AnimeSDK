@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BNewTaskStepCfg;
+class F6EE1071EFE12E9C;
+namespace System { class String; }
+
+#define F6EE1071EFE12E9C_BFAEFDA5F82099F6_B8D36EE9C8696BAC_OFFSET UNITYSDK_OFFSET(0xD2EA2E0)
+#define F6EE1071EFE12E9C_BFAEFDA5F82099F6_E684E199F69B970C_OFFSET UNITYSDK_OFFSET(0xD2EA2B0)
+#define F6EE1071EFE12E9C_BFAEFDA5F82099F6__CTOR_OFFSET UNITYSDK_OFFSET(0xD2E8690)
+
+inline static constexpr unsigned int F6EE1071EFE12E9C_BFAEFDA5F82099F6_TypeDefinitionIndex = 17986;
+
+class F6EE1071EFE12E9C_BFAEFDA5F82099F6 : public ::System::Object
+{
+public:
+	::BNewTaskStepCfg* A9FF222B598023D1; // 0x10
+	::F6EE1071EFE12E9C* BC616BB28EA26010; // 0x18
+	::System::UInt32 E4E28AFF57F21B8A; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F6EE1071EFE12E9C_BFAEFDA5F82099F6__CTOR_OFFSET))(this);
+	}
+
+	::System::String* E684E199F69B970C()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + F6EE1071EFE12E9C_BFAEFDA5F82099F6_E684E199F69B970C_OFFSET))(this);
+	}
+
+	::System::String* B8D36EE9C8696BAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + F6EE1071EFE12E9C_BFAEFDA5F82099F6_B8D36EE9C8696BAC_OFFSET))(this);
+	}
+};

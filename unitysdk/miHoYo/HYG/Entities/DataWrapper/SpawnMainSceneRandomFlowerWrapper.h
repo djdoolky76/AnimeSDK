@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace HYGProtoTool { class SpawnMainSceneRandomFlower; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_CONTENTEQUALS_OFFSET UNITYSDK_OFFSET(0x8C96D80)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_COPYFROM_1_OFFSET UNITYSDK_OFFSET(0x8C96CE0)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_COPYFROM_OFFSET UNITYSDK_OFFSET(0x8C96C30)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x8C96B90)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8C96E30)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_WRITETO_OFFSET UNITYSDK_OFFSET(0x8C96AE0)
+#define MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8C96F40)
+
+namespace miHoYo::HYG::Entities::DataWrapper
+{
+	inline static constexpr unsigned int SpawnMainSceneRandomFlowerWrapper_TypeDefinitionIndex = 20872;
+
+	struct alignas(4) SpawnMainSceneRandomFlowerWrapper
+	{
+		::System::UInt32 flowerPoolId; // 0x10
+
+		::System::Void WriteTo(::HYGProtoTool::SpawnMainSceneRandomFlower* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SpawnMainSceneRandomFlower*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_WRITETO_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void CopyFrom(::HYGProtoTool::SpawnMainSceneRandomFlower* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::SpawnMainSceneRandomFlower*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_COPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		/*
+		::System::Void CopyFrom_1(::miHoYo::HYG::Entities::DataWrapper::SpawnMainSceneRandomFlowerWrapper EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::DataWrapper::SpawnMainSceneRandomFlowerWrapper))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_COPYFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+		*/
+
+		/*
+		::System::Boolean ContentEquals(::miHoYo::HYG::Entities::DataWrapper::SpawnMainSceneRandomFlowerWrapper EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::DataWrapper::SpawnMainSceneRandomFlowerWrapper))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_CONTENTEQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+		*/
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER_TOSTRING_OFFSET))(this);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_DATAWRAPPER_SPAWNMAINSCENERANDOMFLOWERWRAPPER___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+	};
+}

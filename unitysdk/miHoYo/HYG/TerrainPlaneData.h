@@ -1,0 +1,238 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B541DCB9E26A45EC.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/AbstractPlaneData.h"
+#include "unitysdk/AAC218D3345412C9.h"
+#include "unitysdk/F4C2C9D86933776C.h"
+#include "unitysdk/PlaneTag.h"
+#include "unitysdk/UnityEngine/Matrix4x4.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector2Int.h"
+
+class PlaneTagSelector;
+class PlaneTag_B1A37AE2755F6432;
+
+#define MIHOYO_HYG_TERRAINPLANEDATA_ABSOLUTELOCALPOSITION2RELATIVELOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xCDA0AE0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_ALIGNTOSURFACE_OFFSET UNITYSDK_OFFSET(0xCDA1EB0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_GETELEVATION_1_OFFSET UNITYSDK_OFFSET(0xCDA2950)
+#define MIHOYO_HYG_TERRAINPLANEDATA_GETELEVATION_OFFSET UNITYSDK_OFFSET(0xCDA0220)
+#define MIHOYO_HYG_TERRAINPLANEDATA_GET_LOCAL2WORLD_OFFSET UNITYSDK_OFFSET(0xCDA5040)
+#define MIHOYO_HYG_TERRAINPLANEDATA_GET_NONEDITABLE_OFFSET UNITYSDK_OFFSET(0xCD9FF30)
+#define MIHOYO_HYG_TERRAINPLANEDATA_GET_NONSERIALIZABLE_OFFSET UNITYSDK_OFFSET(0xCDA0070)
+#define MIHOYO_HYG_TERRAINPLANEDATA_HASTAG_1_OFFSET UNITYSDK_OFFSET(0xCDA53A0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_HASTAG_OFFSET UNITYSDK_OFFSET(0xCDA5230)
+#define MIHOYO_HYG_TERRAINPLANEDATA_ISCELLINCLUDED_OFFSET UNITYSDK_OFFSET(0xCDA4820)
+#define MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_1_OFFSET UNITYSDK_OFFSET(0xCDA00D0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_2_OFFSET UNITYSDK_OFFSET(0xCDA2820)
+#define MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_OFFSET UNITYSDK_OFFSET(0xCD9FF40)
+#define MIHOYO_HYG_TERRAINPLANEDATA_LOCALPOSITIONTOWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xCDA3170)
+#define MIHOYO_HYG_TERRAINPLANEDATA_LOCALROTATIONTOWORLDROTATION_OFFSET UNITYSDK_OFFSET(0xCDA4AA0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_RAYCAST_OFFSET UNITYSDK_OFFSET(0xCDA1110)
+#define MIHOYO_HYG_TERRAINPLANEDATA_RELATIVELOCALPOSITION2PIVOTCOORDNATEABSOLUTELOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xCDA3360)
+#define MIHOYO_HYG_TERRAINPLANEDATA_SPHEREOVERLAP_OFFSET UNITYSDK_OFFSET(0xCDA36C0)
+#define MIHOYO_HYG_TERRAINPLANEDATA_WORLDPOSITIONTOLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xCDA0870)
+#define MIHOYO_HYG_TERRAINPLANEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0xCDA2FE0)
+#define MIHOYO_HYG_TERRAINPLANEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xCDA1E90)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ALIGNTOSURFACE_OFFSET UNITYSDK_OFFSET(0xCDA3100)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_GETELEVATION_1_OFFSET UNITYSDK_OFFSET(0xCDA54F0)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_GETELEVATION_OFFSET UNITYSDK_OFFSET(0xCDA1EA0)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_HASTAG_OFFSET UNITYSDK_OFFSET(0xCDA5200)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISCELLINCLUDED_OFFSET UNITYSDK_OFFSET(0xCDA2810)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_1_OFFSET UNITYSDK_OFFSET(0xCDA5190)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_2_OFFSET UNITYSDK_OFFSET(0xCDA51D0)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_OFFSET UNITYSDK_OFFSET(0xCDA5180)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_LOCALPOSITIONTOWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xCDA3690)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_LOCALROTATIONTOWORLDROTATION_OFFSET UNITYSDK_OFFSET(0xCDA3640)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_RAYCAST_OFFSET UNITYSDK_OFFSET(0xCDA0080)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_SPHEREOVERLAP_OFFSET UNITYSDK_OFFSET(0xCDA51A0)
+#define MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_WORLDPOSITIONTOLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xCD9FF00)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int TerrainPlaneData_TypeDefinitionIndex = 16240;
+
+	class TerrainPlaneData : public ::miHoYo::HYG::AbstractPlaneData
+	{
+	public:
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_AlignRetryOffsets()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(TerrainPlaneData_TypeDefinitionIndex)->GetStaticField(0x102F8, 2);
+		}
+		static ::B541DCB9E26A45EC* StaticGet_RotateBy180Deg()
+		{
+			return (::B541DCB9E26A45EC*)Il2CppClass::FromTypeDefinitionIndex(TerrainPlaneData_TypeDefinitionIndex)->GetStaticField(0x8F00, 1);
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA__CCTOR_OFFSET))();
+		}
+
+		::UnityEngine::Vector3 __iFixBaseProxy_WorldPositionToLocalPosition(::UnityEngine::Vector3 BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_WORLDPOSITIONTOLOCALPOSITION_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean get_nonEditable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_GET_NONEDITABLE_OFFSET))(this);
+		}
+
+		::System::Boolean IsWithinPlane(::UnityEngine::Vector2 F9EF1CDB5AE4F0DF)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_OFFSET))(this, F9EF1CDB5AE4F0DF);
+		}
+
+		::System::Boolean get_nonSerializable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_GET_NONSERIALIZABLE_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_Raycast(::UnityEngine::Vector3 BB578268137759BE, ::UnityEngine::Vector3 E69A57FE9294A46A, ::System::Single F2529F2A3B190D25, ::AAC218D3345412C9& AB3BFA0B2253C364)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::AAC218D3345412C9&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_RAYCAST_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25, AB3BFA0B2253C364);
+		}
+
+		::System::Boolean IsWithinPlane_1(::UnityEngine::Vector3 F9EF1CDB5AE4F0DF)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_1_OFFSET))(this, F9EF1CDB5AE4F0DF);
+		}
+
+		::System::UInt16 GetElevation(::UnityEngine::Vector2 B054E8E6430BB0A7)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_GETELEVATION_OFFSET))(this, B054E8E6430BB0A7);
+		}
+
+		::UnityEngine::Vector3 WorldPositionToLocalPosition(::UnityEngine::Vector3 A1B6624EDD6BB55A, ::System::Boolean B58A2244E4A25514)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_WORLDPOSITIONTOLOCALPOSITION_OFFSET))(this, A1B6624EDD6BB55A, B58A2244E4A25514);
+		}
+
+		::System::Boolean Raycast(::UnityEngine::Vector3 A1E9FC52BB90CAF8, ::UnityEngine::Vector3 EB43923D60F530A4, ::System::Single A304563C19C0F5A9, ::AAC218D3345412C9& FFA658E6477ECE4C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::AAC218D3345412C9&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_RAYCAST_OFFSET))(this, A1E9FC52BB90CAF8, EB43923D60F530A4, A304563C19C0F5A9, FFA658E6477ECE4C);
+		}
+
+		::System::UInt16 __iFixBaseProxy_GetElevation(::UnityEngine::Vector2Int BB578268137759BE)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_GETELEVATION_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean AlignToSurface(::UnityEngine::Vector3 B054E8E6430BB0A7, ::UnityEngine::Quaternion B23575F9F099912A, ::UnityEngine::Vector3& A1B6624EDD6BB55A, ::UnityEngine::Quaternion& A13EE29A747F4447, ::System::Int32 A456E10DC41BF200, ::System::UInt64 B79AC37560C5A8F2, ::System::Boolean F11C7F7CA2A75CC5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3&, ::UnityEngine::Quaternion&, ::System::Int32, ::System::UInt64, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ALIGNTOSURFACE_OFFSET))(this, B054E8E6430BB0A7, B23575F9F099912A, A1B6624EDD6BB55A, A13EE29A747F4447, A456E10DC41BF200, B79AC37560C5A8F2, F11C7F7CA2A75CC5);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsCellIncluded(::UnityEngine::Vector2Int BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISCELLINCLUDED_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean IsWithinPlane_2(::UnityEngine::Vector2Int AA2E58F15FFC3D79)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ISWITHINPLANE_2_OFFSET))(this, AA2E58F15FFC3D79);
+		}
+
+		::System::UInt16 GetElevation_1(::UnityEngine::Vector2Int AA2E58F15FFC3D79)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_GETELEVATION_1_OFFSET))(this, AA2E58F15FFC3D79);
+		}
+
+		::System::Boolean __iFixBaseProxy_AlignToSurface(::UnityEngine::Vector3 BB578268137759BE, ::UnityEngine::Quaternion E69A57FE9294A46A, ::UnityEngine::Vector3& F2529F2A3B190D25, ::UnityEngine::Quaternion& AB3BFA0B2253C364, ::System::Int32 FEAE490A0226FEFD, ::System::UInt64 EDEA1BF655691072, ::System::Boolean BF7F30DD119F021F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3&, ::UnityEngine::Quaternion&, ::System::Int32, ::System::UInt64, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ALIGNTOSURFACE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25, AB3BFA0B2253C364, FEAE490A0226FEFD, EDEA1BF655691072, BF7F30DD119F021F);
+		}
+
+		::UnityEngine::Vector3 LocalPositionToWorldPosition(::UnityEngine::Vector3 B054E8E6430BB0A7, ::System::Boolean BF50F9639875A6DB)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_LOCALPOSITIONTOWORLDPOSITION_OFFSET))(this, B054E8E6430BB0A7, BF50F9639875A6DB);
+		}
+
+		::UnityEngine::Quaternion __iFixBaseProxy_LocalRotationToWorldRotation(::UnityEngine::Quaternion BB578268137759BE, ::System::Boolean E69A57FE9294A46A, ::UnityEngine::Vector3 F2529F2A3B190D25)
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID, ::UnityEngine::Quaternion, ::System::Boolean, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_LOCALROTATIONTOWORLDROTATION_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25);
+		}
+
+		::UnityEngine::Vector3 __iFixBaseProxy_LocalPositionToWorldPosition(::UnityEngine::Vector3 BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_LOCALPOSITIONTOWORLDPOSITION_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean SphereOverlap(::UnityEngine::Vector3 FDA3051A4860F5DD, ::System::Single AD4685B9D31C01D3, ::F4C2C9D86933776C& EC05283B0823CC6B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single, ::F4C2C9D86933776C&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_SPHEREOVERLAP_OFFSET))(this, FDA3051A4860F5DD, AD4685B9D31C01D3, EC05283B0823CC6B);
+		}
+
+		::System::Boolean IsCellIncluded(::UnityEngine::Vector2Int AA2E58F15FFC3D79)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ISCELLINCLUDED_OFFSET))(this, AA2E58F15FFC3D79);
+		}
+
+		::UnityEngine::Quaternion LocalRotationToWorldRotation(::UnityEngine::Quaternion B23575F9F099912A, ::System::Boolean BF50F9639875A6DB, ::UnityEngine::Vector3 A1B6624EDD6BB55A)
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID, ::UnityEngine::Quaternion, ::System::Boolean, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_LOCALROTATIONTOWORLDROTATION_OFFSET))(this, B23575F9F099912A, BF50F9639875A6DB, A1B6624EDD6BB55A);
+		}
+
+		::UnityEngine::Matrix4x4 get_local2World()
+		{
+			return ((::UnityEngine::Matrix4x4(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_GET_LOCAL2WORLD_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsWithinPlane(::UnityEngine::Vector2Int BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsWithinPlane_1(::UnityEngine::Vector2 BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_1_OFFSET))(this, BB578268137759BE);
+		}
+
+		::UnityEngine::Vector3 RelativeLocalposition2PivotCoordnateAbsoluteLocalposition(::UnityEngine::Vector3 E43352E01C2E3F05)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_RELATIVELOCALPOSITION2PIVOTCOORDNATEABSOLUTELOCALPOSITION_OFFSET))(this, E43352E01C2E3F05);
+		}
+
+		::System::Boolean __iFixBaseProxy_SphereOverlap(::UnityEngine::Vector3 BB578268137759BE, ::System::Single E69A57FE9294A46A, ::F4C2C9D86933776C& F2529F2A3B190D25)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single, ::F4C2C9D86933776C&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_SPHEREOVERLAP_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsWithinPlane_2(::UnityEngine::Vector3 BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_ISWITHINPLANE_2_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_HasTag(::PlaneTag BB578268137759BE, ::PlaneTag_B1A37AE2755F6432* E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PlaneTag, ::PlaneTag_B1A37AE2755F6432*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_HASTAG_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean HasTag(::PlaneTagSelector* B7C5ABB3C3BB521A, ::PlaneTag_B1A37AE2755F6432* A5ABBB40C1D9AAAE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PlaneTagSelector*, ::PlaneTag_B1A37AE2755F6432*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_HASTAG_OFFSET))(this, B7C5ABB3C3BB521A, A5ABBB40C1D9AAAE);
+		}
+
+		::UnityEngine::Vector3 AbsoluteLocalposition2RelativeLocalposition(::UnityEngine::Vector3 F724FF4891DD768D)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_ABSOLUTELOCALPOSITION2RELATIVELOCALPOSITION_OFFSET))(this, F724FF4891DD768D);
+		}
+
+		::System::Boolean HasTag_1(::PlaneTag ABF5415F54158C67, ::PlaneTag_B1A37AE2755F6432* A5ABBB40C1D9AAAE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PlaneTag, ::PlaneTag_B1A37AE2755F6432*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA_HASTAG_1_OFFSET))(this, ABF5415F54158C67, A5ABBB40C1D9AAAE);
+		}
+
+		::System::UInt16 __iFixBaseProxy_GetElevation_1(::UnityEngine::Vector2 BB578268137759BE)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TERRAINPLANEDATA___IFIXBASEPROXY_GETELEVATION_1_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

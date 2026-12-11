@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE_GET_EDITCAMERASTATEONLY_OFFSET UNITYSDK_OFFSET(0xB7CE850)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE_ONBLENDCOMPLETE_OFFSET UNITYSDK_OFFSET(0xB7CE710)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE__CTOR_OFFSET UNITYSDK_OFFSET(0xB7CE700)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE___IFIXBASEPROXY_ONBLENDCOMPLETE_OFFSET UNITYSDK_OFFSET(0xB7CE6F0)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraRefreshRoomReflectionProbe_TypeDefinitionIndex = 8897;
+
+	class HYGCameraRefreshRoomReflectionProbe : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnBlendComplete()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE___IFIXBASEPROXY_ONBLENDCOMPLETE_OFFSET))(this);
+		}
+
+		::System::Void OnBlendComplete()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE_ONBLENDCOMPLETE_OFFSET))(this);
+		}
+
+		::System::Boolean get_EditCameraStateOnly()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAREFRESHROOMREFLECTIONPROBE_GET_EDITCAMERASTATEONLY_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,98 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AvatarShapType.h"
+#include "unitysdk/FDE8056EEF5F3EEC.h"
+#include "unitysdk/FB606731043CA770.h"
+
+class B208B2AF927F538C;
+class E7349726BDCA2521;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+namespace miHoYo::HYG::Entities { class LCMove; }
+namespace miHoYo::HYG::Entities { class StateTagRelationshipMapping; }
+
+#define EB0BFC8B87290BAC_A3CC4E6B91503D7B_OFFSET UNITYSDK_OFFSET(0xAE593D0)
+#define EB0BFC8B87290BAC_A7A031BBA41D475F_OFFSET UNITYSDK_OFFSET(0xAE59600)
+#define EB0BFC8B87290BAC_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xAE59800)
+#define EB0BFC8B87290BAC_EA738FEEACA41080_OFFSET UNITYSDK_OFFSET(0xAE59170)
+#define EB0BFC8B87290BAC_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xAE59810)
+#define EB0BFC8B87290BAC_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xAE599D0)
+#define EB0BFC8B87290BAC_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xAE597D0)
+#define EB0BFC8B87290BAC_F744645A937DDD08_OFFSET UNITYSDK_OFFSET(0xAE590A0)
+#define EB0BFC8B87290BAC_FA5239CF636D2EA7_OFFSET UNITYSDK_OFFSET(0xAE599B0)
+#define EB0BFC8B87290BAC_FFB07F53018F1D6C_OFFSET UNITYSDK_OFFSET(0xAE597E0)
+#define EB0BFC8B87290BAC__CCTOR_OFFSET UNITYSDK_OFFSET(0xAE59B90)
+#define EB0BFC8B87290BAC__CTOR_OFFSET UNITYSDK_OFFSET(0xAE599C0)
+
+inline static constexpr unsigned int EB0BFC8B87290BAC_TypeDefinitionIndex = 5461;
+
+class EB0BFC8B87290BAC : public ::FDE8056EEF5F3EEC
+{
+public:
+	static ::miHoYo::HYG::Entities::StateTagRelationshipMapping** StaticGet_F09A6A3366ECCBFA()
+	{
+		return (::miHoYo::HYG::Entities::StateTagRelationshipMapping**)Il2CppClass::FromTypeDefinitionIndex(EB0BFC8B87290BAC_TypeDefinitionIndex)->GetStaticField(0xB630, 2);
+	}
+	::miHoYo::HYG::Entities::LCMove* A8576E6D5DE99AD6; // 0xC8
+	::B208B2AF927F538C* BDB2050836542342; // 0xD0
+	::E7349726BDCA2521* B1D181A41DEBBBBB; // 0xD8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC__CCTOR_OFFSET))();
+	}
+
+	::System::Void F744645A937DDD08()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_F744645A937DDD08_OFFSET))(this);
+	}
+
+	::System::Void EA738FEEACA41080()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_EA738FEEACA41080_OFFSET))(this);
+	}
+
+	::System::Void A3CC4E6B91503D7B(::AvatarShapType B7CC19507278BC91)
+	{
+		return ((::System::Void(*)(::PVOID, ::AvatarShapType))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_A3CC4E6B91503D7B_OFFSET))(this, B7CC19507278BC91);
+	}
+
+	::System::Void A7A031BBA41D475F(::FB606731043CA770 E6305A864FEE47A4)
+	{
+		return ((::System::Void(*)(::PVOID, ::FB606731043CA770))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_A7A031BBA41D475F_OFFSET))(this, E6305A864FEE47A4);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void FFB07F53018F1D6C(::FB606731043CA770 BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::FB606731043CA770))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_FFB07F53018F1D6C_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void FA5239CF636D2EA7()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_FA5239CF636D2EA7_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + EB0BFC8B87290BAC_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+};

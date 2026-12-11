@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FD9BFB33736BB40D.h"
+#include "unitysdk/miHoYo/HYG/WorldEdit/Undo_RegionEditAction.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0xA91FE10)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_GET_MEMORYSIZE_OFFSET UNITYSDK_OFFSET(0xA91FDF0)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_ONREDO_OFFSET UNITYSDK_OFFSET(0xA91FF80)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_ONUNDO_OFFSET UNITYSDK_OFFSET(0xA91FEE0)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RECORD_OFFSET UNITYSDK_OFFSET(0xA916400)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RECYCLE_OFFSET UNITYSDK_OFFSET(0xA920020)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RESETSNAPSHOTIFEXIST_OFFSET UNITYSDK_OFFSET(0xA91FE40)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION__CTOR_OFFSET UNITYSDK_OFFSET(0xA9201E0)
+
+namespace miHoYo::HYG::WorldEdit
+{
+	inline static constexpr unsigned int Undo_AddRegionEditAction_TypeDefinitionIndex = 3606;
+
+	class Undo_AddRegionEditAction : public ::miHoYo::HYG::WorldEdit::Undo_RegionEditAction
+	{
+	public:
+		::FD9BFB33736BB40D creationSnapshot; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION__CTOR_OFFSET))(this);
+		}
+
+		::System::Int64 get_MemorySize()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_GET_MEMORYSIZE_OFFSET))(this);
+		}
+
+		::System::String* get_DisplayName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_GET_DISPLAYNAME_OFFSET))(this);
+		}
+
+		::System::Boolean Record(::FD9BFB33736BB40D& A74A7F50F150A184)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::FD9BFB33736BB40D&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RECORD_OFFSET))(this, A74A7F50F150A184);
+		}
+
+		::System::Void OnUndo()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_ONUNDO_OFFSET))(this);
+		}
+
+		::System::Void OnRedo()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_ONREDO_OFFSET))(this);
+		}
+
+		::System::Void Recycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RECYCLE_OFFSET))(this);
+		}
+
+		::System::Void ResetSnapshotIfExist()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_ADDREGIONEDITACTION_RESETSNAPSHOTIFEXIST_OFFSET))(this);
+		}
+	};
+}

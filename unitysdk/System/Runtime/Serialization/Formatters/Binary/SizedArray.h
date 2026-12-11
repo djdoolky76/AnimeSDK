@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_CLONE_OFFSET UNITYSDK_OFFSET(0x14324050)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x1431C8F0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_INCREASECAPACITY_OFFSET UNITYSDK_OFFSET(0x14323EA0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x14323D50)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x143240A0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_2_OFFSET UNITYSDK_OFFSET(0x14324180)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x14324140)
+
+namespace System::Runtime::Serialization::Formatters::Binary
+{
+	inline static constexpr unsigned int SizedArray_TypeDefinitionIndex = 43009;
+
+	class SizedArray : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Object*>* objects; // 0x10
+		::Il2CppArray<::System::Object*>* negObjects; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::System::Runtime::Serialization::Formatters::Binary::SizedArray* B4BC0F54DD53A9C9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Runtime::Serialization::Formatters::Binary::SizedArray*))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_1_OFFSET))(this, B4BC0F54DD53A9C9);
+		}
+
+		::System::Void _ctor_2(::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY__CTOR_2_OFFSET))(this, A766843D968F3F74);
+		}
+
+		::System::Void set_Item(::System::Int32 A49D34EC4D431153, ::System::Object* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_SET_ITEM_OFFSET))(this, A49D34EC4D431153, E195662459BB85EA);
+		}
+
+		::System::Void IncreaseCapacity(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_INCREASECAPACITY_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Object* get_Item(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Object*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_GET_ITEM_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SIZEDARRAY_CLONE_OFFSET))(this);
+		}
+	};
+}

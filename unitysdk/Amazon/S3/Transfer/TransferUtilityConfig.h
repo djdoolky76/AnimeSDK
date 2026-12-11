@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_CONCURRENTSERVICEREQUESTS_OFFSET UNITYSDK_OFFSET(0xD7CAF60)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_MINSIZEBEFOREPARTUPLOAD_OFFSET UNITYSDK_OFFSET(0xD7CAF00)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_NUMBEROFUPLOADTHREADS_OFFSET UNITYSDK_OFFSET(0xD7CAF10)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_CONCURRENTSERVICEREQUESTS_OFFSET UNITYSDK_OFFSET(0xD7CAF30)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_MINSIZEBEFOREPARTUPLOAD_OFFSET UNITYSDK_OFFSET(0xD7CAF50)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_NUMBEROFUPLOADTHREADS_OFFSET UNITYSDK_OFFSET(0xD7CAF40)
+#define AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xD7CAF20)
+
+namespace Amazon::S3::Transfer
+{
+	inline static constexpr unsigned int TransferUtilityConfig_TypeDefinitionIndex = 53817;
+
+	class TransferUtilityConfig : public ::System::Object
+	{
+	public:
+		::System::Int32 _concurrentServiceRequests; // 0x10
+		::System::Byte _padding0[0x4];
+		::System::Int64 _minSizeBeforePartUpload; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG__CTOR_OFFSET))(this);
+		}
+
+		::System::Int64 get_MinSizeBeforePartUpload()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_MINSIZEBEFOREPARTUPLOAD_OFFSET))(this);
+		}
+
+		::System::Int32 get_NumberOfUploadThreads()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_NUMBEROFUPLOADTHREADS_OFFSET))(this);
+		}
+
+		::System::Void set_NumberOfUploadThreads(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_NUMBEROFUPLOADTHREADS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ConcurrentServiceRequests(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_CONCURRENTSERVICEREQUESTS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MinSizeBeforePartUpload(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_SET_MINSIZEBEFOREPARTUPLOAD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_ConcurrentServiceRequests()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_TRANSFERUTILITYCONFIG_GET_CONCURRENTSERVICEREQUESTS_OFFSET))(this);
+		}
+	};
+}

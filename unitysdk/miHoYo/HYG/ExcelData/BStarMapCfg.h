@@ -1,0 +1,291 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DC99A0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GALAXYMODELASSETPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DCA590)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GALAXYMODELASSETPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7DC94E0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7DC9C30)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7DC9850)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETSUBKEY_OFFSET UNITYSDK_OFFSET(0x7DCA8C0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_GALAXYMODELASSETPATH_OFFSET UNITYSDK_OFFSET(0x7DCB590)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_MAPNNUMBERED_OFFSET UNITYSDK_OFFSET(0x7DC9640)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCCARDASSETPATH_OFFSET UNITYSDK_OFFSET(0x7DCB180)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x7DC95A0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARID_OFFSET UNITYSDK_OFFSET(0x7DC9340)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARMAPID_OFFSET UNITYSDK_OFFSET(0x7DC97B0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARMAPNAME_OFFSET UNITYSDK_OFFSET(0x7DCA6C0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARNAME_OFFSET UNITYSDK_OFFSET(0x7DCB040)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARSHOWID_OFFSET UNITYSDK_OFFSET(0x7DC9AF0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCTALK_OFFSET UNITYSDK_OFFSET(0x7DC9D40)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_PHONEPERFORMANCEID_OFFSET UNITYSDK_OFFSET(0x7DCAFA0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_SATELLITEASSETTALK_OFFSET UNITYSDK_OFFSET(0x7DC9B90)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_SKYMODELASSETPATH_OFFSET UNITYSDK_OFFSET(0x7DC9D00)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARFIRSTSHOW_OFFSET UNITYSDK_OFFSET(0x7DCB7E0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARMODELASSETPATH_OFFSET UNITYSDK_OFFSET(0x7DC93E0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARNPCLOG_OFFSET UNITYSDK_OFFSET(0x7DCB740)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_TEXTID_NPCSTARMAPNAME_OFFSET UNITYSDK_OFFSET(0x7DCA780)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_TEXTID_NPCSTARNAME_OFFSET UNITYSDK_OFFSET(0x7DCB100)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7DCAF90)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7DC9F20)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x7DC9A70)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7DC9F10)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_NPCCARDASSETPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DCAA10)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_NPCCARDASSETPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7DCB880)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7DCB5D0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7DC96E0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7DCAEC0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x7DCA420)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_SKYMODELASSETPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DCB460)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_SKYMODELASSETPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7DC9420)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_STARMODELASSETPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DC9DE0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_STARMODELASSETPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7DCA800)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7DCA1D0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7DCA360)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7DCAB40)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7DCB1C0)
+#define MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7DC9F30)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BStarMapCfg_TypeDefinitionIndex = 39290;
+
+	struct alignas(4) BStarMapCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 get_npcstarid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARID_OFFSET))(this);
+		}
+
+		::System::String* get_starmodelassetpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARMODELASSETPATH_OFFSET))(this);
+		}
+
+		::System::Boolean skymodelassetpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_SKYMODELASSETPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean galaxymodelassetpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GALAXYMODELASSETPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_npcid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_mapnnumbered()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_MAPNNUMBERED_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BStarMapCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BStarMapCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStarMapCfg, ::miHoYo::HYG::ExcelData::BStarMapCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_npcstarmapid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARMAPID_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::UInt32 get_npcstarshowid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARSHOWID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_satelliteassettalk()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_SATELLITEASSETTALK_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::String* get_skymodelassetpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_SKYMODELASSETPATH_OFFSET))(this);
+		}
+
+		::System::UInt32 get_npctalk()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCTALK_OFFSET))(this);
+		}
+
+		::System::Boolean starmodelassetpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_STARMODELASSETPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F7C297D9FA19491F, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F7C297D9FA19491F, FA2DC7BEF762974A);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BStarMapCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStarMapCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStarMapCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStarMapCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean galaxymodelassetpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GALAXYMODELASSETPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_npcstarmapname()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARMAPNAME_OFFSET))(this);
+		}
+
+		::System::Boolean starmodelassetpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_STARMODELASSETPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 GetSubKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GETSUBKEY_OFFSET))(this);
+		}
+
+		::System::Boolean npccardassetpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_NPCCARDASSETPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BStarMapCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F7C297D9FA19491F, ::System::UInt32 EF82785FAEC97172, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BStarMapCfg(*)(::System::Int32, ::System::UInt32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F7C297D9FA19491F, EF82785FAEC97172, FA2DC7BEF762974A);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BStarMapCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BStarMapCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStarMapCfg, ::miHoYo::HYG::ExcelData::BStarMapCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::UInt64 get_phoneperformanceid()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_PHONEPERFORMANCEID_OFFSET))(this);
+		}
+
+		::System::String* get_npcstarname()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCSTARNAME_OFFSET))(this);
+		}
+
+		::System::String* get_npccardassetpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_NPCCARDASSETPATH_OFFSET))(this);
+		}
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F7C297D9FA19491F, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F7C297D9FA19491F, FA2DC7BEF762974A);
+		}
+
+		::System::Boolean skymodelassetpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_SKYMODELASSETPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_galaxymodelassetpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_GALAXYMODELASSETPATH_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BStarMapCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStarMapCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStarMapCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStarMapCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_starnpclog()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARNPCLOG_OFFSET))(this);
+		}
+
+		::System::UInt32 get_starfirstshow()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_STARFIRSTSHOW_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_npcstarname()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_TEXTID_NPCSTARNAME_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BStarMapCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BStarMapCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::EEF2130EE90ED77F get_textid_npcstarmapname()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_GET_TEXTID_NPCSTARMAPNAME_OFFSET))(this);
+		}
+
+		::System::Boolean npccardassetpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTARMAPCFG_NPCCARDASSETPATH_IS_EMPTY_OFFSET))(this);
+		}
+	};
+}

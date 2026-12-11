@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::ComponentModel { class ComponentCollection; }
+
+#define SYSTEM_COMPONENTMODEL_CONTAINERFILTERSERVICE_FILTERCOMPONENTS_OFFSET UNITYSDK_OFFSET(0x14A86650)
+#define SYSTEM_COMPONENTMODEL_CONTAINERFILTERSERVICE__CTOR_OFFSET UNITYSDK_OFFSET(0x14A86660)
+
+namespace System::ComponentModel
+{
+	inline static constexpr unsigned int ContainerFilterService_TypeDefinitionIndex = 50283;
+
+	class ContainerFilterService : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_CONTAINERFILTERSERVICE__CTOR_OFFSET))(this);
+		}
+
+		::System::ComponentModel::ComponentCollection* FilterComponents(::System::ComponentModel::ComponentCollection* F1E6B81FCABF775F)
+		{
+			return ((::System::ComponentModel::ComponentCollection*(*)(::PVOID, ::System::ComponentModel::ComponentCollection*))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_CONTAINERFILTERSERVICE_FILTERCOMPONENTS_OFFSET))(this, F1E6B81FCABF775F);
+		}
+	};
+}

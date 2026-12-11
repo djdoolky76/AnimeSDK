@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameScenePreparation_Stage.h"
+
+#define MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONEND_OFFSET UNITYSDK_OFFSET(0xCD68040)
+#define MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONSTART_OFFSET UNITYSDK_OFFSET(0xCD67F00)
+#define MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONUPDATE_OFFSET UNITYSDK_OFFSET(0xCD67FA0)
+#define MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET__CTOR_OFFSET UNITYSDK_OFFSET(0xCD680E0)
+
+namespace miHoYo::HYG::StarSea
+{
+	inline static constexpr unsigned int StarSeaManagerV2_PrepareMaterialStarPlayerSet_TypeDefinitionIndex = 16170;
+
+	class StarSeaManagerV2_PrepareMaterialStarPlayerSet : public ::miHoYo::HYG::GameScenePreparation_Stage
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnStart()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONSTART_OFFSET))(this);
+		}
+
+		::System::Boolean OnUpdate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONUPDATE_OFFSET))(this);
+		}
+
+		::System::Void OnEnd()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STARSEA_STARSEAMANAGERV2_PREPAREMATERIALSTARPLAYERSET_ONEND_OFFSET))(this);
+		}
+	};
+}

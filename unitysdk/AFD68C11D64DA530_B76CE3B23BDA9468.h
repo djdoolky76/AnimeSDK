@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AFD68C11D64DA530_E78BE83274FC03AB;
+class ExclusiveChoiceOption;
+
+#define AFD68C11D64DA530_B76CE3B23BDA9468_EEB06FE79C2478F3_OFFSET UNITYSDK_OFFSET(0xC889520)
+#define AFD68C11D64DA530_B76CE3B23BDA9468__CTOR_OFFSET UNITYSDK_OFFSET(0xC887A60)
+
+inline static constexpr unsigned int AFD68C11D64DA530_B76CE3B23BDA9468_TypeDefinitionIndex = 14648;
+
+class AFD68C11D64DA530_B76CE3B23BDA9468 : public ::System::Object
+{
+public:
+	::AFD68C11D64DA530_E78BE83274FC03AB* E9A0623BF57EBCD1; // 0x10
+	::ExclusiveChoiceOption* A2BA30312AD26BE7; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFD68C11D64DA530_B76CE3B23BDA9468__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EEB06FE79C2478F3()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFD68C11D64DA530_B76CE3B23BDA9468_EEB06FE79C2478F3_OFFSET))(this);
+	}
+};

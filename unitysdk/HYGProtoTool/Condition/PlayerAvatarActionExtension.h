@@ -1,0 +1,198 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/Condition/AvatarActionState.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xB482080)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xB482750)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xB482520)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xB481C70)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB482FF0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xB482320)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xB482A90)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_ACTIONSTATE_OFFSET UNITYSDK_OFFSET(0xB4829C0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB482C20)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xB4829D0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0xB482F30)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xB482990)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xB4830F0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xB482AA0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xB481D90)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB482660)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xB4821E0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xB482C40)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xB482F40)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_ACTIONSTATE_OFFSET UNITYSDK_OFFSET(0xB482740)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB482980)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0xB482C30)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB482B70)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xB481F00)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xB482130)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xB481EB0)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xB482F10)
+#define HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB4821D0)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int PlayerAvatarActionExtension_TypeDefinitionIndex = 7507;
+
+	class PlayerAvatarActionExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(PlayerAvatarActionExtension_TypeDefinitionIndex)->GetStaticField(0xC530, 2);
+		}
+		::System::UInt32 configId_; // 0x20
+		::System::UInt32 editorGuid_; // 0x24
+		::HYGProtoTool::Condition::AvatarActionState actionState_; // 0x28
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::PlayerAvatarActionExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::HYGProtoTool::Condition::PlayerAvatarActionExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::PlayerAvatarActionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::PlayerAvatarActionExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::PlayerAvatarActionExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::PlayerAvatarActionExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::PlayerAvatarActionExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void set_ActionState(::HYGProtoTool::Condition::AvatarActionState E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::AvatarActionState))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_ACTIONSTATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void set_ConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_CONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::HYGProtoTool::Condition::AvatarActionState get_ActionState()
+		{
+			return ((::HYGProtoTool::Condition::AvatarActionState(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_ACTIONSTATE_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::PlayerAvatarActionExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Condition::PlayerAvatarActionExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_CONFIGID_OFFSET))(this);
+		}
+
+		::System::Void set_EditorGuid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_SET_EDITORGUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_EditorGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_GET_EDITORGUID_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::Condition::PlayerAvatarActionExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::PlayerAvatarActionExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERAVATARACTIONEXTENSION_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+	};
+}

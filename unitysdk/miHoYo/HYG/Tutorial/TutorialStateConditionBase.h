@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Tutorial/TutorialConditionBase.h"
+
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_CLEAR_OFFSET UNITYSDK_OFFSET(0x8ECE470)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_DOPREPARE_OFFSET UNITYSDK_OFFSET(0x8ECE910)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_GET_BTICKCHECK_OFFSET UNITYSDK_OFFSET(0x8ECE820)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_INTERNALTICK_OFFSET UNITYSDK_OFFSET(0x8ECE780)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_ISPASSED_OFFSET UNITYSDK_OFFSET(0x8ECE520)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_RESET_OFFSET UNITYSDK_OFFSET(0x8ECE5C0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_SETPASS_OFFSET UNITYSDK_OFFSET(0x8ECE830)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_SET_BTICKCHECK_OFFSET UNITYSDK_OFFSET(0x8ECE9B0)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_TICK_OFFSET UNITYSDK_OFFSET(0x8ECE660)
+#define MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x8ECE510)
+
+namespace miHoYo::HYG::Tutorial
+{
+	inline static constexpr unsigned int TutorialStateConditionBase_TypeDefinitionIndex = 21732;
+
+	class TutorialStateConditionBase : public ::miHoYo::HYG::Tutorial::TutorialConditionBase
+	{
+	public:
+		::System::Boolean _bTickCheck_k__BackingField; // 0x18
+		::System::Boolean _paassed; // 0x19
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_CLEAR_OFFSET))(this);
+		}
+
+		::System::Boolean IsPassed()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_ISPASSED_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_RESET_OFFSET))(this);
+		}
+
+		::System::Void Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_TICK_OFFSET))(this);
+		}
+
+		::System::Void InternalTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_INTERNALTICK_OFFSET))(this);
+		}
+
+		::System::Boolean get_bTickCheck()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_GET_BTICKCHECK_OFFSET))(this);
+		}
+
+		::System::Void SetPass()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_SETPASS_OFFSET))(this);
+		}
+
+		::System::Void DoPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_DOPREPARE_OFFSET))(this);
+		}
+
+		::System::Void set_bTickCheck(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_TUTORIALSTATECONDITIONBASE_SET_BTICKCHECK_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

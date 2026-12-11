@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/UIElements/CountingBloomFilter__m_Counters_e__FixedBuffer.h"
+
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_ADJUSTSLOT_OFFSET UNITYSDK_OFFSET(0x151AED10)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_CONTAINSHASH_OFFSET UNITYSDK_OFFSET(0x151AED40)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_HASH1_OFFSET UNITYSDK_OFFSET(0x151AED70)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_HASH2_OFFSET UNITYSDK_OFFSET(0x151AED90)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_INSERTHASH_OFFSET UNITYSDK_OFFSET(0x151AEDA0)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_ISSLOTEMPTY_OFFSET UNITYSDK_OFFSET(0x151AED80)
+#define UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_REMOVEHASH_OFFSET UNITYSDK_OFFSET(0x151AEDD0)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int CountingBloomFilter_TypeDefinitionIndex = 48469;
+
+	struct alignas(4) CountingBloomFilter
+	{
+		::UnityEngine::UIElements::CountingBloomFilter__m_Counters_e__FixedBuffer m_Counters; // 0x10
+
+		::System::Void AdjustSlot(::System::UInt32 A49D34EC4D431153, ::System::Boolean AB65330EAD5C5F94)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_ADJUSTSLOT_OFFSET))(this, A49D34EC4D431153, AB65330EAD5C5F94);
+		}
+
+		::System::Boolean ContainsHash(::System::UInt32 A558629AC86B2EC8)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_CONTAINSHASH_OFFSET))(this, A558629AC86B2EC8);
+		}
+
+		::System::UInt32 Hash2(::System::UInt32 A558629AC86B2EC8)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_HASH2_OFFSET))(this, A558629AC86B2EC8);
+		}
+
+		::System::Void InsertHash(::System::UInt32 A558629AC86B2EC8)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_INSERTHASH_OFFSET))(this, A558629AC86B2EC8);
+		}
+
+		::System::UInt32 Hash1(::System::UInt32 A558629AC86B2EC8)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_HASH1_OFFSET))(this, A558629AC86B2EC8);
+		}
+
+		::System::Boolean IsSlotEmpty(::System::UInt32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_ISSLOTEMPTY_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void RemoveHash(::System::UInt32 A558629AC86B2EC8)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_COUNTINGBLOOMFILTER_REMOVEHASH_OFFSET))(this, A558629AC86B2EC8);
+		}
+	};
+}

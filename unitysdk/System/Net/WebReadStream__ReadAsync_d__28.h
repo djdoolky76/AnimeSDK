@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Runtime/CompilerServices/AsyncTaskMethodBuilder_1.h"
+#include "unitysdk/System/Runtime/CompilerServices/ConfiguredTaskAwaitable_ConfiguredTaskAwaiter.h"
+#include "unitysdk/System/Threading/CancellationToken.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+namespace System::Net { class WebReadStream; }
+namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
+
+#define SYSTEM_NET_WEBREADSTREAM__READASYNC_D__28_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x14647100)
+#define SYSTEM_NET_WEBREADSTREAM__READASYNC_D__28_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x14647790)
+
+namespace System::Net
+{
+	inline static constexpr unsigned int WebReadStream__ReadAsync_d__28_TypeDefinitionIndex = 49712;
+
+	struct alignas(8) WebReadStream__ReadAsync_d__28
+	{
+		::System::Threading::CancellationToken cancellationToken; // 0x10
+		::Il2CppArray<::System::Byte>* buffer; // 0x18
+		::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__2; // 0x20
+		::System::Runtime::CompilerServices::AsyncTaskMethodBuilder_1<::System::Int32> __t__builder; // 0x30
+		::System::Byte _padding0[0x10];
+		::System::Net::WebReadStream* __4__this; // 0x48
+		::System::Object* __u__1; // 0x50
+		::System::Byte _padding1[0x8];
+		::System::Int32 size; // 0x60
+		::System::Int32 offset; // 0x64
+		::System::Int32 __1__state; // 0x68
+
+		::System::Void MoveNext()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_NET_WEBREADSTREAM__READASYNC_D__28_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* FB9B5D8637BA9317)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Runtime::CompilerServices::IAsyncStateMachine*))((::PBYTE)hIl2Cpp + SYSTEM_NET_WEBREADSTREAM__READASYNC_D__28_SETSTATEMACHINE_OFFSET))(this, FB9B5D8637BA9317);
+		}
+	};
+}

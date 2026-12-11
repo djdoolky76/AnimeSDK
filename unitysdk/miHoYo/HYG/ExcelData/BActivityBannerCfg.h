@@ -1,0 +1,272 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7317010)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x73179B0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7315F20)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_ACTIVITYID_OFFSET UNITYSDK_OFFSET(0x7316070)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_CHANNEL_OFFSET UNITYSDK_OFFSET(0x73164C0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDICON_OFFSET UNITYSDK_OFFSET(0x73163B0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDPRIORITY_OFFSET UNITYSDK_OFFSET(0x7317BB0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDSHOWDURATION_OFFSET UNITYSDK_OFFSET(0x7316DE0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDTIPSHOWMODE_OFFSET UNITYSDK_OFFSET(0x7317F30)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_INTERVAL_OFFSET UNITYSDK_OFFSET(0x7316210)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x7315EE0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TEXTIDBEFOREEND_OFFSET UNITYSDK_OFFSET(0x7316810)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TEXTIDBEFORESTART_OFFSET UNITYSDK_OFFSET(0x73162B0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TIMEBEFOREEND_OFFSET UNITYSDK_OFFSET(0x73161D0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TIMEBEFORESTART_OFFSET UNITYSDK_OFFSET(0x7317C50)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7317420)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7316930)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x73170E0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7316920)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_HUDICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x7316620)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_HUDICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x73162F0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7317430)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7316850)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x73175A0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x73163F0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_SCENEID_EQUALS_OFFSET UNITYSDK_OFFSET(0x7315DB0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_SCENEID_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7316940)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFOREEND_EQUALS_OFFSET UNITYSDK_OFFSET(0x7317A80)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFOREEND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7316D20)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFORESTART_EQUALS_OFFSET UNITYSDK_OFFSET(0x7317FD0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFORESTART_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7316A00)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFOREEND_EQUALS_OFFSET UNITYSDK_OFFSET(0x7316AC0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFOREEND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7316750)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFORESTART_EQUALS_OFFSET UNITYSDK_OFFSET(0x7316BF0)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFORESTART_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7316110)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7316E80)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7316560)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7317160)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7317C90)
+#define MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7317710)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BActivityBannerCfg_TypeDefinitionIndex = 27139;
+
+	struct alignas(4) BActivityBannerCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean sceneid_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_SCENEID_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_sceneid()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_SCENEID_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean timebeforestart_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFORESTART_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_timebeforeend()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TIMEBEFOREEND_OFFSET))(this);
+		}
+
+		::System::UInt32 get_interval()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_INTERVAL_OFFSET))(this);
+		}
+
+		::System::String* get_textidbeforestart()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TEXTIDBEFORESTART_OFFSET))(this);
+		}
+
+		::System::Boolean hudicon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_HUDICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_hudicon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDICON_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BActivityBannerCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BActivityBannerCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BActivityBannerCfg, ::miHoYo::HYG::ExcelData::BActivityBannerCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_channel()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_CHANNEL_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean hudicon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_HUDICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean timebeforeend_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFOREEND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_textidbeforeend()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TEXTIDBEFOREEND_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BActivityBannerCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BActivityBannerCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BActivityBannerCfg, ::miHoYo::HYG::ExcelData::BActivityBannerCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean sceneid_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_SCENEID_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean textidbeforestart_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFORESTART_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean timebeforeend_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFOREEND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean timebeforestart_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TIMEBEFORESTART_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean textidbeforeend_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFOREEND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_hudshowduration()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDSHOWDURATION_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BActivityBannerCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BActivityBannerCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BActivityBannerCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F82DA979D7D035D8, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BActivityBannerCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F82DA979D7D035D8, FA2DC7BEF762974A);
+		}
+		*/
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BActivityBannerCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BActivityBannerCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BActivityBannerCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BActivityBannerCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BActivityBannerCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BActivityBannerCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BActivityBannerCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BActivityBannerCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F82DA979D7D035D8, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F82DA979D7D035D8, FA2DC7BEF762974A);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean textidbeforeend_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFOREEND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_hudpriority()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDPRIORITY_OFFSET))(this);
+		}
+
+		::System::String* get_timebeforestart()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_TIMEBEFORESTART_OFFSET))(this);
+		}
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F82DA979D7D035D8, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F82DA979D7D035D8, FA2DC7BEF762974A);
+		}
+
+		::System::UInt32 get_hudtipshowmode()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_HUDTIPSHOWMODE_OFFSET))(this);
+		}
+
+		::System::Boolean textidbeforestart_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_TEXTIDBEFORESTART_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_activityid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BACTIVITYBANNERCFG_GET_ACTIVITYID_OFFSET))(this);
+		}
+	};
+}

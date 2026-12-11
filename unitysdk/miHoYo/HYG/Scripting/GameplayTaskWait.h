@@ -1,0 +1,152 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTask.h"
+#include "unitysdk/miHoYo/HYG/GameplayTasks/GameplayTaskDeactivationReason.h"
+#include "unitysdk/BCD90F8D9F27B09A.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+class AF2008D5CF2D06C9;
+namespace System { class Action; }
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET UNITYSDK_OFFSET(0x8569EA0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x8569D10)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GENDELTA_OFFSET UNITYSDK_OFFSET(0x856A2B0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_ONEND_OFFSET UNITYSDK_OFFSET(0x856A010)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_ONTIMEOUT_OFFSET UNITYSDK_OFFSET(0x8569A10)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_TIME_OFFSET UNITYSDK_OFFSET(0x856AF40)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x856A990)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONACTIVATE_OFFSET UNITYSDK_OFFSET(0x856A830)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0x856A070)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONTIMEOUTIMPL_OFFSET UNITYSDK_OFFSET(0x856A1F0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x856ADD0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_SET_TIME_OFFSET UNITYSDK_OFFSET(0x856AF30)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_STARTRUNNINGASAUTHORITY_OFFSET UNITYSDK_OFFSET(0x85696D0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_STARTTIMER_OFFSET UNITYSDK_OFFSET(0x8569A70)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x8569CC0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET UNITYSDK_OFFSET(0x8569CB0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x856A820)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0x856AD90)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x856AD80)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x85696C0)
+#define MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_STARTRUNNINGASAUTHORITY_OFFSET UNITYSDK_OFFSET(0x856ADC0)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int GameplayTaskWait_TypeDefinitionIndex = 17;
+
+	class GameplayTaskWait : public ::miHoYo::HYG::GameplayTasks::GameplayTask
+	{
+	public:
+		::AF2008D5CF2D06C9* _onEnd; // 0x30
+		::System::Action* _onTimeOut; // 0x38
+		::System::Single _Time_k__BackingField; // 0x40
+		::System::Int32 _timerId; // 0x44
+		::System::UInt64 _endTimeStampInMs; // 0x48
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void StartRunningAsAuthority()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_STARTRUNNINGASAUTHORITY_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ClearStatesAndListenersForAuthorityLoss()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET))(this);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void ClearStatesAndListenersForAuthorityLoss()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET))(this);
+		}
+
+		::BCD90F8D9F27B09A get_OnEnd()
+		{
+			return ((::BCD90F8D9F27B09A(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_ONEND_OFFSET))(this);
+		}
+
+		::System::Int32 StartTimer(::System::Single E593720934ACDA9A, ::System::Action* B33B5E694A5B8641)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Single, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_STARTTIMER_OFFSET))(this, E593720934ACDA9A, B33B5E694A5B8641);
+		}
+
+		::System::Void OnDeactivate(::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTasks::GameplayTaskDeactivationReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONDEACTIVATE_OFFSET))(this, ABF0A19B81CAB3C5);
+		}
+
+		::System::Void OnTimeOutImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONTIMEOUTIMPL_OFFSET))(this);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void OnActivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_ONACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Action* get_OnTimeOut()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_ONTIMEOUT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_StartRunningAsAuthority()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT___IFIXBASEPROXY_STARTRUNNINGASAUTHORITY_OFFSET))(this);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void set_Time(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_SET_TIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_Time()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_GAMEPLAYTASKWAIT_GET_TIME_OFFSET))(this);
+		}
+	};
+}

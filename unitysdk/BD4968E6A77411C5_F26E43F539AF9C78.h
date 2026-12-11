@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2Int.h"
+
+#define BD4968E6A77411C5_F26E43F539AF9C78_F2CD616DB60A0E3C_OFFSET UNITYSDK_OFFSET(0x9D365B0)
+#define BD4968E6A77411C5_F26E43F539AF9C78_F7BBB46156606624_OFFSET UNITYSDK_OFFSET(0x9D37150)
+#define BD4968E6A77411C5_F26E43F539AF9C78__CTOR_OFFSET UNITYSDK_OFFSET(0x9D33560)
+
+inline static constexpr unsigned int BD4968E6A77411C5_F26E43F539AF9C78_TypeDefinitionIndex = 22851;
+
+class BD4968E6A77411C5_F26E43F539AF9C78 : public ::System::Object
+{
+public:
+	::miHoYo::HYG::Tile::TVector2Int E842646594B19535; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BD4968E6A77411C5_F26E43F539AF9C78__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F2CD616DB60A0E3C(::miHoYo::HYG::Tile::TVector2Int E842646594B19535)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + BD4968E6A77411C5_F26E43F539AF9C78_F2CD616DB60A0E3C_OFFSET))(this, E842646594B19535);
+	}
+
+	::System::Int32 F7BBB46156606624(::miHoYo::HYG::Tile::TVector2Int AFCA99D64D1661F2, ::miHoYo::HYG::Tile::TVector2Int F80D0E884F6BF686)
+	{
+		return ((::System::Int32(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + BD4968E6A77411C5_F26E43F539AF9C78_F7BBB46156606624_OFFSET))(this, AFCA99D64D1661F2, F80D0E884F6BF686);
+	}
+};

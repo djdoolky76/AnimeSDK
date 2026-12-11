@@ -1,0 +1,109 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace HYGProtoTool { template <typename T1, typename T2> class ProtoDict_2; }
+namespace Proto { class GachaDrawRsp; }
+namespace Proto { class GachaPoolInfo; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETCLAIMEDACCUMREWARDINDEXLIST_OFFSET UNITYSDK_OFFSET(0x8A60400)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETGACHAIDLIST_OFFSET UNITYSDK_OFFSET(0x8A602A0)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETLASTDRAWRSP_OFFSET UNITYSDK_OFFSET(0x8A5FFD0)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETPOOLINFOMAP_OFFSET UNITYSDK_OFFSET(0x8A5FE70)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETPOOLINFO_OFFSET UNITYSDK_OFFSET(0x8A5FA20)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETTOTALDRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x8A60570)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0x8A5FD20)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTCOINEXCHANGE_OFFSET UNITYSDK_OFFSET(0x8A60130)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTDETAILURL_OFFSET UNITYSDK_OFFSET(0x8A60850)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTDRAW_OFFSET UNITYSDK_OFFSET(0x8A5FB90)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTEXCHANGE_OFFSET UNITYSDK_OFFSET(0x8A5F880)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTGACHAACCUMREWARDCLAIM_OFFSET UNITYSDK_OFFSET(0x8A5F700)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTHISTORY_OFFSET UNITYSDK_OFFSET(0x8A606E0)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTQUERY_OFFSET UNITYSDK_OFFSET(0x8A5F5A0)
+#define MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x8A5F870)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsGachaModuleUtil_TypeDefinitionIndex = 20289;
+
+	class CsGachaModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void RequestQuery()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTQUERY_OFFSET))();
+		}
+
+		static ::System::Void RequestGachaAccumRewardClaim(::System::UInt32 F1E84AA07DEF76A2, ::System::UInt32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTGACHAACCUMREWARDCLAIM_OFFSET))(F1E84AA07DEF76A2, A49D34EC4D431153);
+		}
+
+		static ::System::Void RequestExchange(::System::UInt32 B2123D041B8C297C, ::System::UInt32 E0DBB00A19E46020, ::System::UInt32 A8641AFB2F850245, ::System::UInt32 E880D4D45DCEB74C)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTEXCHANGE_OFFSET))(B2123D041B8C297C, E0DBB00A19E46020, A8641AFB2F850245, E880D4D45DCEB74C);
+		}
+
+		static ::Proto::GachaPoolInfo* GetPoolInfo(::System::UInt32 B2123D041B8C297C)
+		{
+			return ((::Proto::GachaPoolInfo*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETPOOLINFO_OFFSET))(B2123D041B8C297C);
+		}
+
+		static ::System::Void RequestDraw(::System::UInt32 B2123D041B8C297C, ::System::Boolean AA0061D16AFC9739, ::System::UInt32 ECA37EE6E340211F)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Boolean, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTDRAW_OFFSET))(B2123D041B8C297C, AA0061D16AFC9739, ECA37EE6E340211F);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::HYGProtoTool::ProtoDict_2<::System::UInt32, ::Proto::GachaPoolInfo*>* GetPoolInfoMap()
+		{
+			return ((::HYGProtoTool::ProtoDict_2<::System::UInt32, ::Proto::GachaPoolInfo*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETPOOLINFOMAP_OFFSET))();
+		}
+
+		static ::Proto::GachaDrawRsp* GetLastDrawRsp()
+		{
+			return ((::Proto::GachaDrawRsp*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETLASTDRAWRSP_OFFSET))();
+		}
+
+		static ::System::Void RequestCoinExchange(::System::Collections::Generic::List_1<::System::UInt32>* B16B01AD73B7A9C7)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTCOINEXCHANGE_OFFSET))(B16B01AD73B7A9C7);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* GetGachaIdList()
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETGACHAIDLIST_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* GetClaimedAccumRewardIndexList(::System::UInt32 B2123D041B8C297C)
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETCLAIMEDACCUMREWARDINDEXLIST_OFFSET))(B2123D041B8C297C);
+		}
+
+		static ::System::UInt32 GetTotalDrawCount(::System::UInt32 B2123D041B8C297C)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_GETTOTALDRAWCOUNT_OFFSET))(B2123D041B8C297C);
+		}
+
+		static ::System::Void RequestHistory(::System::UInt32 F1E84AA07DEF76A2, ::System::String* ABE81F84D3F5F70F)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTHISTORY_OFFSET))(F1E84AA07DEF76A2, ABE81F84D3F5F70F);
+		}
+
+		static ::System::Void RequestDetailUrl()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGACHAMODULEUTIL_REQUESTDETAILURL_OFFSET))();
+		}
+	};
+}

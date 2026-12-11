@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FEA496B0CE9A1169.h"
+
+class BBF2011B6F3F80AB;
+namespace System { class String; }
+
+#define B6768C2BB2FE1F93_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0x145718C0)
+#define B6768C2BB2FE1F93_B0E40682D40B51C8_OFFSET UNITYSDK_OFFSET(0x14571960)
+#define B6768C2BB2FE1F93_EBBE46AB78B19068_OFFSET UNITYSDK_OFFSET(0x14571950)
+#define B6768C2BB2FE1F93_FC2951E6A8FCCF08_OFFSET UNITYSDK_OFFSET(0x145718D0)
+#define B6768C2BB2FE1F93__CCTOR_OFFSET UNITYSDK_OFFSET(0x145718E0)
+#define B6768C2BB2FE1F93__CTOR_OFFSET UNITYSDK_OFFSET(0x14571940)
+
+inline static constexpr unsigned int B6768C2BB2FE1F93_TypeDefinitionIndex = 54810;
+
+class B6768C2BB2FE1F93 : public ::FEA496B0CE9A1169
+{
+public:
+	static ::B6768C2BB2FE1F93** StaticGet_E37ADF9BA417BB3C()
+	{
+		return (::B6768C2BB2FE1F93**)Il2CppClass::FromTypeDefinitionIndex(B6768C2BB2FE1F93_TypeDefinitionIndex)->GetStaticField(0x25138, 2);
+	}
+	static ::B6768C2BB2FE1F93** StaticGet_BEC96168913A5A0B()
+	{
+		return (::B6768C2BB2FE1F93**)Il2CppClass::FromTypeDefinitionIndex(B6768C2BB2FE1F93_TypeDefinitionIndex)->GetStaticField(0x25140, 2);
+	}
+	::System::Boolean B84A76FD02BB5D9D; // 0x10
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor(::System::Boolean F8CA361FFCDACEDB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93__CTOR_OFFSET))(this, F8CA361FFCDACEDB);
+	}
+
+	::System::Int32 A7534EF53CEEEB06(::BBF2011B6F3F80AB* F5DF2CCC7A82976F)
+	{
+		return ((::System::Int32(*)(::PVOID, ::BBF2011B6F3F80AB*))((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93_A7534EF53CEEEB06_OFFSET))(this, F5DF2CCC7A82976F);
+	}
+
+	::System::Int32 FC2951E6A8FCCF08()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93_FC2951E6A8FCCF08_OFFSET))(this);
+	}
+
+	::System::Int32 EBBE46AB78B19068()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93_EBBE46AB78B19068_OFFSET))(this);
+	}
+
+	::System::String* B0E40682D40B51C8()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + B6768C2BB2FE1F93_B0E40682D40B51C8_OFFSET))(this);
+	}
+};

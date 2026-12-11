@@ -1,0 +1,130 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/Unity/Collections/Allocator.h"
+#include "unitysdk/Unity/Collections/NativeArray_1.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/InputEventPtr.h"
+
+namespace System { class Object; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_ADVANCETONEXTEVENT_OFFSET UNITYSDK_OFFSET(0x14C37920)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_ALLOCATEEVENT_OFFSET UNITYSDK_OFFSET(0x14BF7960)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_APPENDEVENT_OFFSET UNITYSDK_OFFSET(0x14C37D70)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_CLONE_OFFSET UNITYSDK_OFFSET(0x14C37830)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_CONTAINS_OFFSET UNITYSDK_OFFSET(0x14C378F0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14BF8540)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x14C37B80)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_BUFFERPTR_OFFSET UNITYSDK_OFFSET(0x14BF8CA0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_CAPACITYINBYTES_OFFSET UNITYSDK_OFFSET(0x14C378E0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_DATA_OFFSET UNITYSDK_OFFSET(0x14C378C0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_EVENTCOUNT_OFFSET UNITYSDK_OFFSET(0x14C37D60)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_SIZEINBYTES_OFFSET UNITYSDK_OFFSET(0x14C378D0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_RESET_OFFSET UNITYSDK_OFFSET(0x14BF62B0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x14C37E10)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_SYSTEM_ICLONEABLE_CLONE_OFFSET UNITYSDK_OFFSET(0x14C37AC0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x14C37C00)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0x14C379C0)
+
+namespace UnityEngine::InputSystem::LowLevel
+{
+	inline static constexpr unsigned int InputEventBuffer_TypeDefinitionIndex = 51784;
+
+	struct alignas(8) InputEventBuffer
+	{
+		// static const ::System::Int64 BufferSizeUnknown = -0x1; // 0x0
+		::Unity::Collections::NativeArray_1<::System::Byte> m_Buffer; // 0x10
+		::System::Byte _padding0[0x8];
+		::System::Int64 m_SizeInBytes; // 0x20
+		::System::Int32 m_EventCount; // 0x28
+		::System::Boolean m_WeOwnTheBuffer; // 0x2C
+
+		::System::Void _ctor(::Unity::Collections::NativeArray_1<::System::Byte> BB05D173188559F3, ::System::Int32 FC5CABBB9CED15FA, ::System::Int32 BDB93FCC0A9BE579, ::System::Boolean EAED20657FF9DE61)
+		{
+			return ((::System::Void(*)(::PVOID, ::Unity::Collections::NativeArray_1<::System::Byte>, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER__CTOR_OFFSET))(this, BB05D173188559F3, FC5CABBB9CED15FA, BDB93FCC0A9BE579, EAED20657FF9DE61);
+		}
+
+		::System::Void _ctor_1(::PVOID FA2EF625CA1F37A4, ::System::Int32 FC5CABBB9CED15FA, ::System::Int32 BDB93FCC0A9BE579, ::System::Int32 B17FE31185372D5A)
+		{
+			return ((::System::Void(*)(::PVOID, ::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER__CTOR_1_OFFSET))(this, FA2EF625CA1F37A4, FC5CABBB9CED15FA, BDB93FCC0A9BE579, B17FE31185372D5A);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_DISPOSE_OFFSET))(this);
+		}
+
+		/*
+		::UnityEngine::InputSystem::LowLevel::InputEventBuffer Clone()
+		{
+			return ((::UnityEngine::InputSystem::LowLevel::InputEventBuffer(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_CLONE_OFFSET))(this);
+		}
+		*/
+
+		::Unity::Collections::NativeArray_1<::System::Byte> get_data()
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Byte>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_DATA_OFFSET))(this);
+		}
+
+		::System::Int64 get_sizeInBytes()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_SIZEINBYTES_OFFSET))(this);
+		}
+
+		::PVOID AllocateEvent(::System::Int32 BDB93FCC0A9BE579, ::System::Int32 EEE881655F434EDD, ::Unity::Collections::Allocator FD85DF51F22AC2D2)
+		{
+			return ((::PVOID(*)(::PVOID, ::System::Int32, ::System::Int32, ::Unity::Collections::Allocator))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_ALLOCATEEVENT_OFFSET))(this, BDB93FCC0A9BE579, EEE881655F434EDD, FD85DF51F22AC2D2);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_RESET_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::LowLevel::InputEventPtr get_bufferPtr()
+		{
+			return ((::UnityEngine::InputSystem::LowLevel::InputEventPtr(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_BUFFERPTR_OFFSET))(this);
+		}
+
+		::System::Boolean Contains(::PVOID FA2EF625CA1F37A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_CONTAINS_OFFSET))(this, FA2EF625CA1F37A4);
+		}
+
+		::System::Void AdvanceToNextEvent(::PVOID& ADA2A2EFAED3C117, ::PVOID& AACFFEFA4C44E6DF, ::System::Int32& E66CC13F230E1F56, ::System::Int32& EC65B53093C58496, ::System::Boolean A788C0A2140F3434)
+		{
+			return ((::System::Void(*)(::PVOID, ::PVOID&, ::PVOID&, ::System::Int32&, ::System::Int32&, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_ADVANCETONEXTEVENT_OFFSET))(this, ADA2A2EFAED3C117, AACFFEFA4C44E6DF, E66CC13F230E1F56, EC65B53093C58496, A788C0A2140F3434);
+		}
+
+		::System::Object* System_ICloneable_Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_SYSTEM_ICLONEABLE_CLONE_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Int64 get_capacityInBytes()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_CAPACITYINBYTES_OFFSET))(this);
+		}
+
+		::System::Int32 get_eventCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_GET_EVENTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void AppendEvent(::PVOID FA2EF625CA1F37A4, ::System::Int32 EEE881655F434EDD, ::Unity::Collections::Allocator FD85DF51F22AC2D2)
+		{
+			return ((::System::Void(*)(::PVOID, ::PVOID, ::System::Int32, ::Unity::Collections::Allocator))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_APPENDEVENT_OFFSET))(this, FA2EF625CA1F37A4, EEE881655F434EDD, FD85DF51F22AC2D2);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LOWLEVEL_INPUTEVENTBUFFER_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+	};
+}

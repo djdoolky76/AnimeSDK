@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class B70F0D775A52A1B6;
+namespace BDD3F46F631BD8C7 { class E232A5AA37D400E3; }
+namespace miHoYo::HYG::HLOD { class StreamingConfig; }
+namespace miHoYo::HYG::LayerStreaming { class LayerStreamingTileConfig; }
+
+#define A521568E10F48E0B_A025BDCDB09DAFBE_OFFSET UNITYSDK_OFFSET(0x8852A00)
+#define A521568E10F48E0B_A3884C4017A72BCA_OFFSET UNITYSDK_OFFSET(0x8852DE0)
+#define A521568E10F48E0B_AFF7D48355898D97_OFFSET UNITYSDK_OFFSET(0x8852B00)
+#define A521568E10F48E0B_EEC32A73BEA7FF1C_OFFSET UNITYSDK_OFFSET(0x8852C90)
+#define A521568E10F48E0B_FC42F8158F3EC722_OFFSET UNITYSDK_OFFSET(0x8852D40)
+#define A521568E10F48E0B__CTOR_OFFSET UNITYSDK_OFFSET(0x8852C80)
+
+inline static constexpr unsigned int A521568E10F48E0B_TypeDefinitionIndex = 19389;
+
+class A521568E10F48E0B : public ::System::Object
+{
+public:
+	::BDD3F46F631BD8C7::E232A5AA37D400E3* B3C495A76B3BBC70; // 0x10
+	::B70F0D775A52A1B6* E98D0E8EDADDF334; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A521568E10F48E0B__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A025BDCDB09DAFBE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A521568E10F48E0B_A025BDCDB09DAFBE_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector3 AFF7D48355898D97()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + A521568E10F48E0B_AFF7D48355898D97_OFFSET))(this);
+	}
+
+	::System::Void EEC32A73BEA7FF1C(::BDD3F46F631BD8C7::E232A5AA37D400E3* AAA0F76F0BB0A138, ::B70F0D775A52A1B6* E4FA336F808ADCAB)
+	{
+		return ((::System::Void(*)(::PVOID, ::BDD3F46F631BD8C7::E232A5AA37D400E3*, ::B70F0D775A52A1B6*))((::PBYTE)hIl2Cpp + A521568E10F48E0B_EEC32A73BEA7FF1C_OFFSET))(this, AAA0F76F0BB0A138, E4FA336F808ADCAB);
+	}
+
+	::System::Void FC42F8158F3EC722()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A521568E10F48E0B_FC42F8158F3EC722_OFFSET))(this);
+	}
+
+	static ::System::Boolean A3884C4017A72BCA(::miHoYo::HYG::HLOD::StreamingConfig* AE66904BE6DB98A6, ::miHoYo::HYG::LayerStreaming::LayerStreamingTileConfig* B10646D4C73430F7)
+	{
+		return ((::System::Boolean(*)(::miHoYo::HYG::HLOD::StreamingConfig*, ::miHoYo::HYG::LayerStreaming::LayerStreamingTileConfig*))((::PBYTE)hIl2Cpp + A521568E10F48E0B_A3884C4017A72BCA_OFFSET))(AE66904BE6DB98A6, B10646D4C73430F7);
+	}
+};

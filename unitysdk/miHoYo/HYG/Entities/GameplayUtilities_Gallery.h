@@ -1,0 +1,99 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class A87A4E8F5F4B1D87;
+namespace Proto { class SouvenirShopSlotInfo; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_BUYSOUVENIRITEM_OFFSET UNITYSDK_OFFSET(0x998F150)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_CANUNLOCKNEXTSOUVENIRSLOT_OFFSET UNITYSDK_OFFSET(0x998F780)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETCREATUREENTITIESBYINTERACTIONENTITY_OFFSET UNITYSDK_OFFSET(0x998E1A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETPRICEFORNEXTSLOTUNLOCK_OFFSET UNITYSDK_OFFSET(0x998EFD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETSELECTSOUVENIRINFO_OFFSET UNITYSDK_OFFSET(0x998EE50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETSIMPLEINTERACTTRIGGERENTITIES_OFFSET UNITYSDK_OFFSET(0x998DF10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETTOKENIDFORCURRENTSOUVENIR_OFFSET UNITYSDK_OFFSET(0x998EA60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_ISALREADYDONATE_OFFSET UNITYSDK_OFFSET(0x998ECA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_REFRESHSOUVENIRITEM_OFFSET UNITYSDK_OFFSET(0x998F600)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_SETSELECTSOUVENIRINFO_OFFSET UNITYSDK_OFFSET(0x998F470)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_TRYGETGALLERYMANAGER_OFFSET UNITYSDK_OFFSET(0x998EBF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_TRYGETGALLERYTANKID_OFFSET UNITYSDK_OFFSET(0x998E760)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_UNLOCKNEXTSOUVENIRSLOT_OFFSET UNITYSDK_OFFSET(0x998F2E0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Gallery_TypeDefinitionIndex = 22135;
+
+	class GameplayUtilities_Gallery : public ::System::Object
+	{
+	public:
+		// static const ::System::String* GalleryTankIDToOpenBoardCommand; // 0x0
+
+		static ::System::Void GetSimpleInteractTriggerEntities(::System::Collections::Generic::IList_1<::miHoYo::HYG::Entities::Entity>* E0243EE8D003509F)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::miHoYo::HYG::Entities::Entity>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETSIMPLEINTERACTTRIGGERENTITIES_OFFSET))(E0243EE8D003509F);
+		}
+
+		static ::System::Void GetCreatureEntitiesByInteractionEntity(::System::Collections::Generic::IList_1<::miHoYo::HYG::Entities::Entity>* E0243EE8D003509F, ::miHoYo::HYG::Entities::Entity F302CC1E5CAFB492)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::miHoYo::HYG::Entities::Entity>*, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETCREATUREENTITIESBYINTERACTIONENTITY_OFFSET))(E0243EE8D003509F, F302CC1E5CAFB492);
+		}
+
+		static ::System::Boolean TryGetGalleryTankId(::miHoYo::HYG::Entities::Entity F302CC1E5CAFB492, ::System::UInt32& EEE67AB72A1FFE25)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_TRYGETGALLERYTANKID_OFFSET))(F302CC1E5CAFB492, EEE67AB72A1FFE25);
+		}
+
+		static ::System::UInt32 GetTokenIdForCurrentSouvenir()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETTOKENIDFORCURRENTSOUVENIR_OFFSET))();
+		}
+
+		static ::System::Boolean IsAlreadyDonate(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_ISALREADYDONATE_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::Proto::SouvenirShopSlotInfo* GetSelectSouvenirInfo()
+		{
+			return ((::Proto::SouvenirShopSlotInfo*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETSELECTSOUVENIRINFO_OFFSET))();
+		}
+
+		static ::System::UInt32 GetPriceForNextSlotUnlock()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_GETPRICEFORNEXTSLOTUNLOCK_OFFSET))();
+		}
+
+		static ::System::Void BuySouvenirItem(::Proto::SouvenirShopSlotInfo* B09FB86C5586A55A, ::System::Action_1<::System::Int32>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::Proto::SouvenirShopSlotInfo*, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_BUYSOUVENIRITEM_OFFSET))(B09FB86C5586A55A, B3D271288425E9AB);
+		}
+
+		static ::System::Void UnlockNextSouvenirSlot(::System::Action_1<::System::Int32>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_UNLOCKNEXTSOUVENIRSLOT_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void SetSelectSouvenirInfo(::Proto::SouvenirShopSlotInfo* B3024CD6CFE45067)
+		{
+			return ((::System::Void(*)(::Proto::SouvenirShopSlotInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_SETSELECTSOUVENIRINFO_OFFSET))(B3024CD6CFE45067);
+		}
+
+		static ::System::Void RefreshSouvenirItem()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_REFRESHSOUVENIRITEM_OFFSET))();
+		}
+
+		static ::System::Boolean CanUnlockNextSouvenirSlot()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_CANUNLOCKNEXTSOUVENIRSLOT_OFFSET))();
+		}
+
+		static ::System::Boolean TryGetGalleryManager(::A87A4E8F5F4B1D87*& E2A7541B53137C75)
+		{
+			return ((::System::Boolean(*)(::A87A4E8F5F4B1D87*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_GALLERY_TRYGETGALLERYMANAGER_OFFSET))(E2A7541B53137C75);
+		}
+	};
+}

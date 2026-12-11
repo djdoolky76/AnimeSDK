@@ -1,0 +1,93 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/BlockTerrainAccessor.h"
+#include "unitysdk/miHoYo/HYG/BlockTerrainTag.h"
+#include "unitysdk/B5F5C1F423ABDA43.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2Int.h"
+
+class E6D440F84E792E4B;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define B8BA58BA671643B3_A65F0E5B7198FCFD_OFFSET UNITYSDK_OFFSET(0xABCE2E0)
+#define B8BA58BA671643B3_BC8835E67B4C64FD_OFFSET UNITYSDK_OFFSET(0xABCD820)
+#define B8BA58BA671643B3_E0B24095B2C4EBDB_OFFSET UNITYSDK_OFFSET(0xABCD530)
+#define B8BA58BA671643B3_E0EC5CB04E1DF57C_OFFSET UNITYSDK_OFFSET(0xABCDB60)
+#define B8BA58BA671643B3_E7730303F59E963B_OFFSET UNITYSDK_OFFSET(0xABCE050)
+#define B8BA58BA671643B3_E80100873235AE3D_OFFSET UNITYSDK_OFFSET(0xABCE490)
+#define B8BA58BA671643B3_E80B9B8474061B73_OFFSET UNITYSDK_OFFSET(0xABCD710)
+#define B8BA58BA671643B3_F2D753E0625B1358_OFFSET UNITYSDK_OFFSET(0xABCD940)
+#define B8BA58BA671643B3_F9F7B2FD87445509_OFFSET UNITYSDK_OFFSET(0xABCE870)
+#define B8BA58BA671643B3_FA93B785DB31286B_OFFSET UNITYSDK_OFFSET(0xABCE600)
+#define B8BA58BA671643B3_FBD7C636609A3FC2_OFFSET UNITYSDK_OFFSET(0xABCE720)
+#define B8BA58BA671643B3__CTOR_OFFSET UNITYSDK_OFFSET(0xABCDB10)
+
+inline static constexpr unsigned int B8BA58BA671643B3_TypeDefinitionIndex = 4443;
+
+class B8BA58BA671643B3 : public ::System::Object
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::BlockTerrainTag, ::E6D440F84E792E4B*>* F10F019249DD54BD; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B8BA58BA671643B3__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean E0B24095B2C4EBDB(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30, ::System::Int32& F38CEBF9E63719B8)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::BlockTerrainTag, ::System::Int32&))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_E0B24095B2C4EBDB_OFFSET))(this, B63470F42D29D652, AF861BD530DB4C30, F38CEBF9E63719B8);
+	}
+
+	static ::System::Void E80B9B8474061B73(::E6D440F84E792E4B* B6C1F58957DAAAF5)
+	{
+		return ((::System::Void(*)(::E6D440F84E792E4B*))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_E80B9B8474061B73_OFFSET))(B6C1F58957DAAAF5);
+	}
+
+	::System::Boolean BC8835E67B4C64FD(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652, ::Il2CppArray<::miHoYo::HYG::BlockTerrainTag>* ECBE07B088EA8FC7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::Il2CppArray<::miHoYo::HYG::BlockTerrainTag>*))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_BC8835E67B4C64FD_OFFSET))(this, B63470F42D29D652, ECBE07B088EA8FC7);
+	}
+
+	::UnityEngine::Vector3 E0EC5CB04E1DF57C(::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30, ::System::Int32 F38CEBF9E63719B8, ::miHoYo::HYG::BlockTerrainAccessor F2ADF63004A0E372, ::UnityEngine::Vector3 FBD7A1CB03F62986)
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID, ::miHoYo::HYG::BlockTerrainTag, ::System::Int32, ::miHoYo::HYG::BlockTerrainAccessor, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_E0EC5CB04E1DF57C_OFFSET))(this, AF861BD530DB4C30, F38CEBF9E63719B8, F2ADF63004A0E372, FBD7A1CB03F62986);
+	}
+
+	::System::Boolean E7730303F59E963B(::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30, ::System::Int32 F38CEBF9E63719B8, ::B5F5C1F423ABDA43& F4CE6AF6A840A203)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::BlockTerrainTag, ::System::Int32, ::B5F5C1F423ABDA43&))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_E7730303F59E963B_OFFSET))(this, AF861BD530DB4C30, F38CEBF9E63719B8, F4CE6AF6A840A203);
+	}
+
+	::System::Boolean F2D753E0625B1358(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_F2D753E0625B1358_OFFSET))(this, B63470F42D29D652, AF861BD530DB4C30);
+	}
+
+	::System::Collections::Generic::List_1<::B5F5C1F423ABDA43>* A65F0E5B7198FCFD(::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+	{
+		return ((::System::Collections::Generic::List_1<::B5F5C1F423ABDA43>*(*)(::PVOID, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_A65F0E5B7198FCFD_OFFSET))(this, AF861BD530DB4C30);
+	}
+
+	::System::Boolean E80100873235AE3D(::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_E80100873235AE3D_OFFSET))(this, AF861BD530DB4C30);
+	}
+
+	::System::Boolean FA93B785DB31286B(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652, ::Il2CppArray<::miHoYo::HYG::BlockTerrainTag>* ECBE07B088EA8FC7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::Il2CppArray<::miHoYo::HYG::BlockTerrainTag>*))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_FA93B785DB31286B_OFFSET))(this, B63470F42D29D652, ECBE07B088EA8FC7);
+	}
+
+	::System::Void FBD7C636609A3FC2(::E6D440F84E792E4B* B6C1F58957DAAAF5)
+	{
+		return ((::System::Void(*)(::PVOID, ::E6D440F84E792E4B*))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_FBD7C636609A3FC2_OFFSET))(this, B6C1F58957DAAAF5);
+	}
+
+	::System::Void F9F7B2FD87445509()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B8BA58BA671643B3_F9F7B2FD87445509_OFFSET))(this);
+	}
+};

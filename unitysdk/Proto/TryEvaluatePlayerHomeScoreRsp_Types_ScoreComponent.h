@@ -1,0 +1,178 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x70CDFC0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x70CE3D0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CLEAR_OFFSET UNITYSDK_OFFSET(0x70CDCB0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CLONE_OFFSET UNITYSDK_OFFSET(0x70CD2D0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x70CDD40)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x70CDC00)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_EQUALS_OFFSET UNITYSDK_OFFSET(0x70CE170)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x70CDEA0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x70CDE60)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_SCORETYPE_OFFSET UNITYSDK_OFFSET(0x70CE130)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_SCORE_OFFSET UNITYSDK_OFFSET(0x70CE150)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x70CE500)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x70CE4E0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_ONCLONE_OFFSET UNITYSDK_OFFSET(0x70CE020)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x70CDDF0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x70CE630)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x70CE1E0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x70CDF80)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_SET_SCORETYPE_OFFSET UNITYSDK_OFFSET(0x70CE140)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_SET_SCORE_OFFSET UNITYSDK_OFFSET(0x70CE160)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x70CE180)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_WRITETO_OFFSET UNITYSDK_OFFSET(0x70CE1B0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x70CE6B0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x70CDFD0)
+#define PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x70CDE40)
+
+namespace Proto
+{
+	inline static constexpr unsigned int TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent_TypeDefinitionIndex = 35768;
+
+	class TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent_TypeDefinitionIndex)->GetStaticField(0x1C830, 2);
+		}
+		::System::Int32 score_; // 0x20
+		::System::UInt32 scoreType_; // 0x24
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT__CCTOR_OFFSET))();
+		}
+
+		::System::Void DeepCopyfrom(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* CreateInstance()
+		{
+			return ((::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*(*)())((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*&))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_PARSER_OFFSET))();
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* Clone()
+		{
+			return ((::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CLONE_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*&))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::UInt32 get_ScoreType()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_SCORETYPE_OFFSET))(this);
+		}
+
+		::System::Void set_ScoreType(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_SET_SCORETYPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_Score()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_GET_SCORE_OFFSET))(this);
+		}
+
+		::System::Void set_Score(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_SET_SCORE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp_Types_ScoreComponent*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_TRYEVALUATEPLAYERHOMESCORERSP_TYPES_SCORECOMPONENT_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+	};
+}

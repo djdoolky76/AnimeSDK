@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AADBF49748534C02.h"
+#include "unitysdk/E16C3EEC48D96490.h"
+#include "unitysdk/System/Nullable_1.h"
+
+class A0598345991BE617;
+class BBF2011B6F3F80AB;
+class F2387A7C05ECFD5B;
+namespace System { class Object; }
+namespace System::Reflection { class PropertyInfo; }
+
+#define EB5C9B22407EF9CD_ACAED4E643061B2D_OFFSET UNITYSDK_OFFSET(0x145692A0)
+#define EB5C9B22407EF9CD_EC8C9CAE95A39D1E_OFFSET UNITYSDK_OFFSET(0x14569460)
+#define EB5C9B22407EF9CD__CTOR_OFFSET UNITYSDK_OFFSET(0x14569440)
+
+inline static constexpr unsigned int EB5C9B22407EF9CD_TypeDefinitionIndex = 54777;
+
+class EB5C9B22407EF9CD : public ::AADBF49748534C02
+{
+public:
+	::System::Nullable_1<::E16C3EEC48D96490> F18BF2243886C6F3; // 0x18
+	::System::Byte _padding0[0x10];
+	::System::Reflection::PropertyInfo* F902FF4826A5A9B2; // 0x30
+
+	::System::Void _ctor(::System::Nullable_1<::E16C3EEC48D96490> E6305A864FEE47A4, ::System::Reflection::PropertyInfo* E4A14B299BA7D990, ::System::Int32 F9014FDA56366183)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Nullable_1<::E16C3EEC48D96490>, ::System::Reflection::PropertyInfo*, ::System::Int32))((::PBYTE)hIl2Cpp + EB5C9B22407EF9CD__CTOR_OFFSET))(this, E6305A864FEE47A4, E4A14B299BA7D990, F9014FDA56366183);
+	}
+
+	::System::Void ACAED4E643061B2D(::A0598345991BE617* A0782A8DCC4C725C, ::F2387A7C05ECFD5B* FF2446B9F90175B2)
+	{
+		return ((::System::Void(*)(::PVOID, ::A0598345991BE617*, ::F2387A7C05ECFD5B*))((::PBYTE)hIl2Cpp + EB5C9B22407EF9CD_ACAED4E643061B2D_OFFSET))(this, A0782A8DCC4C725C, FF2446B9F90175B2);
+	}
+
+	::System::Void EC8C9CAE95A39D1E(::BBF2011B6F3F80AB* F5DF2CCC7A82976F, ::System::Object* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::BBF2011B6F3F80AB*, ::System::Object*))((::PBYTE)hIl2Cpp + EB5C9B22407EF9CD_EC8C9CAE95A39D1E_OFFSET))(this, F5DF2CCC7A82976F, E195662459BB85EA);
+	}
+};

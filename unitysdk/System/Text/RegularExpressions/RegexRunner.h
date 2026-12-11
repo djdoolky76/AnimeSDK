@@ -1,0 +1,169 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/TimeSpan.h"
+
+namespace System { class String; }
+namespace System::Text::RegularExpressions { class Match; }
+namespace System::Text::RegularExpressions { class Regex; }
+
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CAPTURE_OFFSET UNITYSDK_OFFSET(0x14ACF250)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CHECKTIMEOUT_OFFSET UNITYSDK_OFFSET(0x14ACEDB0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CRAWLPOS_OFFSET UNITYSDK_OFFSET(0x14ACF370)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CRAWL_OFFSET UNITYSDK_OFFSET(0x14ACF2C0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOCHECKTIMEOUT_OFFSET UNITYSDK_OFFSET(0x14ACF080)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLECRAWL_OFFSET UNITYSDK_OFFSET(0x14ACF390)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLESTACK_OFFSET UNITYSDK_OFFSET(0x14ACF520)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLETRACK_OFFSET UNITYSDK_OFFSET(0x14ACF130)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ENSURESTORAGE_OFFSET UNITYSDK_OFFSET(0x14ACF430)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_INITMATCH_OFFSET UNITYSDK_OFFSET(0x14ACEEA0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISBOUNDARY_OFFSET UNITYSDK_OFFSET(0x14ACE9A0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISECMABOUNDARY_OFFSET UNITYSDK_OFFSET(0x14ACF1A0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISMATCHED_OFFSET UNITYSDK_OFFSET(0x14ACF6C0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_MATCHINDEX_OFFSET UNITYSDK_OFFSET(0x14ACF400)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_MATCHLENGTH_OFFSET UNITYSDK_OFFSET(0x14ACEA70)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_POPCRAWL_OFFSET UNITYSDK_OFFSET(0x14ACE8B0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_SCAN_OFFSET UNITYSDK_OFFSET(0x14ACEAA0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_STARTTIMEOUTWATCH_OFFSET UNITYSDK_OFFSET(0x14ACED80)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_TIDYMATCH_OFFSET UNITYSDK_OFFSET(0x14ACE8F0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_TRANSFERCAPTURE_OFFSET UNITYSDK_OFFSET(0x14ACF5A0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_UNCAPTURE_OFFSET UNITYSDK_OFFSET(0x14ACE940)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0x14ACF590)
+
+namespace System::Text::RegularExpressions
+{
+	inline static constexpr unsigned int RegexRunner_TypeDefinitionIndex = 50495;
+
+	class RegexRunner : public ::System::Object
+	{
+	public:
+		::System::Text::RegularExpressions::Match* runmatch; // 0x10
+		::Il2CppArray<::System::Int32>* runstack; // 0x18
+		::System::Text::RegularExpressions::Regex* runregex; // 0x20
+		::System::String* runtext; // 0x28
+		::Il2CppArray<::System::Int32>* runtrack; // 0x30
+		::Il2CppArray<::System::Int32>* runcrawl; // 0x38
+		::System::Int32 runcrawlpos; // 0x40
+		::System::Int32 runstackpos; // 0x44
+		::System::Int32 _timeout; // 0x48
+		::System::Int32 runtextend; // 0x4C
+		::System::Int32 runtextpos; // 0x50
+		::System::Int32 runtextbeg; // 0x54
+		::System::Int32 _timeoutChecksToSkip; // 0x58
+		::System::Int32 runtextstart; // 0x5C
+		::System::Int32 _timeoutOccursAt; // 0x60
+		::System::Int32 runtrackpos; // 0x64
+		::System::Int32 runtrackcount; // 0x68
+		::System::Boolean _ignoreTimeout; // 0x6C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 Popcrawl()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_POPCRAWL_OFFSET))(this);
+		}
+
+		::System::Text::RegularExpressions::Match* TidyMatch(::System::Boolean AFAE0179249CF161)
+		{
+			return ((::System::Text::RegularExpressions::Match*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_TIDYMATCH_OFFSET))(this, AFAE0179249CF161);
+		}
+
+		::System::Void Uncapture()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_UNCAPTURE_OFFSET))(this);
+		}
+
+		::System::Boolean IsBoundary(::System::Int32 A49D34EC4D431153, ::System::Int32 FB27704B591AA280, ::System::Int32 FCAB62FDF2822760)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISBOUNDARY_OFFSET))(this, A49D34EC4D431153, FB27704B591AA280, FCAB62FDF2822760);
+		}
+
+		::System::Int32 MatchLength(::System::Int32 E27933D491AFD9B1)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_MATCHLENGTH_OFFSET))(this, E27933D491AFD9B1);
+		}
+
+		::System::Text::RegularExpressions::Match* Scan(::System::Text::RegularExpressions::Regex* FE004B4B922C7240, ::System::String* A2844BA7B3ADC246, ::System::Int32 A0B61B277B0FBCD2, ::System::Int32 F2EE64CF8A1F79AF, ::System::Int32 B70A7855D45A089D, ::System::Int32 F97FA15A8EB63E54, ::System::Boolean AFAE0179249CF161, ::System::TimeSpan BF5A6931772DE230)
+		{
+			return ((::System::Text::RegularExpressions::Match*(*)(::PVOID, ::System::Text::RegularExpressions::Regex*, ::System::String*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::TimeSpan))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_SCAN_OFFSET))(this, FE004B4B922C7240, A2844BA7B3ADC246, A0B61B277B0FBCD2, F2EE64CF8A1F79AF, B70A7855D45A089D, F97FA15A8EB63E54, AFAE0179249CF161, BF5A6931772DE230);
+		}
+
+		::System::Void InitMatch()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_INITMATCH_OFFSET))(this);
+		}
+
+		::System::Void DoCheckTimeout()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOCHECKTIMEOUT_OFFSET))(this);
+		}
+
+		::System::Void DoubleTrack()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLETRACK_OFFSET))(this);
+		}
+
+		::System::Boolean IsECMABoundary(::System::Int32 A49D34EC4D431153, ::System::Int32 FB27704B591AA280, ::System::Int32 FCAB62FDF2822760)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISECMABOUNDARY_OFFSET))(this, A49D34EC4D431153, FB27704B591AA280, FCAB62FDF2822760);
+		}
+
+		::System::Void CheckTimeout()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CHECKTIMEOUT_OFFSET))(this);
+		}
+
+		::System::Void Capture(::System::Int32 F584A706DC68F162, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CAPTURE_OFFSET))(this, F584A706DC68F162, BE821AEA28752116, E45CE7A56D9DD493);
+		}
+
+		::System::Int32 Crawlpos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CRAWLPOS_OFFSET))(this);
+		}
+
+		::System::Void DoubleCrawl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLECRAWL_OFFSET))(this);
+		}
+
+		::System::Int32 MatchIndex(::System::Int32 E27933D491AFD9B1)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_MATCHINDEX_OFFSET))(this, E27933D491AFD9B1);
+		}
+
+		::System::Void StartTimeoutWatch()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_STARTTIMEOUTWATCH_OFFSET))(this);
+		}
+
+		::System::Void EnsureStorage()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ENSURESTORAGE_OFFSET))(this);
+		}
+
+		::System::Void DoubleStack()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_DOUBLESTACK_OFFSET))(this);
+		}
+
+		::System::Void TransferCapture(::System::Int32 F584A706DC68F162, ::System::Int32 F9230D7D9DA93AA4, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_TRANSFERCAPTURE_OFFSET))(this, F584A706DC68F162, F9230D7D9DA93AA4, BE821AEA28752116, E45CE7A56D9DD493);
+		}
+
+		::System::Void Crawl(::System::Int32 A9C7618D29BF4DC0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_CRAWL_OFFSET))(this, A9C7618D29BF4DC0);
+		}
+
+		::System::Boolean IsMatched(::System::Int32 E27933D491AFD9B1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNER_ISMATCHED_OFFSET))(this, E27933D491AFD9B1);
+		}
+	};
+}

@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1538C270)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1538C2E0)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1538C250)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1538C1D0)
+
+namespace ZenFulcrum::VR::OpenVRBinding
+{
+	inline static constexpr unsigned int IVRApplications__GetApplicationsThatSupportMimeType_TypeDefinitionIndex = 56474;
+
+	class IVRApplications__GetApplicationsThatSupportMimeType : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::UInt32 Invoke(::System::String* B29544ABB134370C, ::System::String* E80F39E7C31F7736, ::System::UInt32 F52E3C3F2A3E1286)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::String*, ::System::String*, ::System::UInt32))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_INVOKE_OFFSET))(this, B29544ABB134370C, E80F39E7C31F7736, F52E3C3F2A3E1286);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::System::String* B29544ABB134370C, ::System::String* E80F39E7C31F7736, ::System::UInt32 F52E3C3F2A3E1286, ::System::AsyncCallback* B3D271288425E9AB, ::System::Object* A3EF192D4A4811CA)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::System::String*, ::System::String*, ::System::UInt32, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_BEGININVOKE_OFFSET))(this, B29544ABB134370C, E80F39E7C31F7736, F52E3C3F2A3E1286, B3D271288425E9AB, A3EF192D4A4811CA);
+		}
+
+		::System::UInt32 EndInvoke(::System::IAsyncResult* EA4F97DD668BF1E6)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONSTHATSUPPORTMIMETYPE_ENDINVOKE_OFFSET))(this, EA4F97DD668BF1E6);
+		}
+	};
+}

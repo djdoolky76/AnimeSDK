@@ -1,0 +1,131 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B6C0E97B6B4E479B.h"
+#include "unitysdk/EE6B2821D8198F38.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2Int.h"
+#include "unitysdk/miHoYo/HYG/WorldEdit/EditCtrl.h"
+
+class F8E4371090ADB5DE;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace miHoYo::HYG::Tile { class TGridCtrl; }
+
+#define AB764C4C31A34A6D_A166C0D32B45D817_OFFSET UNITYSDK_OFFSET(0x9F04FD0)
+#define AB764C4C31A34A6D_A485C30A1F22829F_OFFSET UNITYSDK_OFFSET(0x9F04AA0)
+#define AB764C4C31A34A6D_A5E6206ED27AD614_OFFSET UNITYSDK_OFFSET(0x9F04C80)
+#define AB764C4C31A34A6D_AA6DCC2691B4341B_OFFSET UNITYSDK_OFFSET(0x9F04C90)
+#define AB764C4C31A34A6D_B0E89A2660BC97C2_OFFSET UNITYSDK_OFFSET(0x9F04F10)
+#define AB764C4C31A34A6D_B6F204D5E5F88390_OFFSET UNITYSDK_OFFSET(0x9F04950)
+#define AB764C4C31A34A6D_BC5E1CAEBFC1F92D_OFFSET UNITYSDK_OFFSET(0x9F053C0)
+#define AB764C4C31A34A6D_BF18948E958CA118_OFFSET UNITYSDK_OFFSET(0x9F049F0)
+#define AB764C4C31A34A6D_E0A8671CD3399FD0_OFFSET UNITYSDK_OFFSET(0x9F042A0)
+#define AB764C4C31A34A6D_E2D9C26AE4195AEB_OFFSET UNITYSDK_OFFSET(0x9F04D80)
+#define AB764C4C31A34A6D_E6EE8552897D8658_OFFSET UNITYSDK_OFFSET(0x9F04710)
+#define AB764C4C31A34A6D_E8007606845EC2AE_OFFSET UNITYSDK_OFFSET(0x9F04350)
+#define AB764C4C31A34A6D_F0C30DC77898A84A_OFFSET UNITYSDK_OFFSET(0x9F053D0)
+#define AB764C4C31A34A6D_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0x9F04200)
+#define AB764C4C31A34A6D_F76C93381B04EB35_OFFSET UNITYSDK_OFFSET(0x9F042B0)
+#define AB764C4C31A34A6D_FA1F912F333F9A4F_OFFSET UNITYSDK_OFFSET(0x9F04AB0)
+#define AB764C4C31A34A6D_FF6B3C80E69F52AE_OFFSET UNITYSDK_OFFSET(0x9F04E20)
+#define AB764C4C31A34A6D__CTOR_OFFSET UNITYSDK_OFFSET(0x9F05470)
+
+inline static constexpr unsigned int AB764C4C31A34A6D_TypeDefinitionIndex = 23363;
+
+class AB764C4C31A34A6D : public ::miHoYo::HYG::WorldEdit::EditCtrl
+{
+public:
+	::F8E4371090ADB5DE* FADFE38D5AC803D5; // 0x18
+	::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::EE6B2821D8198F38>* F5BEEA408C349E98; // 0x20
+	::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B6C0E97B6B4E479B>* A8CA62DCB87E3215; // 0x28
+	::System::Boolean E98C21222C77F273; // 0x30
+	::System::Boolean E91837DB2875BEB4; // 0x31
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void E0A8671CD3399FD0(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_E0A8671CD3399FD0_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void F76C93381B04EB35()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_F76C93381B04EB35_OFFSET))(this);
+	}
+
+	::System::Boolean E8007606845EC2AE(::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B6C0E97B6B4E479B>* E27457905E497B1D, ::miHoYo::HYG::Tile::TGridCtrl* F40299133D2841E7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B6C0E97B6B4E479B>*, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_E8007606845EC2AE_OFFSET))(this, E27457905E497B1D, F40299133D2841E7);
+	}
+
+	::System::Boolean E6EE8552897D8658(::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::EE6B2821D8198F38>* AC9AE78081DFF670)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::EE6B2821D8198F38>*))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_E6EE8552897D8658_OFFSET))(this, AC9AE78081DFF670);
+	}
+
+	::System::Void B6F204D5E5F88390()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_B6F204D5E5F88390_OFFSET))(this);
+	}
+
+	::System::Void BF18948E958CA118(::F8E4371090ADB5DE* FB24A3D5CE80D662)
+	{
+		return ((::System::Void(*)(::PVOID, ::F8E4371090ADB5DE*))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_BF18948E958CA118_OFFSET))(this, FB24A3D5CE80D662);
+	}
+
+	::System::Boolean A485C30A1F22829F()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_A485C30A1F22829F_OFFSET))(this);
+	}
+
+	::System::Boolean FA1F912F333F9A4F(::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B6C0E97B6B4E479B>* E27457905E497B1D)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B6C0E97B6B4E479B>*))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_FA1F912F333F9A4F_OFFSET))(this, E27457905E497B1D);
+	}
+
+	::System::Boolean A5E6206ED27AD614()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_A5E6206ED27AD614_OFFSET))(this);
+	}
+
+	::System::Boolean AA6DCC2691B4341B(::miHoYo::HYG::Tile::TVector2Int AF6DCADEFF1EFAD4)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_AA6DCC2691B4341B_OFFSET))(this, AF6DCADEFF1EFAD4);
+	}
+
+	::System::Void E2D9C26AE4195AEB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_E2D9C26AE4195AEB_OFFSET))(this);
+	}
+
+	::System::Boolean FF6B3C80E69F52AE(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_FF6B3C80E69F52AE_OFFSET))(this, B63470F42D29D652);
+	}
+
+	::System::Boolean B0E89A2660BC97C2()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_B0E89A2660BC97C2_OFFSET))(this);
+	}
+
+	::System::Boolean A166C0D32B45D817(::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::EE6B2821D8198F38>* AC9AE78081DFF670, ::miHoYo::HYG::Tile::TGridCtrl* F40299133D2841E7)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::EE6B2821D8198F38>*, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_A166C0D32B45D817_OFFSET))(this, AC9AE78081DFF670, F40299133D2841E7);
+	}
+
+	::System::Void BC5E1CAEBFC1F92D(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_BC5E1CAEBFC1F92D_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void F0C30DC77898A84A()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB764C4C31A34A6D_F0C30DC77898A84A_OFFSET))(this);
+	}
+};

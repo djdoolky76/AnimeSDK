@@ -1,0 +1,264 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Rendering/BatchCullingViewType.h"
+#include "unitysdk/UnityEngine/Rendering/BRGShadowCullingSettings.h"
+#include "unitysdk/UnityEngine/Rendering/BatchMaterialID.h"
+#include "unitysdk/UnityEngine/Rendering/BatchMeshID.h"
+#include "unitysdk/UnityEngine/Rendering/BatchRendererCullingOutput.h"
+#include "unitysdk/UnityEngine/Rendering/BatchRendererGroup___c__DisplayClass62_0.h"
+#include "unitysdk/UnityEngine/Rendering/LODParameters.h"
+#include "unitysdk/UnityEngine/Rendering/ThreadedBatchContext.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+
+namespace System { class String; }
+namespace UnityEngine { class Material; }
+namespace UnityEngine { class Mesh; }
+namespace UnityEngine::Rendering { class BatchRendererGroup_OnPerformCulling; }
+
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_CREATENATIVE_OFFSET UNITYSDK_OFFSET(0x15081060)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x15080CD0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x15080CB0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETDEBUGFLAG_OFFSET UNITYSDK_OFFSET(0x15081160)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETENABLEGPUCULLING_OFFSET UNITYSDK_OFFSET(0x15081020)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETLODLEVELCOUNT_OFFSET UNITYSDK_OFFSET(0x15080D30)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMATERIAL_INJECTED_OFFSET UNITYSDK_OFFSET(0x15081190)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMATERIAL_OFFSET UNITYSDK_OFFSET(0x15081170)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMESH_INJECTED_OFFSET UNITYSDK_OFFSET(0x15080C30)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMESH_OFFSET UNITYSDK_OFFSET(0x15081070)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETTHREADEDBATCHCONTEXT_OFFSET UNITYSDK_OFFSET(0x150811A0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_INVOKEONPERFORMCULLING_OFFSET UNITYSDK_OFFSET(0x15080D90)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_ISBACKENDREADY_OFFSET UNITYSDK_OFFSET(0x15080D20)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERLODKEYWORDSET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x15080C60)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERLODKEYWORDSET_OFFSET UNITYSDK_OFFSET(0x150811E0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIALWITHLOD_INJECTED_OFFSET UNITYSDK_OFFSET(0x15080D10)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIALWITHLOD_OFFSET UNITYSDK_OFFSET(0x15080CE0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIAL_INJECTED_OFFSET UNITYSDK_OFFSET(0x15081110)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIAL_OFFSET UNITYSDK_OFFSET(0x150810E0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMESH_INJECTED_OFFSET UNITYSDK_OFFSET(0x15080C80)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMESH_OFFSET UNITYSDK_OFFSET(0x15081130)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETDEBUGFLAG_OFFSET UNITYSDK_OFFSET(0x15080C90)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETEARLYCULLPLANEEXPANDDIST_OFFSET UNITYSDK_OFFSET(0x15081090)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEDEBUGVIEW_OFFSET UNITYSDK_OFFSET(0x15080C20)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEDVIEWTYPES_OFFSET UNITYSDK_OFFSET(0x150811B0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEGPUCULLING_OFFSET UNITYSDK_OFFSET(0x15081120)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETGPUCULLINGCUSTOMTOLERANTFRAMES_OFFSET UNITYSDK_OFFSET(0x15081260)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETGROUPMASKENABLED_OFFSET UNITYSDK_OFFSET(0x150810C0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETLODCULLINGCENTER_INJECTED_OFFSET UNITYSDK_OFFSET(0x15080C50)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETLODCULLINGCENTER_OFFSET UNITYSDK_OFFSET(0x15080C40)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETSHADOWCULLINGSETTINGS_OFFSET UNITYSDK_OFFSET(0x15081000)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETSINGLETONMODE_OFFSET UNITYSDK_OFFSET(0x15080CA0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SET_ENABLEDEBUGVIEW_OFFSET UNITYSDK_OFFSET(0x15080C70)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMATERIAL_INJECTED_OFFSET UNITYSDK_OFFSET(0x15081010)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMATERIAL_OFFSET UNITYSDK_OFFSET(0x150810A0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMESH_INJECTED_OFFSET UNITYSDK_OFFSET(0x150810D0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMESH_OFFSET UNITYSDK_OFFSET(0x150811C0)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x15081030)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP__REGISTERLODKEYWORDSET_G__LOD_62_0_OFFSET UNITYSDK_OFFSET(0x15080D40)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int BatchRendererGroup_TypeDefinitionIndex = 52610;
+
+	class BatchRendererGroup : public ::System::Object
+	{
+	public:
+		::System::IntPtr m_GroupHandle; // 0x10
+		::UnityEngine::Rendering::BatchRendererGroup_OnPerformCulling* m_PerformCulling; // 0x18
+
+		::System::Void _ctor(::System::IntPtr F7C9FA3F7ABB0593, ::System::Boolean AEACD15C2B1CD753)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP__CTOR_OFFSET))(this, F7C9FA3F7ABB0593, AEACD15C2B1CD753);
+		}
+
+		::System::Void SetEnableDebugView(::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEDEBUGVIEW_OFFSET))(this, B2496B24590517C5);
+		}
+
+		::UnityEngine::Mesh* GetRegisteredMesh_Injected(::UnityEngine::Rendering::BatchMeshID& F4EB4AC59F63464E)
+		{
+			return ((::UnityEngine::Mesh*(*)(::PVOID, ::UnityEngine::Rendering::BatchMeshID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMESH_INJECTED_OFFSET))(this, F4EB4AC59F63464E);
+		}
+
+		static ::System::Void SetLodCullingCenter(::UnityEngine::Vector4 FDA3051A4860F5DD)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETLODCULLINGCENTER_OFFSET))(FDA3051A4860F5DD);
+		}
+
+		static ::System::Byte RegisterLodKeywordSet_Internal(::System::IntPtr ED3D7B98916C8AEC, ::Il2CppArray<::System::String*>* FCA9875C82B72DEB, ::Il2CppArray<::System::String*>* F865D67DD39BDC66, ::Il2CppArray<::System::String*>* FB640B5E94F6E910, ::Il2CppArray<::System::String*>* B30A54D63DD1C4EF)
+		{
+			return ((::System::Byte(*)(::System::IntPtr, ::Il2CppArray<::System::String*>*, ::Il2CppArray<::System::String*>*, ::Il2CppArray<::System::String*>*, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERLODKEYWORDSET_INTERNAL_OFFSET))(ED3D7B98916C8AEC, FCA9875C82B72DEB, F865D67DD39BDC66, FB640B5E94F6E910, B30A54D63DD1C4EF);
+		}
+
+		::System::Void set_EnableDebugView(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SET_ENABLEDEBUGVIEW_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void RegisterMesh_Injected(::UnityEngine::Mesh* F4EB4AC59F63464E, ::UnityEngine::Rendering::BatchMeshID& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Mesh*, ::UnityEngine::Rendering::BatchMeshID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMESH_INJECTED_OFFSET))(this, F4EB4AC59F63464E, B8B007D6F7F41854);
+		}
+
+		static ::System::Void SetDebugFlag(::System::Int32 A9E9915C624D35E8, ::System::Int32 E165EA43BB3B67DB)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETDEBUGFLAG_OFFSET))(A9E9915C624D35E8, E165EA43BB3B67DB);
+		}
+
+		static ::System::Void SetSingletonMode(::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETSINGLETONMODE_OFFSET))(B2496B24590517C5);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_DISPOSE_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::BatchMaterialID RegisterMaterialWithLOD(::UnityEngine::Material* B81365029BF3C26C, ::System::Byte& AD8A9D0715547556)
+		{
+			return ((::UnityEngine::Rendering::BatchMaterialID(*)(::PVOID, ::UnityEngine::Material*, ::System::Byte&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIALWITHLOD_OFFSET))(this, B81365029BF3C26C, AD8A9D0715547556);
+		}
+
+		static ::System::Boolean IsBackendReady()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_ISBACKENDREADY_OFFSET))();
+		}
+
+		static ::System::Int32 GetLODLevelCount()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETLODLEVELCOUNT_OFFSET))();
+		}
+
+		static ::Il2CppArray<::System::String*>* _RegisterLodKeywordSet_g__Lod_62_0(::System::Int32 A9C7618D29BF4DC0, ::UnityEngine::Rendering::BatchRendererGroup___c__DisplayClass62_0& param_1)
+		{
+			return ((::Il2CppArray<::System::String*>*(*)(::System::Int32, ::UnityEngine::Rendering::BatchRendererGroup___c__DisplayClass62_0&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP__REGISTERLODKEYWORDSET_G__LOD_62_0_OFFSET))(A9C7618D29BF4DC0, param_1);
+		}
+
+		static ::System::Void InvokeOnPerformCulling(::UnityEngine::Rendering::BatchRendererGroup* F702B42BF3078ADF, ::UnityEngine::Rendering::BatchRendererCullingOutput& EFF8DE3240CAF48C, ::UnityEngine::Rendering::LODParameters& E7BDCD966863BB2B, ::System::IntPtr F7C9FA3F7ABB0593)
+		{
+			return ((::System::Void(*)(::UnityEngine::Rendering::BatchRendererGroup*, ::UnityEngine::Rendering::BatchRendererCullingOutput&, ::UnityEngine::Rendering::LODParameters&, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_INVOKEONPERFORMCULLING_OFFSET))(F702B42BF3078ADF, EFF8DE3240CAF48C, E7BDCD966863BB2B, F7C9FA3F7ABB0593);
+		}
+
+		::System::Void SetShadowCullingSettings(::UnityEngine::Rendering::BRGShadowCullingSettings& A2EE92131F221271)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BRGShadowCullingSettings&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETSHADOWCULLINGSETTINGS_OFFSET))(this, A2EE92131F221271);
+		}
+
+		::System::Void UnregisterMaterial_Injected(::UnityEngine::Rendering::BatchMaterialID& B81365029BF3C26C)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchMaterialID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMATERIAL_INJECTED_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		static ::System::Boolean GetEnableGPUCulling()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETENABLEGPUCULLING_OFFSET))();
+		}
+
+		static ::System::Void SetLodCullingCenter_Injected(::UnityEngine::Vector4& FDA3051A4860F5DD)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector4&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETLODCULLINGCENTER_INJECTED_OFFSET))(FDA3051A4860F5DD);
+		}
+
+		::UnityEngine::Mesh* GetRegisteredMesh(::UnityEngine::Rendering::BatchMeshID F4EB4AC59F63464E)
+		{
+			return ((::UnityEngine::Mesh*(*)(::PVOID, ::UnityEngine::Rendering::BatchMeshID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMESH_OFFSET))(this, F4EB4AC59F63464E);
+		}
+
+		static ::System::Void SetEarlyCullPlaneExpandDist(::System::Single A794AC2DE7AD10EA)
+		{
+			return ((::System::Void(*)(::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETEARLYCULLPLANEEXPANDDIST_OFFSET))(A794AC2DE7AD10EA);
+		}
+
+		::System::Void UnregisterMaterial(::UnityEngine::Rendering::BatchMaterialID B81365029BF3C26C)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchMaterialID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMATERIAL_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		static ::System::Void SetGroupMaskEnabled(::System::Byte FD47768B20C74EC5, ::System::Boolean A22745965382A559)
+		{
+			return ((::System::Void(*)(::System::Byte, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETGROUPMASKENABLED_OFFSET))(FD47768B20C74EC5, A22745965382A559);
+		}
+
+		::System::Void UnregisterMesh_Injected(::UnityEngine::Rendering::BatchMeshID& F4EB4AC59F63464E)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchMeshID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMESH_INJECTED_OFFSET))(this, F4EB4AC59F63464E);
+		}
+
+		::UnityEngine::Rendering::BatchMaterialID RegisterMaterial(::UnityEngine::Material* B81365029BF3C26C)
+		{
+			return ((::UnityEngine::Rendering::BatchMaterialID(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIAL_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		static ::System::Void SetEnableGPUCulling(::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEGPUCULLING_OFFSET))(B2496B24590517C5);
+		}
+
+		::UnityEngine::Rendering::BatchMeshID RegisterMesh(::UnityEngine::Mesh* F4EB4AC59F63464E)
+		{
+			return ((::UnityEngine::Rendering::BatchMeshID(*)(::PVOID, ::UnityEngine::Mesh*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMESH_OFFSET))(this, F4EB4AC59F63464E);
+		}
+
+		static ::System::Int32 GetDebugFlag(::System::Int32 A9E9915C624D35E8)
+		{
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETDEBUGFLAG_OFFSET))(A9E9915C624D35E8);
+		}
+
+		::UnityEngine::Material* GetRegisteredMaterial(::UnityEngine::Rendering::BatchMaterialID B81365029BF3C26C)
+		{
+			return ((::UnityEngine::Material*(*)(::PVOID, ::UnityEngine::Rendering::BatchMaterialID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMATERIAL_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		::System::Void RegisterMaterialWithLOD_Injected(::UnityEngine::Material* B81365029BF3C26C, ::System::Byte& AD8A9D0715547556, ::UnityEngine::Rendering::BatchMaterialID& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*, ::System::Byte&, ::UnityEngine::Rendering::BatchMaterialID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIALWITHLOD_INJECTED_OFFSET))(this, B81365029BF3C26C, AD8A9D0715547556, B8B007D6F7F41854);
+		}
+
+		::UnityEngine::Rendering::ThreadedBatchContext GetThreadedBatchContext()
+		{
+			return ((::UnityEngine::Rendering::ThreadedBatchContext(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETTHREADEDBATCHCONTEXT_OFFSET))(this);
+		}
+
+		::System::Void SetEnabledViewTypes(::Il2CppArray<::UnityEngine::Rendering::BatchCullingViewType>* E831ED8015CA7F55)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Rendering::BatchCullingViewType>*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETENABLEDVIEWTYPES_OFFSET))(this, E831ED8015CA7F55);
+		}
+
+		static ::System::Void Destroy(::System::IntPtr BFEFB6412B305AB6)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_DESTROY_OFFSET))(BFEFB6412B305AB6);
+		}
+
+		static ::System::IntPtr CreateNative(::UnityEngine::Rendering::BatchRendererGroup* F702B42BF3078ADF, ::PVOID F7C9FA3F7ABB0593)
+		{
+			return ((::System::IntPtr(*)(::UnityEngine::Rendering::BatchRendererGroup*, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_CREATENATIVE_OFFSET))(F702B42BF3078ADF, F7C9FA3F7ABB0593);
+		}
+
+		::UnityEngine::Material* GetRegisteredMaterial_Injected(::UnityEngine::Rendering::BatchMaterialID& B81365029BF3C26C)
+		{
+			return ((::UnityEngine::Material*(*)(::PVOID, ::UnityEngine::Rendering::BatchMaterialID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_GETREGISTEREDMATERIAL_INJECTED_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		::System::Void UnregisterMesh(::UnityEngine::Rendering::BatchMeshID F4EB4AC59F63464E)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchMeshID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_UNREGISTERMESH_OFFSET))(this, F4EB4AC59F63464E);
+		}
+
+		::System::Byte RegisterLodKeywordSet(::Il2CppArray<::Il2CppArray<::System::String*>*>* BE5E3716EEAE5513)
+		{
+			return ((::System::Byte(*)(::PVOID, ::Il2CppArray<::Il2CppArray<::System::String*>*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERLODKEYWORDSET_OFFSET))(this, BE5E3716EEAE5513);
+		}
+
+		static ::System::Void SetGpuCullingCustomTolerantFrames(::System::Int32 F0A5754B0371C936)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_SETGPUCULLINGCUSTOMTOLERANTFRAMES_OFFSET))(F0A5754B0371C936);
+		}
+
+		::System::Void RegisterMaterial_Injected(::UnityEngine::Material* B81365029BF3C26C, ::UnityEngine::Rendering::BatchMaterialID& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*, ::UnityEngine::Rendering::BatchMaterialID&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_BATCHRENDERERGROUP_REGISTERMATERIAL_INJECTED_OFFSET))(this, B81365029BF3C26C, B8B007D6F7F41854);
+		}
+	};
+}

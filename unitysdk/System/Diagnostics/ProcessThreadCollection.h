@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Collections/ReadOnlyCollectionBase.h"
+
+namespace System::Diagnostics
+{
+	inline static constexpr unsigned int ProcessThreadCollection_TypeDefinitionIndex = 50337;
+
+	class ProcessThreadCollection : public ::System::Collections::ReadOnlyCollectionBase
+	{
+	public:
+	};
+}

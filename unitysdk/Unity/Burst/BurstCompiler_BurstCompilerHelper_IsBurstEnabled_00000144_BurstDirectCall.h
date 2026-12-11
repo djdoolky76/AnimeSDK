@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x14B2E160)
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_GETFUNCTIONPOINTERDISCARD_OFFSET UNITYSDK_OFFSET(0x14B2E030)
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_GETFUNCTIONPOINTER_OFFSET UNITYSDK_OFFSET(0x14B2E100)
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x14B2D2B0)
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_INVOKE_OFFSET UNITYSDK_OFFSET(0x14B2DD40)
+#define UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL__CCTOR_OFFSET UNITYSDK_OFFSET(0x14B2E1E0)
+
+namespace Unity::Burst
+{
+	inline static constexpr unsigned int BurstCompiler_BurstCompilerHelper_IsBurstEnabled_00000144_BurstDirectCall_TypeDefinitionIndex = 60863;
+
+	class BurstCompiler_BurstCompilerHelper_IsBurstEnabled_00000144_BurstDirectCall : public ::System::Object
+	{
+	public:
+		static ::System::IntPtr* StaticGet_DeferredCompilation()
+		{
+			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(BurstCompiler_BurstCompilerHelper_IsBurstEnabled_00000144_BurstDirectCall_TypeDefinitionIndex)->GetStaticField(0xA7B0, 1);
+		}
+		static ::System::IntPtr* StaticGet_Pointer()
+		{
+			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(BurstCompiler_BurstCompilerHelper_IsBurstEnabled_00000144_BurstDirectCall_TypeDefinitionIndex)->GetStaticField(0xA7B8, 1);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL__CCTOR_OFFSET))();
+		}
+
+		static ::System::Void GetFunctionPointerDiscard(::System::IntPtr& param_0)
+		{
+			return ((::System::Void(*)(::System::IntPtr&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_GETFUNCTIONPOINTERDISCARD_OFFSET))(param_0);
+		}
+
+		static ::System::IntPtr GetFunctionPointer()
+		{
+			return ((::System::IntPtr(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_GETFUNCTIONPOINTER_OFFSET))();
+		}
+
+		static ::System::Void Constructor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_CONSTRUCTOR_OFFSET))();
+		}
+
+		static ::System::Void Initialize()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_INITIALIZE_OFFSET))();
+		}
+
+		static ::System::Boolean Invoke()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTCOMPILER_BURSTCOMPILERHELPER_ISBURSTENABLED_00000144_BURSTDIRECTCALL_INVOKE_OFFSET))();
+		}
+	};
+}

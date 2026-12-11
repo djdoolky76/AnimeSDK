@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Runtime/InteropServices/SafeHandle.h"
+
+namespace System { class String; }
+
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_CREATEHANDLE_OFFSET UNITYSDK_OFFSET(0x143D1DD0)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x143D1E50)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_FREEHANDLE_OFFSET UNITYSDK_OFFSET(0x143D1D50)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_GET_ISINVALID_OFFSET UNITYSDK_OFFSET(0x143D1D10)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_MONO_DANGEROUSGETSTRING_OFFSET UNITYSDK_OFFSET(0x143D1D20)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_RELEASEHANDLE_OFFSET UNITYSDK_OFFSET(0x143D1E20)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x143D1D60)
+
+namespace Microsoft::Win32::SafeHandles
+{
+	inline static constexpr unsigned int SafePasswordHandle_TypeDefinitionIndex = 43465;
+
+	class SafePasswordHandle : public ::System::Runtime::InteropServices::SafeHandle
+	{
+	public:
+		::System::Void _ctor(::System::String* F954D1D97EE2940D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE__CTOR_OFFSET))(this, F954D1D97EE2940D);
+		}
+
+		::System::Boolean get_IsInvalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_GET_ISINVALID_OFFSET))(this);
+		}
+
+		::System::String* Mono_DangerousGetString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_MONO_DANGEROUSGETSTRING_OFFSET))(this);
+		}
+
+		::System::Void FreeHandle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_FREEHANDLE_OFFSET))(this);
+		}
+
+		::System::Boolean ReleaseHandle()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_RELEASEHANDLE_OFFSET))(this);
+		}
+
+		::System::IntPtr CreateHandle(::System::String* F954D1D97EE2940D)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_CREATEHANDLE_OFFSET))(this, F954D1D97EE2940D);
+		}
+
+		::System::Void Dispose(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MICROSOFT_WIN32_SAFEHANDLES_SAFEPASSWORDHANDLE_DISPOSE_OFFSET))(this, F11C664A89D48698);
+		}
+	};
+}

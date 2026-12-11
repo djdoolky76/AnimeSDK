@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD_ACFFEB85A730FB2F_OFFSET UNITYSDK_OFFSET(0xAEDD500)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD_BF34EDA6F60BBA31_OFFSET UNITYSDK_OFFSET(0xAEDD510)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD__CTOR_OFFSET UNITYSDK_OFFSET(0xAEDD4F0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PerformanceManager_B4F661A720BB7EDD_TypeDefinitionIndex = 582;
+
+	class PerformanceManager_B4F661A720BB7EDD : public ::System::Object
+	{
+	public:
+		::System::Boolean A9801708CD06415F; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ACFFEB85A730FB2F()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD_ACFFEB85A730FB2F_OFFSET))(this);
+		}
+
+		::System::Boolean BF34EDA6F60BBA31()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_B4F661A720BB7EDD_BF34EDA6F60BBA31_OFFSET))(this);
+		}
+	};
+}

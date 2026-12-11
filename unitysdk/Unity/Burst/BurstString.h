@@ -1,0 +1,320 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Unity/Burst/BurstString_CutoffMode.h"
+#include "unitysdk/Unity/Burst/BurstString_FormatOptions.h"
+#include "unitysdk/Unity/Burst/BurstString_NumberBuffer.h"
+#include "unitysdk/Unity/Burst/BurstString_tBigInt.h"
+
+#define UNITY_BURST_BURSTSTRING_ALIGNLEFT_OFFSET UNITYSDK_OFFSET(0x14B309E0)
+#define UNITY_BURST_BURSTSTRING_ALIGNRIGHT_OFFSET UNITYSDK_OFFSET(0x14B315B0)
+#define UNITY_BURST_BURSTSTRING_BIGINT_ADD_INTERNAL_OFFSET UNITYSDK_OFFSET(0x14B324A0)
+#define UNITY_BURST_BURSTSTRING_BIGINT_ADD_OFFSET UNITYSDK_OFFSET(0x14B32230)
+#define UNITY_BURST_BURSTSTRING_BIGINT_COMPARE_OFFSET UNITYSDK_OFFSET(0x14B31E20)
+#define UNITY_BURST_BURSTSTRING_BIGINT_DIVIDEWITHREMAINDER_MAXQUOTIENT9_OFFSET UNITYSDK_OFFSET(0x14B31C70)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY10_OFFSET UNITYSDK_OFFSET(0x14B321D0)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY2_1_OFFSET UNITYSDK_OFFSET(0x14B32450)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY2_OFFSET UNITYSDK_OFFSET(0x14B30650)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLYPOW10_OFFSET UNITYSDK_OFFSET(0x14B31FD0)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_1_OFFSET UNITYSDK_OFFSET(0x14B33010)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_INTERNAL_OFFSET UNITYSDK_OFFSET(0x14B32730)
+#define UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_OFFSET UNITYSDK_OFFSET(0x14B31190)
+#define UNITY_BURST_BURSTSTRING_BIGINT_POW10_OFFSET UNITYSDK_OFFSET(0x14B30E60)
+#define UNITY_BURST_BURSTSTRING_BIGINT_POW2_OFFSET UNITYSDK_OFFSET(0x14B31EB0)
+#define UNITY_BURST_BURSTSTRING_BIGINT_SHIFTLEFT_OFFSET UNITYSDK_OFFSET(0x14B31990)
+#define UNITY_BURST_BURSTSTRING_CONVERTDOUBLETOSTRING_OFFSET UNITYSDK_OFFSET(0x14B306B0)
+#define UNITY_BURST_BURSTSTRING_CONVERTFLOATTOSTRING_OFFSET UNITYSDK_OFFSET(0x14B2E4C0)
+#define UNITY_BURST_BURSTSTRING_CONVERTINTEGERTOSTRING_OFFSET UNITYSDK_OFFSET(0x14B30CB0)
+#define UNITY_BURST_BURSTSTRING_CONVERTUNSIGNEDINTEGERTOSTRING_OFFSET UNITYSDK_OFFSET(0x14B30B00)
+#define UNITY_BURST_BURSTSTRING_COPYFIXEDSTRING_OFFSET UNITYSDK_OFFSET(0x14B32E20)
+#define UNITY_BURST_BURSTSTRING_DRAGON4_OFFSET UNITYSDK_OFFSET(0x14B2EF60)
+#define UNITY_BURST_BURSTSTRING_FORMATDECIMALORHEXADECIMAL_OFFSET UNITYSDK_OFFSET(0x14B31530)
+#define UNITY_BURST_BURSTSTRING_FORMATGENERAL_OFFSET UNITYSDK_OFFSET(0x14B317B0)
+#define UNITY_BURST_BURSTSTRING_FORMATINFINITYNAN_OFFSET UNITYSDK_OFFSET(0x14B2E7A0)
+#define UNITY_BURST_BURSTSTRING_FORMATNUMBER_OFFSET UNITYSDK_OFFSET(0x14B30170)
+#define UNITY_BURST_BURSTSTRING_FORMAT_10_OFFSET UNITYSDK_OFFSET(0x14B33200)
+#define UNITY_BURST_BURSTSTRING_FORMAT_11_OFFSET UNITYSDK_OFFSET(0x14B332F0)
+#define UNITY_BURST_BURSTSTRING_FORMAT_12_OFFSET UNITYSDK_OFFSET(0x14B33530)
+#define UNITY_BURST_BURSTSTRING_FORMAT_1_OFFSET UNITYSDK_OFFSET(0x14B32560)
+#define UNITY_BURST_BURSTSTRING_FORMAT_2_OFFSET UNITYSDK_OFFSET(0x14B325E0)
+#define UNITY_BURST_BURSTSTRING_FORMAT_3_OFFSET UNITYSDK_OFFSET(0x14B32660)
+#define UNITY_BURST_BURSTSTRING_FORMAT_4_OFFSET UNITYSDK_OFFSET(0x14B328C0)
+#define UNITY_BURST_BURSTSTRING_FORMAT_5_OFFSET UNITYSDK_OFFSET(0x14B32D40)
+#define UNITY_BURST_BURSTSTRING_FORMAT_6_OFFSET UNITYSDK_OFFSET(0x14B32E50)
+#define UNITY_BURST_BURSTSTRING_FORMAT_7_OFFSET UNITYSDK_OFFSET(0x14B32ED0)
+#define UNITY_BURST_BURSTSTRING_FORMAT_8_OFFSET UNITYSDK_OFFSET(0x14B33070)
+#define UNITY_BURST_BURSTSTRING_FORMAT_9_OFFSET UNITYSDK_OFFSET(0x14B33160)
+#define UNITY_BURST_BURSTSTRING_FORMAT_OFFSET UNITYSDK_OFFSET(0x14B30A20)
+#define UNITY_BURST_BURSTSTRING_GETLENGTHFORFORMATGENERAL_OFFSET UNITYSDK_OFFSET(0x14B304D0)
+#define UNITY_BURST_BURSTSTRING_GETLENGTHINTEGERTOSTRING_OFFSET UNITYSDK_OFFSET(0x14B30620)
+#define UNITY_BURST_BURSTSTRING_G_POWEROF10_BIG_OFFSET UNITYSDK_OFFSET(0x14B31020)
+#define UNITY_BURST_BURSTSTRING_LOGBASE2_OFFSET UNITYSDK_OFFSET(0x14B2EDD0)
+#define UNITY_BURST_BURSTSTRING_ROUNDNUMBER_OFFSET UNITYSDK_OFFSET(0x14B31680)
+#define UNITY_BURST_BURSTSTRING_SHOULDROUNDUP_OFFSET UNITYSDK_OFFSET(0x14B31C50)
+#define UNITY_BURST_BURSTSTRING_VALUETOINTEGERCHAR_OFFSET UNITYSDK_OFFSET(0x14B309A0)
+#define UNITY_BURST_BURSTSTRING__CCTOR_OFFSET UNITYSDK_OFFSET(0x14B32B30)
+
+namespace Unity::Burst
+{
+	inline static constexpr unsigned int BurstString_TypeDefinitionIndex = 60885;
+
+	class BurstString : public ::System::Object
+	{
+	public:
+		static ::Il2CppArray<::System::Char>** StaticGet_SplitByColon()
+		{
+			return (::Il2CppArray<::System::Char>**)Il2CppClass::FromTypeDefinitionIndex(BurstString_TypeDefinitionIndex)->GetStaticField(0x27888, 2);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_NanString()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(BurstString_TypeDefinitionIndex)->GetStaticField(0x27890, 2);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_InfinityString()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(BurstString_TypeDefinitionIndex)->GetStaticField(0x27898, 2);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_logTable()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(BurstString_TypeDefinitionIndex)->GetStaticField(0x278A0, 2);
+		}
+		static ::Il2CppArray<::System::UInt32>** StaticGet_g_PowerOf10_U32()
+		{
+			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(BurstString_TypeDefinitionIndex)->GetStaticField(0x278A8, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING__CCTOR_OFFSET))();
+		}
+
+		static ::System::Void ConvertFloatToString(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Single E195662459BB85EA, ::Unity::Burst::BurstString_FormatOptions A09E3EB3F8C28041)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Single, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_CONVERTFLOATTOSTRING_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, A09E3EB3F8C28041);
+		}
+
+		static ::System::Int32 GetLengthForFormatGeneral(::Unity::Burst::BurstString_NumberBuffer& AE15C5AA9A92795E, ::System::Int32 F52E00790DE1E59A)
+		{
+			return ((::System::Int32(*)(::Unity::Burst::BurstString_NumberBuffer&, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_GETLENGTHFORFORMATGENERAL_OFFSET))(AE15C5AA9A92795E, F52E00790DE1E59A);
+		}
+
+		static ::System::Void BigInt_Multiply2(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY2_OFFSET))(A23E8D9603ABDF77, ED98CF975E7FF3B0);
+		}
+
+		static ::System::UInt32 LogBase2(::System::UInt32 B46EDD121193FFAE)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_LOGBASE2_OFFSET))(B46EDD121193FFAE);
+		}
+
+		static ::System::Void ConvertDoubleToString(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Double E195662459BB85EA, ::Unity::Burst::BurstString_FormatOptions A09E3EB3F8C28041)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Double, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_CONVERTDOUBLETOSTRING_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, A09E3EB3F8C28041);
+		}
+
+		static ::System::Byte ValueToIntegerChar(::System::Int32 E195662459BB85EA, ::System::Boolean A5ACFE748EF51496)
+		{
+			return ((::System::Byte(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_VALUETOINTEGERCHAR_OFFSET))(E195662459BB85EA, A5ACFE748EF51496);
+		}
+
+		static ::System::Boolean AlignLeft(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int32 BFEBE98BC5931E2B, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_ALIGNLEFT_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, BFEBE98BC5931E2B, A766843D968F3F74);
+		}
+
+		static ::System::Void Format(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::SByte E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::SByte, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_Pow10(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::System::UInt32 FFF376FB1FC4DDDD)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_POW10_OFFSET))(A23E8D9603ABDF77, FFF376FB1FC4DDDD);
+		}
+
+		static ::System::Void FormatNumber(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::Unity::Burst::BurstString_NumberBuffer& AE15C5AA9A92795E, ::System::Int32 F52E00790DE1E59A, ::Unity::Burst::BurstString_FormatOptions ACC27FDF5E202582)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::Unity::Burst::BurstString_NumberBuffer&, ::System::Int32, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMATNUMBER_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, AE15C5AA9A92795E, F52E00790DE1E59A, ACC27FDF5E202582);
+		}
+
+		static ::System::Void FormatInfinityNaN(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::UInt64 E4BD7382F1FF084E, ::System::Boolean A78BD744B685DD5D, ::Unity::Burst::BurstString_FormatOptions A09E3EB3F8C28041)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::UInt64, ::System::Boolean, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMATINFINITYNAN_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E4BD7382F1FF084E, A78BD744B685DD5D, A09E3EB3F8C28041);
+		}
+
+		static ::Unity::Burst::BurstString_tBigInt g_PowerOf10_Big(::System::Int32 A9C7618D29BF4DC0)
+		{
+			return ((::Unity::Burst::BurstString_tBigInt(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_G_POWEROF10_BIG_OFFSET))(A9C7618D29BF4DC0);
+		}
+
+		static ::System::Void ConvertUnsignedIntegerToString(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::UInt64 E195662459BB85EA, ::Unity::Burst::BurstString_FormatOptions ACC27FDF5E202582)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::UInt64, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_CONVERTUNSIGNEDINTEGERTOSTRING_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, ACC27FDF5E202582);
+		}
+
+		static ::System::Void BigInt_ShiftLeft(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::System::UInt32 B52D16DC316D71C2)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_SHIFTLEFT_OFFSET))(A23E8D9603ABDF77, B52D16DC316D71C2);
+		}
+
+		static ::System::Boolean AlignRight(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int32 BFEBE98BC5931E2B, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_ALIGNRIGHT_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, BFEBE98BC5931E2B, A766843D968F3F74);
+		}
+
+		static ::System::Void RoundNumber(::Unity::Burst::BurstString_NumberBuffer& AE15C5AA9A92795E, ::System::Int32 AF78CCBDE604A425, ::System::Boolean EA0B03169A8A707B)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_NumberBuffer&, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_ROUNDNUMBER_OFFSET))(AE15C5AA9A92795E, AF78CCBDE604A425, EA0B03169A8A707B);
+		}
+
+		static ::System::UInt32 BigInt_DivideWithRemainder_MaxQuotient9(::Unity::Burst::BurstString_tBigInt& E35AEFDD39119AF6, ::Unity::Burst::BurstString_tBigInt& B45CA4A2D676CCC7)
+		{
+			return ((::System::UInt32(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_DIVIDEWITHREMAINDER_MAXQUOTIENT9_OFFSET))(E35AEFDD39119AF6, B45CA4A2D676CCC7);
+		}
+
+		static ::System::UInt32 Dragon4(::System::UInt64 E4BD7382F1FF084E, ::System::Int32 FFF376FB1FC4DDDD, ::System::UInt32 B80FF10FB4DD30F3, ::System::Boolean FE696240401E337F, ::Unity::Burst::BurstString_CutoffMode BAF0A8BE3E248F8D, ::System::UInt32 F4CE81B563F032B1, ::PVOID BD8F2B239295218A, ::System::UInt32 E24CCF5EA8CFE8C7, ::System::Int32& FE5FF639C1FB880F)
+		{
+			return ((::System::UInt32(*)(::System::UInt64, ::System::Int32, ::System::UInt32, ::System::Boolean, ::Unity::Burst::BurstString_CutoffMode, ::System::UInt32, ::PVOID, ::System::UInt32, ::System::Int32&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_DRAGON4_OFFSET))(E4BD7382F1FF084E, FFF376FB1FC4DDDD, B80FF10FB4DD30F3, FE696240401E337F, BAF0A8BE3E248F8D, F4CE81B563F032B1, BD8F2B239295218A, E24CCF5EA8CFE8C7, FE5FF639C1FB880F);
+		}
+
+		static ::System::Void BigInt_Add(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& AFCA99D64D1661F2, ::Unity::Burst::BurstString_tBigInt& F80D0E884F6BF686)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_ADD_OFFSET))(A23E8D9603ABDF77, AFCA99D64D1661F2, F80D0E884F6BF686);
+		}
+
+		static ::System::Void FormatDecimalOrHexadecimal(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::Unity::Burst::BurstString_NumberBuffer& AE15C5AA9A92795E, ::System::Int32 FA307FFD3743D50D, ::System::Boolean A52F252110543319)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::Unity::Burst::BurstString_NumberBuffer&, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMATDECIMALORHEXADECIMAL_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, AE15C5AA9A92795E, FA307FFD3743D50D, A52F252110543319);
+		}
+
+		static ::System::Void BigInt_Multiply10(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY10_OFFSET))(A23E8D9603ABDF77);
+		}
+
+		static ::System::Void Format_1(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::UInt32 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_1_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void Format_2(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Single E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_2_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_Multiply2_1(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY2_1_OFFSET))(A23E8D9603ABDF77);
+		}
+
+		static ::System::Void Format_3(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int64 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int64, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_3_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_Multiply_internal(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& B255176A80FBCF21, ::Unity::Burst::BurstString_tBigInt& A3691E9EE1DD6143)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_INTERNAL_OFFSET))(A23E8D9603ABDF77, B255176A80FBCF21, A3691E9EE1DD6143);
+		}
+
+		static ::System::Int32 GetLengthIntegerToString(::System::Int64 E195662459BB85EA, ::System::Int32 E799ADC9C158D3FF, ::System::Int32 FA307FFD3743D50D)
+		{
+			return ((::System::Int32(*)(::System::Int64, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_GETLENGTHINTEGERTOSTRING_OFFSET))(E195662459BB85EA, E799ADC9C158D3FF, FA307FFD3743D50D);
+		}
+
+		static ::System::Void Format_4(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Char E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Char, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_4_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_Pow2(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::System::UInt32 FFF376FB1FC4DDDD)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_POW2_OFFSET))(A23E8D9603ABDF77, FFF376FB1FC4DDDD);
+		}
+
+		static ::System::Void Format_5(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int16 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int16, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_5_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Int32 BigInt_Compare(::Unity::Burst::BurstString_tBigInt& AFCA99D64D1661F2, ::Unity::Burst::BurstString_tBigInt& F80D0E884F6BF686)
+		{
+			return ((::System::Int32(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_COMPARE_OFFSET))(AFCA99D64D1661F2, F80D0E884F6BF686);
+		}
+
+		static ::System::Void BigInt_Add_internal(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& B255176A80FBCF21, ::Unity::Burst::BurstString_tBigInt& A3691E9EE1DD6143)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_ADD_INTERNAL_OFFSET))(A23E8D9603ABDF77, B255176A80FBCF21, A3691E9EE1DD6143);
+		}
+
+		static ::System::Void ConvertIntegerToString(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int64 E195662459BB85EA, ::Unity::Burst::BurstString_FormatOptions ACC27FDF5E202582)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int64, ::Unity::Burst::BurstString_FormatOptions))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_CONVERTINTEGERTOSTRING_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, ACC27FDF5E202582);
+		}
+
+		static ::System::Void CopyFixedString(::PVOID BBF0633549F8E249, ::System::Int32 BC9BDE0F748C17CA, ::PVOID FB7E3A88246FD4A5, ::System::Int32 A438AA58658FD216)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_COPYFIXEDSTRING_OFFSET))(BBF0633549F8E249, BC9BDE0F748C17CA, FB7E3A88246FD4A5, A438AA58658FD216);
+		}
+
+		static ::System::Void Format_6(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Double E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Double, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_6_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void Format_7(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::PVOID FB7E3A88246FD4A5, ::System::Int32 A438AA58658FD216, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_7_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, FB7E3A88246FD4A5, A438AA58658FD216, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_MultiplyPow10(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& ED98CF975E7FF3B0, ::System::UInt32 FFF376FB1FC4DDDD)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLYPOW10_OFFSET))(A23E8D9603ABDF77, ED98CF975E7FF3B0, FFF376FB1FC4DDDD);
+		}
+
+		static ::System::Void Format_8(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Byte E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Byte, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_8_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void Format_9(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::UInt64 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_9_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void BigInt_Multiply(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& AFCA99D64D1661F2, ::Unity::Burst::BurstString_tBigInt& F80D0E884F6BF686)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_OFFSET))(A23E8D9603ABDF77, AFCA99D64D1661F2, F80D0E884F6BF686);
+		}
+
+		static ::System::Void FormatGeneral(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::Unity::Burst::BurstString_NumberBuffer& AE15C5AA9A92795E, ::System::Int32 F52E00790DE1E59A, ::System::Byte A24F5AF654D593C7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::Unity::Burst::BurstString_NumberBuffer&, ::System::Int32, ::System::Byte))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMATGENERAL_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, AE15C5AA9A92795E, F52E00790DE1E59A, A24F5AF654D593C7);
+		}
+
+		static ::System::Void BigInt_Multiply_1(::Unity::Burst::BurstString_tBigInt& A23E8D9603ABDF77, ::Unity::Burst::BurstString_tBigInt& AFCA99D64D1661F2, ::System::UInt32 F80D0E884F6BF686)
+		{
+			return ((::System::Void(*)(::Unity::Burst::BurstString_tBigInt&, ::Unity::Burst::BurstString_tBigInt&, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_BIGINT_MULTIPLY_1_OFFSET))(A23E8D9603ABDF77, AFCA99D64D1661F2, F80D0E884F6BF686);
+		}
+
+		static ::System::Void Format_10(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::UInt16 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::UInt16, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_10_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Boolean ShouldRoundUp(::PVOID E371C8E49566302E, ::System::Int32 A9C7618D29BF4DC0, ::System::Boolean EA0B03169A8A707B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_SHOULDROUNDUP_OFFSET))(E371C8E49566302E, A9C7618D29BF4DC0, EA0B03169A8A707B);
+		}
+
+		static ::System::Void Format_11(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Boolean E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_11_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+
+		static ::System::Void Format_12(::PVOID BBF0633549F8E249, ::System::Int32& ECA7CE9B26BC844E, ::System::Int32 BC9BDE0F748C17CA, ::System::Int32 E195662459BB85EA, ::System::Int32 F62EE30678C3E905)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_BURST_BURSTSTRING_FORMAT_12_OFFSET))(BBF0633549F8E249, ECA7CE9B26BC844E, BC9BDE0F748C17CA, E195662459BB85EA, F62EE30678C3E905);
+		}
+	};
+}

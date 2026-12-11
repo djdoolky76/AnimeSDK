@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/E2199C3DE9E48E1D_FadeType.h"
+#include "unitysdk/miHoYo/HYG/Cutscene/BaseCutsceneTask.h"
+
+class F056E170BD28A642;
+namespace System { class Action; }
+namespace miHoYo::HYG::Cutscene { class CutsceneManager; }
+
+#define E2199C3DE9E48E1D_A4645986C52619C7_OFFSET UNITYSDK_OFFSET(0xB7E6730)
+#define E2199C3DE9E48E1D_B973BED23CE36160_OFFSET UNITYSDK_OFFSET(0xB7E6260)
+#define E2199C3DE9E48E1D_BA404FED360481AD_OFFSET UNITYSDK_OFFSET(0xB7E6810)
+#define E2199C3DE9E48E1D_BC1C08E1ED736817_OFFSET UNITYSDK_OFFSET(0xB7E6740)
+#define E2199C3DE9E48E1D_BEF1E0C541FE7348_OFFSET UNITYSDK_OFFSET(0xB7E6710)
+#define E2199C3DE9E48E1D_F86C5D467503C278_OFFSET UNITYSDK_OFFSET(0xB7E6640)
+#define E2199C3DE9E48E1D__CTOR_OFFSET UNITYSDK_OFFSET(0xB7E6570)
+
+inline static constexpr unsigned int E2199C3DE9E48E1D_TypeDefinitionIndex = 8955;
+
+class E2199C3DE9E48E1D : public ::miHoYo::HYG::Cutscene::BaseCutsceneTask
+{
+public:
+	::F056E170BD28A642* B8B04158B7DAF68E; // 0x150
+	::E2199C3DE9E48E1D_FadeType E8F6348198358BA7; // 0x158
+
+	::System::Void _ctor(::miHoYo::HYG::Cutscene::CutsceneManager* E2A7541B53137C75)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutsceneManager*))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D__CTOR_OFFSET))(this, E2A7541B53137C75);
+	}
+
+	::System::Void B973BED23CE36160()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_B973BED23CE36160_OFFSET))(this);
+	}
+
+	::System::Void F86C5D467503C278(::System::Single AFD5C6E23FE127FA, ::E2199C3DE9E48E1D_FadeType B06BC2D6011F9A95, ::System::Action* F0CC2C5D0F5B8A2F)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single, ::E2199C3DE9E48E1D_FadeType, ::System::Action*))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_F86C5D467503C278_OFFSET))(this, AFD5C6E23FE127FA, B06BC2D6011F9A95, F0CC2C5D0F5B8A2F);
+	}
+
+	::System::Void BEF1E0C541FE7348()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_BEF1E0C541FE7348_OFFSET))(this);
+	}
+
+	::System::Void A4645986C52619C7()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_A4645986C52619C7_OFFSET))(this);
+	}
+
+	::System::Void BC1C08E1ED736817()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_BC1C08E1ED736817_OFFSET))(this);
+	}
+
+	::System::Void BA404FED360481AD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2199C3DE9E48E1D_BA404FED360481AD_OFFSET))(this);
+	}
+};

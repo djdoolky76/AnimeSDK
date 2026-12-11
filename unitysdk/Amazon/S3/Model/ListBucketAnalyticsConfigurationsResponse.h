@@ -1,0 +1,101 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceResponse.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3::Model { class AnalyticsConfiguration; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_ANALYTICSCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD70C3D0)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_CONTINUATIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C550)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD70C3E0)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_NEXTCONTINUATIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C3F0)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETANALYTICSCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD70C330)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD70C540)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETNEXTTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C310)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C2E0)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_ANALYTICSCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD70C2D0)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_CONTINUATIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C300)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD70C570)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_NEXTCONTINUATIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD70C560)
+#define AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0xD70C400)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int ListBucketAnalyticsConfigurationsResponse_TypeDefinitionIndex = 53337;
+
+	class ListBucketAnalyticsConfigurationsResponse : public ::Amazon::Runtime::AmazonWebServiceResponse
+	{
+	public:
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::AnalyticsConfiguration*>* analyticsConfigurationList; // 0x28
+		::System::String* nextToken; // 0x30
+		::System::String* token; // 0x38
+		::System::Nullable_1<::System::Boolean> isTruncated; // 0x40
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_AnalyticsConfigurationList(::System::Collections::Generic::List_1<::Amazon::S3::Model::AnalyticsConfiguration*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Amazon::S3::Model::AnalyticsConfiguration*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_ANALYTICSCONFIGURATIONLIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetToken()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_ContinuationToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_CONTINUATIONTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetNextToken()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETNEXTTOKEN_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetAnalyticsConfigurationList()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETANALYTICSCONFIGURATIONLIST_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::AnalyticsConfiguration*>* get_AnalyticsConfigurationList()
+		{
+			return ((::System::Collections::Generic::List_1<::Amazon::S3::Model::AnalyticsConfiguration*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_ANALYTICSCONFIGURATIONLIST_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_ISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::String* get_NextContinuationToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_NEXTCONTINUATIONTOKEN_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetIsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_ISSETISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::String* get_ContinuationToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_GET_CONTINUATIONTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_NextContinuationToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_NEXTCONTINUATIONTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsTruncated(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETANALYTICSCONFIGURATIONSRESPONSE_SET_ISTRUNCATED_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

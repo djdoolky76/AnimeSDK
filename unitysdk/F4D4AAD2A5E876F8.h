@@ -1,0 +1,18 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define F4D4AAD2A5E876F8_BE2F1DCB5CAC45C4_OFFSET UNITYSDK_OFFSET(0xB3B1710)
+
+inline static constexpr unsigned int F4D4AAD2A5E876F8_TypeDefinitionIndex = 7370;
+
+class F4D4AAD2A5E876F8 : public ::System::Object
+{
+public:
+	static ::System::String* BE2F1DCB5CAC45C4(::System::Int32 FC10233DB7B703D9, ::System::Boolean E0FAB159800D60B6, ::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::System::Int32 E3B9716C605A9D01, ::System::Int32 B3875AD9D9E3D29C, ::System::Int32 E1F6F0C24138C273, ::System::Int32 E18C8B018F0C9AF3, ::System::Int32 BE718E3C4403EA15, ::System::Int32 AD4D2164B587FF4D, ::System::Int32 A451B98A9C3325AD, ::System::Int32 B46234BC20FAF954, ::System::Int32 E02D0742D1430331, ::System::Int32 B71FC33D6FBE64F9, ::System::Boolean B050A06413845015, ::System::Int32 E7D04E2087CB03B1, ::System::Int32 EBC036197CDD8342)
+	{
+		return ((::System::String*(*)(::System::Int32, ::System::Boolean, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + F4D4AAD2A5E876F8_BE2F1DCB5CAC45C4_OFFSET))(FC10233DB7B703D9, E0FAB159800D60B6, A3E33A54D93E6797, FD358CE667466C93, E3B9716C605A9D01, B3875AD9D9E3D29C, E1F6F0C24138C273, E18C8B018F0C9AF3, BE718E3C4403EA15, AD4D2164B587FF4D, A451B98A9C3325AD, B46234BC20FAF954, E02D0742D1430331, B71FC33D6FBE64F9, B050A06413845015, E7D04E2087CB03B1, EBC036197CDD8342);
+	}
+};

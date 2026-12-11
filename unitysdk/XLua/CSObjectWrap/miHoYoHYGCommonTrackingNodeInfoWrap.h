@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB1E0A40)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP__M_ISCANTRACKING_OFFSET UNITYSDK_OFFSET(0xB1E0380)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB1E0600)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB1E08B0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int miHoYoHYGCommonTrackingNodeInfoWrap_TypeDefinitionIndex = 6630;
+
+	class miHoYoHYGCommonTrackingNodeInfoWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_IsCanTracking(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP__M_ISCANTRACKING_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCOMMONTRACKINGNODEINFOWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

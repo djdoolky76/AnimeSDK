@@ -1,0 +1,109 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Tile/CeilingRenderer.h"
+#include "unitysdk/miHoYo/HYG/Tile/CeilingRenderer_FadeState.h"
+
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class Mesh; }
+namespace UnityEngine { class MeshFilter; }
+namespace UnityEngine { class MeshRenderer; }
+namespace miHoYo::HYG::Tile { class TGridCtrl; }
+
+#define E76AEE2886D726BF_A1B082599FF017F7_OFFSET UNITYSDK_OFFSET(0x8923CF0)
+#define E76AEE2886D726BF_A6E2C39A25963234_OFFSET UNITYSDK_OFFSET(0x8921F80)
+#define E76AEE2886D726BF_AE8DEC3CA1E6E916_OFFSET UNITYSDK_OFFSET(0x8923D00)
+#define E76AEE2886D726BF_BB9EF5A0364409CB_OFFSET UNITYSDK_OFFSET(0x8923990)
+#define E76AEE2886D726BF_BE06F91DEAAF85F6_OFFSET UNITYSDK_OFFSET(0x8921B10)
+#define E76AEE2886D726BF_E2D9C26AE4195AEB_OFFSET UNITYSDK_OFFSET(0x89243F0)
+#define E76AEE2886D726BF_E48E0CDF6E47F7E4_OFFSET UNITYSDK_OFFSET(0x8921C70)
+#define E76AEE2886D726BF_F0C30DC77898A84A_OFFSET UNITYSDK_OFFSET(0x8923D10)
+#define E76AEE2886D726BF_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0x89219A0)
+#define E76AEE2886D726BF_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0x89239A0)
+#define E76AEE2886D726BF_F4263B028D85CBC4_OFFSET UNITYSDK_OFFSET(0x89241B0)
+#define E76AEE2886D726BF_F76C93381B04EB35_OFFSET UNITYSDK_OFFSET(0x8924490)
+#define E76AEE2886D726BF_FACE5B34981E398C_OFFSET UNITYSDK_OFFSET(0x89237E0)
+#define E76AEE2886D726BF__CTOR_OFFSET UNITYSDK_OFFSET(0x8924530)
+
+inline static constexpr unsigned int E76AEE2886D726BF_TypeDefinitionIndex = 19739;
+
+class E76AEE2886D726BF : public ::miHoYo::HYG::Tile::CeilingRenderer
+{
+public:
+	::UnityEngine::MeshFilter* F38D6CE526BC321B; // 0x20
+	::UnityEngine::Mesh* E7A7A5002C718F76; // 0x28
+	::UnityEngine::GameObject* F82145996F986033; // 0x30
+	::UnityEngine::MeshRenderer* A474ACA5AF45A7DF; // 0x38
+	::System::Single E91CB4821D8688EE; // 0x40
+	::miHoYo::HYG::Tile::CeilingRenderer_FadeState AC467B1B4635C261; // 0x44
+	::System::Single F4399C81FFD12DB0; // 0x48
+
+	::System::Void _ctor(::miHoYo::HYG::Tile::TGridCtrl* F40299133D2841E7)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + E76AEE2886D726BF__CTOR_OFFSET))(this, F40299133D2841E7);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void BE06F91DEAAF85F6()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_BE06F91DEAAF85F6_OFFSET))(this);
+	}
+
+	::System::Void E48E0CDF6E47F7E4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_E48E0CDF6E47F7E4_OFFSET))(this);
+	}
+
+	::System::Void FACE5B34981E398C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_FACE5B34981E398C_OFFSET))(this);
+	}
+
+	::System::Void BB9EF5A0364409CB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_BB9EF5A0364409CB_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void A1B082599FF017F7(::UnityEngine::GameObject* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_A1B082599FF017F7_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::UnityEngine::GameObject* AE8DEC3CA1E6E916()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_AE8DEC3CA1E6E916_OFFSET))(this);
+	}
+
+	::System::Void F0C30DC77898A84A()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_F0C30DC77898A84A_OFFSET))(this);
+	}
+
+	::System::Void F4263B028D85CBC4(::System::Boolean E93F5E2F237C5DAF)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_F4263B028D85CBC4_OFFSET))(this, E93F5E2F237C5DAF);
+	}
+
+	::System::Void E2D9C26AE4195AEB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_E2D9C26AE4195AEB_OFFSET))(this);
+	}
+
+	::System::Void A6E2C39A25963234()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_A6E2C39A25963234_OFFSET))(this);
+	}
+
+	::System::Void F76C93381B04EB35()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E76AEE2886D726BF_F76C93381B04EB35_OFFSET))(this);
+	}
+};

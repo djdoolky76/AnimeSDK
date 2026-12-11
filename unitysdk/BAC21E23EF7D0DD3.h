@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/LogicComponent.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class B0D2D0DC8F08D983;
+
+#define BAC21E23EF7D0DD3_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xB435800)
+#define BAC21E23EF7D0DD3_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xB435EE0)
+#define BAC21E23EF7D0DD3_E54B3371546E5454_OFFSET UNITYSDK_OFFSET(0xB435EF0)
+#define BAC21E23EF7D0DD3_E662F926908617B3_OFFSET UNITYSDK_OFFSET(0xB435810)
+#define BAC21E23EF7D0DD3_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xB435C40)
+#define BAC21E23EF7D0DD3_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xB435A20)
+#define BAC21E23EF7D0DD3__CTOR_OFFSET UNITYSDK_OFFSET(0xB436100)
+
+inline static constexpr unsigned int BAC21E23EF7D0DD3_TypeDefinitionIndex = 845;
+
+class BAC21E23EF7D0DD3 : public ::miHoYo::HYG::Entities::LogicComponent
+{
+public:
+	::B0D2D0DC8F08D983* FD4FC4D231C80D08; // 0x58
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void E662F926908617B3(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_E662F926908617B3_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void E54B3371546E5454(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + BAC21E23EF7D0DD3_E54B3371546E5454_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+};

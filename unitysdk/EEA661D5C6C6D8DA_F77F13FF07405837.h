@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define EEA661D5C6C6D8DA_F77F13FF07405837_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0xCBC1240)
+#define EEA661D5C6C6D8DA_F77F13FF07405837_FA5B48E705B14337_OFFSET UNITYSDK_OFFSET(0xCBBF280)
+
+inline static constexpr unsigned int EEA661D5C6C6D8DA_F77F13FF07405837_TypeDefinitionIndex = 15571;
+
+struct alignas(4) EEA661D5C6C6D8DA_F77F13FF07405837
+{
+	::System::Boolean F110E13AB2778831; // 0x10
+	::System::Boolean F25FB178DF32C388; // 0x11
+	::System::Byte _padding0[0x2];
+	::System::Int32 F427C2C60E10D74D; // 0x14
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EEA661D5C6C6D8DA_F77F13FF07405837_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+
+	::System::Void FA5B48E705B14337()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EEA661D5C6C6D8DA_F77F13FF07405837_FA5B48E705B14337_OFFSET))(this);
+	}
+};

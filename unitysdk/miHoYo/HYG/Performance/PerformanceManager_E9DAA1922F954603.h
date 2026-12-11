@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603_AB434CEB81FC9221_OFFSET UNITYSDK_OFFSET(0xAEDDFC0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603_E3F67D8DAFB18A6B_OFFSET UNITYSDK_OFFSET(0xAEDDFB0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603__CTOR_OFFSET UNITYSDK_OFFSET(0xAEDDFA0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PerformanceManager_E9DAA1922F954603_TypeDefinitionIndex = 592;
+
+	class PerformanceManager_E9DAA1922F954603 : public ::System::Object
+	{
+	public:
+		::System::Boolean F1C938702C3C12B5; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603__CTOR_OFFSET))(this);
+		}
+
+		::System::Void E3F67D8DAFB18A6B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603_E3F67D8DAFB18A6B_OFFSET))(this);
+		}
+
+		::System::Boolean AB434CEB81FC9221()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEMANAGER_E9DAA1922F954603_AB434CEB81FC9221_OFFSET))(this);
+		}
+	};
+}

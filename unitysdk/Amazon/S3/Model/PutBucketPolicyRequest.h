@@ -1,0 +1,144 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class ChecksumAlgorithm; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6DECE0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6DEC00)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CONFIRMREMOVESELFBUCKETACCESS_OFFSET UNITYSDK_OFFSET(0xD6DEC50)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6DECA0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6DEC70)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_INCLUDESHA256HEADER_OFFSET UNITYSDK_OFFSET(0xD6DEC40)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_POLICY_OFFSET UNITYSDK_OFFSET(0xD6DEBD0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETBUCKET_OFFSET UNITYSDK_OFFSET(0xD6DECB0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6DEB00)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCONFIRMREMOVESELFBUCKETACCESS_OFFSET UNITYSDK_OFFSET(0xD6DEBF0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6DEC90)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6DECC0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETPOLICY_OFFSET UNITYSDK_OFFSET(0xD6DEC30)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6DECF0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD6DEC20)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CONFIRMREMOVESELFBUCKETACCESS_OFFSET UNITYSDK_OFFSET(0xD6DEBE0)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CONTENTMD5_OFFSET UNITYSDK_OFFSET(0xD6DEC60)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6DEC80)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_POLICY_OFFSET UNITYSDK_OFFSET(0xD6DEC10)
+#define AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD6DEBB0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int PutBucketPolicyRequest_TypeDefinitionIndex = 53271;
+
+	class PutBucketPolicyRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* _Policy_k__BackingField; // 0x40
+		::System::String* _ContentMD5_k__BackingField; // 0x48
+		::Amazon::S3::ChecksumAlgorithm* _checksumAlgorithm; // 0x50
+		::System::String* _BucketName_k__BackingField; // 0x58
+		::System::String* expectedBucketOwner; // 0x60
+		::System::Nullable_1<::System::Boolean> confirmRemoveSelfBucketAccess; // 0x68
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::String* get_Policy()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_POLICY_OFFSET))(this);
+		}
+
+		::System::Void set_ConfirmRemoveSelfBucketAccess(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CONFIRMREMOVESELFBUCKETACCESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetConfirmRemoveSelfBucketAccess()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCONFIRMREMOVESELFBUCKETACCESS_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumAlgorithm* get_ChecksumAlgorithm()
+		{
+			return ((::Amazon::S3::ChecksumAlgorithm*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Void set_Policy(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_POLICY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumAlgorithm(::Amazon::S3::ChecksumAlgorithm* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumAlgorithm*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CHECKSUMALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetPolicy()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETPOLICY_OFFSET))(this);
+		}
+
+		::System::Boolean get_IncludeSHA256Header()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_INCLUDESHA256HEADER_OFFSET))(this);
+		}
+
+		::System::Boolean get_ConfirmRemoveSelfBucketAccess()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CONFIRMREMOVESELFBUCKETACCESS_OFFSET))(this);
+		}
+
+		::System::Void set_ContentMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_CONTENTMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetContentMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETCONTENTMD5_OFFSET))(this);
+		}
+
+		::System::String* get_ContentMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_CONTENTMD5_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucket()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETBUCKET_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTBUCKETPOLICYREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

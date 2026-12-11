@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/EventSystems/PointerEventData_InputButton.h"
+
+namespace UnityEngine::EventSystems { class PointerInputModule_MouseButtonEventData; }
+
+#define UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_GET_BUTTON_OFFSET UNITYSDK_OFFSET(0x151858C0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_GET_EVENTDATA_OFFSET UNITYSDK_OFFSET(0x151858A0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_SET_BUTTON_OFFSET UNITYSDK_OFFSET(0x151858D0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_SET_EVENTDATA_OFFSET UNITYSDK_OFFSET(0x151858B0)
+#define UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x151858E0)
+
+namespace UnityEngine::EventSystems
+{
+	inline static constexpr unsigned int PointerInputModule_ButtonState_TypeDefinitionIndex = 57667;
+
+	class PointerInputModule_ButtonState : public ::System::Object
+	{
+	public:
+		::UnityEngine::EventSystems::PointerEventData_InputButton m_Button; // 0x10
+		::System::Byte _padding0[0x4];
+		::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData* m_EventData; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData* get_eventData()
+		{
+			return ((::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_GET_EVENTDATA_OFFSET))(this);
+		}
+
+		::System::Void set_eventData(::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData*))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_SET_EVENTDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::EventSystems::PointerEventData_InputButton get_button()
+		{
+			return ((::UnityEngine::EventSystems::PointerEventData_InputButton(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_GET_BUTTON_OFFSET))(this);
+		}
+
+		::System::Void set_button(::UnityEngine::EventSystems::PointerEventData_InputButton E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData_InputButton))((::PBYTE)hIl2Cpp + UNITYENGINE_EVENTSYSTEMS_POINTERINPUTMODULE_BUTTONSTATE_SET_BUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

@@ -1,0 +1,81 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace UnityEngine { class Transform; }
+namespace miHoYo::HYG { class DOActionClipConfigBase; }
+
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8B8390)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_GETENTITY_OFFSET UNITYSDK_OFFSET(0xC8B82C0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xC8B81C0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_TRYGETROOTSANDBINDINGPOINTS_OFFSET UNITYSDK_OFFSET(0xC8B8940)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_UNLINK_OFFSET UNITYSDK_OFFSET(0xC8B91D0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP__CTOR_1_OFFSET UNITYSDK_OFFSET(0xC8B9290)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0xC8B91B0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8B82B0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xC8B92F0)
+#define MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_UNLINK_OFFSET UNITYSDK_OFFSET(0xC8B9280)
+
+namespace miHoYo::HYG::DOAnimation
+{
+	inline static constexpr unsigned int DOAttachInteractableClip_TypeDefinitionIndex = 14698;
+
+	class DOAttachInteractableClip
+	{
+	public:
+		::System::Boolean _firstTimeEvaluate; // 0x30
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector3 _originalScale; // 0x34
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::miHoYo::HYG::DOActionClipConfigBase* F060E33C3417F783)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DOActionClipConfigBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP__CTOR_1_OFFSET))(this, F060E33C3417F783);
+		}
+
+		::System::Void OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_EVALUATE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::Entity GetEntity(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_GETENTITY_OFFSET))(this, FFD02C3754DD2B09);
+		}
+
+		::System::Void Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_EVALUATE_OFFSET))(this);
+		}
+
+		::System::Void Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_UNLINK_OFFSET))(this);
+		}
+
+		::System::Boolean TryGetRootsAndBindingPoints(::UnityEngine::Transform*& A4F1E755AD51099F, ::UnityEngine::Transform*& B2931684A0F3DD46, ::UnityEngine::Transform*& F4C57EDD8E603539, ::UnityEngine::Transform*& BDBAEE19B6B998C7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Transform*&, ::UnityEngine::Transform*&, ::UnityEngine::Transform*&, ::UnityEngine::Transform*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP_TRYGETROOTSANDBINDINGPOINTS_OFFSET))(this, A4F1E755AD51099F, B2931684A0F3DD46, F4C57EDD8E603539, BDBAEE19B6B998C7);
+		}
+
+		::System::Void __iFixBaseProxy_Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOATTACHINTERACTABLECLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET))(this);
+		}
+	};
+}

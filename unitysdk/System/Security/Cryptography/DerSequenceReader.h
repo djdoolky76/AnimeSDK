@@ -1,0 +1,228 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Security/Cryptography/DerSequenceReader_DerTag.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/DateTime.h"
+
+namespace System { class String; }
+namespace System::Globalization { class DateTimeFormatInfo; }
+namespace System::Text { class Encoding; }
+
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_CHECKTAG_OFFSET UNITYSDK_OFFSET(0x14666430)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_EATLENGTH_OFFSET UNITYSDK_OFFSET(0x14665C50)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_EATTAG_OFFSET UNITYSDK_OFFSET(0x14665BD0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_GET_HASDATA_OFFSET UNITYSDK_OFFSET(0x14665D80)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_PEEKTAG_OFFSET UNITYSDK_OFFSET(0x146660A0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBITSTRING_OFFSET UNITYSDK_OFFSET(0x14666810)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBMPSTRING_OFFSET UNITYSDK_OFFSET(0x146670A0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBOOLEAN_OFFSET UNITYSDK_OFFSET(0x14665F60)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READCOLLECTIONWITHTAG_OFFSET UNITYSDK_OFFSET(0x14665620)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READCONTENTASBYTES_OFFSET UNITYSDK_OFFSET(0x146667A0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READGENERALIZEDTIME_OFFSET UNITYSDK_OFFSET(0x14666C10)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READIA5STRING_OFFSET UNITYSDK_OFFSET(0x14665DE0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READINTEGERBYTES_OFFSET UNITYSDK_OFFSET(0x146657C0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READINTEGER_OFFSET UNITYSDK_OFFSET(0x146656D0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READNEXTENCODEDVALUE_OFFSET UNITYSDK_OFFSET(0x14666030)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READOCTETSTRING_OFFSET UNITYSDK_OFFSET(0x14666950)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READOIDASSTRING_OFFSET UNITYSDK_OFFSET(0x14665830)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READPRINTABLESTRING_OFFSET UNITYSDK_OFFSET(0x146669C0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READSEQUENCE_OFFSET UNITYSDK_OFFSET(0x14666420)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READSET_OFFSET UNITYSDK_OFFSET(0x14665610)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READT61STRING_OFFSET UNITYSDK_OFFSET(0x14666C50)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READTIME_OFFSET UNITYSDK_OFFSET(0x14666560)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READUTCTIME_OFFSET UNITYSDK_OFFSET(0x14666BD0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READUTF8STRING_OFFSET UNITYSDK_OFFSET(0x14666F80)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READX509DATE_OFFSET UNITYSDK_OFFSET(0x14666AF0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SCANCONTENTLENGTH_OFFSET UNITYSDK_OFFSET(0x14666170)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SET_CONTENTLENGTH_OFFSET UNITYSDK_OFFSET(0x14667090)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SKIPVALUE_OFFSET UNITYSDK_OFFSET(0x146671C0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_TRIMTRAILINGNULLS_OFFSET UNITYSDK_OFFSET(0x14665F10)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x14665D90)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_2_OFFSET UNITYSDK_OFFSET(0x14665DB0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x14665C90)
+
+namespace System::Security::Cryptography
+{
+	inline static constexpr unsigned int DerSequenceReader_TypeDefinitionIndex = 49778;
+
+	class DerSequenceReader : public ::System::Object
+	{
+	public:
+		static ::System::Globalization::DateTimeFormatInfo** StaticGet_s_validityDateTimeFormatInfo()
+		{
+			return (::System::Globalization::DateTimeFormatInfo**)Il2CppClass::FromTypeDefinitionIndex(DerSequenceReader_TypeDefinitionIndex)->GetStaticField(0x26DD8, 2);
+		}
+		static ::System::Text::Encoding** StaticGet_s_utf8EncodingWithExceptionFallback()
+		{
+			return (::System::Text::Encoding**)Il2CppClass::FromTypeDefinitionIndex(DerSequenceReader_TypeDefinitionIndex)->GetStaticField(0x26DE0, 2);
+		}
+		static ::System::Text::Encoding** StaticGet_s_latin1Encoding()
+		{
+			return (::System::Text::Encoding**)Il2CppClass::FromTypeDefinitionIndex(DerSequenceReader_TypeDefinitionIndex)->GetStaticField(0x26DE8, 2);
+		}
+		::Il2CppArray<::System::Byte>* _data; // 0x10
+		::System::Int32 _ContentLength_k__BackingField; // 0x18
+		::System::Int32 _position; // 0x1C
+		::System::Int32 _end; // 0x20
+
+		::System::Void _ctor(::System::Security::Cryptography::DerSequenceReader_DerTag A48A74C1715D792C, ::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Security::Cryptography::DerSequenceReader_DerTag, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_OFFSET))(this, A48A74C1715D792C, AB86B43DFE29D347, A9B543FB0CE9D405, A766843D968F3F74);
+		}
+
+		::System::Void _ctor_1(::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_1_OFFSET))(this, AB86B43DFE29D347, A9B543FB0CE9D405, A766843D968F3F74);
+		}
+
+		::System::Void _ctor_2(::Il2CppArray<::System::Byte>* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER__CTOR_2_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		::System::Security::Cryptography::DerSequenceReader* ReadSet()
+		{
+			return ((::System::Security::Cryptography::DerSequenceReader*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READSET_OFFSET))(this);
+		}
+
+		::System::Int32 ReadInteger()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READINTEGER_OFFSET))(this);
+		}
+
+		::System::String* ReadOidAsString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READOIDASSTRING_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasData()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_GET_HASDATA_OFFSET))(this);
+		}
+
+		::System::String* ReadIA5String()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READIA5STRING_OFFSET))(this);
+		}
+
+		::System::Boolean ReadBoolean()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBOOLEAN_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadNextEncodedValue()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READNEXTENCODEDVALUE_OFFSET))(this);
+		}
+
+		::System::Security::Cryptography::DerSequenceReader* ReadSequence()
+		{
+			return ((::System::Security::Cryptography::DerSequenceReader*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READSEQUENCE_OFFSET))(this);
+		}
+
+		static ::System::Void CheckTag(::System::Security::Cryptography::DerSequenceReader_DerTag F42BD22B439C9AB7, ::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 E9B0D312D0999C8E)
+		{
+			return ((::System::Void(*)(::System::Security::Cryptography::DerSequenceReader_DerTag, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_CHECKTAG_OFFSET))(F42BD22B439C9AB7, AB86B43DFE29D347, E9B0D312D0999C8E);
+		}
+
+		::System::DateTime ReadTime(::System::Security::Cryptography::DerSequenceReader_DerTag BC28C3156DA4A065, ::System::String* E5F8F44F1F5A93C9)
+		{
+			return ((::System::DateTime(*)(::PVOID, ::System::Security::Cryptography::DerSequenceReader_DerTag, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READTIME_OFFSET))(this, BC28C3156DA4A065, E5F8F44F1F5A93C9);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadIntegerBytes()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READINTEGERBYTES_OFFSET))(this);
+		}
+
+		::System::Void EatTag(::System::Security::Cryptography::DerSequenceReader_DerTag F42BD22B439C9AB7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Security::Cryptography::DerSequenceReader_DerTag))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_EATTAG_OFFSET))(this, F42BD22B439C9AB7);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadBitString()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBITSTRING_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadOctetString()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READOCTETSTRING_OFFSET))(this);
+		}
+
+		static ::System::String* TrimTrailingNulls(::System::String* E195662459BB85EA)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_TRIMTRAILINGNULLS_OFFSET))(E195662459BB85EA);
+		}
+
+		::System::String* ReadPrintableString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READPRINTABLESTRING_OFFSET))(this);
+		}
+
+		static ::System::Int32 ScanContentLength(::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 E45CE7A56D9DD493, ::System::Int32& A79A64161EDCFAF8)
+		{
+			return ((::System::Int32(*)(::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SCANCONTENTLENGTH_OFFSET))(AB86B43DFE29D347, A9B543FB0CE9D405, E45CE7A56D9DD493, A79A64161EDCFAF8);
+		}
+
+		::System::Security::Cryptography::DerSequenceReader* ReadCollectionWithTag(::System::Security::Cryptography::DerSequenceReader_DerTag F42BD22B439C9AB7)
+		{
+			return ((::System::Security::Cryptography::DerSequenceReader*(*)(::PVOID, ::System::Security::Cryptography::DerSequenceReader_DerTag))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READCOLLECTIONWITHTAG_OFFSET))(this, F42BD22B439C9AB7);
+		}
+
+		::System::DateTime ReadX509Date()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READX509DATE_OFFSET))(this);
+		}
+
+		::System::Int32 EatLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_EATLENGTH_OFFSET))(this);
+		}
+
+		::System::String* ReadT61String()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READT61STRING_OFFSET))(this);
+		}
+
+		::System::String* ReadUtf8String()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READUTF8STRING_OFFSET))(this);
+		}
+
+		::System::Byte PeekTag()
+		{
+			return ((::System::Byte(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_PEEKTAG_OFFSET))(this);
+		}
+
+		::System::DateTime ReadUtcTime()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READUTCTIME_OFFSET))(this);
+		}
+
+		::System::Void set_ContentLength(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SET_CONTENTLENGTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadContentAsBytes()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READCONTENTASBYTES_OFFSET))(this);
+		}
+
+		::System::String* ReadBMPString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READBMPSTRING_OFFSET))(this);
+		}
+
+		::System::Void SkipValue()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_SKIPVALUE_OFFSET))(this);
+		}
+
+		::System::DateTime ReadGeneralizedTime()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CRYPTOGRAPHY_DERSEQUENCEREADER_READGENERALIZEDTIME_OFFSET))(this);
+		}
+	};
+}

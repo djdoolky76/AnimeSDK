@@ -1,0 +1,118 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AkMIDIEvent.h"
+
+class AkCallbackManager_EB225E21DD9ADAF2;
+namespace System { class Object; }
+namespace UnityEngine { class GameObject; }
+
+#define AKMIDIPOST_CLONE_OFFSET UNITYSDK_OFFSET(0x615E440)
+#define AKMIDIPOST_DISPOSE_OFFSET UNITYSDK_OFFSET(0x615D970)
+#define AKMIDIPOST_GETCPTR_OFFSET UNITYSDK_OFFSET(0x6102F60)
+#define AKMIDIPOST_GETSIZEOF_OFFSET UNITYSDK_OFFSET(0x615E3D0)
+#define AKMIDIPOST_GET_UOFFSET_OFFSET UNITYSDK_OFFSET(0x615D7A0)
+#define AKMIDIPOST_POSTONEVENT_1_OFFSET UNITYSDK_OFFSET(0x615DDB0)
+#define AKMIDIPOST_POSTONEVENT_2_OFFSET UNITYSDK_OFFSET(0x615DE70)
+#define AKMIDIPOST_POSTONEVENT_3_OFFSET UNITYSDK_OFFSET(0x615DF30)
+#define AKMIDIPOST_POSTONEVENT_4_OFFSET UNITYSDK_OFFSET(0x615E070)
+#define AKMIDIPOST_POSTONEVENT_5_OFFSET UNITYSDK_OFFSET(0x615E1A0)
+#define AKMIDIPOST_POSTONEVENT_6_OFFSET UNITYSDK_OFFSET(0x615DCE0)
+#define AKMIDIPOST_POSTONEVENT_7_OFFSET UNITYSDK_OFFSET(0x615E4D0)
+#define AKMIDIPOST_POSTONEVENT_OFFSET UNITYSDK_OFFSET(0x615DC10)
+#define AKMIDIPOST_SETCPTR_OFFSET UNITYSDK_OFFSET(0x615D810)
+#define AKMIDIPOST_SET_UOFFSET_OFFSET UNITYSDK_OFFSET(0x615D8F0)
+#define AKMIDIPOST__CTOR_1_OFFSET UNITYSDK_OFFSET(0x61033A0)
+#define AKMIDIPOST__CTOR_OFFSET UNITYSDK_OFFSET(0x615E2F0)
+
+inline static constexpr unsigned int AkMIDIPost_TypeDefinitionIndex = 55912;
+
+class AkMIDIPost : public ::AkMIDIEvent
+{
+public:
+	::System::IntPtr swigCPtr; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKMIDIPOST__CTOR_OFFSET))(this);
+	}
+
+	::System::Void _ctor_1(::System::IntPtr F338652CF3F6C758, ::System::Boolean BEB4C4BE4F0045D6)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + AKMIDIPOST__CTOR_1_OFFSET))(this, F338652CF3F6C758, BEB4C4BE4F0045D6);
+	}
+
+	::System::UInt64 get_uOffset()
+	{
+		return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + AKMIDIPOST_GET_UOFFSET_OFFSET))(this);
+	}
+
+	::System::Void setCPtr(::System::IntPtr F338652CF3F6C758)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKMIDIPOST_SETCPTR_OFFSET))(this, F338652CF3F6C758);
+	}
+
+	::System::Void set_uOffset(::System::UInt64 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + AKMIDIPOST_SET_UOFFSET_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void Dispose(::System::Boolean F11C664A89D48698)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKMIDIPOST_DISPOSE_OFFSET))(this, F11C664A89D48698);
+	}
+
+	::System::UInt32 PostOnEvent(::System::UInt32 E553742ECDBBCEA9, ::UnityEngine::GameObject* B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::UnityEngine::GameObject*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8);
+	}
+
+	::System::UInt32 PostOnEvent_1(::System::UInt32 E553742ECDBBCEA9, ::UnityEngine::GameObject* B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::UnityEngine::GameObject*, ::System::UInt32))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_1_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028);
+	}
+
+	::System::UInt32 PostOnEvent_2(::System::UInt32 E553742ECDBBCEA9, ::System::UInt64 B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::System::UInt32))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_2_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028);
+	}
+
+	::System::UInt32 PostOnEvent_3(::System::UInt32 E553742ECDBBCEA9, ::System::UInt64 B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8, ::System::UInt32 A5ADE306BC40B8D4, ::AkCallbackManager_EB225E21DD9ADAF2* B396F73D10CD700F, ::System::Object* F84D8F1E1028A090)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::System::UInt32, ::System::Boolean, ::System::UInt32, ::AkCallbackManager_EB225E21DD9ADAF2*, ::System::Object*))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_3_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8, A5ADE306BC40B8D4, B396F73D10CD700F, F84D8F1E1028A090);
+	}
+
+	::System::UInt32 PostOnEvent_4(::System::UInt32 E553742ECDBBCEA9, ::UnityEngine::GameObject* B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8, ::System::UInt32 A5ADE306BC40B8D4, ::AkCallbackManager_EB225E21DD9ADAF2* B396F73D10CD700F, ::System::Object* F84D8F1E1028A090, ::System::UInt32 EAABEFCE21A34712)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::UnityEngine::GameObject*, ::System::UInt32, ::System::Boolean, ::System::UInt32, ::AkCallbackManager_EB225E21DD9ADAF2*, ::System::Object*, ::System::UInt32))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_4_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8, A5ADE306BC40B8D4, B396F73D10CD700F, F84D8F1E1028A090, EAABEFCE21A34712);
+	}
+
+	::System::UInt32 PostOnEvent_5(::System::UInt32 E553742ECDBBCEA9, ::System::UInt64 B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8, ::System::UInt32 A5ADE306BC40B8D4, ::AkCallbackManager_EB225E21DD9ADAF2* B396F73D10CD700F, ::System::Object* F84D8F1E1028A090, ::System::UInt32 EAABEFCE21A34712)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::System::UInt32, ::System::Boolean, ::System::UInt32, ::AkCallbackManager_EB225E21DD9ADAF2*, ::System::Object*, ::System::UInt32))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_5_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8, A5ADE306BC40B8D4, B396F73D10CD700F, F84D8F1E1028A090, EAABEFCE21A34712);
+	}
+
+	::System::UInt32 PostOnEvent_6(::System::UInt32 E553742ECDBBCEA9, ::System::UInt64 B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_6_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8);
+	}
+
+	static ::System::Int32 GetSizeOf()
+	{
+		return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + AKMIDIPOST_GETSIZEOF_OFFSET))();
+	}
+
+	static ::System::IntPtr getCPtr(::AkMIDIPost* E6305A864FEE47A4)
+	{
+		return ((::System::IntPtr(*)(::AkMIDIPost*))((::PBYTE)hIl2Cpp + AKMIDIPOST_GETCPTR_OFFSET))(E6305A864FEE47A4);
+	}
+
+	::System::Void Clone(::AkMIDIPost* EA7DFFDE8620248D)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkMIDIPost*))((::PBYTE)hIl2Cpp + AKMIDIPOST_CLONE_OFFSET))(this, EA7DFFDE8620248D);
+	}
+
+	::System::UInt32 PostOnEvent_7(::System::UInt32 E553742ECDBBCEA9, ::UnityEngine::GameObject* B833AB561097C32D, ::System::UInt32 E1B2B58D5FF0A028, ::System::Boolean F4F02936A609F4F8, ::System::UInt32 A5ADE306BC40B8D4, ::AkCallbackManager_EB225E21DD9ADAF2* B396F73D10CD700F, ::System::Object* F84D8F1E1028A090)
+	{
+		return ((::System::UInt32(*)(::PVOID, ::System::UInt32, ::UnityEngine::GameObject*, ::System::UInt32, ::System::Boolean, ::System::UInt32, ::AkCallbackManager_EB225E21DD9ADAF2*, ::System::Object*))((::PBYTE)hIl2Cpp + AKMIDIPOST_POSTONEVENT_7_OFFSET))(this, E553742ECDBBCEA9, B833AB561097C32D, E1B2B58D5FF0A028, F4F02936A609F4F8, A5ADE306BC40B8D4, B396F73D10CD700F, F84D8F1E1028A090);
+	}
+};

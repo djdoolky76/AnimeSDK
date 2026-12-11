@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/UGC/Region/RegionId.h"
+#include "unitysdk/F0DD5E06F66DDD5E.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace miHoYo::HYG::UGC::Region { class Region; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_EVALUATEREGION_OFFSET UNITYSDK_OFFSET(0x99AB2D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x99AB2C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x99AB2B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_TRYPROVIDEANCHOR_OFFSET UNITYSDK_OFFSET(0x99AB390)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x9998200)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_MiTai_RoomStreamingAnchorPolicy_TypeDefinitionIndex = 22140;
+
+	class GameplayUtilities_MiTai_RoomStreamingAnchorPolicy : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::UGC::Region::RegionId _roomId; // 0x10
+
+		::System::Void _ctor(::miHoYo::HYG::UGC::Region::RegionId E0269E5F9E9BECF6)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::Region::RegionId))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY__CTOR_OFFSET))(this, E0269E5F9E9BECF6);
+		}
+
+		::System::Int32 get_Priority()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_GET_PRIORITY_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_GET_ISACTIVE_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::F0DD5E06F66DDD5E> EvaluateRegion(::miHoYo::HYG::UGC::Region::Region* A222199C001ABD4D, ::System::Int32 BA1E7E8D4408259D)
+		{
+			return ((::System::Nullable_1<::F0DD5E06F66DDD5E>(*)(::PVOID, ::miHoYo::HYG::UGC::Region::Region*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_EVALUATEREGION_OFFSET))(this, A222199C001ABD4D, BA1E7E8D4408259D);
+		}
+
+		::System::Boolean TryProvideAnchor(::miHoYo::HYG::UGC::Region::RegionId& B047D8644A566BBB)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::UGC::Region::RegionId&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_MITAI_ROOMSTREAMINGANCHORPOLICY_TRYPROVIDEANCHOR_OFFSET))(this, B047D8644A566BBB);
+		}
+	};
+}

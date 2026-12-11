@@ -1,0 +1,225 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace Proto { class Variant; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xBD162C0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xBD15860)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xBD16600)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xBD16CB0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xBD160B0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xBD16500)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xBD168B0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xBD16F90)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xBD15BC0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_ISKEEPOBSERVING_OFFSET UNITYSDK_OFFSET(0xBD15B00)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_MEMORYKEY_OFFSET UNITYSDK_OFFSET(0xBD16880)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_MEMORYTYPE_OFFSET UNITYSDK_OFFSET(0xBD17180)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xBD17190)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xBD16F80)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xBD16FB0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xBD168C0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xBD16DF0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xBD161B0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xBD16A70)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xBD15C80)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xBD15B10)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xBD16CA0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_ISKEEPOBSERVING_OFFSET UNITYSDK_OFFSET(0xBD16370)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_MEMORYKEY_OFFSET UNITYSDK_OFFSET(0xBD162B0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_MEMORYTYPE_OFFSET UNITYSDK_OFFSET(0xBD16FA0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xBD168A0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBD167D0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xBD16380)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xBD171C0)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xBD16F10)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xBD16290)
+#define HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBD16890)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int MemoryEqualsExtension_TypeDefinitionIndex = 10532;
+
+	class MemoryEqualsExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(MemoryEqualsExtension_TypeDefinitionIndex)->GetStaticField(0xD130, 2);
+		}
+		::Proto::Variant* value_; // 0x20
+		::System::UInt32 memoryType_; // 0x28
+		::System::UInt32 configId_; // 0x2C
+		::System::Boolean isKeepObserving_; // 0x30
+		::System::Byte _padding0[0x7];
+		::System::UInt64 memoryKey_; // 0x38
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::MemoryEqualsExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsKeepObserving()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_ISKEEPOBSERVING_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::HYGProtoTool::Condition::MemoryEqualsExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::MemoryEqualsExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void set_MemoryKey(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_MEMORYKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_IsKeepObserving(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_ISKEEPOBSERVING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::MemoryEqualsExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::MemoryEqualsExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::MemoryEqualsExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::UInt64 get_MemoryKey()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_MEMORYKEY_OFFSET))(this);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void set_Value(::Proto::Variant* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::Variant*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_VALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::MemoryEqualsExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Condition::MemoryEqualsExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_ConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_CONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::HYGProtoTool::Condition::MemoryEqualsExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::MemoryEqualsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::MemoryEqualsExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::Proto::Variant* get_Value()
+		{
+			return ((::Proto::Variant*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_VALUE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_CONFIGID_OFFSET))(this);
+		}
+
+		::System::Void set_MemoryType(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_SET_MEMORYTYPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::UInt32 get_MemoryType()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_MEMORYTYPE_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_MEMORYEQUALSEXTENSION_GET_PARSER_OFFSET))();
+		}
+	};
+}

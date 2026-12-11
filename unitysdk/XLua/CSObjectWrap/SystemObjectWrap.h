@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xA6BF370)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_EQUALS_OFFSET UNITYSDK_OFFSET(0xA6BEEB0)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_EQUALS_XLUA_ST__OFFSET UNITYSDK_OFFSET(0xA6BF110)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xA6BE660)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_GETTYPE_OFFSET UNITYSDK_OFFSET(0xA6BE4E0)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_REFERENCEEQUALS_XLUA_ST__OFFSET UNITYSDK_OFFSET(0xA6BE880)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA6BEAB0)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA6BEC60)
+#define XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xA6BF380)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int SystemObjectWrap_TypeDefinitionIndex = 25679;
+
+	class SystemObjectWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _m_GetType(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_GETTYPE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetHashCode(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_GETHASHCODE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_ReferenceEquals_xlua_st_(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_REFERENCEEQUALS_XLUA_ST__OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_ToString(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_TOSTRING_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_Equals(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_EQUALS_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_Equals_xlua_st_(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SYSTEMOBJECTWRAP__M_EQUALS_XLUA_ST__OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class B10893E84F7BF0D9;
+class B10893E84F7BF0D9_E090C7DA1E6FF68F;
+namespace UnityEngine { class RenderTexture; }
+
+#define B10893E84F7BF0D9_A7576EEE28AB4761_E66148337880E2C5_OFFSET UNITYSDK_OFFSET(0xAB15D50)
+#define B10893E84F7BF0D9_A7576EEE28AB4761__CTOR_OFFSET UNITYSDK_OFFSET(0xAB149C0)
+
+inline static constexpr unsigned int B10893E84F7BF0D9_A7576EEE28AB4761_TypeDefinitionIndex = 4113;
+
+class B10893E84F7BF0D9_A7576EEE28AB4761 : public ::System::Object
+{
+public:
+	::B10893E84F7BF0D9* BC616BB28EA26010; // 0x10
+	::B10893E84F7BF0D9_E090C7DA1E6FF68F* E72EDA4EF58A5DCB; // 0x18
+	::System::Single A6D7385733D8B47E; // 0x20
+	::System::Single FF23F9BEDD1A51CC; // 0x24
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B10893E84F7BF0D9_A7576EEE28AB4761__CTOR_OFFSET))(this);
+	}
+
+	::System::Void E66148337880E2C5(::UnityEngine::RenderTexture* AC56E011A0135032)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::RenderTexture*))((::PBYTE)hIl2Cpp + B10893E84F7BF0D9_A7576EEE28AB4761_E66148337880E2C5_OFFSET))(this, AC56E011A0135032);
+	}
+};

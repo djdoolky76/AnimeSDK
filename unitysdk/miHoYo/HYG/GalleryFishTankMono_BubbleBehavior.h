@@ -1,0 +1,112 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+namespace System { class String; }
+namespace miHoYo::HYG { class GalleryFishTankMono_Fish; }
+
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_CALCULATECD_OFFSET UNITYSDK_OFFSET(0xC9DE370)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_ENTER_OFFSET UNITYSDK_OFFSET(0xC9DDA70)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC9DDC30)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_EXIT_OFFSET UNITYSDK_OFFSET(0xC9DE4B0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_GETRANDOMGAP_OFFSET UNITYSDK_OFFSET(0xC9DD9C0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_GET_BUBBLEGAP_OFFSET UNITYSDK_OFFSET(0xC9DD970)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_HANDLESTOP_OFFSET UNITYSDK_OFFSET(0xC9DE1B0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_SET_BUBBLEGAP_OFFSET UNITYSDK_OFFSET(0xC9DD980)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR__CCTOR_OFFSET UNITYSDK_OFFSET(0xC9DE550)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0xC9DD990)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_CALCULATECD_OFFSET UNITYSDK_OFFSET(0xC9DE5C0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_ENTER_OFFSET UNITYSDK_OFFSET(0xC9DE590)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC9DE5A0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_EXIT_OFFSET UNITYSDK_OFFSET(0xC9DE5D0)
+#define MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_HANDLESTOP_OFFSET UNITYSDK_OFFSET(0xC9DE5B0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int GalleryFishTankMono_BubbleBehavior_TypeDefinitionIndex = 15166;
+
+	class GalleryFishTankMono_BubbleBehavior
+	{
+	public:
+		static ::System::String** StaticGet_Eff_Fish_Bubbles_01()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(GalleryFishTankMono_BubbleBehavior_TypeDefinitionIndex)->GetStaticField(0xFEE8, 2);
+		}
+		::UnityEngine::Vector2 _BubbleGap_k__BackingField; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR__CCTOR_OFFSET))();
+		}
+
+		::UnityEngine::Vector2 get_BubbleGap()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_GET_BUBBLEGAP_OFFSET))(this);
+		}
+
+		::System::Void set_BubbleGap(::UnityEngine::Vector2 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_SET_BUBBLEGAP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single GetRandomGap()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_GETRANDOMGAP_OFFSET))(this);
+		}
+
+		::System::Void Enter(::miHoYo::HYG::GalleryFishTankMono_Fish* A249A05F15788902)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_ENTER_OFFSET))(this, A249A05F15788902);
+		}
+
+		::System::Void Execute(::miHoYo::HYG::GalleryFishTankMono_Fish* A249A05F15788902, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_EXECUTE_OFFSET))(this, A249A05F15788902, E137857F053F828C);
+		}
+
+		::System::Void HandleStop(::miHoYo::HYG::GalleryFishTankMono_Fish* A249A05F15788902)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_HANDLESTOP_OFFSET))(this, A249A05F15788902);
+		}
+
+		::System::Void CalculateCd(::miHoYo::HYG::GalleryFishTankMono_Fish* A249A05F15788902, ::System::Single E593720934ACDA9A)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_CALCULATECD_OFFSET))(this, A249A05F15788902, E593720934ACDA9A);
+		}
+
+		::System::Void Exit(::miHoYo::HYG::GalleryFishTankMono_Fish* A249A05F15788902)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR_EXIT_OFFSET))(this, A249A05F15788902);
+		}
+
+		::System::Void __iFixBaseProxy_Enter(::miHoYo::HYG::GalleryFishTankMono_Fish* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_ENTER_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_Execute(::miHoYo::HYG::GalleryFishTankMono_Fish* BB578268137759BE, ::System::Single E69A57FE9294A46A)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_EXECUTE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_HandleStop(::miHoYo::HYG::GalleryFishTankMono_Fish* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_HANDLESTOP_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_CalculateCd(::miHoYo::HYG::GalleryFishTankMono_Fish* BB578268137759BE, ::System::Single E69A57FE9294A46A)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_CALCULATECD_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_Exit(::miHoYo::HYG::GalleryFishTankMono_Fish* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GalleryFishTankMono_Fish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GALLERYFISHTANKMONO_BUBBLEBEHAVIOR___IFIXBASEPROXY_EXIT_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xAF140E0)
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xAF14110)
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xAF14150)
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xAF14120)
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xAF140D0)
+#define MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4__CTOR_OFFSET UNITYSDK_OFFSET(0xAF13F50)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoVolumetricFog__SetFogMapNextFrame_d__4_TypeDefinitionIndex = 711;
+
+	class MonoVolumetricFog__SetFogMapNextFrame_d__4 : public ::System::Object
+	{
+	public:
+		::System::Object* __2__current; // 0x10
+		::System::Int32 __1__state; // 0x18
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOVOLUMETRICFOG__SETFOGMAPNEXTFRAME_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

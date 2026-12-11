@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { template <typename T1, typename T2> class Func_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F_A6BBCC510149209F_OFFSET UNITYSDK_OFFSET(0xB6D2CC0)
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F_B680C45A7285A49C_OFFSET UNITYSDK_OFFSET(0xB6DA7A0)
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F_B9ABDA95A62F885E_OFFSET UNITYSDK_OFFSET(0xB6DA7B0)
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_1_OFFSET UNITYSDK_OFFSET(0xB6DA780)
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_2_OFFSET UNITYSDK_OFFSET(0xB6CE4F0)
+#define BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_OFFSET UNITYSDK_OFFSET(0xB6DA760)
+
+inline static constexpr unsigned int BF8A2D72801BC08B_BD8F3CA1A3A7993F_TypeDefinitionIndex = 8390;
+
+struct alignas(8) BF8A2D72801BC08B_BD8F3CA1A3A7993F
+{
+	::System::UInt64 B012791ED83A5546; // 0x10
+	::System::Func_2<::System::UInt64, ::System::Boolean>* A49FD6015BA43EB3; // 0x18
+	::System::Boolean B84A76FD02BB5D9D; // 0x20
+	::System::Byte _padding0[0x7];
+	::System::Collections::Generic::HashSet_1<::System::UInt64>* AF8F923658415F89; // 0x28
+
+	::System::Void _ctor(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_OFFSET))(this, FACD45542242DFC4);
+	}
+
+	::System::Void _ctor_1(::System::Func_2<::System::UInt64, ::System::Boolean>* FC0AE0B88C06C2F9)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Func_2<::System::UInt64, ::System::Boolean>*))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_1_OFFSET))(this, FC0AE0B88C06C2F9);
+	}
+
+	/*
+	::System::Void _ctor_2(::BF8A2D72801BC08B_BD8F3CA1A3A7993F FD38EAA23C6E2106, ::System::Collections::Generic::HashSet_1<::System::UInt64>* A3A8B7E17DC38772)
+	{
+		return ((::System::Void(*)(::PVOID, ::BF8A2D72801BC08B_BD8F3CA1A3A7993F, ::System::Collections::Generic::HashSet_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F__CTOR_2_OFFSET))(this, FD38EAA23C6E2106, A3A8B7E17DC38772);
+	}
+	*/
+
+	/*
+	static ::BF8A2D72801BC08B_BD8F3CA1A3A7993F A6BBCC510149209F(::System::UInt64 FACD45542242DFC4)
+	{
+		return ((::BF8A2D72801BC08B_BD8F3CA1A3A7993F(*)(::System::UInt64))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F_A6BBCC510149209F_OFFSET))(FACD45542242DFC4);
+	}
+	*/
+
+	::System::Boolean B680C45A7285A49C()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F_B680C45A7285A49C_OFFSET))(this);
+	}
+
+	::System::Boolean B9ABDA95A62F885E(::System::UInt64 EE3D0F7371F2D75A)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BF8A2D72801BC08B_BD8F3CA1A3A7993F_B9ABDA95A62F885E_OFFSET))(this, EE3D0F7371F2D75A);
+	}
+};

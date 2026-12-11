@@ -1,0 +1,328 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Cutscene/CutscenePreloadOptions.h"
+#include "unitysdk/miHoYo/HYG/Cutscene/MixerBlackPolicy.h"
+#include "unitysdk/miHoYo/HYG/GlobalManager.h"
+#include "unitysdk/E27D5708930DA0C5.h"
+
+namespace System { class Action; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class Queue_1; }
+namespace miHoYo::HYG::Cutscene { class CsCutsceneVideoInfo; }
+namespace miHoYo::HYG::Cutscene { class CutsceneManager_PreloadAsset; }
+namespace miHoYo::HYG::Cutscene { class CutsceneTask; }
+
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CANSKIP_OFFSET UNITYSDK_OFFSET(0xA27A270)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARMIXERBLACKPOLICY_OFFSET UNITYSDK_OFFSET(0xA27BE10)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0xA27D530)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARONLEVELDESTROY_OFFSET UNITYSDK_OFFSET(0xA27A620)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARPRELOADASSET_OFFSET UNITYSDK_OFFSET(0xA27AA20)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_DESTROYTASKS_OFFSET UNITYSDK_OFFSET(0xA27A850)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xA27C570)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_ENQUEUEPRELOADCALLBACK_OFFSET UNITYSDK_OFFSET(0xA27CDB0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_ENTERLOOPHOLD_OFFSET UNITYSDK_OFFSET(0xA279D90)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_FORCEPRELOADBYINDEX_OFFSET UNITYSDK_OFFSET(0xA27BA70)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GETDYNAMICCASTLOG_OFFSET UNITYSDK_OFFSET(0xA27D7B0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GETSPEED_OFFSET UNITYSDK_OFFSET(0xA27D8B0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_CURRRUNNINGTASK_OFFSET UNITYSDK_OFFSET(0xA279EF0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_ISLOOPHOLDING_OFFSET UNITYSDK_OFFSET(0xA27DF30)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_ISSPEEDINGUP_OFFSET UNITYSDK_OFFSET(0xA27B870)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_MIXERBLACKPOLICY_OFFSET UNITYSDK_OFFSET(0xA27D8A0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_PRELOADASSETDIC_OFFSET UNITYSDK_OFFSET(0xA27DF20)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_HASPENDINGORRUNNINGTASK_OFFSET UNITYSDK_OFFSET(0xA27B3D0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xA27B330)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_INVOKEPRELOADCALLBACK_OFFSET UNITYSDK_OFFSET(0xA27B250)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_LATETICKMAINTASK_OFFSET UNITYSDK_OFFSET(0xA27DD50)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PAUSETIMELINE_OFFSET UNITYSDK_OFFSET(0xA27C6D0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PAUSE_OFFSET UNITYSDK_OFFSET(0xA27C7D0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PLAY_OFFSET UNITYSDK_OFFSET(0xA27BFB0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEXINTERNAL_OFFSET UNITYSDK_OFFSET(0xA27CF70)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEX_1_OFFSET UNITYSDK_OFFSET(0xA27D9B0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEX_OFFSET UNITYSDK_OFFSET(0xA27CEB0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADRESIDENTBYINDEX_1_OFFSET UNITYSDK_OFFSET(0xA27A020)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADRESIDENTBYINDEX_OFFSET UNITYSDK_OFFSET(0xA279F50)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_REISTERCALLBACK_OFFSET UNITYSDK_OFFSET(0xA27A500)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RELEASERESIDENTPRELOAD_OFFSET UNITYSDK_OFFSET(0xA27AE90)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RELOADRES_OFFSET UNITYSDK_OFFSET(0xA27B5E0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RESUMELOOPHOLD_OFFSET UNITYSDK_OFFSET(0xA27DE20)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RESUMETIMELINE_OFFSET UNITYSDK_OFFSET(0xA27BEB0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETMIXERBLACKPOLICY_OFFSET UNITYSDK_OFFSET(0xA27A7A0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETSPEEDINGUP_OFFSET UNITYSDK_OFFSET(0xA27BD60)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETSPEED_OFFSET UNITYSDK_OFFSET(0xA27B680)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETTIME_OFFSET UNITYSDK_OFFSET(0xA27D690)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SKIPCURTASK_OFFSET UNITYSDK_OFFSET(0xA27DB70)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICKMAINTASK_OFFSET UNITYSDK_OFFSET(0xA27A370)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICKPRELOADTASKS_OFFSET UNITYSDK_OFFSET(0xA27C980)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICK_OFFSET UNITYSDK_OFFSET(0xA27C8D0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYCONSUMEPENDINGFULLSCREENUIVIDEO_OFFSET UNITYSDK_OFFSET(0xA27C4D0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYINVOKEPRELOADCALLBACK_OFFSET UNITYSDK_OFFSET(0xA27B880)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYREWARMRESIDENTPRELOAD_OFFSET UNITYSDK_OFFSET(0xA27BB30)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0xA27B7A0)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET UNITYSDK_OFFSET(0xA27A260)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_CLEARONLEVELDESTROY_OFFSET UNITYSDK_OFFSET(0xA27BE00)
+#define MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET UNITYSDK_OFFSET(0xA27DB60)
+
+namespace miHoYo::HYG::Cutscene
+{
+	inline static constexpr unsigned int CutsceneManager_TypeDefinitionIndex = 24346;
+
+	class CutsceneManager : public ::miHoYo::HYG::GlobalManager
+	{
+	public:
+		// static const ::System::UInt64 MemoryKey_TimelineHistory = 0x2000000000183; // 0x0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Cutscene::CutscenePreloadOptions>* _residentPreloadOptions; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* _preloadAssetDic; // 0x20
+		::miHoYo::HYG::Cutscene::CutsceneTask* _tickedTask; // 0x28
+		::System::Collections::Generic::Queue_1<::miHoYo::HYG::Cutscene::CutsceneTask*>* _taskQueue; // 0x30
+		::miHoYo::HYG::Cutscene::MixerBlackPolicy _mixerBlackPolicy; // 0x38
+		::System::Single _speedUpDuration; // 0x3C
+		::System::Boolean _isSpeedingUp; // 0x40
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void EnterLoopHold(::System::Double A8BEC915FD340418, ::System::Double A29946376D29EB86, ::System::Boolean FAF85F2E47F3269C, ::System::Single A5081EA275171EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double, ::System::Double, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_ENTERLOOPHOLD_OFFSET))(this, A8BEC915FD340418, A29946376D29EB86, FAF85F2E47F3269C, A5081EA275171EEA);
+		}
+
+		::System::Void PreloadResidentByIndex(::System::UInt32 B76D8BF7914B14F4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADRESIDENTBYINDEX_OFFSET))(this, B76D8BF7914B14F4);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Boolean CanSkip()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CANSKIP_OFFSET))(this);
+		}
+
+		::System::Void TickMainTask()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICKMAINTASK_OFFSET))(this);
+		}
+
+		::System::Void ReisterCallback(::System::Action* B3D271288425E9AB, ::System::Int32 EF9E7E51737F43B9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_REISTERCALLBACK_OFFSET))(this, B3D271288425E9AB, EF9E7E51737F43B9);
+		}
+
+		::System::Void ClearOnLevelDestroy(::System::Int32 A36DA081A8D8D37C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARONLEVELDESTROY_OFFSET))(this, A36DA081A8D8D37C);
+		}
+
+		::System::Void ReleaseResidentPreload(::System::UInt32 B76D8BF7914B14F4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RELEASERESIDENTPRELOAD_OFFSET))(this, B76D8BF7914B14F4);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_INIT_OFFSET))(this);
+		}
+
+		::System::Boolean HasPendingOrRunningTask(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_HASPENDINGORRUNNINGTASK_OFFSET))(this, A798D77589A1327C);
+		}
+
+		::System::Void ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RELOADRES_OFFSET))(this);
+		}
+
+		::System::Void SetSpeed(::System::Single F117D6EABE60D695)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETSPEED_OFFSET))(this, F117D6EABE60D695);
+		}
+
+		::System::Boolean get_IsSpeedingUp()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_ISSPEEDINGUP_OFFSET))(this);
+		}
+
+		::System::Void TryInvokePreloadCallback(::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset* BA2C1EA6E5EEDE10, ::System::String* AF33F2B8AF733C9E)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYINVOKEPRELOADCALLBACK_OFFSET))(this, BA2C1EA6E5EEDE10, AF33F2B8AF733C9E);
+		}
+
+		::System::Void PreloadResidentByIndex_1(::miHoYo::HYG::Cutscene::CutscenePreloadOptions& F500F9329CB960B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutscenePreloadOptions&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADRESIDENTBYINDEX_1_OFFSET))(this, F500F9329CB960B0);
+		}
+
+		::System::Void TryRewarmResidentPreload(::System::String* AF33F2B8AF733C9E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYREWARMRESIDENTPRELOAD_OFFSET))(this, AF33F2B8AF733C9E);
+		}
+
+		::System::Void SetSpeedingUp(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETSPEEDINGUP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetMixerBlackPolicy(::miHoYo::HYG::Cutscene::MixerBlackPolicy AF21B4C17C0F354B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::MixerBlackPolicy))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETMIXERBLACKPOLICY_OFFSET))(this, AF21B4C17C0F354B);
+		}
+
+		::System::Void __iFixBaseProxy_ClearOnLevelDestroy(::System::Int32 BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_CLEARONLEVELDESTROY_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void ClearMixerBlackPolicy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARMIXERBLACKPOLICY_OFFSET))(this);
+		}
+
+		::System::Void ResumeTimeline()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RESUMETIMELINE_OFFSET))(this);
+		}
+
+		::System::Void Play(::E27D5708930DA0C5& EEC873111E336D0B)
+		{
+			return ((::System::Void(*)(::PVOID, ::E27D5708930DA0C5&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PLAY_OFFSET))(this, EEC873111E336D0B);
+		}
+
+		::miHoYo::HYG::Cutscene::CsCutsceneVideoInfo* TryConsumePendingFullScreenUIVideo()
+		{
+			return ((::miHoYo::HYG::Cutscene::CsCutsceneVideoInfo*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TRYCONSUMEPENDINGFULLSCREENUIVIDEO_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_DESTROY_OFFSET))(this);
+		}
+
+		::System::Void PauseTimeline()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PAUSETIMELINE_OFFSET))(this);
+		}
+
+		::System::Void Pause()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PAUSE_OFFSET))(this);
+		}
+
+		::System::Void DestroyTasks(::System::Boolean F24E633C3251E212)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_DESTROYTASKS_OFFSET))(this, F24E633C3251E212);
+		}
+
+		::System::Void Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICK_OFFSET))(this);
+		}
+
+		::System::Void ClearPreloadAsset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARPRELOADASSET_OFFSET))(this);
+		}
+
+		static ::System::Void EnqueuePreloadCallback(::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset* BA2C1EA6E5EEDE10, ::System::Action* E196C31172A889B6)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_ENQUEUEPRELOADCALLBACK_OFFSET))(BA2C1EA6E5EEDE10, E196C31172A889B6);
+		}
+
+		::System::Void PreloadByIndex(::miHoYo::HYG::Cutscene::CutscenePreloadOptions& F500F9329CB960B0, ::System::Action* E196C31172A889B6)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutscenePreloadOptions&, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEX_OFFSET))(this, F500F9329CB960B0, E196C31172A889B6);
+		}
+
+		::System::Void ClearOnDisconnect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_CLEARONDISCONNECT_OFFSET))(this);
+		}
+
+		::System::Void SetTime(::System::Double E593720934ACDA9A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SETTIME_OFFSET))(this, E593720934ACDA9A);
+		}
+
+		static ::System::String* GetDynamicCastLog(::Il2CppArray<::System::UInt32>* EFB6DADA82805613)
+		{
+			return ((::System::String*(*)(::Il2CppArray<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GETDYNAMICCASTLOG_OFFSET))(EFB6DADA82805613);
+		}
+
+		::miHoYo::HYG::Cutscene::MixerBlackPolicy get_MixerBlackPolicy()
+		{
+			return ((::miHoYo::HYG::Cutscene::MixerBlackPolicy(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_MIXERBLACKPOLICY_OFFSET))(this);
+		}
+
+		static ::System::Void InvokePreloadCallback(::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset* BA2C1EA6E5EEDE10, ::System::String* AF33F2B8AF733C9E, ::System::String* ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Cutscene::CutsceneManager_PreloadAsset*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_INVOKEPRELOADCALLBACK_OFFSET))(BA2C1EA6E5EEDE10, AF33F2B8AF733C9E, ABF0A19B81CAB3C5);
+		}
+
+		::System::Single GetSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GETSPEED_OFFSET))(this);
+		}
+
+		::System::Void PreloadByIndex_1(::System::UInt32 B76D8BF7914B14F4, ::System::Action* E196C31172A889B6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEX_1_OFFSET))(this, B76D8BF7914B14F4, E196C31172A889B6);
+		}
+
+		::System::Void ForcePreloadByIndex(::miHoYo::HYG::Cutscene::CutscenePreloadOptions& F500F9329CB960B0, ::System::Action* E196C31172A889B6)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutscenePreloadOptions&, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_FORCEPRELOADBYINDEX_OFFSET))(this, F500F9329CB960B0, E196C31172A889B6);
+		}
+
+		::System::Void PreloadByIndexInternal(::miHoYo::HYG::Cutscene::CutscenePreloadOptions& F500F9329CB960B0, ::System::Action* E196C31172A889B6, ::System::Boolean A7ACF6F5280E60B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Cutscene::CutscenePreloadOptions&, ::System::Action*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_PRELOADBYINDEXINTERNAL_OFFSET))(this, F500F9329CB960B0, E196C31172A889B6, A7ACF6F5280E60B3);
+		}
+
+		::System::Void __iFixBaseProxy_ReloadRes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER___IFIXBASEPROXY_RELOADRES_OFFSET))(this);
+		}
+
+		::System::Void TickPreloadTasks()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_TICKPRELOADTASKS_OFFSET))(this);
+		}
+
+		::System::Void SkipCurTask(::System::Boolean E7BEE68AB088DF8E, ::System::Boolean B0E53BA9B1C59F92)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_SKIPCURTASK_OFFSET))(this, E7BEE68AB088DF8E, B0E53BA9B1C59F92);
+		}
+
+		::System::Void LateTickMainTask()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_LATETICKMAINTASK_OFFSET))(this);
+		}
+
+		::System::Void ResumeLoopHold()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_RESUMELOOPHOLD_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* get_PreloadAssetDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_PRELOADASSETDIC_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Cutscene::CutsceneTask* get_CurrRunningTask()
+		{
+			return ((::miHoYo::HYG::Cutscene::CutsceneTask*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_CURRRUNNINGTASK_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsLoopHolding()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CUTSCENE_CUTSCENEMANAGER_GET_ISLOOPHOLDING_OFFSET))(this);
+		}
+	};
+}

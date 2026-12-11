@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define CINEMACHINE_NOISESETTINGS_NOISEPARAMS_GETVALUEAT_OFFSET UNITYSDK_OFFSET(0xD8A9660)
+
+namespace Cinemachine
+{
+	inline static constexpr unsigned int NoiseSettings_NoiseParams_TypeDefinitionIndex = 57165;
+
+	struct alignas(4) NoiseSettings_NoiseParams
+	{
+		::System::Single Frequency; // 0x10
+		::System::Single Amplitude; // 0x14
+		::System::Boolean Constant; // 0x18
+
+		::System::Single GetValueAt(::System::Single E593720934ACDA9A, ::System::Single A46A9CD903CD06C3)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + CINEMACHINE_NOISESETTINGS_NOISEPARAMS_GETVALUEAT_OFFSET))(this, E593720934ACDA9A, A46A9CD903CD06C3);
+		}
+	};
+}

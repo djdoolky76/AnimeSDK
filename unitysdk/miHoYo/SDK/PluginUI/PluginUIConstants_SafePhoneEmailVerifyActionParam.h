@@ -1,0 +1,15 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK::PluginUI
+{
+	inline static constexpr unsigned int PluginUIConstants_SafePhoneEmailVerifyActionParam_TypeDefinitionIndex = 45428;
+
+	class PluginUIConstants_SafePhoneEmailVerifyActionParam : public ::System::Object
+	{
+	public:
+		// static const ::System::String* CAPTCHA; // 0x0
+		// static const ::System::String* RET_CODE; // 0x0
+	};
+}

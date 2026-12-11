@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG { class DOActionClipConfigBase; }
+namespace miHoYo::HYG::DOAnimation { class ConditionTransition; }
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB5CE4D0)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_LINK_OFFSET UNITYSDK_OFFSET(0xB5CE2C0)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xB5CE210)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_UNLINK_OFFSET UNITYSDK_OFFSET(0xB5CE430)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP__CTOR_1_OFFSET UNITYSDK_OFFSET(0xB5CE200)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0xB5CE1B0)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB5CE620)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_LINK_OFFSET UNITYSDK_OFFSET(0xB5CE420)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xB5CE570)
+#define MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_UNLINK_OFFSET UNITYSDK_OFFSET(0xB5CE1F0)
+
+namespace miHoYo::HYG::DOAnimation
+{
+	inline static constexpr unsigned int DOTransitionTriggerClip_TypeDefinitionIndex = 8092;
+
+	class DOTransitionTriggerClip
+	{
+	public:
+		::miHoYo::HYG::DOAnimation::ConditionTransition* selectedTransition; // 0x30
+		::miHoYo::HYG::DataSharing::ConfigVarContext* _configVarContext; // 0x38
+
+		::System::Void _ctor(::miHoYo::HYG::DOActionClipConfigBase* F060E33C3417F783)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DOActionClipConfigBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP__CTOR_OFFSET))(this, F060E33C3417F783);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void Link()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_LINK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Link()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_LINK_OFFSET))(this);
+		}
+
+		::System::Void Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP_EVALUATE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOTRANSITIONTRIGGERCLIP___IFIXBASEPROXY_EVALUATE_OFFSET))(this);
+		}
+	};
+}

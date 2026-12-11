@@ -1,0 +1,415 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Animancer/AnimancerEvent.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Animancer/FastEnumerator_1.h"
+
+namespace Animancer { class AnimancerState; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace UnityEngine { class AnimationClip; }
+
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDALLEVENTS_OFFSET UNITYSDK_OFFSET(0x61BCD20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDCALLBACK_1_OFFSET UNITYSDK_OFFSET(0x61BC450)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDCALLBACK_OFFSET UNITYSDK_OFFSET(0x61BC3C0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDRANGE_OFFSET UNITYSDK_OFFSET(0x61BC0F0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_1_OFFSET UNITYSDK_OFFSET(0x61B3080)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_2_OFFSET UNITYSDK_OFFSET(0x61BBF20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_3_OFFSET UNITYSDK_OFFSET(0x61BC080)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_OFFSET UNITYSDK_OFFSET(0x61BBDF0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTCALLBACKUNIQUENESS_OFFSET UNITYSDK_OFFSET(0x61BC620)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTEVENTUNIQUENESS_OFFSET UNITYSDK_OFFSET(0x61BC630)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTNORMALIZEDTIMES_1_OFFSET UNITYSDK_OFFSET(0x61BB8D0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTNORMALIZEDTIMES_OFFSET UNITYSDK_OFFSET(0x61BB2B0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_CLEAR_OFFSET UNITYSDK_OFFSET(0x61BCCD0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_CONTENTSAREEQUAL_OFFSET UNITYSDK_OFFSET(0x61BCF60)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_COPYFROM_OFFSET UNITYSDK_OFFSET(0x61BB0C0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_COPYTO_OFFSET UNITYSDK_OFFSET(0x61BCF30)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_DEEPTOSTRING_OFFSET UNITYSDK_OFFSET(0x61BB3E0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETDEFAULTNORMALIZEDENDTIME_OFFSET UNITYSDK_OFFSET(0x61B2610)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETDEFAULTNORMALIZEDSTARTTIME_OFFSET UNITYSDK_OFFSET(0x61B2630)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x61BB8E0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETNAME_OFFSET UNITYSDK_OFFSET(0x61BAC20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_CAPACITY_OFFSET UNITYSDK_OFFSET(0x61BAAB0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x61BAA60)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ENDEVENT_OFFSET UNITYSDK_OFFSET(0x61BABE0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x61BAA80)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ITEM_1_OFFSET UNITYSDK_OFFSET(0x61BB250)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x61BB210)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_NAMES_OFFSET UNITYSDK_OFFSET(0x61BAC10)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_NORMALIZEDENDTIME_OFFSET UNITYSDK_OFFSET(0x61B2600)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ONEND_OFFSET UNITYSDK_OFFSET(0x61B33F0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_VERSION_OFFSET UNITYSDK_OFFSET(0x61BABA0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_1_OFFSET UNITYSDK_OFFSET(0x61BBCF0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_2_OFFSET UNITYSDK_OFFSET(0x61BBD20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_OFFSET UNITYSDK_OFFSET(0x61BAE20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_1_OFFSET UNITYSDK_OFFSET(0x61BB9C0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_2_OFFSET UNITYSDK_OFFSET(0x61BB9F0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_OFFSET UNITYSDK_OFFSET(0x61BAD20)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_1_OFFSET UNITYSDK_OFFSET(0x61BBF80)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_2_OFFSET UNITYSDK_OFFSET(0x61BC940)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_OFFSET UNITYSDK_OFFSET(0x61BBEB0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_ONSEQUENCEMODIFIED_OFFSET UNITYSDK_OFFSET(0x61BABD0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVECALLBACK_1_OFFSET UNITYSDK_OFFSET(0x61BC520)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0x61BC480)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_1_OFFSET UNITYSDK_OFFSET(0x61BCB80)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_2_OFFSET UNITYSDK_OFFSET(0x61BCC80)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_OFFSET UNITYSDK_OFFSET(0x61BC840)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETCALLBACK_1_OFFSET UNITYSDK_OFFSET(0x61BC5B0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETCALLBACK_OFFSET UNITYSDK_OFFSET(0x61BC550)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNAME_OFFSET UNITYSDK_OFFSET(0x61BAC60)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_1_OFFSET UNITYSDK_OFFSET(0x61BCB00)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_2_OFFSET UNITYSDK_OFFSET(0x61BCB30)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_OFFSET UNITYSDK_OFFSET(0x61BC640)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETSHOULDNOTMODIFYREASON_OFFSET UNITYSDK_OFFSET(0x61BABC0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_CAPACITY_OFFSET UNITYSDK_OFFSET(0x61BAAD0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_COUNT_OFFSET UNITYSDK_OFFSET(0x61BAA70)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_ENDEVENT_OFFSET UNITYSDK_OFFSET(0x61BABF0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_NORMALIZEDENDTIME_OFFSET UNITYSDK_OFFSET(0x61BAC00)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_ONEND_OFFSET UNITYSDK_OFFSET(0x61B3400)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_VERSION_OFFSET UNITYSDK_OFFSET(0x61BABB0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_ANIMANCER_ANIMANCEREVENT__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x61BB900)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x61BB960)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x61BAFF0)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x61BB050)
+#define ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x61BAFA0)
+
+namespace Animancer
+{
+	inline static constexpr unsigned int AnimancerEvent_Sequence_TypeDefinitionIndex = 58083;
+
+	class AnimancerEvent_Sequence : public ::System::Object
+	{
+	public:
+		// static const ::System::String* IndexOutOfRangeError; // 0x0
+		// static const ::System::Int32 DefaultCapacity = 0x8; // 0x0
+		::Animancer::AnimancerEvent _EndEvent; // 0x10
+		::Il2CppArray<::System::String*>* _Names; // 0x20
+		::Il2CppArray<::Animancer::AnimancerEvent>* _Events; // 0x28
+		::System::Int32 _Count_k__BackingField; // 0x30
+		::System::Int32 _Version; // 0x34
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::System::Int32 FA172B34FBD2D791)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_1_OFFSET))(this, FA172B34FBD2D791);
+		}
+
+		::System::Void _ctor_2(::Animancer::AnimancerEvent_Sequence* B1D856404709FF2D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Animancer::AnimancerEvent_Sequence*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE__CTOR_2_OFFSET))(this, B1D856404709FF2D);
+		}
+
+		::System::Int32 get_Count()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_COUNT_OFFSET))(this);
+		}
+
+		::System::Void set_Count(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_COUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsEmpty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ISEMPTY_OFFSET))(this);
+		}
+
+		::System::Int32 get_Capacity()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_CAPACITY_OFFSET))(this);
+		}
+
+		::System::Void set_Capacity(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_CAPACITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_Version()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_VERSION_OFFSET))(this);
+		}
+
+		::System::Void set_Version(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_VERSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetShouldNotModifyReason(::System::String* ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETSHOULDNOTMODIFYREASON_OFFSET))(this, ABF0A19B81CAB3C5);
+		}
+
+		::System::Void OnSequenceModified()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ONSEQUENCEMODIFIED_OFFSET))(this);
+		}
+
+		::Animancer::AnimancerEvent get_EndEvent()
+		{
+			return ((::Animancer::AnimancerEvent(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ENDEVENT_OFFSET))(this);
+		}
+
+		::System::Void set_EndEvent(::Animancer::AnimancerEvent E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_ENDEVENT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Action* get_OnEnd()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ONEND_OFFSET))(this);
+		}
+
+		::System::Void set_OnEnd(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_ONEND_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_NormalizedEndTime()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_NORMALIZEDENDTIME_OFFSET))(this);
+		}
+
+		::System::Void set_NormalizedEndTime(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SET_NORMALIZEDENDTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Single GetDefaultNormalizedStartTime(::System::Single F117D6EABE60D695)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETDEFAULTNORMALIZEDSTARTTIME_OFFSET))(F117D6EABE60D695);
+		}
+
+		static ::System::Single GetDefaultNormalizedEndTime(::System::Single F117D6EABE60D695)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETDEFAULTNORMALIZEDENDTIME_OFFSET))(F117D6EABE60D695);
+		}
+
+		::Il2CppArray<::System::String*>*& get_Names()
+		{
+			return ((::Il2CppArray<::System::String*>*&(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_NAMES_OFFSET))(this);
+		}
+
+		::System::String* GetName(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETNAME_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void SetName(::System::Int32 A49D34EC4D431153, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNAME_OFFSET))(this, A49D34EC4D431153, E72BDBB74FF9E4A2);
+		}
+
+		::System::Int32 IndexOf(::System::String* E72BDBB74FF9E4A2, ::System::Int32 B767C25FFE5994C1)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_OFFSET))(this, E72BDBB74FF9E4A2, B767C25FFE5994C1);
+		}
+
+		::System::Int32 IndexOfRequired(::System::String* E72BDBB74FF9E4A2, ::System::Int32 B767C25FFE5994C1)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_OFFSET))(this, E72BDBB74FF9E4A2, B767C25FFE5994C1);
+		}
+
+		::Animancer::AnimancerEvent get_Item(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::Animancer::AnimancerEvent(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ITEM_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::Animancer::AnimancerEvent get_Item_1(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::Animancer::AnimancerEvent(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GET_ITEM_1_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void AssertNormalizedTimes(::Animancer::AnimancerState* E4A1E691C4AF0F81)
+		{
+			return ((::System::Void(*)(::PVOID, ::Animancer::AnimancerState*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTNORMALIZEDTIMES_OFFSET))(this, E4A1E691C4AF0F81);
+		}
+
+		::System::Void AssertNormalizedTimes_1(::Animancer::AnimancerState* E4A1E691C4AF0F81, ::System::Boolean E046AECF45A00018)
+		{
+			return ((::System::Void(*)(::PVOID, ::Animancer::AnimancerState*, ::System::Boolean))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTNORMALIZEDTIMES_1_OFFSET))(this, E4A1E691C4AF0F81, E046AECF45A00018);
+		}
+
+		::System::String* DeepToString(::System::Boolean F54CED2A1C0315B0)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_DEEPTOSTRING_OFFSET))(this, F54CED2A1C0315B0);
+		}
+
+		::Animancer::FastEnumerator_1<::Animancer::AnimancerEvent> GetEnumerator()
+		{
+			return ((::Animancer::FastEnumerator_1<::Animancer::AnimancerEvent>(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::Animancer::AnimancerEvent>* System_Collections_Generic_IEnumerable_Animancer_AnimancerEvent__GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::Animancer::AnimancerEvent>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_ANIMANCER_ANIMANCEREVENT__GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Int32 IndexOf_1(::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_1_OFFSET))(this, F0D21556807370AD);
+		}
+
+		::System::Int32 IndexOfRequired_1(::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_1_OFFSET))(this, F0D21556807370AD);
+		}
+
+		::System::Int32 IndexOf_2(::System::Int32 AB4A41235A15FB58, ::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOF_2_OFFSET))(this, AB4A41235A15FB58, F0D21556807370AD);
+		}
+
+		::System::Int32 IndexOfRequired_2(::System::Int32 AB4A41235A15FB58, ::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INDEXOFREQUIRED_2_OFFSET))(this, AB4A41235A15FB58, F0D21556807370AD);
+		}
+
+		::System::Int32 Add(::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_OFFSET))(this, F0D21556807370AD);
+		}
+
+		::System::Int32 Add_1(::System::Single FD9688540EE13DA6, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Single, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_1_OFFSET))(this, FD9688540EE13DA6, B3D271288425E9AB);
+		}
+
+		::System::Int32 Add_2(::System::Int32 AB4A41235A15FB58, ::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_2_OFFSET))(this, AB4A41235A15FB58, F0D21556807370AD);
+		}
+
+		::System::Int32 Add_3(::System::Int32 AB4A41235A15FB58, ::System::Single FD9688540EE13DA6, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADD_3_OFFSET))(this, AB4A41235A15FB58, FD9688540EE13DA6, B3D271288425E9AB);
+		}
+
+		::System::Void AddRange(::System::Collections::Generic::IEnumerable_1<::Animancer::AnimancerEvent>* E0C6AA9B7072EAAA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::Animancer::AnimancerEvent>*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDRANGE_OFFSET))(this, E0C6AA9B7072EAAA);
+		}
+
+		::System::Void AddCallback(::System::Int32 A49D34EC4D431153, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDCALLBACK_OFFSET))(this, A49D34EC4D431153, B3D271288425E9AB);
+		}
+
+		::System::Void AddCallback_1(::System::String* E72BDBB74FF9E4A2, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDCALLBACK_1_OFFSET))(this, E72BDBB74FF9E4A2, B3D271288425E9AB);
+		}
+
+		::System::Void RemoveCallback(::System::Int32 A49D34EC4D431153, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVECALLBACK_OFFSET))(this, A49D34EC4D431153, B3D271288425E9AB);
+		}
+
+		::System::Void RemoveCallback_1(::System::String* E72BDBB74FF9E4A2, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVECALLBACK_1_OFFSET))(this, E72BDBB74FF9E4A2, B3D271288425E9AB);
+		}
+
+		::System::Void SetCallback(::System::Int32 A49D34EC4D431153, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETCALLBACK_OFFSET))(this, A49D34EC4D431153, B3D271288425E9AB);
+		}
+
+		::System::Void SetCallback_1(::System::String* E72BDBB74FF9E4A2, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETCALLBACK_1_OFFSET))(this, E72BDBB74FF9E4A2, B3D271288425E9AB);
+		}
+
+		static ::System::Void AssertCallbackUniqueness(::System::Action* E17BF21B3E888F2C, ::System::Action* A1999B1F78E7FABA, ::System::String* A729875DF9D84702)
+		{
+			return ((::System::Void(*)(::System::Action*, ::System::Action*, ::System::String*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTCALLBACKUNIQUENESS_OFFSET))(E17BF21B3E888F2C, A1999B1F78E7FABA, A729875DF9D84702);
+		}
+
+		::System::Void AssertEventUniqueness(::System::Int32 A49D34EC4D431153, ::Animancer::AnimancerEvent E2E9912F1CF04FD0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ASSERTEVENTUNIQUENESS_OFFSET))(this, A49D34EC4D431153, E2E9912F1CF04FD0);
+		}
+
+		::System::Int32 SetNormalizedTime(::System::Int32 A49D34EC4D431153, ::System::Single FD9688540EE13DA6)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_OFFSET))(this, A49D34EC4D431153, FD9688540EE13DA6);
+		}
+
+		::System::Int32 SetNormalizedTime_1(::System::String* E72BDBB74FF9E4A2, ::System::Single FD9688540EE13DA6)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_1_OFFSET))(this, E72BDBB74FF9E4A2, FD9688540EE13DA6);
+		}
+
+		::System::Int32 SetNormalizedTime_2(::Animancer::AnimancerEvent F0D21556807370AD, ::System::Single FD9688540EE13DA6)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Animancer::AnimancerEvent, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_SETNORMALIZEDTIME_2_OFFSET))(this, F0D21556807370AD, FD9688540EE13DA6);
+		}
+
+		::System::Int32 Insert(::System::Single FD9688540EE13DA6)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_OFFSET))(this, FD9688540EE13DA6);
+		}
+
+		::System::Int32 Insert_1(::System::Int32 AB4A41235A15FB58, ::System::Single FD9688540EE13DA6)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_1_OFFSET))(this, AB4A41235A15FB58, FD9688540EE13DA6);
+		}
+
+		::System::Void Insert_2(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_INSERT_2_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void Remove(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Boolean Remove_1(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_1_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Boolean Remove_2(::Animancer::AnimancerEvent F0D21556807370AD)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Animancer::AnimancerEvent))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_REMOVE_2_OFFSET))(this, F0D21556807370AD);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_CLEAR_OFFSET))(this);
+		}
+
+		::System::Void CopyFrom(::Animancer::AnimancerEvent_Sequence* B1D856404709FF2D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Animancer::AnimancerEvent_Sequence*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_COPYFROM_OFFSET))(this, B1D856404709FF2D);
+		}
+
+		::System::Void AddAllEvents(::UnityEngine::AnimationClip* B095E5BE2616F02A)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::AnimationClip*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_ADDALLEVENTS_OFFSET))(this, B095E5BE2616F02A);
+		}
+
+		::System::Void CopyTo(::Il2CppArray<::Animancer::AnimancerEvent>* E59ACB20668AB767, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::Animancer::AnimancerEvent>*, ::System::Int32))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_COPYTO_OFFSET))(this, E59ACB20668AB767, A49D34EC4D431153);
+		}
+
+		::System::Boolean ContentsAreEqual(::Animancer::AnimancerEvent_Sequence* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Animancer::AnimancerEvent_Sequence*))((::PBYTE)hIl2Cpp + ANIMANCER_ANIMANCEREVENT_SEQUENCE_CONTENTSAREEQUAL_OFFSET))(this, EA7DFFDE8620248D);
+		}
+	};
+}

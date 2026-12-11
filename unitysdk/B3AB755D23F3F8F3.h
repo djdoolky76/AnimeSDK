@@ -1,0 +1,91 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/LogicComponent.h"
+#include "unitysdk/miHoYo/HYG/Entities/PBDAnimState.h"
+#include "unitysdk/FB606731043CA770.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class A31361E991C8D372;
+class E31C34B8ADEC0F8A;
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class PBDDeformer; }
+
+#define B3AB755D23F3F8F3_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xD33FA60)
+#define B3AB755D23F3F8F3_A2849E2D383021B1_OFFSET UNITYSDK_OFFSET(0xD33FB80)
+#define B3AB755D23F3F8F3_A7A031BBA41D475F_OFFSET UNITYSDK_OFFSET(0xD340B60)
+#define B3AB755D23F3F8F3_AAC00C2A1D109E9D_OFFSET UNITYSDK_OFFSET(0xD33FA70)
+#define B3AB755D23F3F8F3_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xD340B50)
+#define B3AB755D23F3F8F3_E6323C11CF65F6D0_OFFSET UNITYSDK_OFFSET(0xD340150)
+#define B3AB755D23F3F8F3_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xD3406F0)
+#define B3AB755D23F3F8F3_F30BD929B078F11C_OFFSET UNITYSDK_OFFSET(0xD33F4A0)
+#define B3AB755D23F3F8F3_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xD3403B0)
+#define B3AB755D23F3F8F3_FF5EBB5A8938F564_OFFSET UNITYSDK_OFFSET(0xD3409E0)
+#define B3AB755D23F3F8F3__CTOR_OFFSET UNITYSDK_OFFSET(0xD340310)
+
+inline static constexpr unsigned int B3AB755D23F3F8F3_TypeDefinitionIndex = 18131;
+
+class B3AB755D23F3F8F3 : public ::miHoYo::HYG::Entities::LogicComponent
+{
+public:
+	::Il2CppArray<::UnityEngine::PBDDeformer*>* E4BF129653BEB98E; // 0x58
+	::A31361E991C8D372* BBE642633BCCD547; // 0x60
+	::System::Collections::Generic::HashSet_1<::System::UInt64>* A4D52E2417C175E1; // 0x68
+	::System::Collections::Generic::List_1<::E31C34B8ADEC0F8A*>* B90641B366695585; // 0x70
+	::System::Boolean BC8C4066EB3B6DF4; // 0x78
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F30BD929B078F11C(::miHoYo::HYG::Entities::Entity A729875DF9D84702)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_F30BD929B078F11C_OFFSET))(this, A729875DF9D84702);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void AAC00C2A1D109E9D(::miHoYo::HYG::Entities::PBDAnimState A0BD961903872E64, ::miHoYo::HYG::Entities::Entity FEE59A65098D5CD1)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::PBDAnimState, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_AAC00C2A1D109E9D_OFFSET))(this, A0BD961903872E64, FEE59A65098D5CD1);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void A2849E2D383021B1(::miHoYo::HYG::Entities::Entity A729875DF9D84702)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_A2849E2D383021B1_OFFSET))(this, A729875DF9D84702);
+	}
+
+	::System::Void E6323C11CF65F6D0(::miHoYo::HYG::Entities::PBDAnimState A0BD961903872E64)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::PBDAnimState))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_E6323C11CF65F6D0_OFFSET))(this, A0BD961903872E64);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void FF5EBB5A8938F564(::FB606731043CA770 E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::FB606731043CA770))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_FF5EBB5A8938F564_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void A7A031BBA41D475F(::FB606731043CA770 E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::FB606731043CA770))((::PBYTE)hIl2Cpp + B3AB755D23F3F8F3_A7A031BBA41D475F_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

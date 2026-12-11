@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+
+#define A5874BC84C139BFB_A0725F718D47907C_OFFSET UNITYSDK_OFFSET(0xC4257F0)
+#define A5874BC84C139BFB_A5F1AB717EA3AF57_1_OFFSET UNITYSDK_OFFSET(0xC425770)
+#define A5874BC84C139BFB_A5F1AB717EA3AF57_OFFSET UNITYSDK_OFFSET(0xC425750)
+#define A5874BC84C139BFB__CTOR_OFFSET UNITYSDK_OFFSET(0xC4257E0)
+
+inline static constexpr unsigned int A5874BC84C139BFB_TypeDefinitionIndex = 12880;
+
+struct alignas(4) A5874BC84C139BFB
+{
+	::System::Int32 BC7AE3AB39DC83C1; // 0x10
+	::System::Int32 AADBDE54DCCA9680; // 0x14
+	::System::Int32 F703E86281E0FBC7; // 0x18
+
+	::System::Void _ctor(::System::Int32 B6E1F3CAE3CB05DC, ::System::Int32 B980A14F24B7552C, ::System::Int32 B64C64DA8E911B76)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + A5874BC84C139BFB__CTOR_OFFSET))(this, B6E1F3CAE3CB05DC, B980A14F24B7552C, B64C64DA8E911B76);
+	}
+
+	/*
+	::System::Boolean A5F1AB717EA3AF57(::A5874BC84C139BFB EA7DFFDE8620248D)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::A5874BC84C139BFB))((::PBYTE)hIl2Cpp + A5874BC84C139BFB_A5F1AB717EA3AF57_OFFSET))(this, EA7DFFDE8620248D);
+	}
+	*/
+
+	::System::Boolean A5F1AB717EA3AF57_1(::System::Object* E6305A864FEE47A4)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + A5874BC84C139BFB_A5F1AB717EA3AF57_1_OFFSET))(this, E6305A864FEE47A4);
+	}
+
+	::System::Int32 A0725F718D47907C()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + A5874BC84C139BFB_A0725F718D47907C_OFFSET))(this);
+	}
+};

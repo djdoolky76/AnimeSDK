@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MS/Internal/Xml/XPath/AstNode.h"
+#include "unitysdk/MS/Internal/Xml/XPath/AstNode_AstType.h"
+#include "unitysdk/System/Xml/XPath/XPathResultType.h"
+
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MS_INTERNAL_XML_XPATH_OPERAND_GET_RETURNTYPE_OFFSET UNITYSDK_OFFSET(0x14884890)
+#define MS_INTERNAL_XML_XPATH_OPERAND_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x14884870)
+#define MS_INTERNAL_XML_XPATH_OPERAND__CTOR_1_OFFSET UNITYSDK_OFFSET(0x148848A0)
+#define MS_INTERNAL_XML_XPATH_OPERAND__CTOR_OFFSET UNITYSDK_OFFSET(0x14884880)
+
+namespace MS::Internal::Xml::XPath
+{
+	inline static constexpr unsigned int Operand_TypeDefinitionIndex = 50830;
+
+	class Operand : public ::MS::Internal::Xml::XPath::AstNode
+	{
+	public:
+		::System::Object* _val; // 0x10
+		::System::Xml::XPath::XPathResultType _type; // 0x18
+
+		::System::Void _ctor(::System::String* B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MS_INTERNAL_XML_XPATH_OPERAND__CTOR_OFFSET))(this, B46EDD121193FFAE);
+		}
+
+		::System::Void _ctor_1(::System::Double B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + MS_INTERNAL_XML_XPATH_OPERAND__CTOR_1_OFFSET))(this, B46EDD121193FFAE);
+		}
+
+		::MS::Internal::Xml::XPath::AstNode_AstType get_Type()
+		{
+			return ((::MS::Internal::Xml::XPath::AstNode_AstType(*)(::PVOID))((::PBYTE)hIl2Cpp + MS_INTERNAL_XML_XPATH_OPERAND_GET_TYPE_OFFSET))(this);
+		}
+
+		::System::Xml::XPath::XPathResultType get_ReturnType()
+		{
+			return ((::System::Xml::XPath::XPathResultType(*)(::PVOID))((::PBYTE)hIl2Cpp + MS_INTERNAL_XML_XPATH_OPERAND_GET_RETURNTYPE_OFFSET))(this);
+		}
+	};
+}

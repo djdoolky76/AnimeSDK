@@ -1,0 +1,310 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceResponse.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class ChecksumType; }
+namespace Amazon::S3 { class RequestCharged; }
+namespace Amazon::S3 { class ServerSideEncryptionCustomerMethod; }
+namespace Amazon::S3 { class ServerSideEncryptionMethod; }
+namespace Amazon::S3::Model { class Expiration; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_BUCKETKEYENABLED_OFFSET UNITYSDK_OFFSET(0xD720890)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD7208F0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD720AD0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD720C70)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD720980)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD7208A0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMTYPE_OFFSET UNITYSDK_OFFSET(0xD720C10)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_ETAG_OFFSET UNITYSDK_OFFSET(0xD720950)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_EXPIRATION_OFFSET UNITYSDK_OFFSET(0xD720900)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_LASTMODIFIED_OFFSET UNITYSDK_OFFSET(0xD720AE0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD7208B0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD720BA0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD720C00)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEENCRYPTIONCONTEXT_OFFSET UNITYSDK_OFFSET(0xD720C90)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD720A80)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONMETHOD_OFFSET UNITYSDK_OFFSET(0xD720C80)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SOURCEVERSIONID_OFFSET UNITYSDK_OFFSET(0xD720C40)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD720A90)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETBUCKETKEYENABLED_OFFSET UNITYSDK_OFFSET(0xD720970)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD720C20)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD720AA0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD720A50)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD720990)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD720BD0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMTYPE_OFFSET UNITYSDK_OFFSET(0xD720AF0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETREQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD7209A0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_BUCKETKEYENABLED_OFFSET UNITYSDK_OFFSET(0xD720BF0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC32C_OFFSET UNITYSDK_OFFSET(0xD720AC0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC32_OFFSET UNITYSDK_OFFSET(0xD720910)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC64NVME_OFFSET UNITYSDK_OFFSET(0xD720930)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMSHA1_OFFSET UNITYSDK_OFFSET(0xD7208D0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMSHA256_OFFSET UNITYSDK_OFFSET(0xD720940)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMTYPE_OFFSET UNITYSDK_OFFSET(0xD7208E0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_ETAG_OFFSET UNITYSDK_OFFSET(0xD720A70)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_EXPIRATION_OFFSET UNITYSDK_OFFSET(0xD720A60)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_LASTMODIFIED_OFFSET UNITYSDK_OFFSET(0xD720BB0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD720C30)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD720C50)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD720960)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEENCRYPTIONCONTEXT_OFFSET UNITYSDK_OFFSET(0xD720BC0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD720920)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONMETHOD_OFFSET UNITYSDK_OFFSET(0xD720C60)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SOURCEVERSIONID_OFFSET UNITYSDK_OFFSET(0xD720BE0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD720AB0)
+#define AMAZON_S3_MODEL_COPYOBJECTRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0xD7208C0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int CopyObjectResponse_TypeDefinitionIndex = 53404;
+
+	class CopyObjectResponse : public ::Amazon::Runtime::AmazonWebServiceResponse
+	{
+	public:
+		::System::String* _checksumCRC32C; // 0x28
+		::System::String* eTag; // 0x30
+		::System::String* versionId; // 0x38
+		::Amazon::S3::ChecksumType* checksumType; // 0x40
+		::System::String* _checksumSHA256; // 0x48
+		::System::String* _checksumCRC64NVME; // 0x50
+		::System::String* _checksumCRC32; // 0x58
+		::Amazon::S3::Model::Expiration* expiration; // 0x60
+		::System::String* srcVersionId; // 0x68
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* serverSideCustomerEncryption; // 0x70
+		::System::String* serverSideEncryptionKeyManagementServiceKeyId; // 0x78
+		::Amazon::S3::RequestCharged* requestCharged; // 0x80
+		::System::String* _checksumSHA1; // 0x88
+		::System::String* lastModified; // 0x90
+		::System::String* serverSideEncryptionKeyManagementServiceEncryptionContext; // 0x98
+		::System::String* serverSideEncryptionCustomerProvidedKeyMD5; // 0xA0
+		::Amazon::S3::ServerSideEncryptionMethod* serverSideEncryption; // 0xA8
+		::System::Nullable_1<::System::Boolean> bucketKeyEnabled; // 0xB0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_BucketKeyEnabled()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_BUCKETKEYENABLED_OFFSET))(this);
+		}
+
+		::System::String* get_ChecksumSHA256()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMSHA256_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestCharged* get_RequestCharged()
+		{
+			return ((::Amazon::S3::RequestCharged*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_REQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumSHA1(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMSHA1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumType(::Amazon::S3::ChecksumType* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumType*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMTYPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ChecksumCRC32C()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC32C_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::Expiration* get_Expiration()
+		{
+			return ((::Amazon::S3::Model::Expiration*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_EXPIRATION_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumCRC32(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC32_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionKeyManagementServiceKeyId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumCRC64NVME(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC64NVME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumSHA256(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMSHA256_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ETag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_ETAG_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKeyMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetBucketKeyEnabled()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETBUCKETKEYENABLED_OFFSET))(this);
+		}
+
+		::System::String* get_ChecksumSHA1()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMSHA1_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumSHA1()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMSHA1_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetRequestCharged()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETREQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC64NVME()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC64NVME_OFFSET))(this);
+		}
+
+		::System::Void set_Expiration(::Amazon::S3::Model::Expiration* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::Expiration*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_EXPIRATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ETag(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_ETAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ServerSideEncryptionKeyManagementServiceKeyId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC32()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC32_OFFSET))(this);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumCRC32C(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_CHECKSUMCRC32C_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ChecksumCRC32()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC32_OFFSET))(this);
+		}
+
+		::System::String* get_LastModified()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_LASTMODIFIED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumType()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMTYPE_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* get_ServerSideEncryptionCustomerMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionCustomerMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Void set_LastModified(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_LASTMODIFIED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionKeyManagementServiceEncryptionContext(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEENCRYPTIONCONTEXT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetChecksumSHA256()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMSHA256_OFFSET))(this);
+		}
+
+		::System::Void set_SourceVersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SOURCEVERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BucketKeyEnabled(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_BUCKETKEYENABLED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumType* get_ChecksumType()
+		{
+			return ((::Amazon::S3::ChecksumType*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksumCRC32C()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_ISSETCHECKSUMCRC32C_OFFSET))(this);
+		}
+
+		::System::Void set_RequestCharged(::Amazon::S3::RequestCharged* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestCharged*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_REQUESTCHARGED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_SourceVersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SOURCEVERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerMethod(::Amazon::S3::ServerSideEncryptionCustomerMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionCustomerMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionMethod(::Amazon::S3::ServerSideEncryptionMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_SET_SERVERSIDEENCRYPTIONMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ChecksumCRC64NVME()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_CHECKSUMCRC64NVME_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionMethod* get_ServerSideEncryptionMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONMETHOD_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionKeyManagementServiceEncryptionContext()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYOBJECTRESPONSE_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEENCRYPTIONCONTEXT_OFFSET))(this);
+		}
+	};
+}

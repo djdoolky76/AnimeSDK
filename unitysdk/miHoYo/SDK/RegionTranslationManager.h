@@ -1,0 +1,136 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK { class JSONObject; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections { class IEnumerator; }
+
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETREGIONNAME_OFFSET UNITYSDK_OFFSET(0x13EF28D0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONSTRINGFROMASSET_OFFSET UNITYSDK_OFFSET(0x13F16880)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONSTRINGFROMSTORAGE_OFFSET UNITYSDK_OFFSET(0x13F150A0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONVERSIONFROMSTORAGE_OFFSET UNITYSDK_OFFSET(0x13F16110)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_LOADLOCALTRANSLATION_OFFSET UNITYSDK_OFFSET(0x13F15310)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_LOADREMOTETRANSLATION_OFFSET UNITYSDK_OFFSET(0x13F15460)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTETRANSLATIONRESPONSE_OFFSET UNITYSDK_OFFSET(0x13F15890)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTETRANSLATIONTIMEOUT_OFFSET UNITYSDK_OFFSET(0x13F160B0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTEVERSIONTIMEOUT_OFFSET UNITYSDK_OFFSET(0x13F15880)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTEVERSION_OFFSET UNITYSDK_OFFSET(0x13F163B0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_PARSETRANSLATION_OFFSET UNITYSDK_OFFSET(0x13F15C30)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_REQUESTREMOTETRANSLATION_OFFSET UNITYSDK_OFFSET(0x13F16810)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_REQUESTREMOTEVERSION_OFFSET UNITYSDK_OFFSET(0x13F160C0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_SAVETRANSLATIONSTRINGTOSTORAGE_OFFSET UNITYSDK_OFFSET(0x13F155E0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_SAVETRANSLATIONVERSIONTOSTORAGE_OFFSET UNITYSDK_OFFSET(0x13F15E60)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER_UPDATETRANSLATION_OFFSET UNITYSDK_OFFSET(0x13F152B0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13F168F0)
+#define MIHOYO_SDK_REGIONTRANSLATIONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x13F157F0)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int RegionTranslationManager_TypeDefinitionIndex = 44331;
+
+	class RegionTranslationManager : public ::System::Object
+	{
+	public:
+		static ::MiHoYo::SDK::RegionTranslationManager** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::RegionTranslationManager**)Il2CppClass::FromTypeDefinitionIndex(RegionTranslationManager_TypeDefinitionIndex)->GetStaticField(0x236B8, 2);
+		}
+		// static const ::System::String* REGION_TRANSLATION_VERSION; // 0x0
+		// static const ::System::String* REGION_TRANSLATION_FILE; // 0x0
+		::MiHoYo::SDK::JSONObject* regionNameTable; // 0x10
+		::System::Boolean remoteRequestPending; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER__CCTOR_OFFSET))();
+		}
+
+		::System::String* GetTranslationStringFromStorage(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONSTRINGFROMSTORAGE_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::System::Void UpdateTranslation(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_UPDATETRANSLATION_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::System::Void SaveTranslationStringToStorage(::System::String* E724B34E9A49C942, ::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_SAVETRANSLATIONSTRINGTOSTORAGE_OFFSET))(this, E724B34E9A49C942, F4D425C4C953716C);
+		}
+
+		::System::Void OnGetRemoteVersionTimeOut()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTEVERSIONTIMEOUT_OFFSET))(this);
+		}
+
+		::System::String* GetRegionName(::System::String* A315CCB7B9A70099)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETREGIONNAME_OFFSET))(this, A315CCB7B9A70099);
+		}
+
+		::System::Void OnGetRemoteTranslationResponse(::System::String* EE796DED5AB247FA, ::System::String* F4D425C4C953716C, ::System::Int32 BA5D5CDA73A672EC)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTETRANSLATIONRESPONSE_OFFSET))(this, EE796DED5AB247FA, F4D425C4C953716C, BA5D5CDA73A672EC);
+		}
+
+		::System::Void OnGetRemoteTranslationTimeOut()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTETRANSLATIONTIMEOUT_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* RequestRemoteVersion(::System::Action_1<::System::String*>* B3D271288425E9AB, ::System::Action* B374C908D10A858A)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Action_1<::System::String*>*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_REQUESTREMOTEVERSION_OFFSET))(this, B3D271288425E9AB, B374C908D10A858A);
+		}
+
+		::System::Int32 GetTranslationVersionFromStorage(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONVERSIONFROMSTORAGE_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::System::Void SaveTranslationVersionToStorage(::System::Int32 BA5D5CDA73A672EC, ::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_SAVETRANSLATIONVERSIONTOSTORAGE_OFFSET))(this, BA5D5CDA73A672EC, F4D425C4C953716C);
+		}
+
+		::System::Void OnGetRemoteVersion(::System::String* EE796DED5AB247FA, ::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_ONGETREMOTEVERSION_OFFSET))(this, EE796DED5AB247FA, F4D425C4C953716C);
+		}
+
+		::System::Void LoadRemoteTranslation(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_LOADREMOTETRANSLATION_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::System::Void LoadLocalTranslation(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_LOADLOCALTRANSLATION_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::System::String* GetTranslationStringFromAsset(::System::String* F4D425C4C953716C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_GETTRANSLATIONSTRINGFROMASSET_OFFSET))(this, F4D425C4C953716C);
+		}
+
+		::MiHoYo::SDK::JSONObject* ParseTranslation(::System::String* E724B34E9A49C942)
+		{
+			return ((::MiHoYo::SDK::JSONObject*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_PARSETRANSLATION_OFFSET))(this, E724B34E9A49C942);
+		}
+
+		::System::Collections::IEnumerator* RequestRemoteTranslation(::System::String* F4D425C4C953716C, ::System::Action_1<::System::String*>* B3D271288425E9AB, ::System::Action* B374C908D10A858A)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_REGIONTRANSLATIONMANAGER_REQUESTREMOTETRANSLATION_OFFSET))(this, F4D425C4C953716C, B3D271288425E9AB, B374C908D10A858A);
+		}
+	};
+}

@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace System { class String; }
+namespace UnityEngine::UIElements { class IPointerEvent; }
+
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_GETPOOLED_OFFSET UNITYSDK_OFFSET(0x15303520)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_INIT_OFFSET UNITYSDK_OFFSET(0x15303590)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_LOCALINIT_OFFSET UNITYSDK_OFFSET(0x15303580)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_SET_LINKID_OFFSET UNITYSDK_OFFSET(0x15303670)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_SET_LINKTEXT_OFFSET UNITYSDK_OFFSET(0x15303740)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x15303680)
+#define UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x15303630)
+
+namespace UnityEngine::UIElements::Experimental
+{
+	inline static constexpr unsigned int PointerMoveLinkTagEvent_TypeDefinitionIndex = 49427;
+
+	class PointerMoveLinkTagEvent
+	{
+	public:
+		::System::String* _linkID_k__BackingField; // 0x110
+		::System::String* _linkText_k__BackingField; // 0x118
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT__CCTOR_OFFSET))();
+		}
+
+		static ::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent* GetPooled(::UnityEngine::UIElements::IPointerEvent* E69733F733EB6B08, ::System::String* A32E5DEC2102B775, ::System::String* E716DDD3B140BB2E)
+		{
+			return ((::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent*(*)(::UnityEngine::UIElements::IPointerEvent*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_GETPOOLED_OFFSET))(E69733F733EB6B08, A32E5DEC2102B775, E716DDD3B140BB2E);
+		}
+
+		::System::Void LocalInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_LOCALINIT_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_INIT_OFFSET))(this);
+		}
+
+		::System::Void set_linkID(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_SET_LINKID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_linkText(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_EXPERIMENTAL_POINTERMOVELINKTAGEVENT_SET_LINKTEXT_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

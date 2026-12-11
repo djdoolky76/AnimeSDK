@@ -1,0 +1,275 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x7F94480)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x7F94670)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CLEAR_OFFSET UNITYSDK_OFFSET(0x7F94310)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CLONE_OFFSET UNITYSDK_OFFSET(0x7F95D20)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x7F960C0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x7F940D0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F95410)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x7F95B00)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0x7F95EA0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_GADGETSTATE_OFFSET UNITYSDK_OFFSET(0x7F94470)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ITEMID_OFFSET UNITYSDK_OFFSET(0x7F948E0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x7F94550)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSX_OFFSET UNITYSDK_OFFSET(0x7F95EB0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSY_OFFSET UNITYSDK_OFFSET(0x7F95D10)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSZ_OFFSET UNITYSDK_OFFSET(0x7F95420)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTX_OFFSET UNITYSDK_OFFSET(0x7F95D00)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTY_OFFSET UNITYSDK_OFFSET(0x7F953F0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTZ_OFFSET UNITYSDK_OFFSET(0x7F94540)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x7F95930)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x7F948F0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_ONCLONE_OFFSET UNITYSDK_OFFSET(0x7F95430)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x7F94590)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x7F95EC0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x7F94A50)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x7F95C20)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_EDITORGUID_OFFSET UNITYSDK_OFFSET(0x7F94A40)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_GADGETSTATE_OFFSET UNITYSDK_OFFSET(0x7F95400)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ITEMID_OFFSET UNITYSDK_OFFSET(0x7F953E0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSX_OFFSET UNITYSDK_OFFSET(0x7F95550)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSY_OFFSET UNITYSDK_OFFSET(0x7F94530)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSZ_OFFSET UNITYSDK_OFFSET(0x7F94450)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTX_OFFSET UNITYSDK_OFFSET(0x7F94460)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTY_OFFSET UNITYSDK_OFFSET(0x7F95850)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTZ_OFFSET UNITYSDK_OFFSET(0x7F953D0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7F95620)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_WRITETO_OFFSET UNITYSDK_OFFSET(0x7F956D0)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CCTOR_OFFSET UNITYSDK_OFFSET(0x7F95860)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7F95600)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x7F95570)
+#define HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7F95560)
+
+namespace HYGProtoTool
+{
+	inline static constexpr unsigned int CreateEntityByGalaxyParam_TypeDefinitionIndex = 40053;
+
+	class CreateEntityByGalaxyParam : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(CreateEntityByGalaxyParam_TypeDefinitionIndex)->GetStaticField(0x15890, 2);
+		}
+		::System::UInt32 itemId_; // 0x20
+		::System::UInt32 editorGuid_; // 0x24
+		::System::Single posX_; // 0x28
+		::System::Single rotX_; // 0x2C
+		::System::Single rotZ_; // 0x30
+		::System::Int32 gadgetState_; // 0x34
+		::System::Single posY_; // 0x38
+		::System::Single posZ_; // 0x3C
+		::System::Single rotY_; // 0x40
+
+		::System::Void _ctor(::HYGProtoTool::CreateEntityByGalaxyParam* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxyParam*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::CreateEntityByGalaxyParam* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxyParam*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_PosZ(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSZ_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RotX(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_GadgetState()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_GADGETSTATE_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_PosY(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_RotZ()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTZ_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_PARSER_OFFSET))();
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::CreateEntityByGalaxyParam*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::CreateEntityByGalaxyParam*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ItemId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ITEMID_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::CreateEntityByGalaxyParam* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxyParam*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_EditorGuid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_EDITORGUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_RotZ(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTZ_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ItemId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ITEMID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_RotY()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTY_OFFSET))(this);
+		}
+
+		::System::Void set_GadgetState(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_GADGETSTATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::CreateEntityByGalaxyParam* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxyParam*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Single get_PosZ()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSZ_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::CreateEntityByGalaxyParam*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::CreateEntityByGalaxyParam*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void set_PosX(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_POSX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_RotY(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_SET_ROTY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Single get_RotX()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_ROTX_OFFSET))(this);
+		}
+
+		::System::Single get_PosY()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::CreateEntityByGalaxyParam* Clone()
+		{
+			return ((::HYGProtoTool::CreateEntityByGalaxyParam*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CLONE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_EditorGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_EDITORGUID_OFFSET))(this);
+		}
+
+		::System::Single get_PosX()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_GET_POSX_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::HYGProtoTool::CreateEntityByGalaxyParam* CreateInstance()
+		{
+			return ((::HYGProtoTool::CreateEntityByGalaxyParam*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CREATEENTITYBYGALAXYPARAM_CREATEINSTANCE_OFFSET))();
+		}
+	};
+}

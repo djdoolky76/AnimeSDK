@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraSphereCenterType.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_GET_EDITCAMERASTATEONLY_OFFSET UNITYSDK_OFFSET(0x8596FF0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8597010)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0x8597320)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0x8597120)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER__CTOR_OFFSET UNITYSDK_OFFSET(0x8597110)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8597520)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0x8597310)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0x8597000)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraSphereCenter_TypeDefinitionIndex = 57;
+
+	class HYGCameraSphereCenter : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		::miHoYo::HYG::HYGCamera::HYGCameraSphereCenterType type; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_EditCameraStateOnly()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_GET_EDITCAMERASTATEONLY_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERASPHERECENTER___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

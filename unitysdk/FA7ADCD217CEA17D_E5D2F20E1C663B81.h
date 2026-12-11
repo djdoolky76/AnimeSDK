@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+#include "unitysdk/miHoYo/HYG/Entities/EyeUVControlMode.h"
+
+namespace System { class Object; }
+
+#define FA7ADCD217CEA17D_E5D2F20E1C663B81_A77371763A0E26C5_OFFSET UNITYSDK_OFFSET(0xB610650)
+#define FA7ADCD217CEA17D_E5D2F20E1C663B81_B5DD76581A6FC103_OFFSET UNITYSDK_OFFSET(0xB614760)
+#define FA7ADCD217CEA17D_E5D2F20E1C663B81_E9704F0AE7A959E9_OFFSET UNITYSDK_OFFSET(0xB60E020)
+#define FA7ADCD217CEA17D_E5D2F20E1C663B81_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xB60CB00)
+#define FA7ADCD217CEA17D_E5D2F20E1C663B81_F4151546E71CE08E_OFFSET UNITYSDK_OFFSET(0xB60DCF0)
+
+inline static constexpr unsigned int FA7ADCD217CEA17D_E5D2F20E1C663B81_TypeDefinitionIndex = 8214;
+
+struct alignas(8) FA7ADCD217CEA17D_E5D2F20E1C663B81
+{
+	::System::Boolean A28AE8E25EF04884; // 0x10
+	::System::Boolean A53E396062A6C155; // 0x11
+	::System::Byte _padding0[0x6];
+	::System::Object* FF234AD3F764F6AB; // 0x18
+	::miHoYo::HYG::Entities::EyeUVControlMode AD0883B4E44D676B; // 0x20
+	::UnityEngine::Vector4 BE821AEA28752116; // 0x24
+	::UnityEngine::Vector4 A729875DF9D84702; // 0x34
+	::System::Single E5287A500EB71D9D; // 0x44
+	::System::Single AFD5C6E23FE127FA; // 0x48
+
+	::System::Boolean A77371763A0E26C5()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FA7ADCD217CEA17D_E5D2F20E1C663B81_A77371763A0E26C5_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector4 F4151546E71CE08E(::UnityEngine::Vector4 B67DE44D9F9E4F19)
+	{
+		return ((::UnityEngine::Vector4(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + FA7ADCD217CEA17D_E5D2F20E1C663B81_F4151546E71CE08E_OFFSET))(this, B67DE44D9F9E4F19);
+	}
+
+	::System::Void B5DD76581A6FC103(::System::Object* B57A48BA7F25F541, ::UnityEngine::Vector4 E195662459BB85EA, ::miHoYo::HYG::Entities::EyeUVControlMode FCD91AD83B0DE78D, ::System::Single F211BF0DE0924152, ::UnityEngine::Vector4 E8EE855F8FC58C4C, ::UnityEngine::Vector4 B67DE44D9F9E4F19)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Object*, ::UnityEngine::Vector4, ::miHoYo::HYG::Entities::EyeUVControlMode, ::System::Single, ::UnityEngine::Vector4, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + FA7ADCD217CEA17D_E5D2F20E1C663B81_B5DD76581A6FC103_OFFSET))(this, B57A48BA7F25F541, E195662459BB85EA, FCD91AD83B0DE78D, F211BF0DE0924152, E8EE855F8FC58C4C, B67DE44D9F9E4F19);
+	}
+
+	::System::Boolean E9704F0AE7A959E9(::System::Object* B57A48BA7F25F541, ::System::Single F211BF0DE0924152, ::UnityEngine::Vector4 E8EE855F8FC58C4C, ::UnityEngine::Vector4 B67DE44D9F9E4F19)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*, ::System::Single, ::UnityEngine::Vector4, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + FA7ADCD217CEA17D_E5D2F20E1C663B81_E9704F0AE7A959E9_OFFSET))(this, B57A48BA7F25F541, F211BF0DE0924152, E8EE855F8FC58C4C, B67DE44D9F9E4F19);
+	}
+
+	::System::Boolean F2C50CDCC4F7DA5B(::System::Single E137857F053F828C)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + FA7ADCD217CEA17D_E5D2F20E1C663B81_F2C50CDCC4F7DA5B_OFFSET))(this, E137857F053F828C);
+	}
+};

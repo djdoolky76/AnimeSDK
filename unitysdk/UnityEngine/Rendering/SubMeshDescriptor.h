@@ -1,0 +1,120 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Bounds.h"
+#include "unitysdk/UnityEngine/MeshTopology.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_BASEVERTEX_OFFSET UNITYSDK_OFFSET(0x150660A0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_BOUNDS_OFFSET UNITYSDK_OFFSET(0x150664A0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_FIRSTVERTEX_OFFSET UNITYSDK_OFFSET(0x15066100)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_INDEXCOUNT_OFFSET UNITYSDK_OFFSET(0x150660F0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_INDEXSTART_OFFSET UNITYSDK_OFFSET(0x15066500)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_TOPOLOGY_OFFSET UNITYSDK_OFFSET(0x150660C0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_VERTEXCOUNT_OFFSET UNITYSDK_OFFSET(0x15066490)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_BASEVERTEX_OFFSET UNITYSDK_OFFSET(0x15066090)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_BOUNDS_OFFSET UNITYSDK_OFFSET(0x150664F0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_FIRSTVERTEX_OFFSET UNITYSDK_OFFSET(0x15066080)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_INDEXCOUNT_OFFSET UNITYSDK_OFFSET(0x150660D0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_INDEXSTART_OFFSET UNITYSDK_OFFSET(0x150660E0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_TOPOLOGY_OFFSET UNITYSDK_OFFSET(0x150660B0)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_VERTEXCOUNT_OFFSET UNITYSDK_OFFSET(0x15066110)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x15066120)
+#define UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x150664C0)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int SubMeshDescriptor_TypeDefinitionIndex = 52326;
+
+	struct alignas(4) SubMeshDescriptor
+	{
+		::UnityEngine::Bounds _bounds_k__BackingField; // 0x10
+		::UnityEngine::MeshTopology _topology_k__BackingField; // 0x28
+		::System::Int32 _indexStart_k__BackingField; // 0x2C
+		::System::Int32 _indexCount_k__BackingField; // 0x30
+		::System::Int32 _baseVertex_k__BackingField; // 0x34
+		::System::Int32 _firstVertex_k__BackingField; // 0x38
+		::System::Int32 _vertexCount_k__BackingField; // 0x3C
+
+		::System::Void _ctor(::System::Int32 E878DF350D3EEE90, ::System::Int32 BBC74B5BEEC3F16D, ::UnityEngine::MeshTopology ACF52B8C7CB33C33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::MeshTopology))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR__CTOR_OFFSET))(this, E878DF350D3EEE90, BBC74B5BEEC3F16D, ACF52B8C7CB33C33);
+		}
+
+		::System::Void set_firstVertex(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_FIRSTVERTEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_baseVertex(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_BASEVERTEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_baseVertex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_BASEVERTEX_OFFSET))(this);
+		}
+
+		::System::Void set_topology(::UnityEngine::MeshTopology E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MeshTopology))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_TOPOLOGY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::MeshTopology get_topology()
+		{
+			return ((::UnityEngine::MeshTopology(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_TOPOLOGY_OFFSET))(this);
+		}
+
+		::System::Void set_indexCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_INDEXCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_indexStart(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_INDEXSTART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_indexCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_INDEXCOUNT_OFFSET))(this);
+		}
+
+		::System::Int32 get_firstVertex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_FIRSTVERTEX_OFFSET))(this);
+		}
+
+		::System::Void set_vertexCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_VERTEXCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Int32 get_vertexCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_VERTEXCOUNT_OFFSET))(this);
+		}
+
+		::UnityEngine::Bounds get_bounds()
+		{
+			return ((::UnityEngine::Bounds(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_BOUNDS_OFFSET))(this);
+		}
+
+		::System::Void set_bounds(::UnityEngine::Bounds E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Bounds))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_SET_BOUNDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_indexStart()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_SUBMESHDESCRIPTOR_GET_INDEXSTART_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace UnityEngine { class Transform; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_ENTERTPSAREASELECTPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x996E5E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_EXITTPSAREASELECTPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x996E950)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_ISTOPFURNITURE_OFFSET UNITYSDK_OFFSET(0x996EE30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_OPENFURNITUREPUTUI_OFFSET UNITYSDK_OFFSET(0x996F210)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_PROCESSSTOPBEHAVIOUR_OFFSET UNITYSDK_OFFSET(0x996EFE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_SNAPYAWTOFOURDIR_OFFSET UNITYSDK_OFFSET(0x996EBC0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_AreaSelect_TypeDefinitionIndex = 22121;
+
+	class GameplayUtilities_AreaSelect : public ::System::Object
+	{
+	public:
+		static ::System::Void EnterTpsAreaSelectPreviewMode(::System::UInt64 FDA4F6F068807BFD, ::UnityEngine::Transform* A729875DF9D84702)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_ENTERTPSAREASELECTPREVIEWMODE_OFFSET))(FDA4F6F068807BFD, A729875DF9D84702);
+		}
+
+		static ::System::Void ExitTpsAreaSelectPreviewMode(::System::UInt64 FDA4F6F068807BFD)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_EXITTPSAREASELECTPREVIEWMODE_OFFSET))(FDA4F6F068807BFD);
+		}
+
+		static ::UnityEngine::Vector3 SnapYawToFourDir(::UnityEngine::Vector3 E56B7025D673FCFE)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_SNAPYAWTOFOURDIR_OFFSET))(E56B7025D673FCFE);
+		}
+
+		static ::System::Boolean IsTopFurniture(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_ISTOPFURNITURE_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::Void ProcessStopBehaviour()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_PROCESSSTOPBEHAVIOUR_OFFSET))();
+		}
+
+		static ::System::Void OpenFurniturePutUI(::miHoYo::HYG::Entities::Entity A729875DF9D84702)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_AREASELECT_OPENFURNITUREPUTUI_OFFSET))(A729875DF9D84702);
+		}
+	};
+}

@@ -1,0 +1,197 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xA2DB060)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xA2DB4D0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xA2DBE10)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xA2DC140)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA2DAC90)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xA2DB2D0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xA2DBF50)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_BUILDINGID_OFFSET UNITYSDK_OFFSET(0xA2DBAC0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xA2DB6E0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_LEVELTHRESH_OFFSET UNITYSDK_OFFSET(0xA2DBD20)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xA2DBC40)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0xA2DBE00)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xA2DBF70)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xA2DBD30)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xA2DB1B0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA2DAD90)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xA2DBAF0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xA2DB7A0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xA2DBC70)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_BUILDINGID_OFFSET UNITYSDK_OFFSET(0xA2DBAD0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_LEVELTHRESH_OFFSET UNITYSDK_OFFSET(0xA2DBAE0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_SCENEID_OFFSET UNITYSDK_OFFSET(0xA2DBC30)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA2DC260)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xA2DAEE0)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xA2DB110)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xA2DAE70)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xA2DAE90)
+#define HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA2DBF60)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int UpgradeBuildingExtension_TypeDefinitionIndex = 24474;
+
+	class UpgradeBuildingExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(UpgradeBuildingExtension_TypeDefinitionIndex)->GetStaticField(0xA1B0, 2);
+		}
+		::System::UInt32 levelThresh_; // 0x20
+		::System::UInt32 buildingId_; // 0x24
+		::System::UInt32 sceneId_; // 0x28
+
+		::System::Void _ctor(::HYGProtoTool::Condition::UpgradeBuildingExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UpgradeBuildingExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION__CTOR_1_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::Condition::UpgradeBuildingExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::UpgradeBuildingExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::UpgradeBuildingExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UpgradeBuildingExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_BuildingId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_BUILDINGID_OFFSET))(this);
+		}
+
+		::System::Void set_BuildingId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_BUILDINGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LevelThresh(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_LEVELTHRESH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::UpgradeBuildingExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::UpgradeBuildingExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_SceneId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_SET_SCENEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LevelThresh()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_LEVELTHRESH_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Condition::UpgradeBuildingExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UpgradeBuildingExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_SceneId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_GET_SCENEID_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::UpgradeBuildingExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UpgradeBuildingExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::UpgradeBuildingExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::UpgradeBuildingExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::Condition::UpgradeBuildingExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::UpgradeBuildingExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_UPGRADEBUILDINGEXTENSION_TOSTRING_OFFSET))(this);
+		}
+	};
+}

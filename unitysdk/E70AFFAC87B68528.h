@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/UGC/DitherTrigger.h"
+
+namespace System { class String; }
+
+#define E70AFFAC87B68528_A4FF444E0667202E_OFFSET UNITYSDK_OFFSET(0xD077530)
+#define E70AFFAC87B68528_F0659333136D8B4F_OFFSET UNITYSDK_OFFSET(0xD0773D0)
+#define E70AFFAC87B68528_F0C30DC77898A84A_OFFSET UNITYSDK_OFFSET(0xD077490)
+#define E70AFFAC87B68528_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0xD0773E0)
+#define E70AFFAC87B68528_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xD077560)
+#define E70AFFAC87B68528_F76C93381B04EB35_OFFSET UNITYSDK_OFFSET(0xD077620)
+#define E70AFFAC87B68528__CTOR_OFFSET UNITYSDK_OFFSET(0xD0776D0)
+
+inline static constexpr unsigned int E70AFFAC87B68528_TypeDefinitionIndex = 17095;
+
+class E70AFFAC87B68528 : public ::miHoYo::HYG::UGC::DitherTrigger
+{
+public:
+	::System::Boolean F42AD1D04382EA79; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F0659333136D8B4F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_F0659333136D8B4F_OFFSET))(this);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void F0C30DC77898A84A()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_F0C30DC77898A84A_OFFSET))(this);
+	}
+
+	::System::String* A4FF444E0667202E()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_A4FF444E0667202E_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void F76C93381B04EB35()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E70AFFAC87B68528_F76C93381B04EB35_OFFSET))(this);
+	}
+};

@@ -1,0 +1,80 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/DefaultUIOpenParams.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC753460)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_GET_ONSEEDBOXPAGECLOSED_OFFSET UNITYSDK_OFFSET(0xC753070)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_GET_SEEDBOXENTITY_OFFSET UNITYSDK_OFFSET(0xC7530E0)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_ONSEEDBOXCLOSEDIMPL_OFFSET UNITYSDK_OFFSET(0xC7530F0)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_REGISTERLISTENERS_OFFSET UNITYSDK_OFFSET(0xC753310)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_SET_SEEDBOXENTITY_OFFSET UNITYSDK_OFFSET(0xC752F20)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_UNREGISTERLISTENERS_OFFSET UNITYSDK_OFFSET(0xC752F30)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0xC7532F0)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS___IFIXBASEPROXY_REGISTERLISTENERS_OFFSET UNITYSDK_OFFSET(0xC752F10)
+#define MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS___IFIXBASEPROXY_UNREGISTERLISTENERS_OFFSET UNITYSDK_OFFSET(0xC753300)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int NpcBlueprintSeedBoxPageParams_TypeDefinitionIndex = 14055;
+
+	class NpcBlueprintSeedBoxPageParams : public ::miHoYo::HYG::Entities::DefaultUIOpenParams
+	{
+	public:
+		::System::Action_1<::System::Object*>* _onSeedBoxPageClosed; // 0x28
+		::miHoYo::HYG::Entities::Entity _SeedBoxEntity_k__BackingField; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_RegisterListeners()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS___IFIXBASEPROXY_REGISTERLISTENERS_OFFSET))(this);
+		}
+
+		::System::Void set_SeedBoxEntity(::miHoYo::HYG::Entities::Entity E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_SET_SEEDBOXENTITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UnregisterListeners()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_UNREGISTERLISTENERS_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::Entity get_SeedBoxEntity()
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_GET_SEEDBOXENTITY_OFFSET))(this);
+		}
+
+		::System::Action_1<::System::Object*>* get_OnSeedBoxPageClosed()
+		{
+			return ((::System::Action_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_GET_ONSEEDBOXPAGECLOSED_OFFSET))(this);
+		}
+
+		::System::Void OnSeedBoxClosedImpl(::System::Object* EE977A3E50412A09)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_ONSEEDBOXCLOSEDIMPL_OFFSET))(this, EE977A3E50412A09);
+		}
+
+		::System::Void __iFixBaseProxy_UnregisterListeners()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS___IFIXBASEPROXY_UNREGISTERLISTENERS_OFFSET))(this);
+		}
+
+		::System::Void RegisterListeners()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_REGISTERLISTENERS_OFFSET))(this);
+		}
+
+		::System::Void Execute()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCBLUEPRINTSEEDBOXPAGEPARAMS_EXECUTE_OFFSET))(this);
+		}
+	};
+}

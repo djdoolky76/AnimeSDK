@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class FD0D29BA9C569DFA;
+namespace Proto { class GetSceneAllUgcBlocksRsp; }
+
+#define FD0D29BA9C569DFA_FCCDA03307F1A78D_A1AEA980B38E80E1_OFFSET UNITYSDK_OFFSET(0xA973780)
+#define FD0D29BA9C569DFA_FCCDA03307F1A78D_FBD59E3482CD82A5_OFFSET UNITYSDK_OFFSET(0xA973740)
+#define FD0D29BA9C569DFA_FCCDA03307F1A78D__CTOR_OFFSET UNITYSDK_OFFSET(0xA973720)
+
+inline static constexpr unsigned int FD0D29BA9C569DFA_FCCDA03307F1A78D_TypeDefinitionIndex = 3679;
+
+class FD0D29BA9C569DFA_FCCDA03307F1A78D : public ::System::Object
+{
+public:
+	::FD0D29BA9C569DFA* BC616BB28EA26010; // 0x10
+	::System::UInt32 BE5BBD4CEEBDEC8B; // 0x18
+	::System::Byte _padding0[0x4];
+	::System::UInt64 FA612E07FD9416A8; // 0x20
+	::System::UInt64 AB72DF20C32FC406; // 0x28
+	::System::UInt32 B7B1DD6A2D7BC6EC; // 0x30
+	::System::UInt32 ECBB38FD90D66ED5; // 0x34
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FD0D29BA9C569DFA_FCCDA03307F1A78D__CTOR_OFFSET))(this);
+	}
+
+	::System::Void FBD59E3482CD82A5(::Proto::GetSceneAllUgcBlocksRsp* B211F7802949BF11)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::GetSceneAllUgcBlocksRsp*))((::PBYTE)hIl2Cpp + FD0D29BA9C569DFA_FCCDA03307F1A78D_FBD59E3482CD82A5_OFFSET))(this, B211F7802949BF11);
+	}
+
+	::System::Void A1AEA980B38E80E1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FD0D29BA9C569DFA_FCCDA03307F1A78D_A1AEA980B38E80E1_OFFSET))(this);
+	}
+};

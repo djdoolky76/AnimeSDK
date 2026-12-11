@@ -1,0 +1,565 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BHouseGroupCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BHouseServerCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BNpcDesignReqCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BNpcFurScoreCriteriaCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BNpcScoreComponentCapCfg.h"
+#include "unitysdk/miHoYo/HYG/MiTaiModule_OrderSatisfactionResult.h"
+#include "unitysdk/miHoYo/HYG/MiTaiModule_RequirementSatisfaction.h"
+
+namespace HYGProtoTool { template <typename T> class ProtoList_1; }
+namespace Proto { class ChangeHouseColorRsp; }
+namespace Proto { class CoBuildRecord; }
+namespace Proto { class CommitMitaiDecorationOrderRsp; }
+namespace Proto { class CommitPlayerHomeScoreRsp; }
+namespace Proto { class HouseOrder; }
+namespace Proto { class MitaiDecorationOrder; }
+namespace Proto { class MitaiOrderPurchaseSavingRsp; }
+namespace Proto { class PlaceMitaiDecorationOrderRsp; }
+namespace Proto { class SaveMitaiDecorationOrderReq; }
+namespace Proto { class TryDepositMaterialRsp; }
+namespace Proto { class TryEvaluatePlayerHomeScoreRsp; }
+namespace Proto { class TryPlaceMiTaiOrderRsp; }
+namespace Proto { class ViewMiTaiOrderRsp; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG { class MiTaiModule_EvaluateResultCache; }
+namespace miHoYo::HYG { class MiTaiModule_RoomEvaluateResult; }
+namespace miHoYo::HYG { class TrackingData; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_ADDPENDINGVFXORDER_OFFSET UNITYSDK_OFFSET(0x88A98D0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCORETIPS_OFFSET UNITYSDK_OFFSET(0x88A9100)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCOREWITHRUNTIMEEDITENTITIES_OFFSET UNITYSDK_OFFSET(0x88A9C10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCORE_OFFSET UNITYSDK_OFFSET(0x88A9280)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKEVALUATETIME_OFFSET UNITYSDK_OFFSET(0x88AAC60)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKONEORDERCONDITIONWITHFURNITUREIDLIST_OFFSET UNITYSDK_OFFSET(0x88AA080)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKONEORDERCONDITION_OFFSET UNITYSDK_OFFSET(0x88A7D10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITIONWITHFURNITUREENTITIES_OFFSET UNITYSDK_OFFSET(0x88A8460)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITIONWITHRUNTIMEEDITENTITIES_OFFSET UNITYSDK_OFFSET(0x88AAE80)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITION_OFFSET UNITYSDK_OFFSET(0x88AB560)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERWITHALLFURNSINCURRENTROOM_OFFSET UNITYSDK_OFFSET(0x88A7F30)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_COMMITMITAIDECORATIONORDER_OFFSET UNITYSDK_OFFSET(0x88A6240)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_COMMITPLAYERHOMESCORE_OFFSET UNITYSDK_OFFSET(0x88A64D0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_DOESITEMMATCHREQUIREMENT_OFFSET UNITYSDK_OFFSET(0x88A77E0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_FINDORDER_OFFSET UNITYSDK_OFFSET(0x88AA6C0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETACTIVEORDERBYGLOBALID_OFFSET UNITYSDK_OFFSET(0x88A6610)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETACTIVEORDEROFGROUP_OFFSET UNITYSDK_OFFSET(0x88A81E0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOBUILDRECORDLISTBYNPCID_OFFSET UNITYSDK_OFFSET(0x88A8840)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOBUILDRECORDLIST_OFFSET UNITYSDK_OFFSET(0x88A72F0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOMPONENTCAPPEDSCORE_1_OFFSET UNITYSDK_OFFSET(0x88A6CB0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOMPONENTCAPPEDSCORE_OFFSET UNITYSDK_OFFSET(0x88A6B50)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETEVALUATERESULT_OFFSET UNITYSDK_OFFSET(0x88A76A0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFINETUNINGSCORE_OFFSET UNITYSDK_OFFSET(0x88A8B50)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFIRSTHOUSEORDERCFGBYNPC_OFFSET UNITYSDK_OFFSET(0x88A9E10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITUREMAP_OFFSET UNITYSDK_OFFSET(0x88AB410)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITURESTYLESCORE_1_OFFSET UNITYSDK_OFFSET(0x88A86F0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITURESTYLESCORE_OFFSET UNITYSDK_OFFSET(0x88A5800)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHIGHESTRANKCOMPLETEDORDEROFGROUP_OFFSET UNITYSDK_OFFSET(0x88AAFE0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYGROUPID_OFFSET UNITYSDK_OFFSET(0x88AA800)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYSCENEID_OFFSET UNITYSDK_OFFSET(0x88A6950)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYSCENEINFO_OFFSET UNITYSDK_OFFSET(0x88A5A10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEGROUPCFGBYNPCID_OFFSET UNITYSDK_OFFSET(0x88A71A0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEORDERREQLIST_OFFSET UNITYSDK_OFFSET(0x88A93D0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIAPPMINEPANELORDERLIST_OFFSET UNITYSDK_OFFSET(0x88A85C0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIAPPORDERPANELORDERLIST_OFFSET UNITYSDK_OFFSET(0x88AB120)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIEVALUATIONDESCRIBECOUNT_OFFSET UNITYSDK_OFFSET(0x88A7070)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIEVALUATIONSUGGESTCOUNT_OFFSET UNITYSDK_OFFSET(0x88A7430)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIORDERPANELDATALIST_OFFSET UNITYSDK_OFFSET(0x88A6F40)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYHOUSEENTITYGUID_OFFSET UNITYSDK_OFFSET(0x88A8980)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYID_OFFSET UNITYSDK_OFFSET(0x88A7560)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYSCENEINFO_OFFSET UNITYSDK_OFFSET(0x88A9AC0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMEVALUATERESULT_OFFSET UNITYSDK_OFFSET(0x88A5BF0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMHIGHESTPRIORITYEVALUATION_OFFSET UNITYSDK_OFFSET(0x88A56C0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMLOWESTPRIORITYEVALUATION_OFFSET UNITYSDK_OFFSET(0x88AA440)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETSCORELEVELUNLOCKEDTIME_OFFSET UNITYSDK_OFFSET(0x88A7940)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETTRACKINFOFORCOBUILD_OFFSET UNITYSDK_OFFSET(0x88A8320)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETTRACKINFOFORMIYOUZHU_OFFSET UNITYSDK_OFFSET(0x88A6390)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_CUREVALUATEPLAYERHOMESCOREDATA_OFFSET UNITYSDK_OFFSET(0x88A5F10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_CURORDER_OFFSET UNITYSDK_OFFSET(0x88AA940)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_DAILYCOMMITSCORECOUNT_OFFSET UNITYSDK_OFFSET(0x88AB250)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_EVALUATEBRANCHCACHE_OFFSET UNITYSDK_OFFSET(0x88AABD0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_HISTORYMAXSCORE_OFFSET UNITYSDK_OFFSET(0x88A9F60)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_LASTPLACEDMITAIORDERID_OFFSET UNITYSDK_OFFSET(0x88A5E80)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_MAXEVALUATETIMES_OFFSET UNITYSDK_OFFSET(0x88A6940)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_MOSTRECENTSCORE_OFFSET UNITYSDK_OFFSET(0x88AA320)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDEREXCEEDCOUNT_OFFSET UNITYSDK_OFFSET(0x88A5B60)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERLIST_OFFSET UNITYSDK_OFFSET(0x88A9FF0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERMISSINGCOUNT_OFFSET UNITYSDK_OFFSET(0x88A68B0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERMISSINGESSENTIALS_OFFSET UNITYSDK_OFFSET(0x88A8AC0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERS_OFFSET UNITYSDK_OFFSET(0x88AA3B0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_PREVORDER_OFFSET UNITYSDK_OFFSET(0x88A6DF0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_TRYEVALUATIONSCORE_OFFSET UNITYSDK_OFFSET(0x88A5630)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_HASMATERIALSTOTRACK_OFFSET UNITYSDK_OFFSET(0x88AA580)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_HASUNLOCKEDFURNITURE_OFFSET UNITYSDK_OFFSET(0x88AB2E0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0x88A9510)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_PLACEMITAIDECORATIONORDER_OFFSET UNITYSDK_OFFSET(0x88A9640)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_PLAYMITAIPLAYERGETITEMANIM_OFFSET UNITYSDK_OFFSET(0x88AA1F0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_RELEASEDECORATIONOCCUPY_OFFSET UNITYSDK_OFFSET(0x88A7BE0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEEVALUATERESULT_OFFSET UNITYSDK_OFFSET(0x88A7A80)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEMITAIDECORATIONORDER_OFFSET UNITYSDK_OFFSET(0x88A8FB0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEORDERPURCHASE_OFFSET UNITYSDK_OFFSET(0x88AB6B0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SENDCHANGEHOUSECOLORREQ_OFFSET UNITYSDK_OFFSET(0x88A6750)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SETTLEMITAIDECORATIONORDER_OFFSET UNITYSDK_OFFSET(0x88A5D30)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_CUREVALUATEPLAYERHOMESCOREDATA_OFFSET UNITYSDK_OFFSET(0x88A6060)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_CURORDER_OFFSET UNITYSDK_OFFSET(0x88AAD90)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_EVALUATEBRANCHCACHE_OFFSET UNITYSDK_OFFSET(0x88A9D60)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDEREXCEEDCOUNT_OFFSET UNITYSDK_OFFSET(0x88A9A10)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDERMISSINGCOUNT_OFFSET UNITYSDK_OFFSET(0x88A7E80)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDERMISSINGESSENTIALS_OFFSET UNITYSDK_OFFSET(0x88A5960)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_PREVORDER_OFFSET UNITYSDK_OFFSET(0x88A6150)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SHOULDPLAYVFXANDCONSUME_OFFSET UNITYSDK_OFFSET(0x88AAA90)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYDEPOSITMATERIAL_OFFSET UNITYSDK_OFFSET(0x88A8CD0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYEVALUATEPLAYERHOMESCORE_OFFSET UNITYSDK_OFFSET(0x88A9790)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYGETSCENEINFOBYHOUSEENTITYGUID_OFFSET UNITYSDK_OFFSET(0x88A8080)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYPLACEMITAIORDER_OFFSET UNITYSDK_OFFSET(0x88A8E50)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_VIEWMITAIORDER_OFFSET UNITYSDK_OFFSET(0x88A69F0)
+#define MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x88AB550)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsMiTaiModuleUtil_TypeDefinitionIndex = 19531;
+
+	class CsMiTaiModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::UInt32 get_tryEvaluationScore()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_TRYEVALUATIONSCORE_OFFSET))();
+		}
+
+		static ::System::String* GetRoomHighestPriorityEvaluation(::System::UInt64 AF28EA4692C9BF6C)
+		{
+			return ((::System::String*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMHIGHESTPRIORITYEVALUATION_OFFSET))(AF28EA4692C9BF6C);
+		}
+
+		static ::System::Single GetFurnitureStyleScore(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::UInt32 E1F824B4E99C4086, ::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA)
+		{
+			return ((::System::Single(*)(::Proto::MitaiDecorationOrder*, ::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITURESTYLESCORE_OFFSET))(B19C2ED150CD1A7C, E1F824B4E99C4086, E3F0046FD36CD0DA);
+		}
+
+		static ::System::Void set_orderMissingEssentials(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDERMISSINGESSENTIALS_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::UInt64 GetHouseEntityGuidBySceneInfo(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt64 F949F4906C841228)
+		{
+			return ((::System::UInt64(*)(::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYSCENEINFO_OFFSET))(B7B1DD6A2D7BC6EC, F949F4906C841228);
+		}
+
+		static ::System::Boolean get_orderExceedCount()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDEREXCEEDCOUNT_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_RoomEvaluateResult* GetRoomEvaluateResult(::System::UInt64 AF28EA4692C9BF6C)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_RoomEvaluateResult*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMEVALUATERESULT_OFFSET))(AF28EA4692C9BF6C);
+		}
+
+		static ::System::Void SettleMitaiDecorationOrder(::System::UInt32 EB24717E1A9C4785, ::System::Action_1<::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SETTLEMITAIDECORATIONORDER_OFFSET))(EB24717E1A9C4785, B3D271288425E9AB);
+		}
+
+		static ::System::UInt32 get_LastPlacedMiTaiOrderId()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_LASTPLACEDMITAIORDERID_OFFSET))();
+		}
+
+		static ::Proto::TryEvaluatePlayerHomeScoreRsp* get_curEvaluatePlayerHomeScoreData()
+		{
+			return ((::Proto::TryEvaluatePlayerHomeScoreRsp*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_CUREVALUATEPLAYERHOMESCOREDATA_OFFSET))();
+		}
+
+		static ::System::Void set_curEvaluatePlayerHomeScoreData(::Proto::TryEvaluatePlayerHomeScoreRsp* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::Proto::TryEvaluatePlayerHomeScoreRsp*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_CUREVALUATEPLAYERHOMESCOREDATA_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_prevOrder(::Proto::MitaiDecorationOrder* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::Proto::MitaiDecorationOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_PREVORDER_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void CommitMitaiDecorationOrder(::System::UInt32 EB24717E1A9C4785, ::System::Action_1<::Proto::CommitMitaiDecorationOrderRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::Proto::CommitMitaiDecorationOrderRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_COMMITMITAIDECORATIONORDER_OFFSET))(EB24717E1A9C4785, B3D271288425E9AB);
+		}
+
+		static ::miHoYo::HYG::TrackingData* GetTrackInfoForMiYouZhu(::System::UInt32 EB24717E1A9C4785)
+		{
+			return ((::miHoYo::HYG::TrackingData*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETTRACKINFOFORMIYOUZHU_OFFSET))(EB24717E1A9C4785);
+		}
+
+		static ::System::Void CommitPlayerHomeScore(::System::Action_1<::Proto::CommitPlayerHomeScoreRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_1<::Proto::CommitPlayerHomeScoreRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_COMMITPLAYERHOMESCORE_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::Proto::HouseOrder* GetActiveOrderByGlobalId(::System::UInt32 B58D98BB61BB6A2A)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETACTIVEORDERBYGLOBALID_OFFSET))(B58D98BB61BB6A2A);
+		}
+
+		static ::System::Void SendChangeHouseColorReq(::System::UInt32 EB24717E1A9C4785, ::System::UInt32 EAED615C2F9B180C, ::System::Action_1<::Proto::ChangeHouseColorRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::Action_1<::Proto::ChangeHouseColorRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SENDCHANGEHOUSECOLORREQ_OFFSET))(EB24717E1A9C4785, EAED615C2F9B180C, B3D271288425E9AB);
+		}
+
+		static ::System::Boolean get_orderMissingCount()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERMISSINGCOUNT_OFFSET))();
+		}
+
+		static ::System::Int32 get_MaxEvaluateTimes()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_MAXEVALUATETIMES_OFFSET))();
+		}
+
+		static ::System::UInt64 GetHouseEntityGuidBySceneId(::System::UInt32 B7B1DD6A2D7BC6EC)
+		{
+			return ((::System::UInt64(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYSCENEID_OFFSET))(B7B1DD6A2D7BC6EC);
+		}
+
+		static ::System::Void ViewMiTaiOrder(::System::UInt32 ACEE1142FD700270, ::System::UInt32 F91819856C862CCF, ::System::Action_1<::Proto::ViewMiTaiOrderRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::Action_1<::Proto::ViewMiTaiOrderRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_VIEWMITAIORDER_OFFSET))(ACEE1142FD700270, F91819856C862CCF, B3D271288425E9AB);
+		}
+
+		static ::System::Single GetComponentCappedScore(::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcScoreComponentCapCfg>* B846E159C4626996, ::System::Single E73BCB5740857E1A)
+		{
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcScoreComponentCapCfg>*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOMPONENTCAPPEDSCORE_OFFSET))(B846E159C4626996, E73BCB5740857E1A);
+		}
+
+		static ::System::Single GetComponentCappedScore_1(::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcScoreComponentCapCfg>* B846E159C4626996)
+		{
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcScoreComponentCapCfg>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOMPONENTCAPPEDSCORE_1_OFFSET))(B846E159C4626996);
+		}
+
+		static ::Proto::MitaiDecorationOrder* get_prevOrder()
+		{
+			return ((::Proto::MitaiDecorationOrder*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_PREVORDER_OFFSET))();
+		}
+
+		static ::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>* GetMiTaiOrderPanelDataList()
+		{
+			return ((::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIORDERPANELDATALIST_OFFSET))();
+		}
+
+		static ::System::Int32 GetMiTaiEvaluationDescribeCount()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIEVALUATIONDESCRIBECOUNT_OFFSET))();
+		}
+
+		static ::System::Boolean GetHouseGroupCfgByNpcId(::System::UInt32 B5E838D11F7E6DA5, ::miHoYo::HYG::ExcelData::BHouseGroupCfg& B34D0D3696071AA1)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::miHoYo::HYG::ExcelData::BHouseGroupCfg&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEGROUPCFGBYNPCID_OFFSET))(B5E838D11F7E6DA5, B34D0D3696071AA1);
+		}
+
+		static ::System::Collections::Generic::List_1<::Proto::CoBuildRecord*>* GetCoBuildRecordList(::Proto::HouseOrder* B19C2ED150CD1A7C)
+		{
+			return ((::System::Collections::Generic::List_1<::Proto::CoBuildRecord*>*(*)(::Proto::HouseOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOBUILDRECORDLIST_OFFSET))(B19C2ED150CD1A7C);
+		}
+
+		static ::System::Int32 GetMiTaiEvaluationSuggestCount()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIEVALUATIONSUGGESTCOUNT_OFFSET))();
+		}
+
+		static ::Proto::HouseOrder* GetOrderById(::System::UInt32 F91819856C862CCF)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYID_OFFSET))(F91819856C862CCF);
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_EvaluateResultCache* GetEvaluateResult(::System::Int32 B87F71C1D8C0A03E)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_EvaluateResultCache*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETEVALUATERESULT_OFFSET))(B87F71C1D8C0A03E);
+		}
+
+		static ::System::Boolean DoesItemMatchRequirement(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg A8F458B346984B89, ::System::UInt32 A764F8EAD77F317C)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_DOESITEMMATCHREQUIREMENT_OFFSET))(A8F458B346984B89, A764F8EAD77F317C);
+		}
+
+		static ::System::Int64 GetScoreLevelUnlockedTime(::System::UInt32 B87F71C1D8C0A03E)
+		{
+			return ((::System::Int64(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETSCORELEVELUNLOCKEDTIME_OFFSET))(B87F71C1D8C0A03E);
+		}
+
+		static ::System::Void SaveEvaluateResult(::System::Int32 B87F71C1D8C0A03E, ::System::Int32 E73BCB5740857E1A, ::System::String* EC9C38B2768120BC)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEEVALUATERESULT_OFFSET))(B87F71C1D8C0A03E, E73BCB5740857E1A, EC9C38B2768120BC);
+		}
+
+		static ::System::Void ReleaseDecorationOccupy()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_RELEASEDECORATIONOCCUPY_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_RequirementSatisfaction CheckOneOrderCondition(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg FB8DE5CB89BC8E69, ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* AB38CCE12060729C)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_RequirementSatisfaction(*)(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg, ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKONEORDERCONDITION_OFFSET))(FB8DE5CB89BC8E69, AB38CCE12060729C);
+		}
+
+		static ::System::Void set_orderMissingCount(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDERMISSINGCOUNT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult CheckOrderWithAllFurnsInCurrentRoom(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult(*)(::Proto::MitaiDecorationOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERWITHALLFURNSINCURRENTROOM_OFFSET))(B19C2ED150CD1A7C);
+		}
+
+		static ::System::Boolean TryGetSceneInfoByHouseEntityGuid(::System::UInt64 EB5BFFB2F8BAE539, ::System::UInt32& B7B1DD6A2D7BC6EC, ::System::UInt64& F949F4906C841228)
+		{
+			return ((::System::Boolean(*)(::System::UInt64, ::System::UInt32&, ::System::UInt64&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYGETSCENEINFOBYHOUSEENTITYGUID_OFFSET))(EB5BFFB2F8BAE539, B7B1DD6A2D7BC6EC, F949F4906C841228);
+		}
+
+		static ::Proto::HouseOrder* GetActiveOrderOfGroup(::System::UInt32 ACEE1142FD700270)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETACTIVEORDEROFGROUP_OFFSET))(ACEE1142FD700270);
+		}
+
+		static ::miHoYo::HYG::TrackingData* GetTrackInfoForCoBuild(::System::UInt32 EB24717E1A9C4785)
+		{
+			return ((::miHoYo::HYG::TrackingData*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETTRACKINFOFORCOBUILD_OFFSET))(EB24717E1A9C4785);
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult CheckOrderConditionWithFurnitureEntities(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* AB38CCE12060729C)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITIONWITHFURNITUREENTITIES_OFFSET))(B19C2ED150CD1A7C, AB38CCE12060729C);
+		}
+
+		static ::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>* GetMiTaiAppMinePanelOrderList()
+		{
+			return ((::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIAPPMINEPANELORDERLIST_OFFSET))();
+		}
+
+		static ::System::Single GetFurnitureStyleScore_1(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA)
+		{
+			return ((::System::Single(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITURESTYLESCORE_1_OFFSET))(B19C2ED150CD1A7C, E3F0046FD36CD0DA);
+		}
+
+		static ::System::Collections::Generic::List_1<::Proto::CoBuildRecord*>* GetCoBuildRecordListByNpcId(::Proto::HouseOrder* B19C2ED150CD1A7C)
+		{
+			return ((::System::Collections::Generic::List_1<::Proto::CoBuildRecord*>*(*)(::Proto::HouseOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETCOBUILDRECORDLISTBYNPCID_OFFSET))(B19C2ED150CD1A7C);
+		}
+
+		static ::Proto::HouseOrder* GetOrderByHouseEntityGuid(::System::UInt64 B3AFD7874594DE33)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYHOUSEENTITYGUID_OFFSET))(B3AFD7874594DE33);
+		}
+
+		static ::System::Boolean get_orderMissingEssentials()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERMISSINGESSENTIALS_OFFSET))();
+		}
+
+		static ::System::Single GetFineTuningScore(::miHoYo::HYG::ExcelData::BNpcFurScoreCriteriaCfg A9FF222B598023D1, ::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcDesignReqCfg>* A7ACE70EB728699B, ::System::UInt32 F43DDF3D71D8689D, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::ExcelData::BNpcFurScoreCriteriaCfg, ::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcDesignReqCfg>*, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFINETUNINGSCORE_OFFSET))(A9FF222B598023D1, A7ACE70EB728699B, F43DDF3D71D8689D, A8641AFB2F850245);
+		}
+
+		static ::System::Void TryDepositMaterial(::System::UInt32 ACEE1142FD700270, ::System::UInt32 F91819856C862CCF, ::System::UInt32 F6551991E808B202, ::System::UInt32 E17A35E91D899C60, ::System::Action_1<::Proto::TryDepositMaterialRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Action_1<::Proto::TryDepositMaterialRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYDEPOSITMATERIAL_OFFSET))(ACEE1142FD700270, F91819856C862CCF, F6551991E808B202, E17A35E91D899C60, B3D271288425E9AB);
+		}
+
+		static ::System::Void TryPlaceMiTaiOrder(::System::UInt32 ACEE1142FD700270, ::System::UInt64 F91819856C862CCF, ::System::UInt32 EAED615C2F9B180C, ::System::Action_1<::Proto::TryPlaceMiTaiOrderRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt64, ::System::UInt32, ::System::Action_1<::Proto::TryPlaceMiTaiOrderRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYPLACEMITAIORDER_OFFSET))(ACEE1142FD700270, F91819856C862CCF, EAED615C2F9B180C, B3D271288425E9AB);
+		}
+
+		static ::System::Void SaveMitaiDecorationOrder(::System::UInt32 EB24717E1A9C4785, ::System::Action_1<::Proto::SaveMitaiDecorationOrderReq*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::Proto::SaveMitaiDecorationOrderReq*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEMITAIDECORATIONORDER_OFFSET))(EB24717E1A9C4785, B3D271288425E9AB);
+		}
+
+		static ::System::Int32 CalculateFurnitureScoreTips(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA, ::System::Single B7F0690912CB3A16, ::System::Single ADF31EC8857CFF5C)
+		{
+			return ((::System::Int32(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::System::Object*>*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCORETIPS_OFFSET))(B19C2ED150CD1A7C, E3F0046FD36CD0DA, B7F0690912CB3A16, ADF31EC8857CFF5C);
+		}
+
+		static ::System::Single CalculateFurnitureScore(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA)
+		{
+			return ((::System::Single(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCORE_OFFSET))(B19C2ED150CD1A7C, E3F0046FD36CD0DA);
+		}
+
+		static ::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcDesignReqCfg>* GetHouseOrderReqList(::System::UInt32 EB24717E1A9C4785)
+		{
+			return ((::System::Collections::Generic::List_1<::miHoYo::HYG::ExcelData::BNpcDesignReqCfg>*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEORDERREQLIST_OFFSET))(EB24717E1A9C4785);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Void PlaceMitaiDecorationOrder(::System::UInt32 EB24717E1A9C4785, ::System::Action_1<::Proto::PlaceMitaiDecorationOrderRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::Proto::PlaceMitaiDecorationOrderRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_PLACEMITAIDECORATIONORDER_OFFSET))(EB24717E1A9C4785, B3D271288425E9AB);
+		}
+
+		static ::System::Int32 TryEvaluatePLayerHomeScore(::System::Action_1<::Proto::TryEvaluatePlayerHomeScoreRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Int32(*)(::System::Action_1<::Proto::TryEvaluatePlayerHomeScoreRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_TRYEVALUATEPLAYERHOMESCORE_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void AddPendingVFXOrder(::System::UInt32 EB24717E1A9C4785)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_ADDPENDINGVFXORDER_OFFSET))(EB24717E1A9C4785);
+		}
+
+		static ::System::Void set_orderExceedCount(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_ORDEREXCEEDCOUNT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::Proto::HouseOrder* GetOrderBySceneInfo(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt64 F949F4906C841228)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETORDERBYSCENEINFO_OFFSET))(B7B1DD6A2D7BC6EC, F949F4906C841228);
+		}
+
+		static ::System::Single CalculateFurnitureScoreWithRuntimeEditEntities(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA)
+		{
+			return ((::System::Single(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CALCULATEFURNITURESCOREWITHRUNTIMEEDITENTITIES_OFFSET))(B19C2ED150CD1A7C, E3F0046FD36CD0DA);
+		}
+
+		static ::System::Void set_evaluateBranchCache(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_EVALUATEBRANCHCACHE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::miHoYo::HYG::ExcelData::BHouseServerCfg GetFirstHouseOrderCfgByNpc(::System::UInt32 A8ED75014EED20CC)
+		{
+			return ((::miHoYo::HYG::ExcelData::BHouseServerCfg(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFIRSTHOUSEORDERCFGBYNPC_OFFSET))(A8ED75014EED20CC);
+		}
+
+		static ::System::UInt32 get_historyMaxScore()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_HISTORYMAXSCORE_OFFSET))();
+		}
+
+		static ::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>* get_OrderList()
+		{
+			return ((::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERLIST_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_RequirementSatisfaction CheckOneOrderConditionWithFurnitureIdList(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg FB8DE5CB89BC8E69, ::System::Collections::Generic::List_1<::System::UInt32>* B833F0D886B9B9DC)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_RequirementSatisfaction(*)(::miHoYo::HYG::ExcelData::BNpcDesignReqCfg, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKONEORDERCONDITIONWITHFURNITUREIDLIST_OFFSET))(FB8DE5CB89BC8E69, B833F0D886B9B9DC);
+		}
+
+		static ::System::Void PlayMiTaiPlayerGetItemAnim()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_PLAYMITAIPLAYERGETITEMANIM_OFFSET))();
+		}
+
+		static ::System::UInt32 get_mostRecentScore()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_MOSTRECENTSCORE_OFFSET))();
+		}
+
+		static ::HYGProtoTool::ProtoList_1<::Proto::MitaiDecorationOrder*>* get_orders()
+		{
+			return ((::HYGProtoTool::ProtoList_1<::Proto::MitaiDecorationOrder*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_ORDERS_OFFSET))();
+		}
+
+		static ::System::String* GetRoomLowestPriorityEvaluation(::System::UInt64 AF28EA4692C9BF6C)
+		{
+			return ((::System::String*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETROOMLOWESTPRIORITYEVALUATION_OFFSET))(AF28EA4692C9BF6C);
+		}
+
+		static ::System::Boolean HasMaterialsToTrack(::Proto::HouseOrder* B19C2ED150CD1A7C)
+		{
+			return ((::System::Boolean(*)(::Proto::HouseOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_HASMATERIALSTOTRACK_OFFSET))(B19C2ED150CD1A7C);
+		}
+
+		static ::Proto::MitaiDecorationOrder* FindOrder(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::Proto::MitaiDecorationOrder*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_FINDORDER_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::UInt64 GetHouseEntityGuidByGroupId(::System::UInt32 ACEE1142FD700270)
+		{
+			return ((::System::UInt64(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHOUSEENTITYGUIDBYGROUPID_OFFSET))(ACEE1142FD700270);
+		}
+
+		static ::Proto::MitaiDecorationOrder* get_curOrder()
+		{
+			return ((::Proto::MitaiDecorationOrder*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_CURORDER_OFFSET))();
+		}
+
+		static ::System::Boolean ShouldPlayVFXAndConsume(::System::UInt32 EB24717E1A9C4785)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SHOULDPLAYVFXANDCONSUME_OFFSET))(EB24717E1A9C4785);
+		}
+
+		static ::System::Int32 get_evaluateBranchCache()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_EVALUATEBRANCHCACHE_OFFSET))();
+		}
+
+		static ::System::Single CheckEvaluateTime()
+		{
+			return ((::System::Single(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKEVALUATETIME_OFFSET))();
+		}
+
+		static ::System::Void set_curOrder(::Proto::MitaiDecorationOrder* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::Proto::MitaiDecorationOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SET_CURORDER_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult CheckOrderConditionWithRuntimeEditEntities(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C, ::System::Collections::Generic::List_1<::System::Object*>* B2A49A56A0648839)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult(*)(::Proto::MitaiDecorationOrder*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITIONWITHRUNTIMEEDITENTITIES_OFFSET))(B19C2ED150CD1A7C, B2A49A56A0648839);
+		}
+
+		static ::Proto::HouseOrder* GetHighestRankCompletedOrderOfGroup(::System::UInt32 ACEE1142FD700270)
+		{
+			return ((::Proto::HouseOrder*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETHIGHESTRANKCOMPLETEDORDEROFGROUP_OFFSET))(ACEE1142FD700270);
+		}
+
+		static ::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>* GetMiTaiAppOrderPanelOrderList()
+		{
+			return ((::HYGProtoTool::ProtoList_1<::Proto::HouseOrder*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETMITAIAPPORDERPANELORDERLIST_OFFSET))();
+		}
+
+		static ::System::UInt32 get_dailyCommitScoreCount()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GET_DAILYCOMMITSCORECOUNT_OFFSET))();
+		}
+
+		static ::System::Boolean HasUnlockedFurniture()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_HASUNLOCKEDFURNITURE_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* GetFurnitureMap(::System::Collections::Generic::List_1<::System::Object*>* E3F0046FD36CD0DA)
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_GETFURNITUREMAP_OFFSET))(E3F0046FD36CD0DA);
+		}
+
+		static ::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult CheckOrderCondition(::Proto::MitaiDecorationOrder* B19C2ED150CD1A7C)
+		{
+			return ((::miHoYo::HYG::MiTaiModule_OrderSatisfactionResult(*)(::Proto::MitaiDecorationOrder*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_CHECKORDERCONDITION_OFFSET))(B19C2ED150CD1A7C);
+		}
+
+		static ::System::Void SaveOrderPurchase(::System::UInt32 ACEE1142FD700270, ::System::UInt32 EB24717E1A9C4785, ::System::UInt32 B5D50C1258A7CE81, ::System::UInt32 FD8F9022F77992C4, ::System::Action_1<::Proto::MitaiOrderPurchaseSavingRsp*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Action_1<::Proto::MitaiOrderPurchaseSavingRsp*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSMITAIMODULEUTIL_SAVEORDERPURCHASE_OFFSET))(ACEE1142FD700270, EB24717E1A9C4785, B5D50C1258A7CE81, FD8F9022F77992C4, B3D271288425E9AB);
+		}
+	};
+}

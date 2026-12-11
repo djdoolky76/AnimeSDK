@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/ValueTuple_2.h"
+
+namespace System { template <typename T1, typename T2> class Func_2; }
+namespace UnityEngine { class Material; }
+namespace UnityEngine { class Texture; }
+
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xD8BE420)
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__CTOR_OFFSET UNITYSDK_OFFSET(0xD8BE460)
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__GETMODIFIEDMATERIAL_B__32_0_OFFSET UNITYSDK_OFFSET(0xD8BE470)
+
+namespace Coffee::UIExtensions
+{
+	inline static constexpr unsigned int UIParticleRenderer___c_TypeDefinitionIndex = 60547;
+
+	class UIParticleRenderer___c : public ::System::Object
+	{
+	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIParticleRenderer___c_TypeDefinitionIndex)->GetStaticField(0x21458, 2);
+		}
+		static ::System::Func_2<::System::ValueTuple_2<::UnityEngine::Material*, ::UnityEngine::Texture*>, ::UnityEngine::Material*>** StaticGet___9__32_0()
+		{
+			return (::System::Func_2<::System::ValueTuple_2<::UnityEngine::Material*, ::UnityEngine::Texture*>, ::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleRenderer___c_TypeDefinitionIndex)->GetStaticField(0x21460, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::Material* _GetModifiedMaterial_b__32_0(::System::ValueTuple_2<::UnityEngine::Material*, ::UnityEngine::Texture*> EFF1A49B2A0B062F)
+		{
+			return ((::UnityEngine::Material*(*)(::PVOID, ::System::ValueTuple_2<::UnityEngine::Material*, ::UnityEngine::Texture*>))((::PBYTE)hIl2Cpp + COFFEE_UIEXTENSIONS_UIPARTICLERENDERER___C__GETMODIFIEDMATERIAL_B__32_0_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+	};
+}

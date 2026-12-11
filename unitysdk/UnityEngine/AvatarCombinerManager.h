@@ -1,0 +1,210 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/AvatarCombinerResult.h"
+#include "unitysdk/UnityEngine/AvatarCombinerRequest.h"
+#include "unitysdk/UnityEngine/MaterialCombinerInfo.h"
+
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class Material; }
+
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDBATCHABLESHADER_OFFSET UNITYSDK_OFFSET(0x150C9BD0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOLORVARIABLEINTERNAL_OFFSET UNITYSDK_OFFSET(0x150C9C90)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOLORVARIABLE_OFFSET UNITYSDK_OFFSET(0x150C9C80)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOMBINERREQUEST_INJECTED_OFFSET UNITYSDK_OFFSET(0x150C9CE0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOMBINERREQUEST_OFFSET UNITYSDK_OFFSET(0x150C9CD0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDFLOATVARIABLEWITHONLYINFRAG_OFFSET UNITYSDK_OFFSET(0x150C9C30)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDFLOATVARIABLE_OFFSET UNITYSDK_OFFSET(0x150C9D40)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDCOLORPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9C50)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDFLOATPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9C20)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDVECTORPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9BC0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_COMPUTEMATERIALCOMBINERINFO_INJECTED_OFFSET UNITYSDK_OFFSET(0x150C9D00)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_COMPUTEMATERIALCOMBINERINFO_OFFSET UNITYSDK_OFFSET(0x150C9DC0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGCURRENTMEMORY_OFFSET UNITYSDK_OFFSET(0x150C9C40)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGDESIREDMEMORY_OFFSET UNITYSDK_OFFSET(0x150C9CB0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGTARGETMEMORY_OFFSET UNITYSDK_OFFSET(0x150C9CA0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_HASCOMBINEDENTITY_OFFSET UNITYSDK_OFFSET(0x150C9D20)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_INVOKEONCOMBINERFAILED_OFFSET UNITYSDK_OFFSET(0x150C9C60)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_INVOKEONCOMBINERFINISHED_OFFSET UNITYSDK_OFFSET(0x150C9D50)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISCOLORVARIABLE_OFFSET UNITYSDK_OFFSET(0x150C9CF0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISCOMBINERREQUESTINQUEUE_OFFSET UNITYSDK_OFFSET(0x150C9CC0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISFLOATVARIABLE_OFFSET UNITYSDK_OFFSET(0x150C9BE0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISSHADERBATCHABLE_OFFSET UNITYSDK_OFFSET(0x150C9BF0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDCOLORPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9D10)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDFLOATPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9DB0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDINTPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9D80)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDVECTORPROPERTY_OFFSET UNITYSDK_OFFSET(0x150C9C10)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_ISVECTORVARIABLE_OFFSET UNITYSDK_OFFSET(0x150C9DA0)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_REMOVECOMBINEDENTITY_OFFSET UNITYSDK_OFFSET(0x150C9D90)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_REMOVECOMBINERREQUEST_OFFSET UNITYSDK_OFFSET(0x150C9C00)
+#define UNITYENGINE_AVATARCOMBINERMANAGER_SETCUSTOMMAPPROP_OFFSET UNITYSDK_OFFSET(0x150C9D30)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int AvatarCombinerManager_TypeDefinitionIndex = 61008;
+
+	class AvatarCombinerManager : public ::System::Object
+	{
+	public:
+		static ::System::Action_1<::System::Int32>** StaticGet_OnCombinerFailed()
+		{
+			return (::System::Action_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(AvatarCombinerManager_TypeDefinitionIndex)->GetStaticField(0x6C58, 2);
+		}
+		static ::System::Action_2<::System::Int32, ::UnityEngine::AvatarCombinerResult>** StaticGet_OnCombinerFinished()
+		{
+			return (::System::Action_2<::System::Int32, ::UnityEngine::AvatarCombinerResult>**)Il2CppClass::FromTypeDefinitionIndex(AvatarCombinerManager_TypeDefinitionIndex)->GetStaticField(0x6C60, 2);
+		}
+
+		static ::System::Boolean AddSkippedVectorProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDVECTORPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void AddBatchableShader(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDBATCHABLESHADER_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsFloatVariable(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISFLOATVARIABLE_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsShaderBatchable(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISSHADERBATCHABLE_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void RemoveCombinerRequest(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_REMOVECOMBINERREQUEST_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Boolean IsSkippedVectorProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDVECTORPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean AddSkippedFloatProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDFLOATPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean AddFloatVariableWithOnlyInFrag(::System::String* E72BDBB74FF9E4A2, ::System::Boolean B13627BFF5F5A942)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDFLOATVARIABLEWITHONLYINFRAG_OFFSET))(E72BDBB74FF9E4A2, B13627BFF5F5A942);
+		}
+
+		static ::System::UInt64 GetStreamingCurrentMemory()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGCURRENTMEMORY_OFFSET))();
+		}
+
+		static ::System::Boolean AddSkippedColorProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDSKIPPEDCOLORPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void InvokeOnCombinerFailed(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_INVOKEONCOMBINERFAILED_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Boolean AddColorVariable(::System::String* E72BDBB74FF9E4A2, ::System::Boolean BAA57845436EED7C, ::System::Boolean B13627BFF5F5A942)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOLORVARIABLE_OFFSET))(E72BDBB74FF9E4A2, BAA57845436EED7C, B13627BFF5F5A942);
+		}
+
+		static ::System::Boolean AddColorVariableInternal(::System::String* E72BDBB74FF9E4A2, ::System::Boolean BAA57845436EED7C, ::System::Boolean B13627BFF5F5A942)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOLORVARIABLEINTERNAL_OFFSET))(E72BDBB74FF9E4A2, BAA57845436EED7C, B13627BFF5F5A942);
+		}
+
+		static ::System::UInt64 GetStreamingTargetMemory()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGTARGETMEMORY_OFFSET))();
+		}
+
+		static ::System::UInt64 GetStreamingDesiredMemory()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_GETSTREAMINGDESIREDMEMORY_OFFSET))();
+		}
+
+		static ::System::Boolean IsCombinerRequestInQueue(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISCOMBINERREQUESTINQUEUE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Int32 AddCombinerRequest(::UnityEngine::AvatarCombinerRequest F57FC2D4DBE7DE61, ::System::Boolean ACD73D86DD829FC6)
+		{
+			return ((::System::Int32(*)(::UnityEngine::AvatarCombinerRequest, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOMBINERREQUEST_OFFSET))(F57FC2D4DBE7DE61, ACD73D86DD829FC6);
+		}
+
+		static ::System::Boolean IsColorVariable(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISCOLORVARIABLE_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void ComputeMaterialCombinerInfo_Injected(::UnityEngine::Material* B81365029BF3C26C, ::UnityEngine::MaterialCombinerInfo& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::UnityEngine::Material*, ::UnityEngine::MaterialCombinerInfo&))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_COMPUTEMATERIALCOMBINERINFO_INJECTED_OFFSET))(B81365029BF3C26C, B8B007D6F7F41854);
+		}
+
+		static ::System::Boolean IsSkippedColorProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDCOLORPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean HasCombinedEntity(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_HASCOMBINEDENTITY_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void SetCustomMapProp(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_SETCUSTOMMAPPROP_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean AddFloatVariable(::System::String* E72BDBB74FF9E4A2, ::System::Boolean B13627BFF5F5A942)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDFLOATVARIABLE_OFFSET))(E72BDBB74FF9E4A2, B13627BFF5F5A942);
+		}
+
+		static ::System::Void InvokeOnCombinerFinished(::System::Int32 E60C781D5FF2FD9B, ::UnityEngine::AvatarCombinerResult EA4F97DD668BF1E6)
+		{
+			return ((::System::Void(*)(::System::Int32, ::UnityEngine::AvatarCombinerResult))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_INVOKEONCOMBINERFINISHED_OFFSET))(E60C781D5FF2FD9B, EA4F97DD668BF1E6);
+		}
+
+		static ::System::Boolean IsSkippedIntProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDINTPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void RemoveCombinedEntity(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_REMOVECOMBINEDENTITY_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Boolean IsVectorVariable(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISVECTORVARIABLE_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsSkippedFloatProperty(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ISSKIPPEDFLOATPROPERTY_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Int32 AddCombinerRequest_Injected(::UnityEngine::AvatarCombinerRequest& F57FC2D4DBE7DE61, ::System::Boolean ACD73D86DD829FC6)
+		{
+			return ((::System::Int32(*)(::UnityEngine::AvatarCombinerRequest&, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_ADDCOMBINERREQUEST_INJECTED_OFFSET))(F57FC2D4DBE7DE61, ACD73D86DD829FC6);
+		}
+
+		static ::UnityEngine::MaterialCombinerInfo ComputeMaterialCombinerInfo(::UnityEngine::Material* B81365029BF3C26C)
+		{
+			return ((::UnityEngine::MaterialCombinerInfo(*)(::UnityEngine::Material*))((::PBYTE)hIl2Cpp + UNITYENGINE_AVATARCOMBINERMANAGER_COMPUTEMATERIALCOMBINERINFO_OFFSET))(B81365029BF3C26C);
+		}
+	};
+}

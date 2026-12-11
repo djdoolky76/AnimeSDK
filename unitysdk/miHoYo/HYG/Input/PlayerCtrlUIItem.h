@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG::Input
+{
+	inline static constexpr unsigned int PlayerCtrlUIItem_TypeDefinitionIndex = 1448;
+
+	enum class PlayerCtrlUIItem : ::System::UInt32
+	{
+		Camera = 223037699,
+		Move = 4131245166,
+		Interact = 1255845124,
+		UseProp = 1328307425,
+		Pick = 1386027651,
+		Run = 823055872,
+		ToolBar = 2510417809,
+		SwitchPlantMode = 2260675409,
+		FishCast = 1037527225,
+		FishRetrieve = 3460296993,
+		JumpActive = 2464169981,
+		RotateFurniture = 4124665237,
+		ConfirmFurniture = 1782703721,
+		UseReachpliers = 2069987268,
+		UseInsectNet = 3722139789,
+		SpecialTool = 4078928650,
+		InstrumentPlay = 2412597910,
+		TakeBackItem = 327623592,
+		KiteCtrl = 1583498602,
+		FlyKite = 67840759,
+		StarSeaScan = 1033923060,
+		StarSeaSpeedUp = 1060262857,
+		FishJayStick = 19657500,
+		FishCastChild = 83454006,
+		ShareBean = 1764576758,
+		CommonExit = 1499760397,
+		MysteryBoxHelp = 1665861554,
+		SocialTrainDisband = 3201654434,
+		Edit = 4249832518,
+		TPSTip = 1369335009,
+		OpenUmbrella = 2190130275,
+		CloseUmbrella = 2259909991,
+		RotateUmbrella = 1224148311,
+		CommonSwitch = 4058988897,
+		CommonShare = 296503047,
+		CommonShareExit = 4257528957,
+		SnowBall = 3406964148,
+		Thaw = 3080460895,
+		ShareBeanExit = 607289756,
+		GroundSwitchBtn = 3809230000,
+		CancelBtn = 3241556604,
+		LobsterPerformHeadAllowState = 1731259072,
+		LobsterPerformHeadExit = 3247296905,
+		LobsterPerformOtherExit = 3082326447,
+		LobsterPerformHeadForbiddenState = 4262533821,
+		SpinningFireworks = 3085125954,
+		SuitMagic = 2248164477,
+		GameplayInteract1 = 1264504575,
+		GameplayInteract2 = 3996726116,
+		GameplayInteract3 = 180391386,
+		GameplayInteract4 = 3626528469,
+		GameplayInteract5 = 3563815773,
+	};
+}

@@ -1,0 +1,101 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Globalization/UnicodeCategory.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/ReadOnlySpan_1.h"
+
+namespace System { class String; }
+
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_1_OFFSET UNITYSDK_OFFSET(0x14227840)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_2_OFFSET UNITYSDK_OFFSET(0x14226B00)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_OFFSET UNITYSDK_OFFSET(0x14226CE0)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORIESVALUE_OFFSET UNITYSDK_OFFSET(0x1425AEB0)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL1INDEX_OFFSET UNITYSDK_OFFSET(0x1425AE10)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL2INDEX_OFFSET UNITYSDK_OFFSET(0x1425AC60)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL3INDEX_OFFSET UNITYSDK_OFFSET(0x1425AE60)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALCONVERTTOUTF32_1_OFFSET UNITYSDK_OFFSET(0x1425AF00)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALCONVERTTOUTF32_OFFSET UNITYSDK_OFFSET(0x1425AF80)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETCATEGORYVALUE_OFFSET UNITYSDK_OFFSET(0x1425ACB0)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETUNICODECATEGORY_1_OFFSET UNITYSDK_OFFSET(0x1425B010)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETUNICODECATEGORY_OFFSET UNITYSDK_OFFSET(0x14227230)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_ISWHITESPACE_1_OFFSET UNITYSDK_OFFSET(0x14227460)
+#define SYSTEM_GLOBALIZATION_CHARUNICODEINFO_ISWHITESPACE_OFFSET UNITYSDK_OFFSET(0x14227B40)
+
+namespace System::Globalization
+{
+	inline static constexpr unsigned int CharUnicodeInfo_TypeDefinitionIndex = 42504;
+
+	class CharUnicodeInfo : public ::System::Object
+	{
+	public:
+		static ::System::ReadOnlySpan_1<::System::Byte> get_CategoryLevel2Index()
+		{
+			return ((::System::ReadOnlySpan_1<::System::Byte>(*)())((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL2INDEX_OFFSET))();
+		}
+
+		static ::System::Globalization::UnicodeCategory GetUnicodeCategory(::System::Char FB8C9B6D1B255601)
+		{
+			return ((::System::Globalization::UnicodeCategory(*)(::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_OFFSET))(FB8C9B6D1B255601);
+		}
+
+		static ::System::Byte InternalGetCategoryValue(::System::Int32 FB8C9B6D1B255601, ::System::Int32 A9B543FB0CE9D405)
+		{
+			return ((::System::Byte(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETCATEGORYVALUE_OFFSET))(FB8C9B6D1B255601, A9B543FB0CE9D405);
+		}
+
+		static ::System::ReadOnlySpan_1<::System::Byte> get_CategoriesValue()
+		{
+			return ((::System::ReadOnlySpan_1<::System::Byte>(*)())((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORIESVALUE_OFFSET))();
+		}
+
+		static ::System::Globalization::UnicodeCategory InternalGetUnicodeCategory(::System::String* E195662459BB85EA, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Globalization::UnicodeCategory(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETUNICODECATEGORY_OFFSET))(E195662459BB85EA, A49D34EC4D431153);
+		}
+
+		static ::System::ReadOnlySpan_1<::System::Byte> get_CategoryLevel3Index()
+		{
+			return ((::System::ReadOnlySpan_1<::System::Byte>(*)())((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL3INDEX_OFFSET))();
+		}
+
+		static ::System::Globalization::UnicodeCategory GetUnicodeCategory_1(::System::Int32 F575B6102CAB36B6)
+		{
+			return ((::System::Globalization::UnicodeCategory(*)(::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_1_OFFSET))(F575B6102CAB36B6);
+		}
+
+		static ::System::Boolean IsWhiteSpace(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_ISWHITESPACE_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::Int32 InternalConvertToUtf32(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153, ::System::Int32& A6AA89CEC581CEB7)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::Int32, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALCONVERTTOUTF32_OFFSET))(F26414C46C419C55, A49D34EC4D431153, A6AA89CEC581CEB7);
+		}
+
+		static ::System::Globalization::UnicodeCategory InternalGetUnicodeCategory_1(::System::String* B672955B96487E21, ::System::Int32 A49D34EC4D431153, ::System::Int32& A6AA89CEC581CEB7)
+		{
+			return ((::System::Globalization::UnicodeCategory(*)(::System::String*, ::System::Int32, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALGETUNICODECATEGORY_1_OFFSET))(B672955B96487E21, A49D34EC4D431153, A6AA89CEC581CEB7);
+		}
+
+		static ::System::ReadOnlySpan_1<::System::Byte> get_CategoryLevel1Index()
+		{
+			return ((::System::ReadOnlySpan_1<::System::Byte>(*)())((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GET_CATEGORYLEVEL1INDEX_OFFSET))();
+		}
+
+		static ::System::Boolean IsWhiteSpace_1(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_ISWHITESPACE_1_OFFSET))(F26414C46C419C55, A49D34EC4D431153);
+		}
+
+		static ::System::Int32 InternalConvertToUtf32_1(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_INTERNALCONVERTTOUTF32_1_OFFSET))(F26414C46C419C55, A49D34EC4D431153);
+		}
+
+		static ::System::Globalization::UnicodeCategory GetUnicodeCategory_2(::System::String* F26414C46C419C55, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Globalization::UnicodeCategory(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_GLOBALIZATION_CHARUNICODEINFO_GETUNICODECATEGORY_2_OFFSET))(F26414C46C419C55, A49D34EC4D431153);
+		}
+	};
+}

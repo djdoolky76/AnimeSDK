@@ -1,0 +1,70 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class A278E2168C0F6C09;
+class BD1177EC22E62A07;
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class Camera; }
+namespace miHoYo::HYG::Tile { class TGridCtrl; }
+
+#define E4253FDFA0DA5CC1_A7D15E0E1C2CF1CE_OFFSET UNITYSDK_OFFSET(0x8566F90)
+#define E4253FDFA0DA5CC1_AC332234A78605AC_OFFSET UNITYSDK_OFFSET(0x8566F70)
+#define E4253FDFA0DA5CC1_E0CB84CEC9F9857C_OFFSET UNITYSDK_OFFSET(0x8566F50)
+#define E4253FDFA0DA5CC1_E88392F11B25F7D8_OFFSET UNITYSDK_OFFSET(0x8566F60)
+#define E4253FDFA0DA5CC1_F037CB5C99F0C584_OFFSET UNITYSDK_OFFSET(0x8566EC0)
+#define E4253FDFA0DA5CC1_F4DA60B050D73F95_OFFSET UNITYSDK_OFFSET(0x8566ED0)
+#define E4253FDFA0DA5CC1_F9B7706F1724F380_OFFSET UNITYSDK_OFFSET(0x8567030)
+#define E4253FDFA0DA5CC1__CTOR_OFFSET UNITYSDK_OFFSET(0x8566F80)
+
+inline static constexpr unsigned int E4253FDFA0DA5CC1_TypeDefinitionIndex = 11;
+
+class E4253FDFA0DA5CC1 : public ::System::Object
+{
+public:
+	::miHoYo::HYG::Tile::TGridCtrl* B9A9150A2A96A8DA; // 0x10
+	::System::Collections::Generic::List_1<::BD1177EC22E62A07*>* F944DD3B368D7CCD; // 0x18
+	::A278E2168C0F6C09* AC5ABE161E9B5A1C; // 0x20
+	::UnityEngine::Camera* E55741FC4721E79F; // 0x28
+
+	::System::Void _ctor(::A278E2168C0F6C09* E1620795F1472763, ::miHoYo::HYG::Tile::TGridCtrl* F40299133D2841E7)
+	{
+		return ((::System::Void(*)(::PVOID, ::A278E2168C0F6C09*, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1__CTOR_OFFSET))(this, E1620795F1472763, F40299133D2841E7);
+	}
+
+	::System::Void F037CB5C99F0C584(::A278E2168C0F6C09* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::A278E2168C0F6C09*))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_F037CB5C99F0C584_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::UnityEngine::Camera* F4DA60B050D73F95()
+	{
+		return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_F4DA60B050D73F95_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Tile::TGridCtrl* E0CB84CEC9F9857C()
+	{
+		return ((::miHoYo::HYG::Tile::TGridCtrl*(*)(::PVOID))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_E0CB84CEC9F9857C_OFFSET))(this);
+	}
+
+	::System::Void E88392F11B25F7D8(::miHoYo::HYG::Tile::TGridCtrl* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_E88392F11B25F7D8_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::A278E2168C0F6C09* AC332234A78605AC()
+	{
+		return ((::A278E2168C0F6C09*(*)(::PVOID))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_AC332234A78605AC_OFFSET))(this);
+	}
+
+	::System::Void A7D15E0E1C2CF1CE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_A7D15E0E1C2CF1CE_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerable_1<::BD1177EC22E62A07*>* F9B7706F1724F380()
+	{
+		return ((::System::Collections::Generic::IEnumerable_1<::BD1177EC22E62A07*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + E4253FDFA0DA5CC1_F9B7706F1724F380_OFFSET))(this);
+	}
+};

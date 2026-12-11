@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class FD5A171819DF4CA8;
+namespace miHoYo::HYG { class HabitatUIConfig; }
+
+#define FD5A171819DF4CA8_B4CB9DB81D6F2EBB_B7669151F6E56150_OFFSET UNITYSDK_OFFSET(0xC4F8DA0)
+#define FD5A171819DF4CA8_B4CB9DB81D6F2EBB__CTOR_OFFSET UNITYSDK_OFFSET(0xC4F7BA0)
+
+inline static constexpr unsigned int FD5A171819DF4CA8_B4CB9DB81D6F2EBB_TypeDefinitionIndex = 1330;
+
+class FD5A171819DF4CA8_B4CB9DB81D6F2EBB : public ::System::Object
+{
+public:
+	::miHoYo::HYG::HabitatUIConfig* FEDD7DE8195F7DC6; // 0x10
+	::FD5A171819DF4CA8* BC616BB28EA26010; // 0x18
+	::miHoYo::HYG::HabitatUIConfig* AC0816543525BC73; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FD5A171819DF4CA8_B4CB9DB81D6F2EBB__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 B7669151F6E56150(::System::UInt32 BF834F5665C88EA2, ::System::UInt32 E127E220E7FA5ED0)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + FD5A171819DF4CA8_B4CB9DB81D6F2EBB_B7669151F6E56150_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+	}
+};

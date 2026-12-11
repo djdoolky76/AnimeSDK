@@ -1,0 +1,140 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_ACCESSTOKEN_OFFSET UNITYSDK_OFFSET(0xD619C40)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_CLIENTID_OFFSET UNITYSDK_OFFSET(0xD619C60)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_CLIENTSECRET_OFFSET UNITYSDK_OFFSET(0xD619CA0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_EXPIRESAT_OFFSET UNITYSDK_OFFSET(0xD619D20)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REFRESHTOKEN_OFFSET UNITYSDK_OFFSET(0xD619CF0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REGION_OFFSET UNITYSDK_OFFSET(0xD619CB0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REGISTRATIONEXPIRESAT_OFFSET UNITYSDK_OFFSET(0xD619D40)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_SESSION_OFFSET UNITYSDK_OFFSET(0xD619C80)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_STARTURL_OFFSET UNITYSDK_OFFSET(0xD619D50)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_ACCESSTOKEN_OFFSET UNITYSDK_OFFSET(0xD619D00)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_CLIENTID_OFFSET UNITYSDK_OFFSET(0xD619CD0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_CLIENTSECRET_OFFSET UNITYSDK_OFFSET(0xD619D30)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_EXPIRESAT_OFFSET UNITYSDK_OFFSET(0xD619CE0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REFRESHTOKEN_OFFSET UNITYSDK_OFFSET(0xD619C50)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REGION_OFFSET UNITYSDK_OFFSET(0xD619C70)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REGISTRATIONEXPIRESAT_OFFSET UNITYSDK_OFFSET(0xD619CC0)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_SESSION_OFFSET UNITYSDK_OFFSET(0xD619C90)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_STARTURL_OFFSET UNITYSDK_OFFSET(0xD619D10)
+#define AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN__CTOR_OFFSET UNITYSDK_OFFSET(0xD608DC0)
+
+namespace Amazon::Runtime::Credentials::Internal
+{
+	inline static constexpr unsigned int SsoToken_TypeDefinitionIndex = 41408;
+
+	class SsoToken : public ::System::Object
+	{
+	public:
+		::System::String* _ClientSecret_k__BackingField; // 0x10
+		::System::String* _Session_k__BackingField; // 0x18
+		::System::String* _ClientId_k__BackingField; // 0x20
+		::System::String* _RefreshToken_k__BackingField; // 0x28
+		::System::String* _StartUrl_k__BackingField; // 0x30
+		::System::String* _RegistrationExpiresAt_k__BackingField; // 0x38
+		::System::String* _AccessToken_k__BackingField; // 0x40
+		::System::String* _Region_k__BackingField; // 0x48
+		::System::DateTime _ExpiresAt_k__BackingField; // 0x50
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_AccessToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_ACCESSTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_RefreshToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REFRESHTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ClientId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_CLIENTID_OFFSET))(this);
+		}
+
+		::System::Void set_Region(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REGION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Session()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_SESSION_OFFSET))(this);
+		}
+
+		::System::Void set_Session(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_SESSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ClientSecret()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_CLIENTSECRET_OFFSET))(this);
+		}
+
+		::System::String* get_Region()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REGION_OFFSET))(this);
+		}
+
+		::System::Void set_RegistrationExpiresAt(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_REGISTRATIONEXPIRESAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ClientId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_CLIENTID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ExpiresAt(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_EXPIRESAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_RefreshToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REFRESHTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_AccessToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_ACCESSTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StartUrl(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_STARTURL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_ExpiresAt()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_EXPIRESAT_OFFSET))(this);
+		}
+
+		::System::Void set_ClientSecret(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_SET_CLIENTSECRET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_RegistrationExpiresAt()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_REGISTRATIONEXPIRESAT_OFFSET))(this);
+		}
+
+		::System::String* get_StartUrl()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALS_INTERNAL_SSOTOKEN_GET_STARTURL_OFFSET))(this);
+		}
+	};
+}

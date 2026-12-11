@@ -1,0 +1,204 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class AkVector64;
+class AkWorldTransform;
+
+#define AKDIFFRACTIONPATHINFO_CLONE_OFFSET UNITYSDK_OFFSET(0x613EBF0)
+#define AKDIFFRACTIONPATHINFO_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x613F1B0)
+#define AKDIFFRACTIONPATHINFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x613E5B0)
+#define AKDIFFRACTIONPATHINFO_FINALIZE_OFFSET UNITYSDK_OFFSET(0x613EB80)
+#define AKDIFFRACTIONPATHINFO_GETANGLES_OFFSET UNITYSDK_OFFSET(0x613EC90)
+#define AKDIFFRACTIONPATHINFO_GETCPTR_OFFSET UNITYSDK_OFFSET(0x613EC80)
+#define AKDIFFRACTIONPATHINFO_GETNODES_OFFSET UNITYSDK_OFFSET(0x613F060)
+#define AKDIFFRACTIONPATHINFO_GETPORTALS_OFFSET UNITYSDK_OFFSET(0x613EFE0)
+#define AKDIFFRACTIONPATHINFO_GETROOMS_OFFSET UNITYSDK_OFFSET(0x613E790)
+#define AKDIFFRACTIONPATHINFO_GETSIZEOF_OFFSET UNITYSDK_OFFSET(0x613EDA0)
+#define AKDIFFRACTIONPATHINFO_GET_DIFFRACTION_OFFSET UNITYSDK_OFFSET(0x613E9A0)
+#define AKDIFFRACTIONPATHINFO_GET_EMITTERPOS_OFFSET UNITYSDK_OFFSET(0x613E660)
+#define AKDIFFRACTIONPATHINFO_GET_GAIN_OFFSET UNITYSDK_OFFSET(0x613EA90)
+#define AKDIFFRACTIONPATHINFO_GET_NODECOUNT_OFFSET UNITYSDK_OFFSET(0x613EE10)
+#define AKDIFFRACTIONPATHINFO_GET_OBSTRUCTIONVALUE_OFFSET UNITYSDK_OFFSET(0x613E4C0)
+#define AKDIFFRACTIONPATHINFO_GET_OCCLUSIONVALUE_OFFSET UNITYSDK_OFFSET(0x613EF00)
+#define AKDIFFRACTIONPATHINFO_GET_TOTLENGTH_OFFSET UNITYSDK_OFFSET(0x613EF70)
+#define AKDIFFRACTIONPATHINFO_GET_TRANSMISSIONLOSS_OFFSET UNITYSDK_OFFSET(0x613E720)
+#define AKDIFFRACTIONPATHINFO_GET_VIRTUALPOS_OFFSET UNITYSDK_OFFSET(0x613E400)
+#define AKDIFFRACTIONPATHINFO_SETCPTR_OFFSET UNITYSDK_OFFSET(0x613F170)
+#define AKDIFFRACTIONPATHINFO_SET_DIFFRACTION_OFFSET UNITYSDK_OFFSET(0x613EA10)
+#define AKDIFFRACTIONPATHINFO_SET_EMITTERPOS_OFFSET UNITYSDK_OFFSET(0x613EB00)
+#define AKDIFFRACTIONPATHINFO_SET_GAIN_OFFSET UNITYSDK_OFFSET(0x613F0F0)
+#define AKDIFFRACTIONPATHINFO_SET_NODECOUNT_OFFSET UNITYSDK_OFFSET(0x613E5E0)
+#define AKDIFFRACTIONPATHINFO_SET_OBSTRUCTIONVALUE_OFFSET UNITYSDK_OFFSET(0x613E810)
+#define AKDIFFRACTIONPATHINFO_SET_OCCLUSIONVALUE_OFFSET UNITYSDK_OFFSET(0x613E920)
+#define AKDIFFRACTIONPATHINFO_SET_TOTLENGTH_OFFSET UNITYSDK_OFFSET(0x613E530)
+#define AKDIFFRACTIONPATHINFO_SET_TRANSMISSIONLOSS_OFFSET UNITYSDK_OFFSET(0x613EE80)
+#define AKDIFFRACTIONPATHINFO_SET_VIRTUALPOS_OFFSET UNITYSDK_OFFSET(0x613E890)
+#define AKDIFFRACTIONPATHINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x613ED90)
+#define AKDIFFRACTIONPATHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x613ED10)
+
+inline static constexpr unsigned int AkDiffractionPathInfo_TypeDefinitionIndex = 55881;
+
+class AkDiffractionPathInfo : public ::System::Object
+{
+public:
+	// static const ::System::UInt32 kMaxNodes = 0x8; // 0x0
+	::System::IntPtr swigCPtr; // 0x10
+	::System::Boolean swigCMemOwn; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void _ctor_1(::System::IntPtr F338652CF3F6C758, ::System::Boolean BEB4C4BE4F0045D6)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO__CTOR_1_OFFSET))(this, F338652CF3F6C758, BEB4C4BE4F0045D6);
+	}
+
+	::AkWorldTransform* get_virtualPos()
+	{
+		return ((::AkWorldTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_VIRTUALPOS_OFFSET))(this);
+	}
+
+	::System::Single get_obstructionValue()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_OBSTRUCTIONVALUE_OFFSET))(this);
+	}
+
+	::System::Void set_totLength(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_TOTLENGTH_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Void set_nodeCount(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_NODECOUNT_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::AkVector64* get_emitterPos()
+	{
+		return ((::AkVector64*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_EMITTERPOS_OFFSET))(this);
+	}
+
+	::System::Single get_transmissionLoss()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_TRANSMISSIONLOSS_OFFSET))(this);
+	}
+
+	::System::UInt64 GetRooms(::System::UInt32 B3851F917B499A71)
+	{
+		return ((::System::UInt64(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETROOMS_OFFSET))(this, B3851F917B499A71);
+	}
+
+	::System::Void set_obstructionValue(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_OBSTRUCTIONVALUE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_virtualPos(::AkWorldTransform* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkWorldTransform*))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_VIRTUALPOS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_occlusionValue(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_OCCLUSIONVALUE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_diffraction()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_DIFFRACTION_OFFSET))(this);
+	}
+
+	::System::Void set_diffraction(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_DIFFRACTION_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_gain()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_GAIN_OFFSET))(this);
+	}
+
+	::System::Void set_emitterPos(::AkVector64* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkVector64*))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_EMITTERPOS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void Finalize()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_FINALIZE_OFFSET))(this);
+	}
+
+	::System::Void Clone(::AkDiffractionPathInfo* EA7DFFDE8620248D)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkDiffractionPathInfo*))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_CLONE_OFFSET))(this, EA7DFFDE8620248D);
+	}
+
+	::System::Single GetAngles(::System::UInt32 B3851F917B499A71)
+	{
+		return ((::System::Single(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETANGLES_OFFSET))(this, B3851F917B499A71);
+	}
+
+	static ::System::Int32 GetSizeOf()
+	{
+		return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETSIZEOF_OFFSET))();
+	}
+
+	::System::UInt32 get_nodeCount()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_NODECOUNT_OFFSET))(this);
+	}
+
+	::System::Void set_transmissionLoss(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_TRANSMISSIONLOSS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_occlusionValue()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_OCCLUSIONVALUE_OFFSET))(this);
+	}
+
+	::System::Single get_totLength()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GET_TOTLENGTH_OFFSET))(this);
+	}
+
+	::System::UInt64 GetPortals(::System::UInt32 B3851F917B499A71)
+	{
+		return ((::System::UInt64(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETPORTALS_OFFSET))(this, B3851F917B499A71);
+	}
+
+	::UnityEngine::Vector3 GetNodes(::System::UInt32 B3851F917B499A71)
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETNODES_OFFSET))(this, B3851F917B499A71);
+	}
+
+	static ::System::IntPtr getCPtr(::AkDiffractionPathInfo* E6305A864FEE47A4)
+	{
+		return ((::System::IntPtr(*)(::AkDiffractionPathInfo*))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_GETCPTR_OFFSET))(E6305A864FEE47A4);
+	}
+
+	::System::Void set_gain(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SET_GAIN_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void setCPtr(::System::IntPtr F338652CF3F6C758)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_SETCPTR_OFFSET))(this, F338652CF3F6C758);
+	}
+
+	::System::Void Dispose_1(::System::Boolean F11C664A89D48698)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKDIFFRACTIONPATHINFO_DISPOSE_1_OFFSET))(this, F11C664A89D48698);
+	}
+};

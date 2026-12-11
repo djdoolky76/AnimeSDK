@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class F577C535FA2AFFE1_B360AEAA7F6844AD;
+namespace System::Collections::Generic { template <typename T> class Queue_1; }
+namespace UnityEngine { class Transform; }
+
+#define F577C535FA2AFFE1_B35E9063EDD60EB5_OFFSET UNITYSDK_OFFSET(0xC7AC640)
+#define F577C535FA2AFFE1_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xC7ACEE0)
+#define F577C535FA2AFFE1_E4389C1B3053126D_OFFSET UNITYSDK_OFFSET(0xC7AC270)
+#define F577C535FA2AFFE1_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xC7ACAA0)
+#define F577C535FA2AFFE1_E9103C400B3D971E_OFFSET UNITYSDK_OFFSET(0xC7AC0D0)
+#define F577C535FA2AFFE1_F9F7B2FD87445509_OFFSET UNITYSDK_OFFSET(0xC7ACC80)
+#define F577C535FA2AFFE1__CCTOR_OFFSET UNITYSDK_OFFSET(0xC7ACC70)
+#define F577C535FA2AFFE1__CTOR_OFFSET UNITYSDK_OFFSET(0xC7ACC60)
+
+inline static constexpr unsigned int F577C535FA2AFFE1_TypeDefinitionIndex = 14272;
+
+class F577C535FA2AFFE1 : public ::System::Object
+{
+public:
+	static ::System::Int32* StaticGet_A199FC2A79217DE8()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(F577C535FA2AFFE1_TypeDefinitionIndex)->GetStaticField(0x8BD4, 1);
+	}
+	::System::Collections::Generic::Queue_1<::System::Object*>* F135B023B9E96A38; // 0x10
+	::UnityEngine::Transform* BBE642633BCCD547; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + F577C535FA2AFFE1__CCTOR_OFFSET))();
+	}
+
+	::System::Void E9103C400B3D971E(::F577C535FA2AFFE1_B360AEAA7F6844AD*& F3832CD45C0F8187)
+	{
+		return ((::System::Void(*)(::PVOID, ::F577C535FA2AFFE1_B360AEAA7F6844AD*&))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_E9103C400B3D971E_OFFSET))(this, F3832CD45C0F8187);
+	}
+
+	::F577C535FA2AFFE1_B360AEAA7F6844AD* B35E9063EDD60EB5(::UnityEngine::Transform* EF161BAA3C9EB0E2, ::System::Boolean AF6EED2D81777ADD)
+	{
+		return ((::F577C535FA2AFFE1_B360AEAA7F6844AD*(*)(::PVOID, ::UnityEngine::Transform*, ::System::Boolean))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_B35E9063EDD60EB5_OFFSET))(this, EF161BAA3C9EB0E2, AF6EED2D81777ADD);
+	}
+
+	::System::Void E84542482F940AEF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_E84542482F940AEF_OFFSET))(this);
+	}
+
+	::System::Int32 E4389C1B3053126D()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_E4389C1B3053126D_OFFSET))(this);
+	}
+
+	::System::Void F9F7B2FD87445509()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_F9F7B2FD87445509_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F577C535FA2AFFE1_E01ABC239F0E88C1_OFFSET))(this);
+	}
+};

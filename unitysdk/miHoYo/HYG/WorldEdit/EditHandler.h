@@ -1,0 +1,89 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BF35410BA8489DFC;
+
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_CREATE_OFFSET UNITYSDK_OFFSET(0xBBC7840)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DESERIALIZEFROMWORLDDATA_OFFSET UNITYSDK_OFFSET(0xBBC76D0)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DESTROY_OFFSET UNITYSDK_OFFSET(0xBBC7B10)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DISABLE_OFFSET UNITYSDK_OFFSET(0xBBC7530)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_ENABLE_OFFSET UNITYSDK_OFFSET(0xBBC7770)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0xBBC7600)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_GET_ISCONTINUOUSEDITINPROGRESS_OFFSET UNITYSDK_OFFSET(0xBBC7510)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_ONTICK_OFFSET UNITYSDK_OFFSET(0xBBC7A70)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_SERIALIZETOWORLDDATA_OFFSET UNITYSDK_OFFSET(0xBBC79C0)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0xBBC7A60)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER_TICK_OFFSET UNITYSDK_OFFSET(0xBBC7610)
+#define MIHOYO_HYG_WORLDEDIT_EDITHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0xBBC7520)
+
+namespace miHoYo::HYG::WorldEdit
+{
+	inline static constexpr unsigned int EditHandler_TypeDefinitionIndex = 10245;
+
+	class EditHandler : public ::System::Object
+	{
+	public:
+		::System::Boolean _enabled_k__BackingField; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsContinuousEditInProgress()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_GET_ISCONTINUOUSEDITINPROGRESS_OFFSET))(this);
+		}
+
+		::System::Void Disable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DISABLE_OFFSET))(this);
+		}
+
+		::System::Boolean get_enabled()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_GET_ENABLED_OFFSET))(this);
+		}
+
+		::System::Void Tick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_TICK_OFFSET))(this);
+		}
+
+		::System::Void DeserializeFromWorldData(::BF35410BA8489DFC* B6337B9DBE08CD51)
+		{
+			return ((::System::Void(*)(::PVOID, ::BF35410BA8489DFC*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DESERIALIZEFROMWORLDDATA_OFFSET))(this, B6337B9DBE08CD51);
+		}
+
+		::System::Void Enable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_ENABLE_OFFSET))(this);
+		}
+
+		::System::Void Create()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_CREATE_OFFSET))(this);
+		}
+
+		::System::Void SerializeToWorldData(::BF35410BA8489DFC* B6337B9DBE08CD51)
+		{
+			return ((::System::Void(*)(::PVOID, ::BF35410BA8489DFC*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_SERIALIZETOWORLDDATA_OFFSET))(this, B6337B9DBE08CD51);
+		}
+
+		::System::Void set_enabled(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_SET_ENABLED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_ONTICK_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_EDITHANDLER_DESTROY_OFFSET))(this);
+		}
+	};
+}

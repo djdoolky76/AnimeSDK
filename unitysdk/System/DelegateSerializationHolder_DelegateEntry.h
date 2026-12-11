@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Delegate; }
+namespace System { class String; }
+namespace System::Runtime::Serialization { class SerializationInfo; }
+
+#define SYSTEM_DELEGATESERIALIZATIONHOLDER_DELEGATEENTRY_DESERIALIZEDELEGATE_OFFSET UNITYSDK_OFFSET(0x1432C190)
+#define SYSTEM_DELEGATESERIALIZATIONHOLDER_DELEGATEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1432BE10)
+
+namespace System
+{
+	inline static constexpr unsigned int DelegateSerializationHolder_DelegateEntry_TypeDefinitionIndex = 43025;
+
+	class DelegateSerializationHolder_DelegateEntry : public ::System::Object
+	{
+	public:
+		::System::Object* target; // 0x10
+		::System::String* targetTypeAssembly; // 0x18
+		::System::String* targetTypeName; // 0x20
+		::System::DelegateSerializationHolder_DelegateEntry* delegateEntry; // 0x28
+		::System::String* type; // 0x30
+		::System::String* assembly; // 0x38
+		::System::String* methodName; // 0x40
+
+		::System::Void _ctor(::System::Delegate* E10983F8399D5C7C, ::System::String* B16EDFF3E67B79FE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Delegate*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_DELEGATESERIALIZATIONHOLDER_DELEGATEENTRY__CTOR_OFFSET))(this, E10983F8399D5C7C, B16EDFF3E67B79FE);
+		}
+
+		::System::Delegate* DeserializeDelegate(::System::Runtime::Serialization::SerializationInfo* B3024CD6CFE45067, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Delegate*(*)(::PVOID, ::System::Runtime::Serialization::SerializationInfo*, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_DELEGATESERIALIZATIONHOLDER_DELEGATEENTRY_DESERIALIZEDELEGATE_OFFSET))(this, B3024CD6CFE45067, A49D34EC4D431153);
+		}
+	};
+}

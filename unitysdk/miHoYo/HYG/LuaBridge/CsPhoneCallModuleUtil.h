@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ACCEPTBYNPCID_OFFSET UNITYSDK_OFFSET(0x8D45720)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ACCEPT_OFFSET UNITYSDK_OFFSET(0x8D45860)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_DENYBYNPCID_OFFSET UNITYSDK_OFFSET(0x8D45C00)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_DENY_OFFSET UNITYSDK_OFFSET(0x8D45AD0)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_GETCURRENTNPCID_OFFSET UNITYSDK_OFFSET(0x8D45D40)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0x8D459A0)
+#define MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x8D45990)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsPhoneCallModuleUtil_TypeDefinitionIndex = 21110;
+
+	class CsPhoneCallModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void AcceptByNpcId(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ACCEPTBYNPCID_OFFSET))(B5E838D11F7E6DA5);
+		}
+
+		static ::System::Void Accept()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ACCEPT_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Void Deny()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_DENY_OFFSET))();
+		}
+
+		static ::System::Void DenyByNpcId(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_DENYBYNPCID_OFFSET))(B5E838D11F7E6DA5);
+		}
+
+		static ::System::UInt32 GetCurrentNpcId()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPHONECALLMODULEUTIL_GETCURRENTNPCID_OFFSET))();
+		}
+	};
+}

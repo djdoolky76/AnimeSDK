@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A5921AAC95DE869A.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayEvents/IGameplayEventCustomData.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+
+#define A80A164A130CB56B_A92934F31F4AD076_OFFSET UNITYSDK_OFFSET(0xC6F4CB0)
+#define A80A164A130CB56B_ADFE8D46A34889A0_OFFSET UNITYSDK_OFFSET(0xC6F4CD0)
+#define A80A164A130CB56B_B29B22BAE36E0485_OFFSET UNITYSDK_OFFSET(0xC6F4DE0)
+#define A80A164A130CB56B_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0xC6F4D00)
+#define A80A164A130CB56B_FCC7EDD9DDED2B39_OFFSET UNITYSDK_OFFSET(0xC6F4CC0)
+#define A80A164A130CB56B__CTOR_OFFSET UNITYSDK_OFFSET(0xC6F4C90)
+
+inline static constexpr unsigned int A80A164A130CB56B_TypeDefinitionIndex = 13895;
+
+class A80A164A130CB56B : public ::miHoYo::HYG::Entities::GameplayEvents::IGameplayEventCustomData
+{
+public:
+	::A5921AAC95DE869A B098EFB7D42E6B45; // 0x10
+	::miHoYo::HYG::GameplayTags::GameplayTag EAD462C3450DFF94; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A80A164A130CB56B__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A92934F31F4AD076(::miHoYo::HYG::GameplayTags::GameplayTag E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + A80A164A130CB56B_A92934F31F4AD076_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::miHoYo::HYG::GameplayTags::GameplayTag FCC7EDD9DDED2B39()
+	{
+		return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::PVOID))((::PBYTE)hIl2Cpp + A80A164A130CB56B_FCC7EDD9DDED2B39_OFFSET))(this);
+	}
+
+	::A5921AAC95DE869A ADFE8D46A34889A0()
+	{
+		return ((::A5921AAC95DE869A(*)(::PVOID))((::PBYTE)hIl2Cpp + A80A164A130CB56B_ADFE8D46A34889A0_OFFSET))(this);
+	}
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A80A164A130CB56B_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+
+	::System::Void B29B22BAE36E0485(::A5921AAC95DE869A E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::A5921AAC95DE869A))((::PBYTE)hIl2Cpp + A80A164A130CB56B_B29B22BAE36E0485_OFFSET))(this, E195662459BB85EA);
+	}
+};

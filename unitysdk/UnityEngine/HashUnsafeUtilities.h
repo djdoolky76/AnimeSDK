@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define UNITYENGINE_HASHUNSAFEUTILITIES_COMPUTEHASH128_1_OFFSET UNITYSDK_OFFSET(0x15038EF0)
+#define UNITYENGINE_HASHUNSAFEUTILITIES_COMPUTEHASH128_OFFSET UNITYSDK_OFFSET(0x15038A80)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int HashUnsafeUtilities_TypeDefinitionIndex = 52053;
+
+	class HashUnsafeUtilities : public ::System::Object
+	{
+	public:
+		static ::System::Void ComputeHash128(::PVOID AB86B43DFE29D347, ::System::UInt64 B3407934077F6FAC, ::PVOID EA613319EBEC614B, ::PVOID BF027A72065EFC11)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HASHUNSAFEUTILITIES_COMPUTEHASH128_OFFSET))(AB86B43DFE29D347, B3407934077F6FAC, EA613319EBEC614B, BF027A72065EFC11);
+		}
+
+		static ::System::Void ComputeHash128_1(::PVOID AB86B43DFE29D347, ::System::UInt64 B3407934077F6FAC, ::PVOID A558629AC86B2EC8)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HASHUNSAFEUTILITIES_COMPUTEHASH128_1_OFFSET))(AB86B43DFE29D347, B3407934077F6FAC, A558629AC86B2EC8);
+		}
+	};
+}

@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/TrainVfxPlayerConfig.h"
+
+class F08FF315EBD6E62D;
+class FAF16CF22B502436;
+namespace System { class String; }
+
+#define E1FDA4FF572E0F82_EF21A8AFE325DDC4_OFFSET UNITYSDK_OFFSET(0xC6216D0)
+#define E1FDA4FF572E0F82_F77DD31A46CF9D55_OFFSET UNITYSDK_OFFSET(0xC6216B0)
+#define E1FDA4FF572E0F82__CTOR_OFFSET UNITYSDK_OFFSET(0xC6216C0)
+
+inline static constexpr unsigned int E1FDA4FF572E0F82_TypeDefinitionIndex = 13518;
+
+class E1FDA4FF572E0F82 : public ::miHoYo::HYG::Entities::TrainVfxPlayerConfig
+{
+public:
+	::System::String* FA871C1D7BA07F04; // 0x10
+	::System::String* E30D9208FDE9C6E5; // 0x18
+	::System::String* B2CB55FF5CFEA9CC; // 0x20
+	::UnityEngine::Vector3 ED42132C24D64987; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E1FDA4FF572E0F82__CTOR_OFFSET))(this);
+	}
+
+	::FAF16CF22B502436* F77DD31A46CF9D55(::F08FF315EBD6E62D* BB578268137759BE)
+	{
+		return ((::FAF16CF22B502436*(*)(::PVOID, ::F08FF315EBD6E62D*))((::PBYTE)hIl2Cpp + E1FDA4FF572E0F82_F77DD31A46CF9D55_OFFSET))(this, BB578268137759BE);
+	}
+
+	::FAF16CF22B502436* EF21A8AFE325DDC4(::F08FF315EBD6E62D* F0F6F3F0541E783C)
+	{
+		return ((::FAF16CF22B502436*(*)(::PVOID, ::F08FF315EBD6E62D*))((::PBYTE)hIl2Cpp + E1FDA4FF572E0F82_EF21A8AFE325DDC4_OFFSET))(this, F0F6F3F0541E783C);
+	}
+};

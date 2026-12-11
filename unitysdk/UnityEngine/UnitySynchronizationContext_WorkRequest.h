@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+namespace System::Threading { class ManualResetEvent; }
+namespace System::Threading { class SendOrPostCallback; }
+
+#define UNITYENGINE_UNITYSYNCHRONIZATIONCONTEXT_WORKREQUEST_INVOKE_OFFSET UNITYSDK_OFFSET(0x15069540)
+#define UNITYENGINE_UNITYSYNCHRONIZATIONCONTEXT_WORKREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x15069AD0)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int UnitySynchronizationContext_WorkRequest_TypeDefinitionIndex = 52375;
+
+	struct alignas(8) UnitySynchronizationContext_WorkRequest
+	{
+		::System::Threading::SendOrPostCallback* m_DelagateCallback; // 0x10
+		::System::Object* m_DelagateState; // 0x18
+		::System::Threading::ManualResetEvent* m_WaitHandle; // 0x20
+
+		::System::Void _ctor(::System::Threading::SendOrPostCallback* B3D271288425E9AB, ::System::Object* E4A1E691C4AF0F81, ::System::Threading::ManualResetEvent* E251622BA1B0DFFA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Threading::SendOrPostCallback*, ::System::Object*, ::System::Threading::ManualResetEvent*))((::PBYTE)hIl2Cpp + UNITYENGINE_UNITYSYNCHRONIZATIONCONTEXT_WORKREQUEST__CTOR_OFFSET))(this, B3D271288425E9AB, E4A1E691C4AF0F81, E251622BA1B0DFFA);
+		}
+
+		::System::Void Invoke()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UNITYSYNCHRONIZATIONCONTEXT_WORKREQUEST_INVOKE_OFFSET))(this);
+		}
+	};
+}

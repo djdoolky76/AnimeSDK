@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace UnityEngine { class AssetBundle; }
+
+#define UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x150243C0)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_GETASSETBUNDLE_OFFSET UNITYSDK_OFFSET(0x150243D0)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_ISDONE_OFFSET UNITYSDK_OFFSET(0x150243E0)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_LOADFROMFILEASYNCWITHMIHOYOPATH_OFFSET UNITYSDK_OFFSET(0x150243F0)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_SYNC_OFFSET UNITYSDK_OFFSET(0x150243B0)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int AssetBundleCreateRequestHandle_TypeDefinitionIndex = 61527;
+
+	class AssetBundleCreateRequestHandle : public ::System::Object
+	{
+	public:
+		static ::System::Boolean Sync(::System::UInt32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_SYNC_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void Dispose(::System::UInt32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_DISPOSE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::UnityEngine::AssetBundle* GetAssetBundle(::System::UInt32 E60C781D5FF2FD9B)
+		{
+			return ((::UnityEngine::AssetBundle*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_GETASSETBUNDLE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Boolean IsDone(::System::UInt32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_ISDONE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::UInt32 LoadFromFileAsyncWithMiHoYoPath(::System::String* F3750C4E81B54C2E, ::System::Int32 F91819856C862CCF, ::System::Int32 A621D8837DDEEC23, ::System::String* AD8D99D9F7B4078D, ::System::UInt32 A602CDC1ABF80AB3, ::System::UInt64 A9B543FB0CE9D405)
+		{
+			return ((::System::UInt32(*)(::System::String*, ::System::Int32, ::System::Int32, ::System::String*, ::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_ASSETBUNDLECREATEREQUESTHANDLE_LOADFROMFILEASYNCWITHMIHOYOPATH_OFFSET))(F3750C4E81B54C2E, F91819856C862CCF, A621D8837DDEEC23, AD8D99D9F7B4078D, A602CDC1ABF80AB3, A9B543FB0CE9D405);
+		}
+	};
+}

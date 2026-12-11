@@ -1,0 +1,387 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/NewMoveCmdType.h"
+#include "unitysdk/miHoYo/HYG/Entities/PlayerFollowOperationResult.h"
+#include "unitysdk/miHoYo/HYG/Entities/PlayerFollowRole.h"
+#include "unitysdk/miHoYo/HYG/Entities/PlayerFollowRuntimeKind.h"
+#include "unitysdk/miHoYo/HYG/Entities/PlayerFollowTickPolicy.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Entities/FollowRuntimeBase_PathHistory.h"
+
+class E073C284DA2BD21D;
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+namespace miHoYo::HYG::Entities { class FollowRuntimeBase_LeaderTransferState; }
+namespace miHoYo::HYG::Entities { class LCStateManager; }
+
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ADDFOLLOWER_OFFSET UNITYSDK_OFFSET(0xAB2E3B0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_BIND_OFFSET UNITYSDK_OFFSET(0xAB2C4F0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CANCELLEADERTRANSFER_OFFSET UNITYSDK_OFFSET(0xAB2C840)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CANSTARTLEADERTRANSFER_OFFSET UNITYSDK_OFFSET(0xAB2D9C0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CAPTURETRANSFERPATH_OFFSET UNITYSDK_OFFSET(0xAB2E450)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEANUPINACTIVEFOLLOWERSTATEAFTERAUTHORITYGAIN_OFFSET UNITYSDK_OFFSET(0xAB2E520)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARFOLLOWERMEMBERLIST_OFFSET UNITYSDK_OFFSET(0xAB2F880)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARFOLLOWERPRESENTATIONSTATE_OFFSET UNITYSDK_OFFSET(0xAB2F4D0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARREQUIREDGAMEPLAYTAGS_OFFSET UNITYSDK_OFFSET(0xAB2C8E0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET UNITYSDK_OFFSET(0xAB2F640)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_DEACTIVATE_OFFSET UNITYSDK_OFFSET(0xAB2EF00)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ACTIVEROLE_OFFSET UNITYSDK_OFFSET(0xAB2ECD0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_CANTRANSFERLEADER_OFFSET UNITYSDK_OFFSET(0xAB2ED90)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_HASAUTHORITY_OFFSET UNITYSDK_OFFSET(0xAB2CDA0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_HOST_OFFSET UNITYSDK_OFFSET(0xAB2F940)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xAB2CA60)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISFOLLOWERLOCALLYACTIVATED_OFFSET UNITYSDK_OFFSET(0xAB2F720)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISREPLICATEDACTIVERUNTIME_OFFSET UNITYSDK_OFFSET(0xAB2F620)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_MAXPARTICIPANTCOUNT_OFFSET UNITYSDK_OFFSET(0xAB2E5C0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_OWNER_OFFSET UNITYSDK_OFFSET(0xAB2C740)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_REPLICATEDACTIVERUNTIMEKIND_OFFSET UNITYSDK_OFFSET(0xAB2CA80)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_STATEMANAGER_OFFSET UNITYSDK_OFFSET(0xAB2C830)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_TICKPOLICY_OFFSET UNITYSDK_OFFSET(0xAB2FBF0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_MARKREPLICATIONDIRTY_OFFSET UNITYSDK_OFFSET(0xAB2EDA0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONBIND_OFFSET UNITYSDK_OFFSET(0xAB2F730)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONCLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET UNITYSDK_OFFSET(0xAB2E760)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONRESETINPLACE_OFFSET UNITYSDK_OFFSET(0xAB2FB50)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONRESTORESTATESANDLISTENERSFORAUTHORITYGAIN_OFFSET UNITYSDK_OFFSET(0xAB2CFB0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONSTARTRUNNINGASAUTHORITY_OFFSET UNITYSDK_OFFSET(0xAB2E310)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONUNBIND_OFFSET UNITYSDK_OFFSET(0xAB2D050)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_REMOVEFOLLOWER_OFFSET UNITYSDK_OFFSET(0xAB2FA00)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_REQUESTFOLLOWERSTOP_OFFSET UNITYSDK_OFFSET(0xAB2EAB0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESETINPLACE_OFFSET UNITYSDK_OFFSET(0xAB2E800)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESETTICKGUARDS_OFFSET UNITYSDK_OFFSET(0xAB2EA10)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESTORESTATESANDLISTENERSFORAUTHORITYGAIN_OFFSET UNITYSDK_OFFSET(0xAB2EBF0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SETFOLLOWERANCHOR_OFFSET UNITYSDK_OFFSET(0xAB2D1A0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SETFOLLOWERMOVETARGET_OFFSET UNITYSDK_OFFSET(0xAB2D250)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SET_STATEMANAGER_OFFSET UNITYSDK_OFFSET(0xAB2E510)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_STARTRUNNINGASAUTHORITY_OFFSET UNITYSDK_OFFSET(0xAB2C980)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_STOPTRANSFERPARTICIPANT_OFFSET UNITYSDK_OFFSET(0xAB2E000)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SYNCFOLLOWERMEMBERLIST_OFFSET UNITYSDK_OFFSET(0xAB2FAA0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKFOLLOWERSIMULATIONIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xAB2CAA0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKLIFECYCLE_OFFSET UNITYSDK_OFFSET(0xAB2D0F0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKPLANNING_OFFSET UNITYSDK_OFFSET(0xAB2EE50)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKPRESENTATION_OFFSET UNITYSDK_OFFSET(0xAB2F950)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKSCHEDULED_OFFSET UNITYSDK_OFFSET(0xAB2F190)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKSIMULATION_OFFSET UNITYSDK_OFFSET(0xAB2F570)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERBYREBUILDING_OFFSET UNITYSDK_OFFSET(0xAB2E5E0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERCORE_OFFSET UNITYSDK_OFFSET(0xAB2D330)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERWITHGROUNDPATH_OFFSET UNITYSDK_OFFSET(0xAB2E6A0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYACTIVATE_OFFSET UNITYSDK_OFFSET(0xAB2EB50)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYAPPLYREQUIREDGAMEPLAYTAGS_OFFSET UNITYSDK_OFFSET(0xAB2F430)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYCAPTURETRANSFERPATH_OFFSET UNITYSDK_OFFSET(0xAB2ECE0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYRESTORETRANSFERPATH_OFFSET UNITYSDK_OFFSET(0xAB2C770)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTICKPRESENTATIONONCE_OFFSET UNITYSDK_OFFSET(0xAB2CEC0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTICKSIMULATIONONCE_OFFSET UNITYSDK_OFFSET(0xAB2CDE0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTRANSFERLEADER_OFFSET UNITYSDK_OFFSET(0xAB2F7D0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_UNBIND_OFFSET UNITYSDK_OFFSET(0xAB2EFA0)
+#define MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xAB2E5D0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int FollowRuntimeBase_TypeDefinitionIndex = 4178;
+
+	class FollowRuntimeBase : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::Entities::FollowRuntimeBase_LeaderTransferState* _leaderTransfer; // 0x10
+		::E073C284DA2BD21D* _host; // 0x18
+		::miHoYo::HYG::Entities::LCStateManager* _StateManager_k__BackingField; // 0x20
+		::System::Int32 _lastSimulationFrame; // 0x28
+		::System::Int32 _lastPresentationFrame; // 0x2C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Bind(::E073C284DA2BD21D* A7E857C37D346160)
+		{
+			return ((::System::Void(*)(::PVOID, ::E073C284DA2BD21D*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_BIND_OFFSET))(this, A7E857C37D346160);
+		}
+
+		::System::Boolean TryRestoreTransferPath(::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory F2AAC98A0AA0C422, ::System::Int32 E60026121A9A4DA1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYRESTORETRANSFERPATH_OFFSET))(this, F2AAC98A0AA0C422, E60026121A9A4DA1);
+		}
+
+		::miHoYo::HYG::Entities::LCStateManager* get_StateManager()
+		{
+			return ((::miHoYo::HYG::Entities::LCStateManager*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_STATEMANAGER_OFFSET))(this);
+		}
+
+		::System::Void CancelLeaderTransfer()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CANCELLEADERTRANSFER_OFFSET))(this);
+		}
+
+		::System::Void ClearRequiredGameplayTags()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARREQUIREDGAMEPLAYTAGS_OFFSET))(this);
+		}
+
+		::System::Void StartRunningAsAuthority()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_STARTRUNNINGASAUTHORITY_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowRuntimeKind get_ReplicatedActiveRuntimeKind()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowRuntimeKind(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_REPLICATEDACTIVERUNTIMEKIND_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult TickFollowerSimulationImmediate(::System::Int32 F5DF2CCC7A82976F, ::System::Single E137857F053F828C)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKFOLLOWERSIMULATIONIMMEDIATE_OFFSET))(this, F5DF2CCC7A82976F, E137857F053F828C);
+		}
+
+		::System::Void OnRestoreStatesAndListenersForAuthorityGain()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONRESTORESTATESANDLISTENERSFORAUTHORITYGAIN_OFFSET))(this);
+		}
+
+		::System::Void OnUnbind()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONUNBIND_OFFSET))(this);
+		}
+
+		::System::Void TickLifecycle(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKLIFECYCLE_OFFSET))(this, E137857F053F828C);
+		}
+
+		::System::Boolean get_IsActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISACTIVE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult SetFollowerAnchor(::miHoYo::HYG::Entities::Entity B047D8644A566BBB)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SETFOLLOWERANCHOR_OFFSET))(this, B047D8644A566BBB);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult SetFollowerMoveTarget(::miHoYo::HYG::Entities::NewMoveCmdType B4593EAE260067F6, ::UnityEngine::Vector3 E9B0D312D0999C8E, ::UnityEngine::Quaternion B2FCE2F5AE4B192B)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::miHoYo::HYG::Entities::NewMoveCmdType, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SETFOLLOWERMOVETARGET_OFFSET))(this, B4593EAE260067F6, E9B0D312D0999C8E, B2FCE2F5AE4B192B);
+		}
+
+		::System::Boolean TransferLeaderCore(::System::UInt64 E94BD42F85110AAA, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051, ::System::Boolean B61A1014B650B0A5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERCORE_OFFSET))(this, E94BD42F85110AAA, B79C4F201FE60051, B61A1014B650B0A5);
+		}
+
+		::System::Void OnStartRunningAsAuthority()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONSTARTRUNNINGASAUTHORITY_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult AddFollower(::System::UInt64 E459A7007A864FAD)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ADDFOLLOWER_OFFSET))(this, E459A7007A864FAD);
+		}
+
+		::System::Boolean CaptureTransferPath(::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory& F2AAC98A0AA0C422)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CAPTURETRANSFERPATH_OFFSET))(this, F2AAC98A0AA0C422);
+		}
+
+		::System::Void TryTickPresentationOnce(::System::Int32 F5DF2CCC7A82976F, ::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTICKPRESENTATIONONCE_OFFSET))(this, F5DF2CCC7A82976F, E137857F053F828C);
+		}
+
+		::System::Void set_StateManager(::miHoYo::HYG::Entities::LCStateManager* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::LCStateManager*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SET_STATEMANAGER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void CleanupInactiveFollowerStateAfterAuthorityGain()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEANUPINACTIVEFOLLOWERSTATEAFTERAUTHORITYGAIN_OFFSET))(this);
+		}
+
+		::System::Int32 get_MaxParticipantCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_MAXPARTICIPANTCOUNT_OFFSET))(this);
+		}
+
+		::System::Boolean TransferLeaderByRebuilding(::System::UInt64 E94BD42F85110AAA, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERBYREBUILDING_OFFSET))(this, E94BD42F85110AAA, B79C4F201FE60051);
+		}
+
+		::System::Boolean TransferLeaderWithGroundPath(::System::UInt64 E94BD42F85110AAA, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRANSFERLEADERWITHGROUNDPATH_OFFSET))(this, E94BD42F85110AAA, B79C4F201FE60051);
+		}
+
+		::System::Void OnClearStatesAndListenersForAuthorityLoss()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONCLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET))(this);
+		}
+
+		::System::Void ResetInPlace()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESETINPLACE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult RequestFollowerStop()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_REQUESTFOLLOWERSTOP_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult TryActivate(::miHoYo::HYG::Entities::PlayerFollowRole F2E60D63268E65F0)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::miHoYo::HYG::Entities::PlayerFollowRole))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYACTIVATE_OFFSET))(this, F2E60D63268E65F0);
+		}
+
+		::System::Void RestoreStatesAndListenersForAuthorityGain()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESTORESTATESANDLISTENERSFORAUTHORITYGAIN_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowRole get_ActiveRole()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowRole(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ACTIVEROLE_OFFSET))(this);
+		}
+
+		::System::Boolean TryCaptureTransferPath(::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory& F2AAC98A0AA0C422)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::FollowRuntimeBase_PathHistory&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYCAPTURETRANSFERPATH_OFFSET))(this, F2AAC98A0AA0C422);
+		}
+
+		::System::Boolean get_CanTransferLeader()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_CANTRANSFERLEADER_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::Entity get_Owner()
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_OWNER_OFFSET))(this);
+		}
+
+		::System::Void MarkReplicationDirty()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_MARKREPLICATIONDIRTY_OFFSET))(this);
+		}
+
+		::System::Void TickPlanning(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKPLANNING_OFFSET))(this, E137857F053F828C);
+		}
+
+		::System::Void Deactivate(::System::Boolean A0FCFE6D041AE44E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_DEACTIVATE_OFFSET))(this, A0FCFE6D041AE44E);
+		}
+
+		::System::Boolean CanStartLeaderTransfer(::System::UInt64 E94BD42F85110AAA, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CANSTARTLEADERTRANSFER_OFFSET))(this, E94BD42F85110AAA, B79C4F201FE60051);
+		}
+
+		::System::Void Unbind()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_UNBIND_OFFSET))(this);
+		}
+
+		::System::Void ResetTickGuards()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_RESETTICKGUARDS_OFFSET))(this);
+		}
+
+		::System::Void TickScheduled(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKSCHEDULED_OFFSET))(this, E137857F053F828C);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult TryApplyRequiredGameplayTags(::miHoYo::HYG::Entities::PlayerFollowRole F2E60D63268E65F0)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::miHoYo::HYG::Entities::PlayerFollowRole))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYAPPLYREQUIREDGAMEPLAYTAGS_OFFSET))(this, F2E60D63268E65F0);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult ClearFollowerPresentationState()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARFOLLOWERPRESENTATIONSTATE_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasAuthority()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_HASAUTHORITY_OFFSET))(this);
+		}
+
+		::System::Void TickSimulation(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKSIMULATION_OFFSET))(this, E137857F053F828C);
+		}
+
+		::System::Boolean StopTransferParticipant(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::PlayerFollowRole F2E60D63268E65F0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::PlayerFollowRole))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_STOPTRANSFERPARTICIPANT_OFFSET))(this, EE32B1CCBFAD5A5B, F2E60D63268E65F0);
+		}
+
+		::System::Boolean get_IsReplicatedActiveRuntime()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISREPLICATEDACTIVERUNTIME_OFFSET))(this);
+		}
+
+		::System::Void ClearStatesAndListenersForAuthorityLoss()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARSTATESANDLISTENERSFORAUTHORITYLOSS_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsFollowerLocallyActivated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_ISFOLLOWERLOCALLYACTIVATED_OFFSET))(this);
+		}
+
+		::System::Void OnBind()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONBIND_OFFSET))(this);
+		}
+
+		::System::Boolean TryTransferLeader(::System::UInt64 E94BD42F85110AAA, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTRANSFERLEADER_OFFSET))(this, E94BD42F85110AAA, B79C4F201FE60051);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult ClearFollowerMemberList()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_CLEARFOLLOWERMEMBERLIST_OFFSET))(this);
+		}
+
+		::E073C284DA2BD21D* get_Host()
+		{
+			return ((::E073C284DA2BD21D*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_HOST_OFFSET))(this);
+		}
+
+		::System::Void TickPresentation(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TICKPRESENTATION_OFFSET))(this, E137857F053F828C);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult RemoveFollower(::System::UInt64 E459A7007A864FAD)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_REMOVEFOLLOWER_OFFSET))(this, E459A7007A864FAD);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult SyncFollowerMemberList(::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>* B79C4F201FE60051, ::System::Boolean FBCEBF6ED12C5D74)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt64>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_SYNCFOLLOWERMEMBERLIST_OFFSET))(this, B79C4F201FE60051, FBCEBF6ED12C5D74);
+		}
+
+		::System::Void OnResetInPlace()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_ONRESETINPLACE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowOperationResult TryTickSimulationOnce(::System::Int32 F5DF2CCC7A82976F, ::System::Single E137857F053F828C)
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowOperationResult(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_TRYTICKSIMULATIONONCE_OFFSET))(this, F5DF2CCC7A82976F, E137857F053F828C);
+		}
+
+		::miHoYo::HYG::Entities::PlayerFollowTickPolicy get_TickPolicy()
+		{
+			return ((::miHoYo::HYG::Entities::PlayerFollowTickPolicy(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_FOLLOWRUNTIMEBASE_GET_TICKPOLICY_OFFSET))(this);
+		}
+	};
+}

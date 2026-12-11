@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/miHoYo/HYG/JsonGraph/MVector3.h"
+
+namespace System { class String; }
+
+#define E6E54E03FAFDE26E_A3B2AC290CF6DAFE_1_OFFSET UNITYSDK_OFFSET(0xCE69F30)
+#define E6E54E03FAFDE26E_A3B2AC290CF6DAFE_OFFSET UNITYSDK_OFFSET(0xCE69DD0)
+#define E6E54E03FAFDE26E_A56F9C07BA847103_OFFSET UNITYSDK_OFFSET(0xCE69A70)
+#define E6E54E03FAFDE26E_B76BEC0E886FC845_OFFSET UNITYSDK_OFFSET(0xCE69C40)
+#define E6E54E03FAFDE26E_E39977E02CAB0D24_OFFSET UNITYSDK_OFFSET(0xCE6A090)
+#define E6E54E03FAFDE26E_E7ACA9F2DB8B7D3F_OFFSET UNITYSDK_OFFSET(0xCE6A070)
+#define E6E54E03FAFDE26E_F50FA0F78711FA2F_OFFSET UNITYSDK_OFFSET(0xCE69BC0)
+#define E6E54E03FAFDE26E_F8CC15B7EC3A0DFC_OFFSET UNITYSDK_OFFSET(0xCE69F20)
+#define E6E54E03FAFDE26E__CTOR_OFFSET UNITYSDK_OFFSET(0xCE69D00)
+
+inline static constexpr unsigned int E6E54E03FAFDE26E_TypeDefinitionIndex = 16515;
+
+struct alignas(4) E6E54E03FAFDE26E
+{
+	::miHoYo::HYG::JsonGraph::MVector3 F1705B5EBEC66A4C; // 0x10
+	::miHoYo::HYG::JsonGraph::MVector3 EE37105F54052210; // 0x1C
+
+	::System::Void _ctor(::miHoYo::HYG::JsonGraph::MVector3 A1E9FC52BB90CAF8, ::miHoYo::HYG::JsonGraph::MVector3 EB43923D60F530A4)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::JsonGraph::MVector3, ::miHoYo::HYG::JsonGraph::MVector3))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E__CTOR_OFFSET))(this, A1E9FC52BB90CAF8, EB43923D60F530A4);
+	}
+
+	::miHoYo::HYG::JsonGraph::MVector3 A56F9C07BA847103(::System::Single A304563C19C0F5A9)
+	{
+		return ((::miHoYo::HYG::JsonGraph::MVector3(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_A56F9C07BA847103_OFFSET))(this, A304563C19C0F5A9);
+	}
+
+	::System::String* F50FA0F78711FA2F()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_F50FA0F78711FA2F_OFFSET))(this);
+	}
+
+	::System::Void B76BEC0E886FC845(::miHoYo::HYG::JsonGraph::MVector3 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::JsonGraph::MVector3))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_B76BEC0E886FC845_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::String* A3B2AC290CF6DAFE(::System::String* FE25F91B8C8E97FF)
+	{
+		return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_A3B2AC290CF6DAFE_OFFSET))(this, FE25F91B8C8E97FF);
+	}
+
+	::miHoYo::HYG::JsonGraph::MVector3 F8CC15B7EC3A0DFC()
+	{
+		return ((::miHoYo::HYG::JsonGraph::MVector3(*)(::PVOID))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_F8CC15B7EC3A0DFC_OFFSET))(this);
+	}
+
+	::System::String* A3B2AC290CF6DAFE_1()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_A3B2AC290CF6DAFE_1_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::JsonGraph::MVector3 E7ACA9F2DB8B7D3F()
+	{
+		return ((::miHoYo::HYG::JsonGraph::MVector3(*)(::PVOID))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_E7ACA9F2DB8B7D3F_OFFSET))(this);
+	}
+
+	::System::Void E39977E02CAB0D24(::miHoYo::HYG::JsonGraph::MVector3 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::JsonGraph::MVector3))((::PBYTE)hIl2Cpp + E6E54E03FAFDE26E_E39977E02CAB0D24_OFFSET))(this, E195662459BB85EA);
+	}
+};

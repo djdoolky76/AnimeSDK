@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/TypeTable.h"
+
+namespace System { class String; }
+namespace System { class Type; }
+
+#define UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETDISPLAYNAME_1_OFFSET UNITYSDK_OFFSET(0x14C3E110)
+#define UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x14C3C600)
+#define UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETVALUETYPE_OFFSET UNITYSDK_OFFSET(0x14C3E260)
+
+namespace UnityEngine::InputSystem
+{
+	inline static constexpr unsigned int InputInteraction_TypeDefinitionIndex = 51845;
+
+	class InputInteraction : public ::System::Object
+	{
+	public:
+		static ::UnityEngine::InputSystem::Utilities::TypeTable* StaticGet_s_Interactions()
+		{
+			return (::UnityEngine::InputSystem::Utilities::TypeTable*)Il2CppClass::FromTypeDefinitionIndex(InputInteraction_TypeDefinitionIndex)->GetStaticField(0x28038, 2);
+		}
+
+		static ::System::String* GetDisplayName(::System::String* FB5E705315A77523)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETDISPLAYNAME_OFFSET))(FB5E705315A77523);
+		}
+
+		static ::System::String* GetDisplayName_1(::System::Type* AF6B5815005181C6)
+		{
+			return ((::System::String*(*)(::System::Type*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETDISPLAYNAME_1_OFFSET))(AF6B5815005181C6);
+		}
+
+		static ::System::Type* GetValueType(::System::Type* AF6B5815005181C6)
+		{
+			return ((::System::Type*(*)(::System::Type*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTINTERACTION_GETVALUETYPE_OFFSET))(AF6B5815005181C6);
+		}
+	};
+}

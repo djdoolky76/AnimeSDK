@@ -1,0 +1,490 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/TypeCode.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Decimal.h"
+
+namespace System { class IFormatProvider; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { class Type; }
+
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_CONVERTTO_OFFSET UNITYSDK_OFFSET(0x14BDC870)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x14BDB730)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_EQUALS_OFFSET UNITYSDK_OFFSET(0x14BDB610)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMBOOLEAN_OFFSET UNITYSDK_OFFSET(0x14BDD2F0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMBYTE_OFFSET UNITYSDK_OFFSET(0x14BDD0A0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMCHAR_OFFSET UNITYSDK_OFFSET(0x14BDC1D0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMDOUBLE_OFFSET UNITYSDK_OFFSET(0x14BDC190)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT16_OFFSET UNITYSDK_OFFSET(0x14BDD330)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT32_OFFSET UNITYSDK_OFFSET(0x14BDC150)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT64_OFFSET UNITYSDK_OFFSET(0x14BDC820)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMOBJECT_OFFSET UNITYSDK_OFFSET(0x14BDB760)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSBYTE_OFFSET UNITYSDK_OFFSET(0x14BDB5F0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSINGLE_OFFSET UNITYSDK_OFFSET(0x14BDD310)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSTRING_OFFSET UNITYSDK_OFFSET(0x14BDD3E0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT16_OFFSET UNITYSDK_OFFSET(0x14BDB440)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT32_OFFSET UNITYSDK_OFFSET(0x14BDD0C0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT64_OFFSET UNITYSDK_OFFSET(0x14BDD080)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x14BDD260)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GETTYPECODE_OFFSET UNITYSDK_OFFSET(0x14BDD070)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x14BDD390)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x14BDC810)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_VALUEPTR_OFFSET UNITYSDK_OFFSET(0x14BDB5A0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x14BDD3A0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_10_OFFSET UNITYSDK_OFFSET(0x14BDCFA0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_11_OFFSET UNITYSDK_OFFSET(0x14BDCED0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_1_OFFSET UNITYSDK_OFFSET(0x14BDB4C0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_2_OFFSET UNITYSDK_OFFSET(0x14BDB500)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_3_OFFSET UNITYSDK_OFFSET(0x14BDB5B0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_4_OFFSET UNITYSDK_OFFSET(0x14BDC210)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_5_OFFSET UNITYSDK_OFFSET(0x14BDD100)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_6_OFFSET UNITYSDK_OFFSET(0x14BDCF80)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_7_OFFSET UNITYSDK_OFFSET(0x14BDD050)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_8_OFFSET UNITYSDK_OFFSET(0x14BA0280)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_9_OFFSET UNITYSDK_OFFSET(0x14BDCE70)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x14BDB480)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x14BDD350)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOBOOLEAN_OFFSET UNITYSDK_OFFSET(0x14BDC230)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOBYTE_OFFSET UNITYSDK_OFFSET(0x14BDCE90)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOCHAR_OFFSET UNITYSDK_OFFSET(0x14BDCE30)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODATETIME_OFFSET UNITYSDK_OFFSET(0x14BDB540)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODECIMAL_OFFSET UNITYSDK_OFFSET(0x14BDD120)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODOUBLE_OFFSET UNITYSDK_OFFSET(0x14BDC340)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT16_OFFSET UNITYSDK_OFFSET(0x14BDCF30)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT32_OFFSET UNITYSDK_OFFSET(0x14BDC770)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT64_OFFSET UNITYSDK_OFFSET(0x14BDC7C0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOOBJECT_OFFSET UNITYSDK_OFFSET(0x14BDD730)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSBYTE_OFFSET UNITYSDK_OFFSET(0x14BDCEF0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSINGLE_OFFSET UNITYSDK_OFFSET(0x14BDCFC0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x14BDC400)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x14BDC3F0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOTYPE_OFFSET UNITYSDK_OFFSET(0x14BDC840)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT16_OFFSET UNITYSDK_OFFSET(0x14BDD210)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT32_OFFSET UNITYSDK_OFFSET(0x14BDD2A0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT64_OFFSET UNITYSDK_OFFSET(0x14BDB3D0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_10_OFFSET UNITYSDK_OFFSET(0x14BDC1F0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_11_OFFSET UNITYSDK_OFFSET(0x14BDB520)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x14BDC130)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x14BDC3D0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x14BDB5D0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_4_OFFSET UNITYSDK_OFFSET(0x14BDB4A0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_5_OFFSET UNITYSDK_OFFSET(0x14BDC170)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_6_OFFSET UNITYSDK_OFFSET(0x14BDB4E0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_7_OFFSET UNITYSDK_OFFSET(0x14BDC1B0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_8_OFFSET UNITYSDK_OFFSET(0x14BDD0E0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_9_OFFSET UNITYSDK_OFFSET(0x14BDB460)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDB420)
+
+namespace UnityEngine::InputSystem::Utilities
+{
+	inline static constexpr unsigned int PrimitiveValue_TypeDefinitionIndex = 51533;
+
+	struct alignas(4) PrimitiveValue
+	{
+		::System::TypeCode m_Type; // 0x10
+		::System::Boolean m_BoolValue; // 0x14
+		::System::Char m_CharValue; // 0x14
+		::System::Byte m_ByteValue; // 0x14
+		::System::SByte m_SByteValue; // 0x14
+		::System::Int16 m_ShortValue; // 0x14
+		::System::UInt16 m_UShortValue; // 0x14
+		::System::Int32 m_IntValue; // 0x14
+		::System::UInt32 m_UIntValue; // 0x14
+		::System::Int64 m_LongValue; // 0x14
+		::System::UInt64 m_ULongValue; // 0x14
+		::System::Single m_FloatValue; // 0x14
+		::System::Double m_DoubleValue; // 0x14
+
+		::System::Void _ctor(::System::Int16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_1(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_2(::System::Byte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Byte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_2_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_3(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_3_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_4(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_4_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_5(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_6(::System::SByte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::SByte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_6_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_7(::System::Double E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_7_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_8(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_8_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_9(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_9_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_10(::System::Char E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_10_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void _ctor_11(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE__CTOR_11_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt64 ToUInt64(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT64_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromUInt16(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT16_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit(::System::Int64 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_1(::System::SByte E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::SByte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_1_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_2(::System::Boolean E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_2_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::DateTime ToDateTime(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::DateTime(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODATETIME_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::PVOID get_valuePtr()
+		{
+			return ((::PVOID(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_VALUEPTR_OFFSET))(this);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_3(::System::Single E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_3_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromSByte(::System::SByte E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::SByte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSBYTE_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromInt32(::System::Int32 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT32_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromDouble(::System::Double E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Double))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMDOUBLE_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromChar(::System::Char E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMCHAR_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_4(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_4_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::Boolean ToBoolean(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOBOOLEAN_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Double ToDouble(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Double(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODOUBLE_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::String* ToString(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSTRING_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Int32 ToInt32(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT32_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::TypeCode get_type()
+		{
+			return ((::System::TypeCode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_TYPE_OFFSET))(this);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromInt64(::System::Int64 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT64_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::Object* ToType(::System::Type* ED878625F8B0F257, ::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Object*(*)(::PVOID, ::System::Type*, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOTYPE_OFFSET))(this, ED878625F8B0F257, B6C1F58957DAAAF5);
+		}
+
+		/*
+		::UnityEngine::InputSystem::Utilities::PrimitiveValue ConvertTo(::System::TypeCode F001312809ED3B48)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::PVOID, ::System::TypeCode))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_CONVERTTO_OFFSET))(this, F001312809ED3B48);
+		}
+		*/
+
+		/*
+		::System::Boolean Equals_1(::UnityEngine::InputSystem::Utilities::PrimitiveValue EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::InputSystem::Utilities::PrimitiveValue))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_EQUALS_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+		*/
+
+		::System::TypeCode GetTypeCode()
+		{
+			return ((::System::TypeCode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GETTYPECODE_OFFSET))(this);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromUInt64(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT64_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromByte(::System::Byte E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Byte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMBYTE_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromUInt32(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMUINT32_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_5(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_5_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::Int64 ToInt64(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT64_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Decimal ToDecimal(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Decimal(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TODECIMAL_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::UInt16 ToUInt16(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT16_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_6(::System::Int16 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_6_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::String* ToString_1()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSTRING_1_OFFSET))(this);
+		}
+
+		::System::Char ToChar(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Char(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOCHAR_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_7(::System::Double E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Double))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_7_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_8(::System::Int32 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_8_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::UInt32 ToUInt32(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOUINT32_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Single ToSingle(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSINGLE_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		::System::Int16 ToInt16(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Int16(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOINT16_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_9(::System::Char E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_9_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromBoolean(::System::Boolean E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMBOOLEAN_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromSingle(::System::Single E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSINGLE_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_10(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_10_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromInt16(::System::Int16 E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Int16))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMINT16_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality(::UnityEngine::InputSystem::Utilities::PrimitiveValue FCE701EDA934F910, ::UnityEngine::InputSystem::Utilities::PrimitiveValue EE5C8537E55DE083)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::InputSystem::Utilities::PrimitiveValue, ::UnityEngine::InputSystem::Utilities::PrimitiveValue))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_INEQUALITY_OFFSET))(FCE701EDA934F910, EE5C8537E55DE083);
+		}
+		*/
+
+		::System::Boolean get_isEmpty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_GET_ISEMPTY_OFFSET))(this);
+		}
+
+		::System::SByte ToSByte(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::SByte(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOSBYTE_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::UnityEngine::InputSystem::Utilities::PrimitiveValue FCE701EDA934F910, ::UnityEngine::InputSystem::Utilities::PrimitiveValue EE5C8537E55DE083)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::InputSystem::Utilities::PrimitiveValue, ::UnityEngine::InputSystem::Utilities::PrimitiveValue))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_EQUALITY_OFFSET))(FCE701EDA934F910, EE5C8537E55DE083);
+		}
+		*/
+
+		::System::Byte ToByte(::System::IFormatProvider* B6C1F58957DAAAF5)
+		{
+			return ((::System::Byte(*)(::PVOID, ::System::IFormatProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOBYTE_OFFSET))(this, B6C1F58957DAAAF5);
+		}
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromObject(::System::Object* E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMOBJECT_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue FromString(::System::String* E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_FROMSTRING_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::InputSystem::Utilities::PrimitiveValue op_Implicit_11(::System::Byte E195662459BB85EA)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::PrimitiveValue(*)(::System::Byte))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_OP_IMPLICIT_11_OFFSET))(E195662459BB85EA);
+		}
+		*/
+
+		::System::Object* ToObject()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_PRIMITIVEVALUE_TOOBJECT_OFFSET))(this);
+		}
+	};
+}

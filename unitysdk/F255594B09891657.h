@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AvatarShapType.h"
+#include "unitysdk/AvatarType.h"
+#include "unitysdk/miHoYo/HYG/Entities/LogicComponent.h"
+
+#define F255594B09891657_A0F487A56E9D13E0_OFFSET UNITYSDK_OFFSET(0xA59CA40)
+#define F255594B09891657_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xA59CB00)
+#define F255594B09891657_A8706B8A8DA5A17F_OFFSET UNITYSDK_OFFSET(0xA59CB10)
+#define F255594B09891657_AAE0870116235656_OFFSET UNITYSDK_OFFSET(0xA59CC60)
+#define F255594B09891657_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xA59C990)
+#define F255594B09891657_FA33B9E5401796CB_OFFSET UNITYSDK_OFFSET(0xA59CBB0)
+#define F255594B09891657__CTOR_OFFSET UNITYSDK_OFFSET(0xA59CC50)
+
+inline static constexpr unsigned int F255594B09891657_TypeDefinitionIndex = 25427;
+
+class F255594B09891657 : public ::miHoYo::HYG::Entities::LogicComponent
+{
+public:
+	::AvatarType AC5EC6F1E88E3ED0; // 0x58
+	::AvatarShapType BFC1778640226C83; // 0x5C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F255594B09891657__CTOR_OFFSET))(this);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F255594B09891657_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void A0F487A56E9D13E0(::AvatarShapType E42269DD072A665C)
+	{
+		return ((::System::Void(*)(::PVOID, ::AvatarShapType))((::PBYTE)hIl2Cpp + F255594B09891657_A0F487A56E9D13E0_OFFSET))(this, E42269DD072A665C);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F255594B09891657_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::AvatarType A8706B8A8DA5A17F()
+	{
+		return ((::AvatarType(*)(::PVOID))((::PBYTE)hIl2Cpp + F255594B09891657_A8706B8A8DA5A17F_OFFSET))(this);
+	}
+
+	::AvatarShapType FA33B9E5401796CB()
+	{
+		return ((::AvatarShapType(*)(::PVOID))((::PBYTE)hIl2Cpp + F255594B09891657_FA33B9E5401796CB_OFFSET))(this);
+	}
+
+	::System::Void AAE0870116235656(::AvatarType F001312809ED3B48)
+	{
+		return ((::System::Void(*)(::PVOID, ::AvatarType))((::PBYTE)hIl2Cpp + F255594B09891657_AAE0870116235656_OFFSET))(this, F001312809ED3B48);
+	}
+};

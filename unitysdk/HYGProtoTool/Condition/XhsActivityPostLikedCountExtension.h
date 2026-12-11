@@ -1,0 +1,158 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x8984FC0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x8985A00)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0x8984DA0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0x8985490)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8985160)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x8984BC0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0x8985750)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8984EE0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x8985720)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x8985AB0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x89858B0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0x8985070)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8985330)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x8985C80)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x8985810)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8985950)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8985760)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0x89855A0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0x89853F0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x8985580)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x8984FA0)
+#define HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8985AA0)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int XhsActivityPostLikedCountExtension_TypeDefinitionIndex = 19948;
+
+	class XhsActivityPostLikedCountExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(XhsActivityPostLikedCountExtension_TypeDefinitionIndex)->GetStaticField(0x6E08, 2);
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		static ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_XHSACTIVITYPOSTLIKEDCOUNTEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+	};
+}

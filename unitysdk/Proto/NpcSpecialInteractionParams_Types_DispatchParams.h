@@ -1,0 +1,192 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace Proto { class GuidCountList; }
+namespace System { class String; }
+
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x70FE120)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x70FE790)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CLEAR_OFFSET UNITYSDK_OFFSET(0x70FDD80)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CLONE_OFFSET UNITYSDK_OFFSET(0x70FC950)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x70FC4B0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x70FDC10)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_EQUALS_OFFSET UNITYSDK_OFFSET(0x70FE4F0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x70FE000)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_EXTRA_OFFSET UNITYSDK_OFFSET(0x70FE4B0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_FOODS_OFFSET UNITYSDK_OFFSET(0x70FE490)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_GALAXYID_OFFSET UNITYSDK_OFFSET(0x70FE4D0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x70FDFC0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x70FE8A0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x70FC560)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_ONCLONE_OFFSET UNITYSDK_OFFSET(0x70FE2C0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x70FDF50)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x70FE9D0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x70FE560)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x70FE0E0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_EXTRA_OFFSET UNITYSDK_OFFSET(0x70FE4C0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_FOODS_OFFSET UNITYSDK_OFFSET(0x70FE4A0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_GALAXYID_OFFSET UNITYSDK_OFFSET(0x70FE4E0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x70FE500)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_WRITETO_OFFSET UNITYSDK_OFFSET(0x70FE530)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x70FEAF0)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x70FE130)
+#define PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x70FDFA0)
+
+namespace Proto
+{
+	inline static constexpr unsigned int NpcSpecialInteractionParams_Types_DispatchParams_TypeDefinitionIndex = 35886;
+
+	class NpcSpecialInteractionParams_Types_DispatchParams : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(NpcSpecialInteractionParams_Types_DispatchParams_TypeDefinitionIndex)->GetStaticField(0x13C50, 2);
+		}
+		::Proto::GuidCountList* foods_; // 0x20
+		::Proto::GuidCountList* extra_; // 0x28
+		::System::Int32 galaxyId_; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::Proto::NpcSpecialInteractionParams_Types_DispatchParams* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcSpecialInteractionParams_Types_DispatchParams*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS__CCTOR_OFFSET))();
+		}
+
+		::System::Void DeepCopyfrom(::Proto::NpcSpecialInteractionParams_Types_DispatchParams* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcSpecialInteractionParams_Types_DispatchParams*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::Proto::NpcSpecialInteractionParams_Types_DispatchParams* CreateInstance()
+		{
+			return ((::Proto::NpcSpecialInteractionParams_Types_DispatchParams*(*)())((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::NpcSpecialInteractionParams_Types_DispatchParams*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::NpcSpecialInteractionParams_Types_DispatchParams*&))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_PARSER_OFFSET))();
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::Proto::NpcSpecialInteractionParams_Types_DispatchParams* Clone()
+		{
+			return ((::Proto::NpcSpecialInteractionParams_Types_DispatchParams*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CLONE_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::Proto::NpcSpecialInteractionParams_Types_DispatchParams*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcSpecialInteractionParams_Types_DispatchParams*&))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::Proto::GuidCountList* get_Foods()
+		{
+			return ((::Proto::GuidCountList*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_FOODS_OFFSET))(this);
+		}
+
+		::System::Void set_Foods(::Proto::GuidCountList* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GuidCountList*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_FOODS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Proto::GuidCountList* get_Extra()
+		{
+			return ((::Proto::GuidCountList*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_EXTRA_OFFSET))(this);
+		}
+
+		::System::Void set_Extra(::Proto::GuidCountList* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GuidCountList*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_EXTRA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_GalaxyId()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_GET_GALAXYID_OFFSET))(this);
+		}
+
+		::System::Void set_GalaxyId(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_SET_GALAXYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::Proto::NpcSpecialInteractionParams_Types_DispatchParams* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::NpcSpecialInteractionParams_Types_DispatchParams*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Proto::NpcSpecialInteractionParams_Types_DispatchParams* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcSpecialInteractionParams_Types_DispatchParams*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_NPCSPECIALINTERACTIONPARAMS_TYPES_DISPATCHPARAMS_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+	};
+}

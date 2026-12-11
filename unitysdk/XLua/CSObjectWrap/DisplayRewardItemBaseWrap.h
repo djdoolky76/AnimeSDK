@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB98ECD0)
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETITEMID_OFFSET UNITYSDK_OFFSET(0xB98E7F0)
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETMAXNUM_OFFSET UNITYSDK_OFFSET(0xB98EA60)
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETMINNUM_OFFSET UNITYSDK_OFFSET(0xB98E520)
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB98E790)
+#define XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB98ECE0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int DisplayRewardItemBaseWrap_TypeDefinitionIndex = 968;
+
+	class DisplayRewardItemBaseWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _m_GetMinNum(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETMINNUM_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetItemId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETITEMID_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetMaxNum(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_DISPLAYREWARDITEMBASEWRAP__M_GETMAXNUM_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

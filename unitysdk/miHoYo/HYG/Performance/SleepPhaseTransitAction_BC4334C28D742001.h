@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001_A8A160937F573C8C_OFFSET UNITYSDK_OFFSET(0xC958FD0)
+#define MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001_E7B0A6A7BBE361B2_OFFSET UNITYSDK_OFFSET(0xC959000)
+#define MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001__CTOR_OFFSET UNITYSDK_OFFSET(0xC958CF0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int SleepPhaseTransitAction_BC4334C28D742001_TypeDefinitionIndex = 14985;
+
+	class SleepPhaseTransitAction_BC4334C28D742001 : public ::System::Object
+	{
+	public:
+		::System::Action_1<::System::Int32>* B3D271288425E9AB; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001__CTOR_OFFSET))(this);
+		}
+
+		::System::Void A8A160937F573C8C()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001_A8A160937F573C8C_OFFSET))(this);
+		}
+
+		::System::Void E7B0A6A7BBE361B2()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_SLEEPPHASETRANSITACTION_BC4334C28D742001_E7B0A6A7BBE361B2_OFFSET))(this);
+		}
+	};
+}

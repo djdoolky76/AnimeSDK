@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x85636A0)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__G_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x8562DD0)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__M_CURSCENEISEQUALS_OFFSET UNITYSDK_OFFSET(0x85631E0)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__M_GETSCENETITLE_OFFSET UNITYSDK_OFFSET(0x8563010)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__S_SET_SCENEID_OFFSET UNITYSDK_OFFSET(0x8562BA0)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8562830)
+#define XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0x8563440)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int MemoSceneIdInfoWrap_TypeDefinitionIndex = 4;
+
+	class MemoSceneIdInfoWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_sceneId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__S_SET_SCENEID_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_sceneId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__G_GET_SCENEID_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_GetSceneTitle(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__M_GETSCENETITLE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_CurSceneIsEquals(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MEMOSCENEIDINFOWRAP__M_CURSCENEISEQUALS_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

@@ -1,0 +1,119 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Mono/Btls/MonoBtlsObject.h"
+#include "unitysdk/Mono/Btls/MonoBtlsX509NameEntryType.h"
+
+namespace Mono::Btls { class MonoBtlsX509Name_BoringX509NameHandle; }
+namespace System { class String; }
+
+#define MONO_BTLS_MONOBTLSX509NAME_CREATEFROMDATA_OFFSET UNITYSDK_OFFSET(0x14AAA100)
+#define MONO_BTLS_MONOBTLSX509NAME_GETENTRYCOUNT_OFFSET UNITYSDK_OFFSET(0x14AA9E90)
+#define MONO_BTLS_MONOBTLSX509NAME_GETENTRYOIDDATA_OFFSET UNITYSDK_OFFSET(0x14AAA9E0)
+#define MONO_BTLS_MONOBTLSX509NAME_GETENTRYOID_OFFSET UNITYSDK_OFFSET(0x14AA9C70)
+#define MONO_BTLS_MONOBTLSX509NAME_GETENTRYTYPE_OFFSET UNITYSDK_OFFSET(0x14AAA3F0)
+#define MONO_BTLS_MONOBTLSX509NAME_GETENTRYVALUE_OFFSET UNITYSDK_OFFSET(0x14AAA700)
+#define MONO_BTLS_MONOBTLSX509NAME_GETHASH_OFFSET UNITYSDK_OFFSET(0x14A60BF0)
+#define MONO_BTLS_MONOBTLSX509NAME_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0x14AA9F70)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_FREE_OFFSET UNITYSDK_OFFSET(0x14AAA680)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_FROM_DATA_OFFSET UNITYSDK_OFFSET(0x14AAA2A0)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_COUNT_OFFSET UNITYSDK_OFFSET(0x14AAA580)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_OID_DATA_OFFSET UNITYSDK_OFFSET(0x14AAA600)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_OID_OFFSET UNITYSDK_OFFSET(0x14AA9FE0)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_TYPE_OFFSET UNITYSDK_OFFSET(0x14AAA500)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_VALUE_OFFSET UNITYSDK_OFFSET(0x14AAA360)
+#define MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_HASH_OFFSET UNITYSDK_OFFSET(0x14AAA070)
+#define MONO_BTLS_MONOBTLSX509NAME__CTOR_OFFSET UNITYSDK_OFFSET(0x14AAA0F0)
+
+namespace Mono::Btls
+{
+	inline static constexpr unsigned int MonoBtlsX509Name_TypeDefinitionIndex = 50403;
+
+	class MonoBtlsX509Name : public ::Mono::Btls::MonoBtlsObject
+	{
+	public:
+		::System::Void _ctor(::Mono::Btls::MonoBtlsX509Name_BoringX509NameHandle* E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::PVOID, ::Mono::Btls::MonoBtlsX509Name_BoringX509NameHandle*))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME__CTOR_OFFSET))(this, E60C781D5FF2FD9B);
+		}
+
+		::System::String* GetEntryOid(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETENTRYOID_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		static ::System::Int64 mono_btls_x509_name_hash(::System::IntPtr E60C781D5FF2FD9B)
+		{
+			return ((::System::Int64(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_HASH_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::Mono::Btls::MonoBtlsX509Name* CreateFromData(::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Boolean FBAAE80E47A64AFE)
+		{
+			return ((::Mono::Btls::MonoBtlsX509Name*(*)(::Il2CppArray<::System::Byte>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_CREATEFROMDATA_OFFSET))(AB86B43DFE29D347, FBAAE80E47A64AFE);
+		}
+
+		static ::System::Int32 mono_btls_x509_name_get_entry_value(::System::IntPtr E72BDBB74FF9E4A2, ::System::Int32 A49D34EC4D431153, ::System::Int32& AF861BD530DB4C30, ::System::IntPtr& B672955B96487E21)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::Int32&, ::System::IntPtr&))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_VALUE_OFFSET))(E72BDBB74FF9E4A2, A49D34EC4D431153, AF861BD530DB4C30, B672955B96487E21);
+		}
+
+		static ::System::IntPtr mono_btls_x509_name_from_data(::PVOID AB86B43DFE29D347, ::System::Int32 E79DE4D13BA0C0E0, ::System::Int32 FBAAE80E47A64AFE)
+		{
+			return ((::System::IntPtr(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_FROM_DATA_OFFSET))(AB86B43DFE29D347, E79DE4D13BA0C0E0, FBAAE80E47A64AFE);
+		}
+
+		::Mono::Btls::MonoBtlsX509NameEntryType GetEntryType(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::Mono::Btls::MonoBtlsX509NameEntryType(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETENTRYTYPE_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Int32 GetEntryCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETENTRYCOUNT_OFFSET))(this);
+		}
+
+		static ::Mono::Btls::MonoBtlsX509NameEntryType mono_btls_x509_name_get_entry_type(::System::IntPtr E72BDBB74FF9E4A2, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::Mono::Btls::MonoBtlsX509NameEntryType(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_TYPE_OFFSET))(E72BDBB74FF9E4A2, A49D34EC4D431153);
+		}
+
+		static ::System::Int32 mono_btls_x509_name_get_entry_count(::System::IntPtr E60C781D5FF2FD9B)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_COUNT_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		static ::System::Int32 mono_btls_x509_name_get_entry_oid_data(::System::IntPtr E72BDBB74FF9E4A2, ::System::Int32 A49D34EC4D431153, ::System::IntPtr& AB86B43DFE29D347)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::IntPtr&))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_OID_DATA_OFFSET))(E72BDBB74FF9E4A2, A49D34EC4D431153, AB86B43DFE29D347);
+		}
+
+		static ::System::Void mono_btls_x509_name_free(::System::IntPtr E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_FREE_OFFSET))(E60C781D5FF2FD9B);
+		}
+
+		::System::String* GetEntryValue(::System::Int32 A49D34EC4D431153, ::System::Int32& AF861BD530DB4C30)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32, ::System::Int32&))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETENTRYVALUE_OFFSET))(this, A49D34EC4D431153, AF861BD530DB4C30);
+		}
+
+		::Il2CppArray<::System::Byte>* GetEntryOidData(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETENTRYOIDDATA_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Int64 GetHash()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GETHASH_OFFSET))(this);
+		}
+
+		::Mono::Btls::MonoBtlsX509Name_BoringX509NameHandle* get_Handle()
+		{
+			return ((::Mono::Btls::MonoBtlsX509Name_BoringX509NameHandle*(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_GET_HANDLE_OFFSET))(this);
+		}
+
+		static ::System::Int32 mono_btls_x509_name_get_entry_oid(::System::IntPtr E72BDBB74FF9E4A2, ::System::Int32 A49D34EC4D431153, ::System::IntPtr BB05D173188559F3, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_BTLS_MONOBTLSX509NAME_MONO_BTLS_X509_NAME_GET_ENTRY_OID_OFFSET))(E72BDBB74FF9E4A2, A49D34EC4D431153, BB05D173188559F3, F0C4195D45FF4AC5);
+		}
+	};
+}

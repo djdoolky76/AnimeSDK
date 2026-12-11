@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+
+class B1305F0336A032DA;
+namespace UnityEngine { class Collider; }
+
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETBACKROOMID_OFFSET UNITYSDK_OFFSET(0xBCCF230)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETCOLLIDER_OFFSET UNITYSDK_OFFSET(0xBCCF370)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETFRONTROOMID_OFFSET UNITYSDK_OFFSET(0xBCCF2D0)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GET_MANAGER_OFFSET UNITYSDK_OFFSET(0xBCCF020)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ISPORTAL_OFFSET UNITYSDK_OFFSET(0xBCCF170)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xBCCF030)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xBCCE630)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0xBCCEBC0)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0xBCCF410)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_SET_MANAGER_OFFSET UNITYSDK_OFFSET(0xBCCF010)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_START_OFFSET UNITYSDK_OFFSET(0xBCCF0D0)
+#define MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER__CTOR_OFFSET UNITYSDK_OFFSET(0xBCCF210)
+
+namespace miHoYo::HYG::Audio
+{
+	inline static constexpr unsigned int AudioRoomColliderTracker_TypeDefinitionIndex = 10493;
+
+	class AudioRoomColliderTracker : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::System::Int32 priority; // 0x20
+		::System::Byte _padding0[0x4];
+		::System::UInt64 frontRoomID; // 0x28
+		::System::UInt64 backRoomID; // 0x30
+		::System::Boolean isPortal; // 0x38
+		::System::Byte _padding1[0x7];
+		::UnityEngine::Collider* trigger; // 0x40
+		::B1305F0336A032DA* _Manager_k__BackingField; // 0x48
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnTriggerEnter(::UnityEngine::Collider* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONTRIGGERENTER_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_Manager(::B1305F0336A032DA* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::B1305F0336A032DA*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_SET_MANAGER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::B1305F0336A032DA* get_Manager()
+		{
+			return ((::B1305F0336A032DA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GET_MANAGER_OFFSET))(this);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONDISABLE_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_START_OFFSET))(this);
+		}
+
+		::System::Boolean IsPortal()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ISPORTAL_OFFSET))(this);
+		}
+
+		::System::UInt64 GetBackRoomID()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETBACKROOMID_OFFSET))(this);
+		}
+
+		::System::UInt64 GetFrontRoomID()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETFRONTROOMID_OFFSET))(this);
+		}
+
+		::UnityEngine::Collider* GetCollider()
+		{
+			return ((::UnityEngine::Collider*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_GETCOLLIDER_OFFSET))(this);
+		}
+
+		::System::Void OnTriggerExit(::UnityEngine::Collider* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AUDIO_AUDIOROOMCOLLIDERTRACKER_ONTRIGGEREXIT_OFFSET))(this, EA7DFFDE8620248D);
+		}
+	};
+}

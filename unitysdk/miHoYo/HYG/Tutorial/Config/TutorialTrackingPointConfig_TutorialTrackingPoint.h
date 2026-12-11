@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_COMPUTEID_OFFSET UNITYSDK_OFFSET(0xC667510)
+#define MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_FORCESETGROUPNAME_OFFSET UNITYSDK_OFFSET(0xC667650)
+#define MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_GETCOMBINENAME_OFFSET UNITYSDK_OFFSET(0xC667700)
+#define MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_SETGROUPNAME_OFFSET UNITYSDK_OFFSET(0xC667300)
+#define MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0xC6677E0)
+
+namespace miHoYo::HYG::Tutorial::Config
+{
+	inline static constexpr unsigned int TutorialTrackingPointConfig_TutorialTrackingPoint_TypeDefinitionIndex = 13658;
+
+	class TutorialTrackingPointConfig_TutorialTrackingPoint : public ::System::Object
+	{
+	public:
+		::System::String* name; // 0x10
+		::System::UInt32 hashId; // 0x18
+		::System::Byte _padding0[0x4];
+		::System::String* des; // 0x20
+		::System::String* triggerType; // 0x28
+		::System::String* _groupName; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void SetGroupName(::System::String* B997DA9B9A046EE9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_SETGROUPNAME_OFFSET))(this, B997DA9B9A046EE9);
+		}
+
+		::System::Void ForceSetGroupName(::System::String* B997DA9B9A046EE9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_FORCESETGROUPNAME_OFFSET))(this, B997DA9B9A046EE9);
+		}
+
+		::System::Void ComputeId(::System::Boolean AA42E5E4C6D1A694)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_COMPUTEID_OFFSET))(this, AA42E5E4C6D1A694);
+		}
+
+		::System::String* GetCombineName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TUTORIAL_CONFIG_TUTORIALTRACKINGPOINTCONFIG_TUTORIALTRACKINGPOINT_GETCOMBINENAME_OFFSET))(this);
+		}
+	};
+}

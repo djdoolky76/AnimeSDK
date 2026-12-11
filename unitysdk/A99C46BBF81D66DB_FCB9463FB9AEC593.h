@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class A99C46BBF81D66DB;
+class B9C6B4A2BA5526B4;
+namespace AB1C80103C829350 { class B50E385D8B35335D; }
+namespace miHoYo::HYG::Album { class TransferResult; }
+
+#define A99C46BBF81D66DB_FCB9463FB9AEC593_B05528F0890E960C_OFFSET UNITYSDK_OFFSET(0xAB00960)
+#define A99C46BBF81D66DB_FCB9463FB9AEC593__CTOR_OFFSET UNITYSDK_OFFSET(0xAB00950)
+
+inline static constexpr unsigned int A99C46BBF81D66DB_FCB9463FB9AEC593_TypeDefinitionIndex = 4085;
+
+class A99C46BBF81D66DB_FCB9463FB9AEC593 : public ::System::Object
+{
+public:
+	::A99C46BBF81D66DB* BC616BB28EA26010; // 0x10
+	::AB1C80103C829350::B50E385D8B35335D* B52899CD7173F36A; // 0x18
+	::B9C6B4A2BA5526B4* E97321418604C9E7; // 0x20
+	::System::Boolean AF6B775EDFFF52E4; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A99C46BBF81D66DB_FCB9463FB9AEC593__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B05528F0890E960C(::miHoYo::HYG::Album::TransferResult* EA4F97DD668BF1E6)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Album::TransferResult*))((::PBYTE)hIl2Cpp + A99C46BBF81D66DB_FCB9463FB9AEC593_B05528F0890E960C_OFFSET))(this, EA4F97DD668BF1E6);
+	}
+};

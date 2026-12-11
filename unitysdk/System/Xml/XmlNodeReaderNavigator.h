@@ -1,0 +1,357 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Xml/XmlNamespaceScope.h"
+#include "unitysdk/System/Xml/XmlNodeType.h"
+#include "unitysdk/System/Xml/XmlSpace.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
+namespace System::Xml { class XmlDeclaration; }
+namespace System::Xml { class XmlDocument; }
+namespace System::Xml { class XmlDocumentType; }
+namespace System::Xml { class XmlElement; }
+namespace System::Xml { class XmlNameTable; }
+namespace System::Xml { class XmlNode; }
+namespace System::Xml::Schema { class IXmlSchemaInfo; }
+
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_CHECKINDEXCONDITION_OFFSET UNITYSDK_OFFSET(0x148B6450)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_DEFAULTLOOKUPNAMESPACE_OFFSET UNITYSDK_OFFSET(0x148B7E50)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTEFROMELEMENT_1_OFFSET UNITYSDK_OFFSET(0x148B8720)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTEFROMELEMENT_OFFSET UNITYSDK_OFFSET(0x148B77E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_1_OFFSET UNITYSDK_OFFSET(0x148B80D0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_2_OFFSET UNITYSDK_OFFSET(0x148B83E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x148B7530)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECATTRIND_OFFSET UNITYSDK_OFFSET(0x148B8780)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECLARATIONATTR_1_OFFSET UNITYSDK_OFFSET(0x148B7AD0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECLARATIONATTR_OFFSET UNITYSDK_OFFSET(0x148B64D0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCTYPEATTRIND_OFFSET UNITYSDK_OFFSET(0x148B5090)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCUMENTTYPEATTR_1_OFFSET UNITYSDK_OFFSET(0x148B7790)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCUMENTTYPEATTR_OFFSET UNITYSDK_OFFSET(0x148B6F30)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETNAMESPACESINSCOPE_OFFSET UNITYSDK_OFFSET(0x148B8980)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ATTRIBUTECOUNT_OFFSET UNITYSDK_OFFSET(0x148B5330)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_BASEURI_OFFSET UNITYSDK_OFFSET(0x148B7A90)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_CREATEDONATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x148B7AC0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_DOCUMENT_OFFSET UNITYSDK_OFFSET(0x148B5080)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISDEFAULT_OFFSET UNITYSDK_OFFSET(0x148B88E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISEMPTYELEMENT_OFFSET UNITYSDK_OFFSET(0x148B6CC0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISONDECLORDOCTYPE_OFFSET UNITYSDK_OFFSET(0x148B6C80)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_LOCALNAME_OFFSET UNITYSDK_OFFSET(0x148B56E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAMESPACEURI_OFFSET UNITYSDK_OFFSET(0x148B70B0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAMETABLE_OFFSET UNITYSDK_OFFSET(0x148B70E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x148B5760)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NODETYPE_OFFSET UNITYSDK_OFFSET(0x148B88A0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0x148B7A60)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_SCHEMAINFO_OFFSET UNITYSDK_OFFSET(0x148B5300)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x148B6930)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_XMLLANG_OFFSET UNITYSDK_OFFSET(0x148B9090)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_XMLSPACE_OFFSET UNITYSDK_OFFSET(0x148B90C0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_INITDECATTR_OFFSET UNITYSDK_OFFSET(0x148B54A0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_INITDOCTYPEATTR_OFFSET UNITYSDK_OFFSET(0x148B51B0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_ISLOCALNAMEEMPTY_OFFSET UNITYSDK_OFFSET(0x148B5860)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOGMOVE_OFFSET UNITYSDK_OFFSET(0x148B7880)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOOKUPNAMESPACE_OFFSET UNITYSDK_OFFSET(0x148B5FB0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOOKUPPREFIX_OFFSET UNITYSDK_OFFSET(0x148B5880)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTEFROMELEMENT_OFFSET UNITYSDK_OFFSET(0x148B7D80)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_1_OFFSET UNITYSDK_OFFSET(0x148B65E0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_2_OFFSET UNITYSDK_OFFSET(0x148B65F0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x148B62D0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOELEMENT_OFFSET UNITYSDK_OFFSET(0x148B6520)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOFIRSTCHILD_OFFSET UNITYSDK_OFFSET(0x148B9040)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x148B70F0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXTSIBLING_OFFSET UNITYSDK_OFFSET(0x148B6590)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXT_OFFSET UNITYSDK_OFFSET(0x148B7D00)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOPARENT_OFFSET UNITYSDK_OFFSET(0x148B7830)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_READATTRIBUTEVALUE_OFFSET UNITYSDK_OFFSET(0x148B6D50)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_RESETMOVE_OFFSET UNITYSDK_OFFSET(0x148B78A0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_RESETTOATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x148B6BE0)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR_ROLLBACKMOVE_OFFSET UNITYSDK_OFFSET(0x148B7A40)
+#define SYSTEM_XML_XMLNODEREADERNAVIGATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x148B72F0)
+
+namespace System::Xml
+{
+	inline static constexpr unsigned int XmlNodeReaderNavigator_TypeDefinitionIndex = 50926;
+
+	class XmlNodeReaderNavigator : public ::System::Object
+	{
+	public:
+		::System::Xml::XmlNode* elemNode; // 0x10
+		::System::Xml::XmlDocument* doc; // 0x18
+		::System::Xml::XmlNameTable* nameTable; // 0x20
+		::Il2CppArray<::System::Object*>* docTypeNodeAttributes; // 0x28
+		::System::Xml::XmlNode* logNode; // 0x30
+		::System::Xml::XmlNode* curNode; // 0x38
+		::Il2CppArray<::System::Object*>* decNodeAttributes; // 0x40
+		::System::Int32 nLogLevel; // 0x48
+		::System::Int32 nLogAttrInd; // 0x4C
+		::System::Boolean bOnAttrVal; // 0x50
+		::System::Boolean bCreatedOnAttribute; // 0x51
+		::System::Boolean bLogOnAttrVal; // 0x52
+		::System::Byte _padding0[0x1];
+		::System::Int32 nAttrInd; // 0x54
+		::System::Int32 attrIndex; // 0x58
+		::System::Int32 nDeclarationAttrCount; // 0x5C
+		::System::Int32 nDocTypeAttrCount; // 0x60
+		::System::Int32 logAttrIndex; // 0x64
+
+		::System::Void _ctor(::System::Xml::XmlNode* B689296A1EA608B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Xml::XmlNode*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR__CTOR_OFFSET))(this, B689296A1EA608B3);
+		}
+
+		::System::Xml::XmlDocument* get_Document()
+		{
+			return ((::System::Xml::XmlDocument*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_DOCUMENT_OFFSET))(this);
+		}
+
+		::System::Int32 GetDocTypeAttrInd(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCTYPEATTRIND_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Xml::Schema::IXmlSchemaInfo* get_SchemaInfo()
+		{
+			return ((::System::Xml::Schema::IXmlSchemaInfo*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_SCHEMAINFO_OFFSET))(this);
+		}
+
+		::System::Int32 get_AttributeCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ATTRIBUTECOUNT_OFFSET))(this);
+		}
+
+		::System::String* get_LocalName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_LOCALNAME_OFFSET))(this);
+		}
+
+		::System::String* LookupPrefix(::System::String* F2CF8622103FAEEF)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOOKUPPREFIX_OFFSET))(this, F2CF8622103FAEEF);
+		}
+
+		::System::Void MoveToAttribute(::System::Int32 E1723EC4D54CA131)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_OFFSET))(this, E1723EC4D54CA131);
+		}
+
+		::System::String* GetDeclarationAttr(::System::Int32 A9C7618D29BF4DC0)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECLARATIONATTR_OFFSET))(this, A9C7618D29BF4DC0);
+		}
+
+		::System::Boolean MoveToElement()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOELEMENT_OFFSET))(this);
+		}
+
+		::System::Boolean MoveToNextSibling(::System::Xml::XmlNode* B689296A1EA608B3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Xml::XmlNode*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXTSIBLING_OFFSET))(this, B689296A1EA608B3);
+		}
+
+		::System::Boolean MoveToAttribute_1(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_1_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::String* get_Value()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_VALUE_OFFSET))(this);
+		}
+
+		::System::Void ResetToAttribute(::System::Int32& B87F71C1D8C0A03E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_RESETTOATTRIBUTE_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::Boolean get_IsEmptyElement()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISEMPTYELEMENT_OFFSET))(this);
+		}
+
+		::System::Boolean ReadAttributeValue(::System::Int32& B87F71C1D8C0A03E, ::System::Boolean& B52FBC82EBC538C2, ::System::Xml::XmlNodeType& B49AEAB50F921074)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32&, ::System::Boolean&, ::System::Xml::XmlNodeType&))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_READATTRIBUTEVALUE_OFFSET))(this, B87F71C1D8C0A03E, B52FBC82EBC538C2, B49AEAB50F921074);
+		}
+
+		::System::String* GetDocumentTypeAttr(::System::Xml::XmlDocumentType* A4251C7819F3BB43, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Xml::XmlDocumentType*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCUMENTTYPEATTR_OFFSET))(this, A4251C7819F3BB43, E72BDBB74FF9E4A2);
+		}
+
+		::System::String* get_NamespaceURI()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAMESPACEURI_OFFSET))(this);
+		}
+
+		::System::Void InitDecAttr()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_INITDECATTR_OFFSET))(this);
+		}
+
+		::System::Xml::XmlNameTable* get_NameTable()
+		{
+			return ((::System::Xml::XmlNameTable*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAMETABLE_OFFSET))(this);
+		}
+
+		::System::String* get_Name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NAME_OFFSET))(this);
+		}
+
+		::System::Boolean MoveToNextAttribute(::System::Int32& B87F71C1D8C0A03E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXTATTRIBUTE_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::String* LookupNamespace(::System::String* EBD30E67C619EA94)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOOKUPNAMESPACE_OFFSET))(this, EBD30E67C619EA94);
+		}
+
+		::System::String* GetAttribute(::System::Int32 E1723EC4D54CA131)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_OFFSET))(this, E1723EC4D54CA131);
+		}
+
+		::System::String* GetAttributeFromElement(::System::Xml::XmlElement* AAEFF966B5181642, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Xml::XmlElement*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTEFROMELEMENT_OFFSET))(this, AAEFF966B5181642, E72BDBB74FF9E4A2);
+		}
+
+		::System::Boolean IsLocalNameEmpty(::System::Xml::XmlNodeType B49AEAB50F921074)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Xml::XmlNodeType))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_ISLOCALNAMEEMPTY_OFFSET))(this, B49AEAB50F921074);
+		}
+
+		::System::Boolean MoveToParent()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOPARENT_OFFSET))(this);
+		}
+
+		::System::Void LogMove(::System::Int32 B87F71C1D8C0A03E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_LOGMOVE_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::Void InitDocTypeAttr()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_INITDOCTYPEATTR_OFFSET))(this);
+		}
+
+		::System::Void ResetMove(::System::Int32& B87F71C1D8C0A03E, ::System::Xml::XmlNodeType& B49AEAB50F921074)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&, ::System::Xml::XmlNodeType&))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_RESETMOVE_OFFSET))(this, B87F71C1D8C0A03E, B49AEAB50F921074);
+		}
+
+		::System::Void RollBackMove(::System::Int32& B87F71C1D8C0A03E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_ROLLBACKMOVE_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::String* get_Prefix()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_PREFIX_OFFSET))(this);
+		}
+
+		::System::String* get_BaseURI()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_BASEURI_OFFSET))(this);
+		}
+
+		::System::Boolean get_CreatedOnAttribute()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_CREATEDONATTRIBUTE_OFFSET))(this);
+		}
+
+		::System::String* GetDeclarationAttr_1(::System::Xml::XmlDeclaration* FA8FB6EA687F3DDC, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Xml::XmlDeclaration*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECLARATIONATTR_1_OFFSET))(this, FA8FB6EA687F3DDC, E72BDBB74FF9E4A2);
+		}
+
+		::System::Boolean MoveToNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETONEXT_OFFSET))(this);
+		}
+
+		::System::Boolean MoveToAttributeFromElement(::System::Xml::XmlElement* AAEFF966B5181642, ::System::String* E72BDBB74FF9E4A2, ::System::String* B7F66932B715F69C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Xml::XmlElement*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTEFROMELEMENT_OFFSET))(this, AAEFF966B5181642, E72BDBB74FF9E4A2, B7F66932B715F69C);
+		}
+
+		::System::String* DefaultLookupNamespace(::System::String* EBD30E67C619EA94)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_DEFAULTLOOKUPNAMESPACE_OFFSET))(this, EBD30E67C619EA94);
+		}
+
+		::System::Void CheckIndexCondition(::System::Int32 E1723EC4D54CA131)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_CHECKINDEXCONDITION_OFFSET))(this, E1723EC4D54CA131);
+		}
+
+		::System::String* GetAttribute_1(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_1_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::String* GetAttribute_2(::System::String* E72BDBB74FF9E4A2, ::System::String* B7F66932B715F69C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTE_2_OFFSET))(this, E72BDBB74FF9E4A2, B7F66932B715F69C);
+		}
+
+		::System::Int32 GetDecAttrInd(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDECATTRIND_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Xml::XmlNodeType get_NodeType()
+		{
+			return ((::System::Xml::XmlNodeType(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_NODETYPE_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsDefault()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISDEFAULT_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsOnDeclOrDocType()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_ISONDECLORDOCTYPE_OFFSET))(this);
+		}
+
+		::System::String* GetAttributeFromElement_1(::System::Xml::XmlElement* AAEFF966B5181642, ::System::String* E72BDBB74FF9E4A2, ::System::String* B7F66932B715F69C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Xml::XmlElement*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETATTRIBUTEFROMELEMENT_1_OFFSET))(this, AAEFF966B5181642, E72BDBB74FF9E4A2, B7F66932B715F69C);
+		}
+
+		::System::Collections::Generic::IDictionary_2<::System::String*, ::System::String*>* GetNamespacesInScope(::System::Xml::XmlNamespaceScope FD659D32BFBF0722)
+		{
+			return ((::System::Collections::Generic::IDictionary_2<::System::String*, ::System::String*>*(*)(::PVOID, ::System::Xml::XmlNamespaceScope))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETNAMESPACESINSCOPE_OFFSET))(this, FD659D32BFBF0722);
+		}
+
+		::System::String* GetDocumentTypeAttr_1(::System::Int32 A9C7618D29BF4DC0)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GETDOCUMENTTYPEATTR_1_OFFSET))(this, A9C7618D29BF4DC0);
+		}
+
+		::System::Boolean MoveToAttribute_2(::System::String* E72BDBB74FF9E4A2, ::System::String* F972584504BC2085)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOATTRIBUTE_2_OFFSET))(this, E72BDBB74FF9E4A2, F972584504BC2085);
+		}
+
+		::System::Boolean MoveToFirstChild()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_MOVETOFIRSTCHILD_OFFSET))(this);
+		}
+
+		::System::String* get_XmlLang()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_XMLLANG_OFFSET))(this);
+		}
+
+		::System::Xml::XmlSpace get_XmlSpace()
+		{
+			return ((::System::Xml::XmlSpace(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_XMLNODEREADERNAVIGATOR_GET_XMLSPACE_OFFSET))(this);
+		}
+	};
+}

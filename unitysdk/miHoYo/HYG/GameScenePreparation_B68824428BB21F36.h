@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameScenePreparation_Stage.h"
+
+namespace miHoYo::HYG::Entities { class EntityManager; }
+
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_E12B5BC694D1978B_OFFSET UNITYSDK_OFFSET(0xA8E2590)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_E7D41DB8C485A915_OFFSET UNITYSDK_OFFSET(0xA8E1F30)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_F051E2B2BE061280_OFFSET UNITYSDK_OFFSET(0xA8E2080)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_FA48A07FA3B5EE50_OFFSET UNITYSDK_OFFSET(0xA8E1DD0)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36__CTOR_OFFSET UNITYSDK_OFFSET(0xA8CF1A0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int GameScenePreparation_B68824428BB21F36_TypeDefinitionIndex = 3490;
+
+	class GameScenePreparation_B68824428BB21F36 : public ::miHoYo::HYG::GameScenePreparation_Stage
+	{
+	public:
+		// static const ::System::Single F83BA4210E67A3C4; // 0x0
+		::miHoYo::HYG::Entities::EntityManager* EEDB5E06C0FD07D5; // 0x20
+		::System::Boolean AC2EA6EF404E0908; // 0x28
+		::System::Boolean AEEE7372108D76D9; // 0x29
+		::System::Byte _padding0[0x2];
+		::System::Single E28AC3D51D84BFED; // 0x2C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36__CTOR_OFFSET))(this);
+		}
+
+		::System::Void FA48A07FA3B5EE50()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_FA48A07FA3B5EE50_OFFSET))(this);
+		}
+
+		::System::Boolean E7D41DB8C485A915()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_E7D41DB8C485A915_OFFSET))(this);
+		}
+
+		::System::Void E12B5BC694D1978B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_E12B5BC694D1978B_OFFSET))(this);
+		}
+
+		::System::Boolean F051E2B2BE061280()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B68824428BB21F36_F051E2B2BE061280_OFFSET))(this);
+		}
+	};
+}

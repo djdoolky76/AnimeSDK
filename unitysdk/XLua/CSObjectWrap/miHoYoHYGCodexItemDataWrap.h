@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB9C9AA0)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__G_GET_SUBTYPE_OFFSET UNITYSDK_OFFSET(0xB9C94E0)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__G_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xB9C9720)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB9C91A0)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB9C98F0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int miHoYoHYGCodexItemDataWrap_TypeDefinitionIndex = 1073;
+
+	class miHoYoHYGCodexItemDataWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_SubType(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__G_GET_SUBTYPE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_Type(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGCODEXITEMDATAWRAP__G_GET_TYPE_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

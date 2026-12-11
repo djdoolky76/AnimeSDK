@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class E97BE790E51C10CC;
+namespace System { template <typename T1, typename T2> class Func_2; }
+
+#define F15A3DCE29217296_A3F75BF07D6783D1_EF6C74584673C9F6_OFFSET UNITYSDK_OFFSET(0x145AC180)
+#define F15A3DCE29217296_A3F75BF07D6783D1__CCTOR_OFFSET UNITYSDK_OFFSET(0x145AC130)
+#define F15A3DCE29217296_A3F75BF07D6783D1__CTOR_OFFSET UNITYSDK_OFFSET(0x145AC170)
+
+inline static constexpr unsigned int F15A3DCE29217296_A3F75BF07D6783D1_TypeDefinitionIndex = 55072;
+
+class F15A3DCE29217296_A3F75BF07D6783D1 : public ::System::Object
+{
+public:
+	static ::System::Func_2<::E97BE790E51C10CC*, ::E97BE790E51C10CC*>** StaticGet_AFE809E23052AF81()
+	{
+		return (::System::Func_2<::E97BE790E51C10CC*, ::E97BE790E51C10CC*>**)Il2CppClass::FromTypeDefinitionIndex(F15A3DCE29217296_A3F75BF07D6783D1_TypeDefinitionIndex)->GetStaticField(0x25498, 2);
+	}
+	static ::F15A3DCE29217296_A3F75BF07D6783D1** StaticGet_B76B3929BED8AEDF()
+	{
+		return (::F15A3DCE29217296_A3F75BF07D6783D1**)Il2CppClass::FromTypeDefinitionIndex(F15A3DCE29217296_A3F75BF07D6783D1_TypeDefinitionIndex)->GetStaticField(0x254A0, 2);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + F15A3DCE29217296_A3F75BF07D6783D1__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F15A3DCE29217296_A3F75BF07D6783D1__CTOR_OFFSET))(this);
+	}
+
+	::E97BE790E51C10CC* EF6C74584673C9F6(::E97BE790E51C10CC* E127E220E7FA5ED0)
+	{
+		return ((::E97BE790E51C10CC*(*)(::PVOID, ::E97BE790E51C10CC*))((::PBYTE)hIl2Cpp + F15A3DCE29217296_A3F75BF07D6783D1_EF6C74584673C9F6_OFFSET))(this, E127E220E7FA5ED0);
+	}
+};

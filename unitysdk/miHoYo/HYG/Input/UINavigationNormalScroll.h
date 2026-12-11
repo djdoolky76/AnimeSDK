@@ -1,0 +1,340 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Input/NaviDir.h"
+#include "unitysdk/miHoYo/HYG/Input/UINavigation.h"
+#include "unitysdk/miHoYo/HYG/Input/UINavigationNormalScroll_RowCountMode.h"
+#include "unitysdk/miHoYo/HYG/Input/UINavigationNormalScroll_RowItem.h"
+
+class B69D1E18166EEE14;
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace System::Collections::Generic { template <typename T> class Stack_1; }
+namespace UnityEngine { class Camera; }
+namespace UnityEngine { class Canvas; }
+namespace UnityEngine { class Component; }
+
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_AWAKE_OFFSET UNITYSDK_OFFSET(0xB137C50)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_BUILDROWCENTERS_OFFSET UNITYSDK_OFFSET(0xB136DF0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPAREBYX_OFFSET UNITYSDK_OFFSET(0xB139340)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPARETOPLEFT_OFFSET UNITYSDK_OFFSET(0xB13AED0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTEFALLBACKINDEX_OFFSET UNITYSDK_OFFSET(0xB1372E0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTENEXTINDEXDYNAMIC_OFFSET UNITYSDK_OFFSET(0xB139960)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTESTANDARDITEMHEIGHT_OFFSET UNITYSDK_OFFSET(0xB138E50)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_DISPATCHSHORTCUT_OFFSET UNITYSDK_OFFSET(0xB139F20)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_FINDNEARESTINROW_OFFSET UNITYSDK_OFFSET(0xB139D70)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_FOCUS_OFFSET UNITYSDK_OFFSET(0xB136D30)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETCURRENTFOCUSCHILD_OFFSET UNITYSDK_OFFSET(0xB13A0B0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETCURRENTROWCOUNT_OFFSET UNITYSDK_OFFSET(0xB1373F0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETNAVINODE_OFFSET UNITYSDK_OFFSET(0xB136A60)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETNEXTDELTA_OFFSET UNITYSDK_OFFSET(0xB13B5B0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETUICAMERA_OFFSET UNITYSDK_OFFSET(0xB138C70)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GET_CURFOCUSNODE_OFFSET UNITYSDK_OFFSET(0xB139480)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ISATHORIZONTALEDGE_OFFSET UNITYSDK_OFFSET(0xB13A3E0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ISITEMEXIST_OFFSET UNITYSDK_OFFSET(0xB137780)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_NEWROW_OFFSET UNITYSDK_OFFSET(0xB139090)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONACTION_OFFSET UNITYSDK_OFFSET(0xB137620)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONCLICKCHILD_OFFSET UNITYSDK_OFFSET(0xB13A7C0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONCONTROLLERCHANGE_OFFSET UNITYSDK_OFFSET(0xB13AB50)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONITEMCHANGE_OFFSET UNITYSDK_OFFSET(0xB13BCB0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_REBUILDDYNAMICROWSIFNEEDED_OFFSET UNITYSDK_OFFSET(0xB139540)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_REBUILDDYNAMICROWS_OFFSET UNITYSDK_OFFSET(0xB137ED0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_RESETFOCUS_OFFSET UNITYSDK_OFFSET(0xB13ACC0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_RESETTOSTART_OFFSET UNITYSDK_OFFSET(0xB13AD70)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SCROLLTOFOCUSNODE_OFFSET UNITYSDK_OFFSET(0xB13B040)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SCROLLTO_OFFSET UNITYSDK_OFFSET(0xB1391F0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SELECTCURRENT_OFFSET UNITYSDK_OFFSET(0xB13B690)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SETCURNAVI_OFFSET UNITYSDK_OFFSET(0xB136BB0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SORTROWBYX_OFFSET UNITYSDK_OFFSET(0xB137AB0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SUBMIT_OFFSET UNITYSDK_OFFSET(0xB13A660)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SWITCHTONODE_OFFSET UNITYSDK_OFFSET(0xB13A150)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYFINDBOTTOMROWCOL_OFFSET UNITYSDK_OFFSET(0xB1378D0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYFINDTOPROWCOL_OFFSET UNITYSDK_OFFSET(0xB139610)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYMOVE_OFFSET UNITYSDK_OFFSET(0xB13B9C0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_UNFOCUS_OFFSET UNITYSDK_OFFSET(0xB139800)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL__CTOR_OFFSET UNITYSDK_OFFSET(0xB13B2B0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_DISPATCHSHORTCUT_OFFSET UNITYSDK_OFFSET(0xB13A7A0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_FOCUS_OFFSET UNITYSDK_OFFSET(0xB139530)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_GETCURRENTFOCUSCHILD_OFFSET UNITYSDK_OFFSET(0xB139470)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONACTION_OFFSET UNITYSDK_OFFSET(0xB139520)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONCLICKCHILD_OFFSET UNITYSDK_OFFSET(0xB139950)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONCONTROLLERCHANGE_OFFSET UNITYSDK_OFFSET(0xB13B5A0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_RESETFOCUS_OFFSET UNITYSDK_OFFSET(0xB13B590)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_SUBMIT_OFFSET UNITYSDK_OFFSET(0xB13A0A0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_TRYMOVE_OFFSET UNITYSDK_OFFSET(0xB13A7B0)
+#define MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_UNFOCUS_OFFSET UNITYSDK_OFFSET(0xB139F10)
+
+namespace miHoYo::HYG::Input
+{
+	inline static constexpr unsigned int UINavigationNormalScroll_TypeDefinitionIndex = 6445;
+
+	class UINavigationNormalScroll : public ::miHoYo::HYG::Input::UINavigation
+	{
+	public:
+		::UnityEngine::Component* _navigationScroll; // 0x60
+		::B69D1E18166EEE14* navigationScroll; // 0x68
+		::miHoYo::HYG::Input::UINavigationNormalScroll_RowCountMode rowCountMode; // 0x70
+		::System::Int32 rowCount; // 0x74
+		::System::Boolean submitOnSelect; // 0x78
+		::System::Boolean edgeLeaping; // 0x79
+		::System::Byte _padding0[0x2];
+		::System::Int32 curIndex; // 0x7C
+		::miHoYo::HYG::Input::UINavigation* _curNavi; // 0x80
+		::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Input::UINavigation*, ::System::Int32>* _nodeToIndex; // 0x88
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Object*>*>* _dynamicRows; // 0x90
+		::System::Collections::Generic::Stack_1<::System::Collections::Generic::List_1<::System::Object*>*>* _rowPool; // 0x98
+		::System::Collections::Generic::List_1<::System::Object*>* _flatItems; // 0xA0
+		::Il2CppArray<::UnityEngine::Vector3>* _corners; // 0xA8
+		::UnityEngine::Canvas* _cachedCanvas; // 0xB0
+		::System::Int32 _dynamicRowsFrame; // 0xB8
+		::System::Byte _padding1[0x4];
+		::System::Collections::Generic::List_1<::System::Object*>* _rowBands; // 0xC0
+		::System::Collections::Generic::List_1<::System::Object*>* _rowDefiners; // 0xC8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL__CTOR_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* GetNaviNode(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETNAVINODE_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void SetCurNavi(::miHoYo::HYG::Input::UINavigation* B689296A1EA608B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SETCURNAVI_OFFSET))(this, B689296A1EA608B3);
+		}
+
+		::System::Void Focus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_FOCUS_OFFSET))(this);
+		}
+
+		::System::Void BuildRowCenters(::System::Collections::Generic::List_1<::System::Object*>* A4EC6BB9DFA89506, ::System::Single ACB96AABE9FCBB7D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_BUILDROWCENTERS_OFFSET))(this, A4EC6BB9DFA89506, ACB96AABE9FCBB7D);
+		}
+
+		::System::Int32 ComputeFallbackIndex(::miHoYo::HYG::Input::NaviDir BCE7ABB9696C7107)
+		{
+			return ((::System::Int32(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTEFALLBACKINDEX_OFFSET))(this, BCE7ABB9696C7107);
+		}
+
+		::System::Boolean OnAction(::System::Int32 B9064E3D352547E3, ::System::Int32 F74E138071176FEB)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONACTION_OFFSET))(this, B9064E3D352547E3, F74E138071176FEB);
+		}
+
+		::System::Boolean IsItemExist(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ISITEMEXIST_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Boolean TryFindBottomRowCol(::System::Int32 A49D34EC4D431153, ::System::Int32& AE9AFA4C0B73C141, ::System::Int32& BE7D901A7966487C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYFINDBOTTOMROWCOL_OFFSET))(this, A49D34EC4D431153, AE9AFA4C0B73C141, BE7D901A7966487C);
+		}
+
+		static ::System::Void SortRowByX(::System::Collections::Generic::List_1<::System::Object*>* AE9AFA4C0B73C141)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SORTROWBYX_OFFSET))(AE9AFA4C0B73C141);
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_AWAKE_OFFSET))(this);
+		}
+
+		::System::Void RebuildDynamicRows()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_REBUILDDYNAMICROWS_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::System::Object*>* NewRow()
+		{
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_NEWROW_OFFSET))(this);
+		}
+
+		::System::Void ScrollTo(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SCROLLTO_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		static ::System::Int32 CompareByX(::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem BF834F5665C88EA2, ::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem, ::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPAREBYX_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* __iFixBaseProxy_GetCurrentFocusChild()
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_GETCURRENTFOCUSCHILD_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* get_CurFocusNode()
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GET_CURFOCUSNODE_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_OnAction(::System::Int32 BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONACTION_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_Focus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_FOCUS_OFFSET))(this);
+		}
+
+		::System::Int32 GetCurrentRowCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETCURRENTROWCOUNT_OFFSET))(this);
+		}
+
+		::System::Void Unfocus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_UNFOCUS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnClickChild(::miHoYo::HYG::Input::UINavigation* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONCLICKCHILD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Int32 ComputeNextIndexDynamic(::miHoYo::HYG::Input::NaviDir BCE7ABB9696C7107)
+		{
+			return ((::System::Int32(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTENEXTINDEXDYNAMIC_OFFSET))(this, BCE7ABB9696C7107);
+		}
+
+		::System::Void __iFixBaseProxy_Unfocus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_UNFOCUS_OFFSET))(this);
+		}
+
+		::System::Boolean DispatchShortcut(::System::Int32 F74E138071176FEB, ::System::Int32 B17296B5C88A8355)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_DISPATCHSHORTCUT_OFFSET))(this, F74E138071176FEB, B17296B5C88A8355);
+		}
+
+		::System::Void __iFixBaseProxy_Submit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_SUBMIT_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* GetCurrentFocusChild()
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETCURRENTFOCUSCHILD_OFFSET))(this);
+		}
+
+		::System::Void RebuildDynamicRowsIfNeeded()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_REBUILDDYNAMICROWSIFNEEDED_OFFSET))(this);
+		}
+
+		::System::Void SwitchToNode(::miHoYo::HYG::Input::UINavigation* B689296A1EA608B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SWITCHTONODE_OFFSET))(this, B689296A1EA608B3);
+		}
+
+		::System::Boolean TryFindTopRowCol(::System::Int32 A49D34EC4D431153, ::System::Int32& AE9AFA4C0B73C141, ::System::Int32& BE7D901A7966487C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYFINDTOPROWCOL_OFFSET))(this, A49D34EC4D431153, AE9AFA4C0B73C141, BE7D901A7966487C);
+		}
+
+		static ::System::Int32 FindNearestInRow(::System::Collections::Generic::List_1<::System::Object*>* AE9AFA4C0B73C141, ::System::Single EFF1A49B2A0B062F, ::System::Int32 BEF50D56E0A5F57B)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_FINDNEARESTINROW_OFFSET))(AE9AFA4C0B73C141, EFF1A49B2A0B062F, BEF50D56E0A5F57B);
+		}
+
+		::UnityEngine::Camera* GetUICamera()
+		{
+			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETUICAMERA_OFFSET))(this);
+		}
+
+		::System::Boolean IsAtHorizontalEdge(::miHoYo::HYG::Input::NaviDir BCE7ABB9696C7107)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ISATHORIZONTALEDGE_OFFSET))(this, BCE7ABB9696C7107);
+		}
+
+		::System::Void Submit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SUBMIT_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_DispatchShortcut(::System::Int32 BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_DISPATCHSHORTCUT_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean __iFixBaseProxy_TryMove(::miHoYo::HYG::Input::NaviDir BB578268137759BE, ::miHoYo::HYG::Input::UINavigation*& E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir, ::miHoYo::HYG::Input::UINavigation*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_TRYMOVE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void OnClickChild(::miHoYo::HYG::Input::UINavigation* E2CEC2A6690E15E9)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONCLICKCHILD_OFFSET))(this, E2CEC2A6690E15E9);
+		}
+
+		::System::Void OnControllerChange(::System::Object* AA84A911862C89B9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONCONTROLLERCHANGE_OFFSET))(this, AA84A911862C89B9);
+		}
+
+		::System::Void ResetFocus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_RESETFOCUS_OFFSET))(this);
+		}
+
+		::System::Void ResetToStart()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_RESETTOSTART_OFFSET))(this);
+		}
+
+		static ::System::Int32 CompareTopLeft(::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem BF834F5665C88EA2, ::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem E127E220E7FA5ED0)
+		{
+			return ((::System::Int32(*)(::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem, ::miHoYo::HYG::Input::UINavigationNormalScroll_RowItem))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPARETOPLEFT_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+
+		::System::Void ScrollToFocusNode()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SCROLLTOFOCUSNODE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ResetFocus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_RESETFOCUS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnControllerChange(::System::Object* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL___IFIXBASEPROXY_ONCONTROLLERCHANGE_OFFSET))(this, BB578268137759BE);
+		}
+
+		static ::System::Single ComputeStandardItemHeight(::System::Collections::Generic::List_1<::System::Object*>* A4EC6BB9DFA89506)
+		{
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_COMPUTESTANDARDITEMHEIGHT_OFFSET))(A4EC6BB9DFA89506);
+		}
+
+		::System::Int32 GetNextDelta(::miHoYo::HYG::Input::NaviDir BCE7ABB9696C7107)
+		{
+			return ((::System::Int32(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_GETNEXTDELTA_OFFSET))(this, BCE7ABB9696C7107);
+		}
+
+		::System::Void SelectCurrent()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_SELECTCURRENT_OFFSET))(this);
+		}
+
+		::System::Boolean TryMove(::miHoYo::HYG::Input::NaviDir BCE7ABB9696C7107, ::miHoYo::HYG::Input::UINavigation*& F8035ED7375C73C1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Input::NaviDir, ::miHoYo::HYG::Input::UINavigation*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_TRYMOVE_OFFSET))(this, BCE7ABB9696C7107, F8035ED7375C73C1);
+		}
+
+		::System::Void OnItemChange(::System::Int32 A49D34EC4D431153, ::miHoYo::HYG::Input::UINavigation* B689296A1EA608B3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_INPUT_UINAVIGATIONNORMALSCROLL_ONITEMCHANGE_OFFSET))(this, A49D34EC4D431153, B689296A1EA608B3);
+		}
+	};
+}

@@ -1,0 +1,103 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+namespace miHoYo::HYG::Scripting { class IHScriptVariable; }
+
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x8E56BD0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_GENDELTA_OFFSET UNITYSDK_OFFSET(0x8E56520)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x8E56320)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8E56B10)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x8E56D10)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x8E568C0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x8E56330)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x8E56450)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64__CTOR_OFFSET UNITYSDK_OFFSET(0x8E56CF0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x8E56D00)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0x8E564F0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8E56440)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x8E564E0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x8E568B0)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int HScriptVariableUInt64_TypeDefinitionIndex = 21536;
+
+	class HScriptVariableUInt64
+	{
+	public:
+		::System::UInt64 _value; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64__CTOR_OFFSET))(this);
+		}
+
+		::System::UInt64 get_Value()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_GET_VALUE_OFFSET))(this);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void set_Value(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_SET_VALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::miHoYo::HYG::Scripting::IHScriptVariable* Instantiate()
+		{
+			return ((::miHoYo::HYG::Scripting::IHScriptVariable*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEUINT64_INSTANTIATE_OFFSET))(this);
+		}
+	};
+}

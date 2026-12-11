@@ -1,0 +1,148 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/TurnMode.h"
+#include "unitysdk/miHoYo/HYG/Scripting/TaskNode.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/System/Span_1.h"
+
+class AC21C7896C12C352;
+class F5674157D15AF21E;
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::GameplayTasks { class GameplayTask; }
+namespace miHoYo::HYG::Scripting { class InDataQuaternionPort; }
+namespace miHoYo::HYG::Scripting { class InDataVector3Port; }
+namespace miHoYo::HYG::Scripting { class OutExecPort; }
+namespace miHoYo::HYG::Scripting { template <typename T> class InDataPortWithField_1; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_ACTIVATETASK_OFFSET UNITYSDK_OFFSET(0xB9F2340)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_CLONE_OFFSET UNITYSDK_OFFSET(0xB9F2750)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xB9F30D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xB9F2850)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xB9F2FC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTS_OFFSET UNITYSDK_OFFSET(0xB9F21C0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GET_TASK_OFFSET UNITYSDK_OFFSET(0xB9F2740)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB9F25B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xB9F2C70)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_TASKEVENTHANDLER_ONARRIVED_OFFSET UNITYSDK_OFFSET(0xB9F2EF0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_TASKEVENTHANDLER_ONBROKEN_OFFSET UNITYSDK_OFFSET(0xB9F24E0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xB9F2C20)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_CLONE_OFFSET UNITYSDK_OFFSET(0xB9F25A0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xB9F21A0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xB9F24D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xB9F2C00)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET UNITYSDK_OFFSET(0xB9F21B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB9F2190)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xB9F2FB0)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int MoveAndTurnTaskNode_TypeDefinitionIndex = 1137;
+
+	class MoveAndTurnTaskNode : public ::miHoYo::HYG::Scripting::TaskNode
+	{
+	public:
+		::F5674157D15AF21E* _task; // 0x40
+		::miHoYo::HYG::Scripting::OutExecPort* OnBroken; // 0x48
+		::miHoYo::HYG::Scripting::InDataQuaternionPort* TargetRotation; // 0x50
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::miHoYo::HYG::GameplayAbilities::TurnMode>* TurnSide; // 0x58
+		::miHoYo::HYG::Scripting::OutExecPort* OnArrived; // 0x60
+		::miHoYo::HYG::Scripting::InDataVector3Port* TargetPos; // 0x68
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::Single>* CostTime; // 0x70
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_CopyPorts(::System::Object* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_GetPorts(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Int32 GetPorts(::System::Span_1<::System::UInt32> BA51FE6B5520EDA9, ::System::Int32 BD97C0C885FFF891)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTS_OFFSET))(this, BA51FE6B5520EDA9, BD97C0C885FFF891);
+		}
+
+		::System::Void ActivateTask()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_ACTIVATETASK_OFFSET))(this);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void TaskEventHandler_OnBroken()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_TASKEVENTHANDLER_ONBROKEN_OFFSET))(this);
+		}
+
+		::System::Object* __iFixBaseProxy_Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::miHoYo::HYG::GameplayTasks::GameplayTask* get_Task()
+		{
+			return ((::miHoYo::HYG::GameplayTasks::GameplayTask*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GET_TASK_OFFSET))(this);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_CLONE_OFFSET))(this);
+		}
+
+		::System::Int32 GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPorts_1(::System::Span_1<::System::UInt32> BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Void TaskEventHandler_OnArrived()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_TASKEVENTHANDLER_ONARRIVED_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Void GetPorts_1(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* AD9081CEA015AF42)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_GETPORTS_1_OFFSET))(this, AD9081CEA015AF42);
+		}
+
+		::System::Void CopyPorts(::System::Object* ECE6D5F0B189DD1A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MOVEANDTURNTASKNODE_COPYPORTS_OFFSET))(this, ECE6D5F0B189DD1A);
+		}
+	};
+}

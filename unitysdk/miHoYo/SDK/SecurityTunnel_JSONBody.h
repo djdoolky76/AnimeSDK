@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8464B30)
+#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY__CTOR_OFFSET UNITYSDK_OFFSET(0x84649C0)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int SecurityTunnel_JSONBody_TypeDefinitionIndex = 46463;
+
+	class SecurityTunnel_JSONBody : public ::System::Object
+	{
+	public:
+		::System::String* Msg; // 0x10
+		::System::Int32 Code; // 0x18
+
+		::System::Void _ctor(::System::String* A75578962033A1D2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_SECURITYTUNNEL_JSONBODY__CTOR_OFFSET))(this, A75578962033A1D2);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_TOSTRING_OFFSET))(this);
+		}
+	};
+}

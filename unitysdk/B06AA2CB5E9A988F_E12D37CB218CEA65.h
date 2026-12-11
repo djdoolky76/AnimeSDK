@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/EffectState.h"
+#include "unitysdk/miHoYo/HYG/VFXHandle.h"
+
+class B06AA2CB5E9A988F;
+
+#define B06AA2CB5E9A988F_E12D37CB218CEA65_BA62E0E3553575EF_OFFSET UNITYSDK_OFFSET(0xC720440)
+#define B06AA2CB5E9A988F_E12D37CB218CEA65_EADD6158DFCFD2A2_OFFSET UNITYSDK_OFFSET(0xC720480)
+#define B06AA2CB5E9A988F_E12D37CB218CEA65__CTOR_OFFSET UNITYSDK_OFFSET(0xC71F5B0)
+
+inline static constexpr unsigned int B06AA2CB5E9A988F_E12D37CB218CEA65_TypeDefinitionIndex = 13964;
+
+class B06AA2CB5E9A988F_E12D37CB218CEA65 : public ::System::Object
+{
+public:
+	::B06AA2CB5E9A988F* BC616BB28EA26010; // 0x10
+	::System::UInt32 BA5D5CDA73A672EC; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B06AA2CB5E9A988F_E12D37CB218CEA65__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BA62E0E3553575EF(::miHoYo::HYG::VFXHandle AEB070C869DA5238, ::miHoYo::HYG::EffectState E4A1E691C4AF0F81)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::VFXHandle, ::miHoYo::HYG::EffectState))((::PBYTE)hIl2Cpp + B06AA2CB5E9A988F_E12D37CB218CEA65_BA62E0E3553575EF_OFFSET))(this, AEB070C869DA5238, E4A1E691C4AF0F81);
+	}
+
+	::System::Void EADD6158DFCFD2A2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B06AA2CB5E9A988F_E12D37CB218CEA65_EADD6158DFCFD2A2_OFFSET))(this);
+	}
+};

@@ -1,0 +1,105 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/BaseModule.h"
+#include "unitysdk/miHoYo/HYG/NpcTopicData.h"
+
+namespace Proto { class WorldAllDataNotify; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_CLEARONLEVELDESTROY_OFFSET UNITYSDK_OFFSET(0xB6DD530)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_CREATE_OFFSET UNITYSDK_OFFSET(0xB6DD340)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_DESTROY_OFFSET UNITYSDK_OFFSET(0xB6DCE10)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_GETTOPICCONTENT_OFFSET UNITYSDK_OFFSET(0xB6DCED0)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_ISILLEGALINPUTRETCODE_OFFSET UNITYSDK_OFFSET(0xB6DD5D0)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_ONALLNPCTOPICDATASNOTIFY_OFFSET UNITYSDK_OFFSET(0xB6DC840)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_REGISTEREVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xB6DD3F0)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_TRYGETTOPICCONTENT_OFFSET UNITYSDK_OFFSET(0xB6DD680)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_UNREGISTEREVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xB6DCCF0)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_UPDATEPERFORMANCETOPICWITHCALLBACK_OFFSET UNITYSDK_OFFSET(0xB6DD050)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE_WRITETOPICDATA_OFFSET UNITYSDK_OFFSET(0xB6DCB20)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0xB6DD800)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE___IFIXBASEPROXY_CREATE_OFFSET UNITYSDK_OFFSET(0xB6DD520)
+#define MIHOYO_HYG_PERFORMANCETOPICMODULE___IFIXBASEPROXY_DESTROY_OFFSET UNITYSDK_OFFSET(0xB6DD850)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int PerformanceTopicModule_TypeDefinitionIndex = 8411;
+
+	class PerformanceTopicModule : public ::miHoYo::HYG::BaseModule
+	{
+	public:
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::NpcTopicData>* _npcTopicDatas; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnAllNpcTopicDatasNotify(::Proto::WorldAllDataNotify* EFA63173237FCB6E)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::WorldAllDataNotify*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_ONALLNPCTOPICDATASNOTIFY_OFFSET))(this, EFA63173237FCB6E);
+		}
+
+		::System::Void UnregisterEventHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_UNREGISTEREVENTHANDLER_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_DESTROY_OFFSET))(this);
+		}
+
+		::System::String* GetTopicContent(::System::UInt32 B5E838D11F7E6DA5, ::System::UInt32 B78B7793631F35C4)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_GETTOPICCONTENT_OFFSET))(this, B5E838D11F7E6DA5, B78B7793631F35C4);
+		}
+
+		::System::Void WriteTopicData(::System::UInt32 B5E838D11F7E6DA5, ::System::UInt32 B78B7793631F35C4, ::System::String* BF0A1E6765CAEE72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_WRITETOPICDATA_OFFSET))(this, B5E838D11F7E6DA5, B78B7793631F35C4, BF0A1E6765CAEE72);
+		}
+
+		::System::Void UpdatePerformanceTopicWithCallback(::System::UInt32 A9B1FA37F1D1BB0C, ::System::UInt32 F8FC022F1D995D2A, ::System::String* EE7BAD7D08F5004D, ::System::Action* B43ACA30C7AD4716, ::System::Action* A55775029F4A538B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::String*, ::System::Action*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_UPDATEPERFORMANCETOPICWITHCALLBACK_OFFSET))(this, A9B1FA37F1D1BB0C, F8FC022F1D995D2A, EE7BAD7D08F5004D, B43ACA30C7AD4716, A55775029F4A538B);
+		}
+
+		::System::Void Create()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_CREATE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Create()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE___IFIXBASEPROXY_CREATE_OFFSET))(this);
+		}
+
+		::System::Void RegisterEventHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_REGISTEREVENTHANDLER_OFFSET))(this);
+		}
+
+		::System::Void ClearOnLevelDestroy(::System::Int32 A36DA081A8D8D37C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_CLEARONLEVELDESTROY_OFFSET))(this, A36DA081A8D8D37C);
+		}
+
+		static ::System::Boolean IsIllegalInputRetcode(::System::Int32 EFF6FE5826549D43)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_ISILLEGALINPUTRETCODE_OFFSET))(EFF6FE5826549D43);
+		}
+
+		::System::Boolean TryGetTopicContent(::System::UInt32 B5E838D11F7E6DA5, ::System::UInt32 B78B7793631F35C4, ::System::String*& BF0A1E6765CAEE72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE_TRYGETTOPICCONTENT_OFFSET))(this, B5E838D11F7E6DA5, B78B7793631F35C4, BF0A1E6765CAEE72);
+		}
+
+		::System::Void __iFixBaseProxy_Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCETOPICMODULE___IFIXBASEPROXY_DESTROY_OFFSET))(this);
+		}
+	};
+}

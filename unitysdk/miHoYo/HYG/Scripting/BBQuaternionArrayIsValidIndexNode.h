@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE_ONEVALUATED_OFFSET UNITYSDK_OFFSET(0xB7F8F20)
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xB7F8F00)
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE___IFIXBASEPROXY_ONEVALUATED_OFFSET UNITYSDK_OFFSET(0xB7F8F10)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int BBQuaternionArrayIsValidIndexNode_TypeDefinitionIndex = 8995;
+
+	class BBQuaternionArrayIsValidIndexNode
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnEvaluated()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE___IFIXBASEPROXY_ONEVALUATED_OFFSET))(this);
+		}
+
+		::System::Void OnEvaluated()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYISVALIDINDEXNODE_ONEVALUATED_OFFSET))(this);
+		}
+	};
+}

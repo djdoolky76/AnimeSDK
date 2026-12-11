@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int InteractionManager_InteractShowType_TypeDefinitionIndex = 4699;
+
+	enum class InteractionManager_InteractShowType : ::System::Int32
+	{
+		Invalid = 0,
+		NpcTalk = 1,
+		Sit = 2,
+		Lie = 3,
+		Open = 4,
+		GetInTo = 5,
+		PlayerInfo = 6,
+		ToolTable = 7,
+		Buy = 8,
+		Pick = 9,
+		Leave = 10,
+		Generic = 11,
+		TvBox = 12,
+		OpenWarehouse = 13,
+		PutBack = 14,
+		DreamIn = 15,
+		Cook = 16,
+		Harvest = 17,
+		CookObverse = 18,
+		CookAccelerate = 19,
+		MakeCoffee = 20,
+		UseFurniture = 21,
+		UseFlyTool = 22,
+		EditFurniture = 23,
+		JoinHoldingHand = 24,
+		ExitHoldingHand = 25,
+		TryOnCloth = 26,
+		GeLianShopBuy = 27,
+		FriendStarButton = 28,
+		UpgradeAstroArbor = 29,
+		OpenAstroArborUI = 30,
+		PutLucaOnAstroArbor = 31,
+		StationSignInteract = 32,
+		UseTool = 33,
+		CoffeeMenu = 34,
+		HarvestInfo = 35,
+		BPBuy = 36,
+		StallBuy = 37,
+		PlayerCard = 38,
+		CardGameplay = 39,
+		StarseaIsletTicket = 40,
+		GalleryItem = 41,
+		ExchangeLuckBag = 42,
+		LanternWish = 43,
+		LighthouseLike = 44,
+		ExchangeLuckBagTip = 45,
+		ShakeTree = 46,
+		SecretSanta = 47,
+		FurnitureInteractButton = 66,
+		Shake = 1004,
+	};
+}

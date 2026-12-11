@@ -1,0 +1,159 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/ToolSelectGridMode.h"
+#include "unitysdk/miHoYo/HYG/PlaneCellDirection8.h"
+#include "unitysdk/miHoYo/HYG/PlayerInputManager_CommandButton.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Rect.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_CANENTERBRUSHTPSMODE_OFFSET UNITYSDK_OFFSET(0x98EEBF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_CLOSEBRUSHUI_OFFSET UNITYSDK_OFFSET(0x98EEEC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHCONTINUOUSMOVEPOS_OFFSET UNITYSDK_OFFSET(0x98F1A40)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHCONTINUOUSPOS_OFFSET UNITYSDK_OFFSET(0x98F1700)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHSELECTGRIDPOS_OFFSET UNITYSDK_OFFSET(0x98F15A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETFACINGEVENBIGRECTCENTER4_OFFSET UNITYSDK_OFFSET(0x98EFB90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETFACINGEVENBIGRECTCENTER_OFFSET UNITYSDK_OFFSET(0x98EF800)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETTARGETROTFIXEDGRID_OFFSET UNITYSDK_OFFSET(0x98EFDF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETWORLDDIRTONEARESTPLANEDIR4_OFFSET UNITYSDK_OFFSET(0x98F1D80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISAVATARINTPSBRUSHMODE_OFFSET UNITYSDK_OFFSET(0x989FCC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISBRUSHABLE_OFFSET UNITYSDK_OFFSET(0x98F06B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISCOMMANDBUTTONDOWNTHISFRAME_OFFSET UNITYSDK_OFFSET(0x98EEAB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_OPENBRUSHUI_OFFSET UNITYSDK_OFFSET(0x98EEE00)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_QUERYRECTANGLEOLDFASHIONNONALLOC_OFFSET UNITYSDK_OFFSET(0x98F0D00)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_RESETBRUSHSELECTGRIDINFO_OFFSET UNITYSDK_OFFSET(0x98F1400)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_SETBRUSHSELECTGRIDINFO_OFFSET UNITYSDK_OFFSET(0x98F12B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_SETBRUSHSELECTGRIDMODE_OFFSET UNITYSDK_OFFSET(0x98F14D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSHDECAL_OFFSET UNITYSDK_OFFSET(0x98EF4B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSHROAD_OFFSET UNITYSDK_OFFSET(0x98EF1B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSH_OFFSET UNITYSDK_OFFSET(0x98EEF80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_YAWTODIR4_OFFSET UNITYSDK_OFFSET(0x98F04D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH__CCTOR_OFFSET UNITYSDK_OFFSET(0x98F1F90)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Brush_TypeDefinitionIndex = 22064;
+
+	class GameplayUtilities_Brush : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::List_1<::System::UInt64>** StaticGet__entityGuidBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt64>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Brush_TypeDefinitionIndex)->GetStaticField(0x81A8, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean IsCommandButtonDownThisFrame(::miHoYo::HYG::PlayerInputManager_CommandButton B8A2CDB54B80A4B6)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::PlayerInputManager_CommandButton))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISCOMMANDBUTTONDOWNTHISFRAME_OFFSET))(B8A2CDB54B80A4B6);
+		}
+
+		static ::System::Boolean IsAvatarInTpsBrushMode(::System::UInt64 FDA4F6F068807BFD)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISAVATARINTPSBRUSHMODE_OFFSET))(FDA4F6F068807BFD);
+		}
+
+		static ::System::Boolean CanEnterBrushTpsMode()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_CANENTERBRUSHTPSMODE_OFFSET))();
+		}
+
+		static ::System::Void OpenBrushUI(::System::UInt64 FDA4F6F068807BFD)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_OPENBRUSHUI_OFFSET))(FDA4F6F068807BFD);
+		}
+
+		static ::System::Void CloseBrushUI(::System::UInt64 FDA4F6F068807BFD)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_CLOSEBRUSHUI_OFFSET))(FDA4F6F068807BFD);
+		}
+
+		static ::System::Void TrySingleBrush(::UnityEngine::Vector3 AEC8D42E59162A9C, ::UnityEngine::Vector3 A0BA2B3307733BEB)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSH_OFFSET))(AEC8D42E59162A9C, A0BA2B3307733BEB);
+		}
+
+		static ::System::Void TrySingleBrushRoad(::UnityEngine::Vector3 AEC8D42E59162A9C)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSHROAD_OFFSET))(AEC8D42E59162A9C);
+		}
+
+		static ::System::Void TrySingleBrushDecal(::UnityEngine::Vector3 AEC8D42E59162A9C, ::UnityEngine::Vector3 A0BA2B3307733BEB)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_TRYSINGLEBRUSHDECAL_OFFSET))(AEC8D42E59162A9C, A0BA2B3307733BEB);
+		}
+
+		static ::UnityEngine::Vector3 GetFacingEvenBigRectCenter(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion B2FCE2F5AE4B192B)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETFACINGEVENBIGRECTCENTER_OFFSET))(AF78CCBDE604A425, B2FCE2F5AE4B192B);
+		}
+
+		static ::UnityEngine::Vector3 GetFacingEvenBigRectCenter4(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion B2FCE2F5AE4B192B)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETFACINGEVENBIGRECTCENTER4_OFFSET))(AF78CCBDE604A425, B2FCE2F5AE4B192B);
+		}
+
+		static ::System::Void GetTargetRotFixedGrid(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::UnityEngine::Vector3& B097CE28B22F8BFF, ::UnityEngine::Quaternion& A169E50FF138F346)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3&, ::UnityEngine::Quaternion&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETTARGETROTFIXEDGRID_OFFSET))(AF78CCBDE604A425, F4C7D247EFCF8BA4, B097CE28B22F8BFF, A169E50FF138F346);
+		}
+
+		static ::miHoYo::HYG::PlaneCellDirection8 YawToDir4(::System::Single BAA9F6D64E7A2EC6)
+		{
+			return ((::miHoYo::HYG::PlaneCellDirection8(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_YAWTODIR4_OFFSET))(BAA9F6D64E7A2EC6);
+		}
+
+		static ::System::Boolean IsBrushable(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Vector3 AF78CCBDE604A425)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_ISBRUSHABLE_OFFSET))(EE32B1CCBFAD5A5B, AF78CCBDE604A425);
+		}
+
+		static ::System::Void QueryRectangleOldFashionNonAlloc(::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* E35136D3F9C59332, ::UnityEngine::Rect E06BE1C1951878ED, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>*, ::UnityEngine::Rect, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_QUERYRECTANGLEOLDFASHIONNONALLOC_OFFSET))(E35136D3F9C59332, E06BE1C1951878ED, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetBrushSelectGridInfo(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_SETBRUSHSELECTGRIDINFO_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void ResetBrushSelectGridInfo(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_RESETBRUSHSELECTGRIDINFO_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void SetBrushSelectGridMode(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::ToolSelectGridMode AD0883B4E44D676B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::ToolSelectGridMode))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_SETBRUSHSELECTGRIDMODE_OFFSET))(EE32B1CCBFAD5A5B, AD0883B4E44D676B);
+		}
+
+		static ::UnityEngine::Vector3 GetBrushSelectGridPos(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHSELECTGRIDPOS_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::UnityEngine::Vector3 GetBrushContinuousPos(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Vector3 A0420C9DA54471A0)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHCONTINUOUSPOS_OFFSET))(EE32B1CCBFAD5A5B, A0420C9DA54471A0);
+		}
+
+		static ::UnityEngine::Vector3 GetBrushContinuousMovePos(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Vector3 A0420C9DA54471A0)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETBRUSHCONTINUOUSMOVEPOS_OFFSET))(EE32B1CCBFAD5A5B, A0420C9DA54471A0);
+		}
+
+		static ::UnityEngine::Vector3 GetWorldDirToNearestPlaneDir4(::UnityEngine::Vector3 A0420C9DA54471A0)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_BRUSH_GETWORLDDIRTONEARESTPLANEDIR4_OFFSET))(A0420C9DA54471A0);
+		}
+	};
+}

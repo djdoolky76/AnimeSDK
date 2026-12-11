@@ -1,0 +1,77 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/BlockTerrainTag.h"
+#include "unitysdk/B5F5C1F423ABDA43.h"
+
+class E6D440F84E792E4B;
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define BAB7B9752F862B1B_A648816CA6680309_OFFSET UNITYSDK_OFFSET(0xC3ABF60)
+#define BAB7B9752F862B1B_AE3CF4B5B748E834_OFFSET UNITYSDK_OFFSET(0xC3AA4F0)
+#define BAB7B9752F862B1B_B88560250C8E2DE6_OFFSET UNITYSDK_OFFSET(0xC3AC1D0)
+#define BAB7B9752F862B1B_EACBE7CBAEB510DC_OFFSET UNITYSDK_OFFSET(0xC3AAB00)
+#define BAB7B9752F862B1B_EEA5BE51F747332D_OFFSET UNITYSDK_OFFSET(0xC3AA860)
+#define BAB7B9752F862B1B_F5695EE6E6C210E4_OFFSET UNITYSDK_OFFSET(0xC3AC380)
+#define BAB7B9752F862B1B_F73790C0E7B0CA39_OFFSET UNITYSDK_OFFSET(0xC3AABC0)
+#define BAB7B9752F862B1B_FE809F44F4F31AB9_OFFSET UNITYSDK_OFFSET(0xC3ABDE0)
+#define BAB7B9752F862B1B__CCTOR_OFFSET UNITYSDK_OFFSET(0xC3AD3B0)
+
+inline static constexpr unsigned int BAB7B9752F862B1B_TypeDefinitionIndex = 12622;
+
+class BAB7B9752F862B1B : public ::System::Object
+{
+public:
+	static ::Il2CppArray<::System::Byte>** StaticGet_E91FCC0AD8319977()
+	{
+		return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(BAB7B9752F862B1B_TypeDefinitionIndex)->GetStaticField(0xF150, 2);
+	}
+	// static const ::System::UInt32 F03977F4D324E0E4 = 0x2; // 0x0
+	// static const ::System::Int32 B2786F8638D2F60A = 0x14; // 0x0
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + BAB7B9752F862B1B__CCTOR_OFFSET))();
+	}
+
+	static ::System::Void AE3CF4B5B748E834(::System::UInt32 B7B1DD6A2D7BC6EC)
+	{
+		return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_AE3CF4B5B748E834_OFFSET))(B7B1DD6A2D7BC6EC);
+	}
+
+	static ::System::UInt32 EACBE7CBAEB510DC()
+	{
+		return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_EACBE7CBAEB510DC_OFFSET))();
+	}
+
+	static ::System::Boolean F73790C0E7B0CA39(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt32 EDB511A8EAE519C8, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30, ::System::Collections::Generic::List_1<::B5F5C1F423ABDA43>*& AD6144B9A655265E)
+	{
+		return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32, ::miHoYo::HYG::BlockTerrainTag, ::System::Collections::Generic::List_1<::B5F5C1F423ABDA43>*&))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_F73790C0E7B0CA39_OFFSET))(B7B1DD6A2D7BC6EC, EDB511A8EAE519C8, AF861BD530DB4C30, AD6144B9A655265E);
+	}
+
+	static ::System::Void B88560250C8E2DE6(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt32 EDB511A8EAE519C8, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+	{
+		return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_B88560250C8E2DE6_OFFSET))(B7B1DD6A2D7BC6EC, EDB511A8EAE519C8, AF861BD530DB4C30);
+	}
+
+	static ::System::Void F5695EE6E6C210E4(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt32 EDB511A8EAE519C8, ::E6D440F84E792E4B* B6C1F58957DAAAF5)
+	{
+		return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::E6D440F84E792E4B*))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_F5695EE6E6C210E4_OFFSET))(B7B1DD6A2D7BC6EC, EDB511A8EAE519C8, B6C1F58957DAAAF5);
+	}
+
+	static ::System::Int32 A648816CA6680309(::Il2CppArray<::System::Byte>* A4B9D9E250027540, ::System::Int32 F1367DB78FD8202E, ::System::UInt32 EDB511A8EAE519C8)
+	{
+		return ((::System::Int32(*)(::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_A648816CA6680309_OFFSET))(A4B9D9E250027540, F1367DB78FD8202E, EDB511A8EAE519C8);
+	}
+
+	static ::System::String* FE809F44F4F31AB9(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt32 EDB511A8EAE519C8, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+	{
+		return ((::System::String*(*)(::System::UInt32, ::System::UInt32, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_FE809F44F4F31AB9_OFFSET))(B7B1DD6A2D7BC6EC, EDB511A8EAE519C8, AF861BD530DB4C30);
+	}
+
+	static ::System::String* EEA5BE51F747332D()
+	{
+		return ((::System::String*(*)())((::PBYTE)hIl2Cpp + BAB7B9752F862B1B_EEA5BE51F747332D_OFFSET))();
+	}
+};

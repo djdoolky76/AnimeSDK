@@ -1,0 +1,14 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/IntegratedSubsystem.h"
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int IntegratedSubsystem_1_TypeDefinitionIndex = 61545;
+
+	template <typename T>
+	class IntegratedSubsystem_1 : public ::UnityEngine::IntegratedSubsystem
+	{
+	public:
+	};
+}

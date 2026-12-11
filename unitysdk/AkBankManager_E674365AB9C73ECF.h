@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AKRESULT.h"
+#include "unitysdk/AkBankManager_EA38AB458611768B.h"
+#include "unitysdk/AkBankTypeEnum.h"
+
+class AkCallbackManager_F7106AED49FBACD1;
+namespace System { class Object; }
+namespace System { class String; }
+
+#define AKBANKMANAGER_E674365AB9C73ECF_E66BBEAC53B05308_OFFSET UNITYSDK_OFFSET(0x6160730)
+#define AKBANKMANAGER_E674365AB9C73ECF_FDCEC0DA3E4CF79A_OFFSET UNITYSDK_OFFSET(0x6160510)
+#define AKBANKMANAGER_E674365AB9C73ECF__CTOR_OFFSET UNITYSDK_OFFSET(0x615F4C0)
+
+inline static constexpr unsigned int AkBankManager_E674365AB9C73ECF_TypeDefinitionIndex = 55917;
+
+class AkBankManager_E674365AB9C73ECF : public ::AkBankManager_EA38AB458611768B
+{
+public:
+	::AkCallbackManager_F7106AED49FBACD1* ECA1D798DCBA07C6; // 0x28
+
+	::System::Void _ctor(::System::String* E72BDBB74FF9E4A2, ::AkCallbackManager_F7106AED49FBACD1* B3D271288425E9AB, ::AkBankTypeEnum EE519D4625E5EEF7)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*, ::AkCallbackManager_F7106AED49FBACD1*, ::AkBankTypeEnum))((::PBYTE)hIl2Cpp + AKBANKMANAGER_E674365AB9C73ECF__CTOR_OFFSET))(this, E72BDBB74FF9E4A2, B3D271288425E9AB, EE519D4625E5EEF7);
+	}
+
+	static ::System::Void FDCEC0DA3E4CF79A(::System::UInt32 B272463AE70B9181, ::System::IntPtr F7A8961A335DEC14, ::AKRESULT A85F961F39F6E372, ::System::Object* E7741C215AF764AC)
+	{
+		return ((::System::Void(*)(::System::UInt32, ::System::IntPtr, ::AKRESULT, ::System::Object*))((::PBYTE)hIl2Cpp + AKBANKMANAGER_E674365AB9C73ECF_FDCEC0DA3E4CF79A_OFFSET))(B272463AE70B9181, F7A8961A335DEC14, A85F961F39F6E372, E7741C215AF764AC);
+	}
+
+	::AKRESULT E66BBEAC53B05308()
+	{
+		return ((::AKRESULT(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBANKMANAGER_E674365AB9C73ECF_E66BBEAC53B05308_OFFSET))(this);
+	}
+};

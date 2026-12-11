@@ -1,0 +1,171 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xBFF48A0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xBFF5770)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xBFF5200)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xBFF4CA0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xBFF5820)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xBFF5020)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xBFF4950)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_CANCOUNTWITHOUTCLOTH_OFFSET UNITYSDK_OFFSET(0xBFF5760)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xBFF4A10)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xBFF5680)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xBFF5350)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xBFF4AD0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xBFF4DB0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xBFF55C0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xBFF5400)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xBFF4EE0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xBFF4960)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_SET_CANCOUNTWITHOUTCLOTH_OFFSET UNITYSDK_OFFSET(0xBFF5510)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBFF56B0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xBFF4720)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xBFF5520)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xBFF5330)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xBFF4EA0)
+#define HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBFF5810)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int PlayerChangeClothCountExtension_TypeDefinitionIndex = 1308;
+
+	class PlayerChangeClothCountExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(PlayerChangeClothCountExtension_TypeDefinitionIndex)->GetStaticField(0xEB70, 2);
+		}
+		::System::Boolean canCountWithoutCloth_; // 0x20
+
+		::System::Void _ctor(::HYGProtoTool::Condition::PlayerChangeClothCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CTOR_1_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::PlayerChangeClothCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::Condition::PlayerChangeClothCountExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::PlayerChangeClothCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::PlayerChangeClothCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::Condition::PlayerChangeClothCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::PlayerChangeClothCountExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void set_CanCountWithoutCloth(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_SET_CANCOUNTWITHOUTCLOTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::PlayerChangeClothCountExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::PlayerChangeClothCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanCountWithoutCloth()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_CANCOUNTWITHOUTCLOTH_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::Condition::PlayerChangeClothCountExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::PlayerChangeClothCountExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_PLAYERCHANGECLOTHCOUNTEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+	};
+}

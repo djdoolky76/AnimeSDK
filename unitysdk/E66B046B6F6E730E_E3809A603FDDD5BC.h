@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/E66B046B6F6E730E_E272EE367C652170.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/E66B046B6F6E730E_LerpToSocketTaskData.h"
+
+namespace System { class String; }
+
+#define E66B046B6F6E730E_E3809A603FDDD5BC_ECFE4AE5859A4F4A_OFFSET UNITYSDK_OFFSET(0xD400860)
+#define E66B046B6F6E730E_E3809A603FDDD5BC_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xD400530)
+#define E66B046B6F6E730E_E3809A603FDDD5BC__CTOR_OFFSET UNITYSDK_OFFSET(0xD3FFDD0)
+
+inline static constexpr unsigned int E66B046B6F6E730E_E3809A603FDDD5BC_TypeDefinitionIndex = 18415;
+
+class E66B046B6F6E730E_E3809A603FDDD5BC : public ::E66B046B6F6E730E_E272EE367C652170
+{
+public:
+	::System::String* EEA3E2B889B6419D; // 0x30
+	::miHoYo::HYG::Entities::Entity A9EB0E1F6B0613AC; // 0x38
+	::System::Single F457846176F1A175; // 0x48
+	::System::Single BDCDB88773321A98; // 0x4C
+
+	::System::Void _ctor(::E66B046B6F6E730E_LerpToSocketTaskData AB86B43DFE29D347, ::miHoYo::HYG::Entities::Entity F4CF42920D11D915)
+	{
+		return ((::System::Void(*)(::PVOID, ::E66B046B6F6E730E_LerpToSocketTaskData, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + E66B046B6F6E730E_E3809A603FDDD5BC__CTOR_OFFSET))(this, AB86B43DFE29D347, F4CF42920D11D915);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B(::System::Single E137857F053F828C)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + E66B046B6F6E730E_E3809A603FDDD5BC_F2C50CDCC4F7DA5B_OFFSET))(this, E137857F053F828C);
+	}
+
+	::System::Boolean ECFE4AE5859A4F4A()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E66B046B6F6E730E_E3809A603FDDD5BC_ECFE4AE5859A4F4A_OFFSET))(this);
+	}
+};

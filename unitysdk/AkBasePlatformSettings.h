@@ -1,0 +1,124 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/ScriptableObject.h"
+
+class AkCallbackManager_F2F1CA2E3B37D025;
+class AkCommunicationSettings;
+class AkInitializationSettings;
+class AkSpatialAudioInitSettings;
+namespace System { class String; }
+
+#define AKBASEPLATFORMSETTINGS_GET_AKCOMMUNICATIONSETTINGS_OFFSET UNITYSDK_OFFSET(0x610CC90)
+#define AKBASEPLATFORMSETTINGS_GET_AKINITIALIZATIONSETTINGS_OFFSET UNITYSDK_OFFSET(0x610C230)
+#define AKBASEPLATFORMSETTINGS_GET_AKSPATIALAUDIOINITSETTINGS_OFFSET UNITYSDK_OFFSET(0x610B5C0)
+#define AKBASEPLATFORMSETTINGS_GET_CALLBACKMANAGERINITIALIZATIONSETTINGS_OFFSET UNITYSDK_OFFSET(0x615AD80)
+#define AKBASEPLATFORMSETTINGS_GET_DEFAULTLISTENERSCALINGFACTOR_OFFSET UNITYSDK_OFFSET(0x615ACF0)
+#define AKBASEPLATFORMSETTINGS_GET_INITIALLANGUAGE_OFFSET UNITYSDK_OFFSET(0x615AD60)
+#define AKBASEPLATFORMSETTINGS_GET_ISAUTOBANKENABLED_OFFSET UNITYSDK_OFFSET(0x615ADF0)
+#define AKBASEPLATFORMSETTINGS_GET_ISDECODEDBANKENABLED_OFFSET UNITYSDK_OFFSET(0x615AD40)
+#define AKBASEPLATFORMSETTINGS_GET_LOADBANKSASYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x615ADA0)
+#define AKBASEPLATFORMSETTINGS_GET_MEMORYDEBUGLEVEL_OFFSET UNITYSDK_OFFSET(0x615AD20)
+#define AKBASEPLATFORMSETTINGS_GET_RENDERDURINGFOCUSLOSS_OFFSET UNITYSDK_OFFSET(0x615ADB0)
+#define AKBASEPLATFORMSETTINGS_GET_SOUNDBANKPATH_OFFSET UNITYSDK_OFFSET(0x615ADC0)
+#define AKBASEPLATFORMSETTINGS_GET_SOUNDBANKPERSISTENTDATAPATH_OFFSET UNITYSDK_OFFSET(0x615AD50)
+#define AKBASEPLATFORMSETTINGS_GET_SUSPENDAUDIODURINGFOCUSLOSS_OFFSET UNITYSDK_OFFSET(0x615AD70)
+#define AKBASEPLATFORMSETTINGS_GET_USESUBFOLDERSFORGENERATEDFILES_OFFSET UNITYSDK_OFFSET(0x615AD10)
+#define AKBASEPLATFORMSETTINGS_SET_ISAUTOBANKENABLED_OFFSET UNITYSDK_OFFSET(0x615AD00)
+#define AKBASEPLATFORMSETTINGS_SET_LOADBANKSASYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x615AD30)
+#define AKBASEPLATFORMSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x610CD20)
+
+inline static constexpr unsigned int AkBasePlatformSettings_TypeDefinitionIndex = 55899;
+
+class AkBasePlatformSettings : public ::UnityEngine::ScriptableObject
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS__CTOR_OFFSET))(this);
+	}
+
+	::System::Single get_defaultListenerScalingFactor()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_DEFAULTLISTENERSCALINGFACTOR_OFFSET))(this);
+	}
+
+	::System::Void set_IsAutoBankEnabled(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_SET_ISAUTOBANKENABLED_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_UseSubFoldersForGeneratedFiles()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_USESUBFOLDERSFORGENERATEDFILES_OFFSET))(this);
+	}
+
+	::System::UInt32 get_MemoryDebugLevel()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_MEMORYDEBUGLEVEL_OFFSET))(this);
+	}
+
+	::System::Void set_LoadBanksAsynchronously(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_SET_LOADBANKSASYNCHRONOUSLY_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_IsDecodedBankEnabled()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_ISDECODEDBANKENABLED_OFFSET))(this);
+	}
+
+	::System::String* get_SoundBankPersistentDataPath()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_SOUNDBANKPERSISTENTDATAPATH_OFFSET))(this);
+	}
+
+	::System::String* get_InitialLanguage()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_INITIALLANGUAGE_OFFSET))(this);
+	}
+
+	::System::Boolean get_SuspendAudioDuringFocusLoss()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_SUSPENDAUDIODURINGFOCUSLOSS_OFFSET))(this);
+	}
+
+	::AkCallbackManager_F2F1CA2E3B37D025* get_CallbackManagerInitializationSettings()
+	{
+		return ((::AkCallbackManager_F2F1CA2E3B37D025*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_CALLBACKMANAGERINITIALIZATIONSETTINGS_OFFSET))(this);
+	}
+
+	::AkInitializationSettings* get_AkInitializationSettings()
+	{
+		return ((::AkInitializationSettings*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_AKINITIALIZATIONSETTINGS_OFFSET))(this);
+	}
+
+	::System::Boolean get_LoadBanksAsynchronously()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_LOADBANKSASYNCHRONOUSLY_OFFSET))(this);
+	}
+
+	::System::Boolean get_RenderDuringFocusLoss()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_RENDERDURINGFOCUSLOSS_OFFSET))(this);
+	}
+
+	::AkSpatialAudioInitSettings* get_AkSpatialAudioInitSettings()
+	{
+		return ((::AkSpatialAudioInitSettings*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_AKSPATIALAUDIOINITSETTINGS_OFFSET))(this);
+	}
+
+	::System::String* get_SoundbankPath()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_SOUNDBANKPATH_OFFSET))(this);
+	}
+
+	::System::Boolean get_IsAutoBankEnabled()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_ISAUTOBANKENABLED_OFFSET))(this);
+	}
+
+	::AkCommunicationSettings* get_AkCommunicationSettings()
+	{
+		return ((::AkCommunicationSettings*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBASEPLATFORMSETTINGS_GET_AKCOMMUNICATIONSETTINGS_OFFSET))(this);
+	}
+};

@@ -1,0 +1,117 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_HOSTNAME_OFFSET UNITYSDK_OFFSET(0xD6E1440)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_HTTPREDIRECTCODE_OFFSET UNITYSDK_OFFSET(0xD6E1480)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_PROTOCOL_OFFSET UNITYSDK_OFFSET(0xD6E1470)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_REPLACEKEYPREFIXWITH_OFFSET UNITYSDK_OFFSET(0xD6E14A0)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_REPLACEKEYWITH_OFFSET UNITYSDK_OFFSET(0xD6E1510)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETHOSTNAME_OFFSET UNITYSDK_OFFSET(0xD6E1460)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETHTTPREDIRECTCODE_OFFSET UNITYSDK_OFFSET(0xD6E1450)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETPROTOCOL_OFFSET UNITYSDK_OFFSET(0xD6E1490)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETREPLACEKEYPREFIXWITH_OFFSET UNITYSDK_OFFSET(0xD6E1500)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETREPLACEKEYWITH_OFFSET UNITYSDK_OFFSET(0xD6E14B0)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_HOSTNAME_OFFSET UNITYSDK_OFFSET(0xD6E14F0)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_HTTPREDIRECTCODE_OFFSET UNITYSDK_OFFSET(0xD6E14E0)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_PROTOCOL_OFFSET UNITYSDK_OFFSET(0xD6E14D0)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_REPLACEKEYPREFIXWITH_OFFSET UNITYSDK_OFFSET(0xD6E1520)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_REPLACEKEYWITH_OFFSET UNITYSDK_OFFSET(0xD6E1530)
+#define AMAZON_S3_MODEL_ROUTINGRULEREDIRECT__CTOR_OFFSET UNITYSDK_OFFSET(0xD6E14C0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int RoutingRuleRedirect_TypeDefinitionIndex = 53277;
+
+	class RoutingRuleRedirect : public ::System::Object
+	{
+	public:
+		::System::String* hostName; // 0x10
+		::System::String* httpRedirectCode; // 0x18
+		::System::String* replaceKeyPrefixWith; // 0x20
+		::System::String* protocol; // 0x28
+		::System::String* replaceKeyWith; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_HostName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_HOSTNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetHttpRedirectCode()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETHTTPREDIRECTCODE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetHostName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETHOSTNAME_OFFSET))(this);
+		}
+
+		::System::String* get_Protocol()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_PROTOCOL_OFFSET))(this);
+		}
+
+		::System::String* get_HttpRedirectCode()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_HTTPREDIRECTCODE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetProtocol()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETPROTOCOL_OFFSET))(this);
+		}
+
+		::System::String* get_ReplaceKeyPrefixWith()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_REPLACEKEYPREFIXWITH_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetReplaceKeyWith()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETREPLACEKEYWITH_OFFSET))(this);
+		}
+
+		::System::Void set_Protocol(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_PROTOCOL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HttpRedirectCode(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_HTTPREDIRECTCODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HostName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_HOSTNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetReplaceKeyPrefixWith()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_ISSETREPLACEKEYPREFIXWITH_OFFSET))(this);
+		}
+
+		::System::String* get_ReplaceKeyWith()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_GET_REPLACEKEYWITH_OFFSET))(this);
+		}
+
+		::System::Void set_ReplaceKeyPrefixWith(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_REPLACEKEYPREFIXWITH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ReplaceKeyWith(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ROUTINGRULEREDIRECT_SET_REPLACEKEYWITH_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

@@ -1,0 +1,102 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Bounds.h"
+#include "unitysdk/miHoYo/HYG/UGC/Region/RegionId.h"
+#include "unitysdk/miHoYo/HYG/UGC/DitherHandler.h"
+#include "unitysdk/miHoYo/HYG/UGC/DitherTrigger_TriggerState.h"
+
+namespace System { class String; }
+
+#define E447C0C41C1589E0_A1CC309CF00B97BF_OFFSET UNITYSDK_OFFSET(0xD2BF6A0)
+#define E447C0C41C1589E0_A465BF5CA97CEE77_OFFSET UNITYSDK_OFFSET(0xD2BF5E0)
+#define E447C0C41C1589E0_A4FF444E0667202E_OFFSET UNITYSDK_OFFSET(0xD2BF610)
+#define E447C0C41C1589E0_AD01D0051714485C_OFFSET UNITYSDK_OFFSET(0xD2BF7C0)
+#define E447C0C41C1589E0_B702A20EE05C0B4B_OFFSET UNITYSDK_OFFSET(0xD2BF5F0)
+#define E447C0C41C1589E0_B9A6696E7956CB6C_OFFSET UNITYSDK_OFFSET(0xD2BF530)
+#define E447C0C41C1589E0_BAE036643D1CC3FE_OFFSET UNITYSDK_OFFSET(0xD2BF600)
+#define E447C0C41C1589E0_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xD2BF6C0)
+#define E447C0C41C1589E0_E1166995D0A596A0_OFFSET UNITYSDK_OFFSET(0xD2BF6B0)
+#define E447C0C41C1589E0_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xD2BF540)
+#define E447C0C41C1589E0_E8F624130FF520B4_OFFSET UNITYSDK_OFFSET(0xD2BF3C0)
+#define E447C0C41C1589E0_FC5C1D30FA232F69_OFFSET UNITYSDK_OFFSET(0xD2BF3D0)
+#define E447C0C41C1589E0__CTOR_OFFSET UNITYSDK_OFFSET(0xD2BF7E0)
+
+inline static constexpr unsigned int E447C0C41C1589E0_TypeDefinitionIndex = 17901;
+
+class E447C0C41C1589E0 : public ::miHoYo::HYG::UGC::DitherHandler
+{
+public:
+	::System::Boolean E4597F132AF31A59; // 0x20
+	::System::Byte _padding0[0x3];
+	::System::UInt32 F555E22D19C08C9B; // 0x24
+	::miHoYo::HYG::UGC::Region::RegionId AA88B01ADF8E5131; // 0x28
+	::System::Int32 B511A45C0A9AAA4F; // 0x30
+	::System::Byte _padding1[0x4];
+	::System::Int64 ED9A3F0A9599ADEE; // 0x38
+	::UnityEngine::Bounds B9C1E7E7192EF8DE; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0__CTOR_OFFSET))(this);
+	}
+
+	::System::UInt32 E8F624130FF520B4()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_E8F624130FF520B4_OFFSET))(this);
+	}
+
+	::System::Void FC5C1D30FA232F69(::miHoYo::HYG::UGC::DitherTrigger_TriggerState E4A1E691C4AF0F81)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::DitherTrigger_TriggerState))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_FC5C1D30FA232F69_OFFSET))(this, E4A1E691C4AF0F81);
+	}
+
+	::System::Void B9A6696E7956CB6C(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_B9A6696E7956CB6C_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void E84542482F940AEF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_E84542482F940AEF_OFFSET))(this);
+	}
+
+	::System::Void A465BF5CA97CEE77(::UnityEngine::Bounds E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Bounds))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_A465BF5CA97CEE77_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::miHoYo::HYG::UGC::Region::RegionId B702A20EE05C0B4B()
+	{
+		return ((::miHoYo::HYG::UGC::Region::RegionId(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_B702A20EE05C0B4B_OFFSET))(this);
+	}
+
+	::System::Void BAE036643D1CC3FE(::System::Int32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_BAE036643D1CC3FE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::String* A4FF444E0667202E()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_A4FF444E0667202E_OFFSET))(this);
+	}
+
+	::System::Void A1CC309CF00B97BF(::miHoYo::HYG::UGC::Region::RegionId E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UGC::Region::RegionId))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_A1CC309CF00B97BF_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Int32 E1166995D0A596A0()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_E1166995D0A596A0_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::UnityEngine::Bounds AD01D0051714485C()
+	{
+		return ((::UnityEngine::Bounds(*)(::PVOID))((::PBYTE)hIl2Cpp + E447C0C41C1589E0_AD01D0051714485C_OFFSET))(this);
+	}
+};

@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/Protobuf/Reflection/DescriptorBase.h"
+
+namespace Google::Protobuf::Reflection { class EnumDescriptor; }
+namespace Google::Protobuf::Reflection { class EnumValueDescriptorProto; }
+namespace Google::Protobuf::Reflection { class FileDescriptor; }
+namespace System { class String; }
+
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_ENUMDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x13C9A380)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x13C9A340)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NUMBER_OFFSET UNITYSDK_OFFSET(0x13C83830)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_PROTO_OFFSET UNITYSDK_OFFSET(0x13C9A390)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x13C9A3A0)
+
+namespace Google::Protobuf::Reflection
+{
+	inline static constexpr unsigned int EnumValueDescriptor_TypeDefinitionIndex = 56184;
+
+	class EnumValueDescriptor : public ::Google::Protobuf::Reflection::DescriptorBase
+	{
+	public:
+		::Google::Protobuf::Reflection::EnumDescriptor* enumDescriptor; // 0x28
+		::Google::Protobuf::Reflection::EnumValueDescriptorProto* proto; // 0x30
+
+		::System::Void _ctor(::Google::Protobuf::Reflection::EnumValueDescriptorProto* F69AD40DF815A7BB, ::Google::Protobuf::Reflection::FileDescriptor* BEFB0C0C19424156, ::Google::Protobuf::Reflection::EnumDescriptor* EF161BAA3C9EB0E2, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Reflection::EnumValueDescriptorProto*, ::Google::Protobuf::Reflection::FileDescriptor*, ::Google::Protobuf::Reflection::EnumDescriptor*, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR__CTOR_OFFSET))(this, F69AD40DF815A7BB, BEFB0C0C19424156, EF161BAA3C9EB0E2, A49D34EC4D431153);
+		}
+
+		::System::String* get_Name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NAME_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::EnumDescriptor* get_EnumDescriptor()
+		{
+			return ((::Google::Protobuf::Reflection::EnumDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_ENUMDESCRIPTOR_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::EnumValueDescriptorProto* get_Proto()
+		{
+			return ((::Google::Protobuf::Reflection::EnumValueDescriptorProto*(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_PROTO_OFFSET))(this);
+		}
+
+		::System::Int32 get_Number()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NUMBER_OFFSET))(this);
+		}
+	};
+}

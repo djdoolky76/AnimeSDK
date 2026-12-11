@@ -1,0 +1,402 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F56B23BDB376B9B7.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Performance/PerformActorLostReason.h"
+#include "unitysdk/miHoYo/HYG/Performance/PerformanceContextBase.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class AFED1775C207C17B;
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T> class Func_1; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::Entities { class EntityManager; }
+
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BEGINPREPAREPASS_OFFSET UNITYSDK_OFFSET(0xD34E490)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BINDACTOR_OFFSET UNITYSDK_OFFSET(0xD34F2C0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BINDMANAGEDACTOR_OFFSET UNITYSDK_OFFSET(0xD353810)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CLEARPERFORMANCEPOSITIONCONTROLS_OFFSET UNITYSDK_OFFSET(0xD34F930)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CLEARPREPAREDPERFORMACTORS_OFFSET UNITYSDK_OFFSET(0xD3574B0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CONTAINSACTOR_OFFSET UNITYSDK_OFFSET(0xD34FCA0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CREATEBRANDNEWLOCALABSENT_OFFSET UNITYSDK_OFFSET(0xD354350)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CREATEFAKEENTITY_OFFSET UNITYSDK_OFFSET(0xD3516D0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_DESTROYBRANDNEWLOCALACTOR_OFFSET UNITYSDK_OFFSET(0xD355360)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ENSUREPERFORMANCEPOSITIONCONTROL_OFFSET UNITYSDK_OFFSET(0xD3532B0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GETNPCCONFIGID_OFFSET UNITYSDK_OFFSET(0xD34D310)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_ATL_OFFSET UNITYSDK_OFFSET(0xD352ED0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_FAKEACTORDIC_OFFSET UNITYSDK_OFFSET(0xD34D6F0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_LOCALENTITYLIST_OFFSET UNITYSDK_OFFSET(0xD352EB0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_MANAGEDACTORDIC_OFFSET UNITYSDK_OFFSET(0xD3502C0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_REALACTORDIC_OFFSET UNITYSDK_OFFSET(0xD34F660)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_REGISTEREDDITHERACTORGUIDS_OFFSET UNITYSDK_OFFSET(0xD34EBC0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_UNIQUERUNTIMEACTORS_OFFSET UNITYSDK_OFFSET(0xD34D700)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_USEFAKEAVATAR_OFFSET UNITYSDK_OFFSET(0xD352EC0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_HANDLEACTORUNAVAILABLE_OFFSET UNITYSDK_OFFSET(0xD34ECB0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_HASUSABLEFAKE_OFFSET UNITYSDK_OFFSET(0xD34D510)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_INVALIDATEUNIQUERUNTIMEACTORS_OFFSET UNITYSDK_OFFSET(0xD34F220)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ISDECORATEDKEY_OFFSET UNITYSDK_OFFSET(0xD34D610)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ISUNIQUERUNTIMEACTORGUID_OFFSET UNITYSDK_OFFSET(0xD351DE0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_NEEDSREALIZEFAKEACTORS_OFFSET UNITYSDK_OFFSET(0xD34C8B0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_NOTIFYNPCACTORAPPEARED_OFFSET UNITYSDK_OFFSET(0xD352750)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ONEND_OFFSET UNITYSDK_OFFSET(0xD34F670)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REALIZEFAKEACTORS_OFFSET UNITYSDK_OFFSET(0xD3557F0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REBUILDUNIQUERUNTIMEACTORS_OFFSET UNITYSDK_OFFSET(0xD34D730)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REGISTERDITHERGUIDS_OFFSET UNITYSDK_OFFSET(0xD34EBD0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEAUTHORITY_OFFSET UNITYSDK_OFFSET(0xD34FB50)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEFAKEACTORS_OFFSET UNITYSDK_OFFSET(0xD356CD0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASELOCALACTORS_OFFSET UNITYSDK_OFFSET(0xD352160)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEOWNEDACTORS_OFFSET UNITYSDK_OFFSET(0xD34FAA0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEPERFORMANCEPOSITIONCONTROLIFNOLONGERBOUND_OFFSET UNITYSDK_OFFSET(0xD350480)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEPERFORMANCEPOSITIONCONTROL_OFFSET UNITYSDK_OFFSET(0xD350080)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REQUESTNPCACTORAUTHORITY_OFFSET UNITYSDK_OFFSET(0xD3577D0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESET_OFFSET UNITYSDK_OFFSET(0xD34DBB0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESOLVESCENEENTITYTOHIDE_OFFSET UNITYSDK_OFFSET(0xD356490)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESTOREALLBRANDNEWLOCALHIDES_OFFSET UNITYSDK_OFFSET(0xD3560D0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESTOREBRANDNEWLOCALHIDE_OFFSET UNITYSDK_OFFSET(0xD354D40)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_SETUSEFAKEAVATAR_OFFSET UNITYSDK_OFFSET(0xD34F0C0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_SHOULDSKIPAUTOMATICFAKENPC_OFFSET UNITYSDK_OFFSET(0xD34D270)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_STOREACTORSTATE_OFFSET UNITYSDK_OFFSET(0xD352EE0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TAKENEWLYPREPAREDACTORGUIDS_OFFSET UNITYSDK_OFFSET(0xD355640)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYCREATEBRANDNEWLOCALACTOR_OFFSET UNITYSDK_OFFSET(0xD353B50)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKECORE_OFFSET UNITYSDK_OFFSET(0xD350F20)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKEFROMREAL_OFFSET UNITYSDK_OFFSET(0xD350BE0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKENPC_OFFSET UNITYSDK_OFFSET(0xD350730)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYFINDFAKENPCBYCONFIGID_OFFSET UNITYSDK_OFFSET(0xD352AF0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYFINDREUSABLEFAKE_OFFSET UNITYSDK_OFFSET(0xD34E540)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYGETACTORSNAPSHOT_OFFSET UNITYSDK_OFFSET(0xD3571D0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYGETACTOR_OFFSET UNITYSDK_OFFSET(0xD34DF20)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYHIDESCENEENTITYFORBRANDNEWLOCAL_OFFSET UNITYSDK_OFFSET(0xD3549E0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYMARKPREPARED_OFFSET UNITYSDK_OFFSET(0xD3535B0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYPREPAREBRANDNEWLOCALAVATAR_OFFSET UNITYSDK_OFFSET(0xD351A50)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_UNBINDMANAGEDACTORSBYGUID_OFFSET UNITYSDK_OFFSET(0xD354F90)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_UNBINDMANAGEDACTOR_OFFSET UNITYSDK_OFFSET(0xD3502D0)
+#define MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xD357580)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PerformanceActorContext_TypeDefinitionIndex = 18171;
+
+	class PerformanceActorContext : public ::miHoYo::HYG::Performance::PerformanceContextBase
+	{
+	public:
+		::AFED1775C207C17B* _atl; // 0x18
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* _preparedPerformActorGuids; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* _uniqueActorsSeen; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* _managedActorDic; // 0x30
+		::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* _uniqueRuntimeActors; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* _fakeActorDic; // 0x40
+		::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity>* _actorToFakeActorMap; // 0x48
+		::System::Collections::Generic::List_1<::System::UInt64>* _localEntityList; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::UInt64>* _brandNewLocalHiddenReals; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::F56B23BDB376B9B7>* _actorSnapshotDic; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* _realActorDic; // 0x68
+		::System::Collections::Generic::HashSet_1<::miHoYo::HYG::Entities::Entity>* _positionControlledActors; // 0x70
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* _registeredDitherActorGuids; // 0x78
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* _newlyPreparedActorGuids; // 0x80
+		::System::Collections::Generic::HashSet_1<::System::String*>* _ownedManagedActorKeys; // 0x88
+		::System::Boolean _hasPendingAuthorityLockRelease; // 0x90
+		::System::Boolean _uniqueRuntimeActorsDirty; // 0x91
+		::System::Boolean _useFakeAvatar; // 0x92
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean NeedsRealizeFakeActors(::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* B0B4D62EBBA40C23, ::System::Collections::Generic::List_1<::System::String*>* B71718E2CD90D360)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>*, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_NEEDSREALIZEFAKEACTORS_OFFSET))(this, B0B4D62EBBA40C23, B71718E2CD90D360);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* get_FakeActorDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_FAKEACTORDIC_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>* get_UniqueRuntimeActors()
+		{
+			return ((::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::Entity>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_UNIQUERUNTIMEACTORS_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESET_OFFSET))(this);
+		}
+
+		::System::Boolean TryGetActor(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity& B8D7E741561234D3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYGETACTOR_OFFSET))(this, A4976DFCF4542F84, B8D7E741561234D3);
+		}
+
+		::System::Void RebuildUniqueRuntimeActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REBUILDUNIQUERUNTIMEACTORS_OFFSET))(this);
+		}
+
+		static ::System::UInt32 GetNpcConfigId(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::UInt32(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GETNPCCONFIGID_OFFSET))(B8D7E741561234D3);
+		}
+
+		::System::Void BeginPreparePass()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BEGINPREPAREPASS_OFFSET))(this);
+		}
+
+		::System::Boolean HasUsableFake(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity F634B02039E5079C, ::System::UInt32 B788E12567C9D8B4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_HASUSABLEFAKE_OFFSET))(this, A4976DFCF4542F84, F634B02039E5079C, B788E12567C9D8B4);
+		}
+
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* get_RegisteredDitherActorGuids()
+		{
+			return ((::System::Collections::Generic::HashSet_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_REGISTEREDDITHERACTORGUIDS_OFFSET))(this);
+		}
+
+		static ::System::Void RegisterDitherGuids(::System::Collections::Generic::HashSet_1<::System::UInt64>* F3E4189A456A87AD)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::HashSet_1<::System::UInt64>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REGISTERDITHERGUIDS_OFFSET))(F3E4189A456A87AD);
+		}
+
+		::System::Boolean HandleActorUnavailable(::System::UInt64 FACD45542242DFC4, ::miHoYo::HYG::Performance::PerformActorLostReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64, ::miHoYo::HYG::Performance::PerformActorLostReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_HANDLEACTORUNAVAILABLE_OFFSET))(this, FACD45542242DFC4, ABF0A19B81CAB3C5);
+		}
+
+		::System::Void SetUseFakeAvatar(::System::Boolean B0EF1273A006E217)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_SETUSEFAKEAVATAR_OFFSET))(this, B0EF1273A006E217);
+		}
+
+		::System::Boolean BindActor(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BINDACTOR_OFFSET))(this, A4976DFCF4542F84, B8D7E741561234D3);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* get_RealActorDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_REALACTORDIC_OFFSET))(this);
+		}
+
+		::System::Void OnEnd()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ONEND_OFFSET))(this);
+		}
+
+		static ::System::Boolean ContainsActor(::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* A6898111599DA86F, ::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CONTAINSACTOR_OFFSET))(A6898111599DA86F, FACD45542242DFC4);
+		}
+
+		::System::Void ClearPerformancePositionControls()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CLEARPERFORMANCEPOSITIONCONTROLS_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>* get_ManagedActorDic()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::Entities::Entity>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_MANAGEDACTORDIC_OFFSET))(this);
+		}
+
+		::System::Boolean UnbindManagedActor(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_UNBINDMANAGEDACTOR_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Boolean TryEnsureFakeNpc(::System::String* A4976DFCF4542F84, ::System::UInt32 A798D77589A1327C, ::System::Boolean FA8689CC4A55AF86, ::miHoYo::HYG::Entities::Entity& F9E006DA8C36FCD0, ::System::Nullable_1<::UnityEngine::Vector3> B6725C58409C166C, ::System::Nullable_1<::UnityEngine::Quaternion> BFD1C598B6EFC721)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::UInt32, ::System::Boolean, ::miHoYo::HYG::Entities::Entity&, ::System::Nullable_1<::UnityEngine::Vector3>, ::System::Nullable_1<::UnityEngine::Quaternion>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKENPC_OFFSET))(this, A4976DFCF4542F84, A798D77589A1327C, FA8689CC4A55AF86, F9E006DA8C36FCD0, B6725C58409C166C, BFD1C598B6EFC721);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateFakeEntity(::miHoYo::HYG::Entities::Entity F634B02039E5079C)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CREATEFAKEENTITY_OFFSET))(F634B02039E5079C);
+		}
+
+		::System::Void InvalidateUniqueRuntimeActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_INVALIDATEUNIQUERUNTIMEACTORS_OFFSET))(this);
+		}
+
+		static ::System::Void TryPrepareBrandNewLocalAvatar(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYPREPAREBRANDNEWLOCALAVATAR_OFFSET))(B8D7E741561234D3);
+		}
+
+		::System::Boolean IsUniqueRuntimeActorGuid(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ISUNIQUERUNTIMEACTORGUID_OFFSET))(this, FACD45542242DFC4);
+		}
+
+		::System::Boolean TryEnsureFakeFromReal(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity F634B02039E5079C, ::System::Boolean FA8689CC4A55AF86, ::miHoYo::HYG::Entities::Entity& F9E006DA8C36FCD0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity, ::System::Boolean, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKEFROMREAL_OFFSET))(this, A4976DFCF4542F84, F634B02039E5079C, FA8689CC4A55AF86, F9E006DA8C36FCD0);
+		}
+
+		static ::System::Boolean IsDecoratedKey(::System::String* A4976DFCF4542F84, ::System::Collections::Generic::List_1<::System::String*>* B71718E2CD90D360)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ISDECORATEDKEY_OFFSET))(A4976DFCF4542F84, B71718E2CD90D360);
+		}
+
+		::System::Void ReleaseLocalActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASELOCALACTORS_OFFSET))(this);
+		}
+
+		::System::Void NotifyNpcActorAppeared(::miHoYo::HYG::Entities::Entity B6760022F642D2F6)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_NOTIFYNPCACTORAPPEARED_OFFSET))(this, B6760022F642D2F6);
+		}
+
+		::System::Collections::Generic::List_1<::System::UInt64>* get_LocalEntityList()
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_LOCALENTITYLIST_OFFSET))(this);
+		}
+
+		::System::Void ReleasePerformancePositionControlIfNoLongerBound(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEPERFORMANCEPOSITIONCONTROLIFNOLONGERBOUND_OFFSET))(this, B8D7E741561234D3);
+		}
+
+		::System::Boolean get_UseFakeAvatar()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_USEFAKEAVATAR_OFFSET))(this);
+		}
+
+		::AFED1775C207C17B* get_ATL()
+		{
+			return ((::AFED1775C207C17B*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_GET_ATL_OFFSET))(this);
+		}
+
+		::System::Void ReleaseAuthority()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEAUTHORITY_OFFSET))(this);
+		}
+
+		::System::Void StoreActorState(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_STOREACTORSTATE_OFFSET))(this, B8D7E741561234D3);
+		}
+
+		::System::Boolean EnsurePerformancePositionControl(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_ENSUREPERFORMANCEPOSITIONCONTROL_OFFSET))(this, B8D7E741561234D3);
+		}
+
+		::System::Boolean TryMarkPrepared(::miHoYo::HYG::Entities::Entity ADE38AECC83BA928)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYMARKPREPARED_OFFSET))(this, ADE38AECC83BA928);
+		}
+
+		::System::Boolean BindManagedActor(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity B8D7E741561234D3, ::System::Boolean E58667273217803E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_BINDMANAGEDACTOR_OFFSET))(this, A4976DFCF4542F84, B8D7E741561234D3, E58667273217803E);
+		}
+
+		::System::Boolean TryCreateBrandNewLocalActor(::System::String* A4976DFCF4542F84, ::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Entity EC02055FE11B401E, ::System::UInt64 B13425BAD2A21B2C, ::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418, ::miHoYo::HYG::Entities::Entity& B8D7E741561234D3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::UInt32, ::miHoYo::HYG::Entities::Entity, ::System::UInt64, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::miHoYo::HYG::Entities::EntityManager*, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYCREATEBRANDNEWLOCALACTOR_OFFSET))(this, A4976DFCF4542F84, A798D77589A1327C, EC02055FE11B401E, B13425BAD2A21B2C, AF78CCBDE604A425, F4C7D247EFCF8BA4, E2A68BFF96216418, B8D7E741561234D3);
+		}
+
+		::System::Boolean UnbindManagedActorsByGuid(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_UNBINDMANAGEDACTORSBYGUID_OFFSET))(this, FACD45542242DFC4);
+		}
+
+		::System::Boolean TryFindReusableFake(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity F634B02039E5079C, ::System::UInt32 B788E12567C9D8B4, ::miHoYo::HYG::Entities::Entity& F9E006DA8C36FCD0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYFINDREUSABLEFAKE_OFFSET))(this, A4976DFCF4542F84, F634B02039E5079C, B788E12567C9D8B4, F9E006DA8C36FCD0);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateBrandNewLocalAbsent(::System::UInt32 A798D77589A1327C, ::System::UInt64 B13425BAD2A21B2C, ::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::UInt32, ::System::UInt64, ::miHoYo::HYG::Entities::EntityManager*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CREATEBRANDNEWLOCALABSENT_OFFSET))(A798D77589A1327C, B13425BAD2A21B2C, E2A68BFF96216418);
+		}
+
+		::System::Boolean TryEnsureFakeCore(::System::String* A4976DFCF4542F84, ::miHoYo::HYG::Entities::Entity FE9E4FFAC6E3C0A7, ::System::UInt32 B788E12567C9D8B4, ::System::UInt64 F45ADCA6C77D9009, ::System::Boolean FA8689CC4A55AF86, ::System::Func_1<::miHoYo::HYG::Entities::Entity>* EEE37E7239CF7010, ::miHoYo::HYG::Entities::Entity& F9E006DA8C36FCD0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::UInt64, ::System::Boolean, ::System::Func_1<::miHoYo::HYG::Entities::Entity>*, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYENSUREFAKECORE_OFFSET))(this, A4976DFCF4542F84, FE9E4FFAC6E3C0A7, B788E12567C9D8B4, F45ADCA6C77D9009, FA8689CC4A55AF86, EEE37E7239CF7010, F9E006DA8C36FCD0);
+		}
+
+		::System::Void DestroyBrandNewLocalActor(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_DESTROYBRANDNEWLOCALACTOR_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		static ::System::Void ReleasePerformancePositionControl(::miHoYo::HYG::Entities::Entity B8D7E741561234D3)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEPERFORMANCEPOSITIONCONTROL_OFFSET))(B8D7E741561234D3);
+		}
+
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* TakeNewlyPreparedActorGuids()
+		{
+			return ((::System::Collections::Generic::HashSet_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TAKENEWLYPREPAREDACTORGUIDS_OFFSET))(this);
+		}
+
+		::System::Void RealizeFakeActors(::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* B0B4D62EBBA40C23, ::UnityEngine::Vector3 B1EE6A5C8D229FE9, ::UnityEngine::Quaternion B90D63E7E30FFF19, ::System::Collections::Generic::List_1<::System::String*>* B71718E2CD90D360)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REALIZEFAKEACTORS_OFFSET))(this, B0B4D62EBBA40C23, B1EE6A5C8D229FE9, B90D63E7E30FFF19, B71718E2CD90D360);
+		}
+
+		::System::Void RestoreAllBrandNewLocalHides()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESTOREALLBRANDNEWLOCALHIDES_OFFSET))(this);
+		}
+
+		::System::Void TryHideSceneEntityForBrandNewLocal(::System::String* A4976DFCF4542F84, ::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Entity FFC1FDC45F63DE58)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::UInt32, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYHIDESCENEENTITYFORBRANDNEWLOCAL_OFFSET))(this, A4976DFCF4542F84, A798D77589A1327C, FFC1FDC45F63DE58);
+		}
+
+		static ::System::Boolean ShouldSkipAutomaticFakeNpc(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_SHOULDSKIPAUTOMATICFAKENPC_OFFSET))(A798D77589A1327C);
+		}
+
+		::System::Boolean TryFindFakeNpcByConfigId(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Entity& FEF1E0F16DFF6106)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYFINDFAKENPCBYCONFIGID_OFFSET))(this, A798D77589A1327C, FEF1E0F16DFF6106);
+		}
+
+		::System::Void ReleaseFakeActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEFAKEACTORS_OFFSET))(this);
+		}
+
+		::System::Void ReleaseOwnedActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RELEASEOWNEDACTORS_OFFSET))(this);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity ResolveSceneEntityToHide(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Entity FFC1FDC45F63DE58)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::UInt32, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESOLVESCENEENTITYTOHIDE_OFFSET))(A798D77589A1327C, FFC1FDC45F63DE58);
+		}
+
+		::System::Void RestoreBrandNewLocalHide(::System::String* A4976DFCF4542F84)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_RESTOREBRANDNEWLOCALHIDE_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::Boolean TryGetActorSnapshot(::System::String* A74602C3BC6EFFDC, ::F56B23BDB376B9B7& A546F8ECDE6F0EBB)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::F56B23BDB376B9B7&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_TRYGETACTORSNAPSHOT_OFFSET))(this, A74602C3BC6EFFDC, A546F8ECDE6F0EBB);
+		}
+
+		::System::Void ClearPreparedPerformActors()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_CLEARPREPAREDPERFORMACTORS_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* RequestNpcActorAuthority(::System::UInt64 B8A9F4A70940F1A4, ::System::Action* EFD8455052ECA58F)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::UInt64, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERFORMANCEACTORCONTEXT_REQUESTNPCACTORAUTHORITY_OFFSET))(this, B8A9F4A70940F1A4, EFD8455052ECA58F);
+		}
+	};
+}

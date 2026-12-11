@@ -1,0 +1,18 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/InlinedArray_1.h"
+
+namespace UnityEngine::InputSystem::Utilities
+{
+	inline static constexpr unsigned int CallbackArray_1_TypeDefinitionIndex = 51610;
+
+	template <typename T>
+	struct alignas(8) CallbackArray_1
+	{
+		::System::Boolean m_CannotMutateCallbacksArray; // 0x0
+		::UnityEngine::InputSystem::Utilities::InlinedArray_1<T> m_Callbacks; // 0x0
+		::UnityEngine::InputSystem::Utilities::InlinedArray_1<T> m_CallbacksToAdd; // 0x0
+		::UnityEngine::InputSystem::Utilities::InlinedArray_1<T> m_CallbacksToRemove; // 0x0
+	};
+}

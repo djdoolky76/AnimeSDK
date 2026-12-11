@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x9855DA0)
+#define XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x9855A00)
+#define XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0x9855C80)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int UnityEngineUIMaskableGraphicCullStateChangedEventWrap_TypeDefinitionIndex = 21849;
+
+	class UnityEngineUIMaskableGraphicCullStateChangedEventWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_UNITYENGINEUIMASKABLEGRAPHICCULLSTATECHANGEDEVENTWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

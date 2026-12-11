@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace CloudGame::MailBox { class Mailbox; }
+namespace CloudGame::MailBox { class Mailbox_ReceiveCallbackHandler; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define CLOUDGAME_MAILBOX_IME_CONNECT_OFFSET UNITYSDK_OFFSET(0x13E97CC0)
+#define CLOUDGAME_MAILBOX_IME_IMERECEIVECALLBACK_OFFSET UNITYSDK_OFFSET(0x13E97510)
+#define CLOUDGAME_MAILBOX_IME_SENDEVENT_OFFSET UNITYSDK_OFFSET(0x13E979D0)
+#define CLOUDGAME_MAILBOX_IME_SENDIMECLOSE_OFFSET UNITYSDK_OFFSET(0x13E98090)
+#define CLOUDGAME_MAILBOX_IME_SENDIMESHOW_OFFSET UNITYSDK_OFFSET(0x13E97980)
+#define CLOUDGAME_MAILBOX_IME_SEND_OFFSET UNITYSDK_OFFSET(0x13E97EE0)
+#define CLOUDGAME_MAILBOX_IME__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E97C40)
+#define CLOUDGAME_MAILBOX_IME__CTOR_OFFSET UNITYSDK_OFFSET(0x13E97970)
+
+namespace CloudGame::MailBox
+{
+	inline static constexpr unsigned int Ime_TypeDefinitionIndex = 44136;
+
+	class Ime : public ::System::Object
+	{
+	public:
+		static ::CloudGame::MailBox::Mailbox** StaticGet_mailbox()
+		{
+			return (::CloudGame::MailBox::Mailbox**)Il2CppClass::FromTypeDefinitionIndex(Ime_TypeDefinitionIndex)->GetStaticField(0x23FF8, 2);
+		}
+		static ::System::Action_1<::System::String*>** StaticGet_OnInput()
+		{
+			return (::System::Action_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(Ime_TypeDefinitionIndex)->GetStaticField(0x24000, 2);
+		}
+		static ::CloudGame::MailBox::Mailbox_ReceiveCallbackHandler** StaticGet_receiveCallback()
+		{
+			return (::CloudGame::MailBox::Mailbox_ReceiveCallbackHandler**)Il2CppClass::FromTypeDefinitionIndex(Ime_TypeDefinitionIndex)->GetStaticField(0x24008, 2);
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean SendImeShow(::System::String* E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_SENDIMESHOW_OFFSET))(E4F2DCCA5EBA2BCF);
+		}
+
+		static ::System::Void ImeReceiveCallback(::System::IntPtr ECFC274EA9C21DCB, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_IMERECEIVECALLBACK_OFFSET))(ECFC274EA9C21DCB, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Boolean Connect()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_CONNECT_OFFSET))();
+		}
+
+		static ::System::Boolean Send(::System::String* F06806BDC54A2339)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_SEND_OFFSET))(F06806BDC54A2339);
+		}
+
+		static ::System::Boolean SendEvent(::System::String* F001312809ED3B48, ::System::String* E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_SENDEVENT_OFFSET))(F001312809ED3B48, E4F2DCCA5EBA2BCF);
+		}
+
+		static ::System::Boolean SendImeClose(::System::String* E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + CLOUDGAME_MAILBOX_IME_SENDIMECLOSE_OFFSET))(E4F2DCCA5EBA2BCF);
+		}
+	};
+}

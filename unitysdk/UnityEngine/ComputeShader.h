@@ -1,0 +1,225 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Object.h"
+#include "unitysdk/UnityEngine/Rendering/LocalKeyword.h"
+#include "unitysdk/UnityEngine/Rendering/LocalKeywordSpace.h"
+#include "unitysdk/UnityEngine/Matrix4x4.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+
+namespace System { class String; }
+namespace UnityEngine { class ComputeBuffer; }
+namespace UnityEngine { class Texture; }
+
+#define UNITYENGINE_COMPUTESHADER_DISABLEKEYWORD_1_OFFSET UNITYSDK_OFFSET(0x1502D9F0)
+#define UNITYENGINE_COMPUTESHADER_DISABLEKEYWORD_OFFSET UNITYSDK_OFFSET(0x1502D8B0)
+#define UNITYENGINE_COMPUTESHADER_DISABLELOCALKEYWORD_INJECTED_OFFSET UNITYSDK_OFFSET(0x1502D8C0)
+#define UNITYENGINE_COMPUTESHADER_DISABLELOCALKEYWORD_OFFSET UNITYSDK_OFFSET(0x1502DA20)
+#define UNITYENGINE_COMPUTESHADER_DISPATCH_OFFSET UNITYSDK_OFFSET(0x1502DA70)
+#define UNITYENGINE_COMPUTESHADER_ENABLEKEYWORD_1_OFFSET UNITYSDK_OFFSET(0x1502D990)
+#define UNITYENGINE_COMPUTESHADER_ENABLEKEYWORD_OFFSET UNITYSDK_OFFSET(0x1502D8D0)
+#define UNITYENGINE_COMPUTESHADER_ENABLELOCALKEYWORD_INJECTED_OFFSET UNITYSDK_OFFSET(0x1502D750)
+#define UNITYENGINE_COMPUTESHADER_ENABLELOCALKEYWORD_OFFSET UNITYSDK_OFFSET(0x1502D740)
+#define UNITYENGINE_COMPUTESHADER_FINDKERNEL_OFFSET UNITYSDK_OFFSET(0x1502D820)
+#define UNITYENGINE_COMPUTESHADER_GETKERNELTHREADGROUPSIZES_OFFSET UNITYSDK_OFFSET(0x1502D9A0)
+#define UNITYENGINE_COMPUTESHADER_GET_KEYWORDSPACE_INJECTED_OFFSET UNITYSDK_OFFSET(0x1502D890)
+#define UNITYENGINE_COMPUTESHADER_GET_KEYWORDSPACE_OFFSET UNITYSDK_OFFSET(0x1502D860)
+#define UNITYENGINE_COMPUTESHADER_HASKERNEL_OFFSET UNITYSDK_OFFSET(0x1502D810)
+#define UNITYENGINE_COMPUTESHADER_INTERNAL_SETBUFFER_OFFSET UNITYSDK_OFFSET(0x1502D730)
+#define UNITYENGINE_COMPUTESHADER_SETBOOL_OFFSET UNITYSDK_OFFSET(0x1502D760)
+#define UNITYENGINE_COMPUTESHADER_SETBUFFER_1_OFFSET UNITYSDK_OFFSET(0x1502D800)
+#define UNITYENGINE_COMPUTESHADER_SETBUFFER_OFFSET UNITYSDK_OFFSET(0x1502D7C0)
+#define UNITYENGINE_COMPUTESHADER_SETCONSTANTBUFFER_OFFSET UNITYSDK_OFFSET(0x1502DAC0)
+#define UNITYENGINE_COMPUTESHADER_SETCONSTANTCOMPUTEBUFFER_OFFSET UNITYSDK_OFFSET(0x1502D8A0)
+#define UNITYENGINE_COMPUTESHADER_SETFLOATARRAY_OFFSET UNITYSDK_OFFSET(0x1502DA80)
+#define UNITYENGINE_COMPUTESHADER_SETFLOATS_OFFSET UNITYSDK_OFFSET(0x1502DAD0)
+#define UNITYENGINE_COMPUTESHADER_SETFLOAT_1_OFFSET UNITYSDK_OFFSET(0x1502D9B0)
+#define UNITYENGINE_COMPUTESHADER_SETFLOAT_OFFSET UNITYSDK_OFFSET(0x1502D850)
+#define UNITYENGINE_COMPUTESHADER_SETINT_1_OFFSET UNITYSDK_OFFSET(0x1502DA90)
+#define UNITYENGINE_COMPUTESHADER_SETINT_OFFSET UNITYSDK_OFFSET(0x1502D7B0)
+#define UNITYENGINE_COMPUTESHADER_SETMATRIX_INJECTED_OFFSET UNITYSDK_OFFSET(0x1502D840)
+#define UNITYENGINE_COMPUTESHADER_SETMATRIX_OFFSET UNITYSDK_OFFSET(0x1502D830)
+#define UNITYENGINE_COMPUTESHADER_SETTEXTURE_1_OFFSET UNITYSDK_OFFSET(0x1502D910)
+#define UNITYENGINE_COMPUTESHADER_SETTEXTURE_2_OFFSET UNITYSDK_OFFSET(0x1502D950)
+#define UNITYENGINE_COMPUTESHADER_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1502D900)
+#define UNITYENGINE_COMPUTESHADER_SETVECTOR_1_OFFSET UNITYSDK_OFFSET(0x1502DA30)
+#define UNITYENGINE_COMPUTESHADER_SETVECTOR_INJECTED_OFFSET UNITYSDK_OFFSET(0x1502D980)
+#define UNITYENGINE_COMPUTESHADER_SETVECTOR_OFFSET UNITYSDK_OFFSET(0x1502D970)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int ComputeShader_TypeDefinitionIndex = 51975;
+
+	class ComputeShader : public ::UnityEngine::Object
+	{
+	public:
+		::System::Void Internal_SetBuffer(::System::Int32 A21511BECC557ACC, ::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::ComputeBuffer* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::ComputeBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_INTERNAL_SETBUFFER_OFFSET))(this, A21511BECC557ACC, F3F2E19DEBAF7BE3, BB05D173188559F3);
+		}
+
+		::System::Void EnableLocalKeyword(::UnityEngine::Rendering::LocalKeyword B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_ENABLELOCALKEYWORD_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void SetBool(::System::String* E72BDBB74FF9E4A2, ::System::Boolean B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETBOOL_OFFSET))(this, E72BDBB74FF9E4A2, B46EDD121193FFAE);
+		}
+
+		::System::Void SetBuffer(::System::Int32 A21511BECC557ACC, ::System::String* E72BDBB74FF9E4A2, ::UnityEngine::ComputeBuffer* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*, ::UnityEngine::ComputeBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETBUFFER_OFFSET))(this, A21511BECC557ACC, E72BDBB74FF9E4A2, BB05D173188559F3);
+		}
+
+		::System::Boolean HasKernel(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_HASKERNEL_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Int32 FindKernel(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_FINDKERNEL_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void SetMatrix(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Matrix4x4 B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Matrix4x4))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETMATRIX_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::System::Void SetFloat(::System::Int32 F3F2E19DEBAF7BE3, ::System::Single B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETFLOAT_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::UnityEngine::Rendering::LocalKeywordSpace get_keywordSpace()
+		{
+			return ((::UnityEngine::Rendering::LocalKeywordSpace(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_GET_KEYWORDSPACE_OFFSET))(this);
+		}
+
+		::System::Void SetConstantComputeBuffer(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::ComputeBuffer* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETCONSTANTCOMPUTEBUFFER_OFFSET))(this, F3F2E19DEBAF7BE3, BB05D173188559F3, A9B543FB0CE9D405, F0C4195D45FF4AC5);
+		}
+
+		::System::Void DisableKeyword(::System::String* B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_DISABLEKEYWORD_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void DisableLocalKeyword_Injected(::UnityEngine::Rendering::LocalKeyword& B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_DISABLELOCALKEYWORD_INJECTED_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void EnableKeyword(::UnityEngine::Rendering::LocalKeyword& B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_ENABLEKEYWORD_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void SetTexture(::System::Int32 A21511BECC557ACC, ::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Texture* B8D498C47B287F78, ::System::Int32 F8D3A41A1B105795)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Texture*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETTEXTURE_OFFSET))(this, A21511BECC557ACC, F3F2E19DEBAF7BE3, B8D498C47B287F78, F8D3A41A1B105795);
+		}
+
+		::System::Void SetTexture_1(::System::Int32 A21511BECC557ACC, ::System::String* E72BDBB74FF9E4A2, ::UnityEngine::Texture* B8D498C47B287F78)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*, ::UnityEngine::Texture*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETTEXTURE_1_OFFSET))(this, A21511BECC557ACC, E72BDBB74FF9E4A2, B8D498C47B287F78);
+		}
+
+		::System::Void get_keywordSpace_Injected(::UnityEngine::Rendering::LocalKeywordSpace& B8B007D6F7F41854)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeywordSpace&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_GET_KEYWORDSPACE_INJECTED_OFFSET))(this, B8B007D6F7F41854);
+		}
+
+		::System::Void SetTexture_2(::System::Int32 A21511BECC557ACC, ::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Texture* B8D498C47B287F78)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::Texture*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETTEXTURE_2_OFFSET))(this, A21511BECC557ACC, F3F2E19DEBAF7BE3, B8D498C47B287F78);
+		}
+
+		::System::Void SetInt(::System::Int32 F3F2E19DEBAF7BE3, ::System::Int32 B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETINT_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::System::Void SetVector(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Vector4 B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETVECTOR_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::System::Void EnableKeyword_1(::System::String* B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_ENABLEKEYWORD_1_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void SetMatrix_Injected(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Matrix4x4& B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Matrix4x4&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETMATRIX_INJECTED_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::System::Void GetKernelThreadGroupSizes(::System::Int32 A21511BECC557ACC, ::System::UInt32& EFF1A49B2A0B062F, ::System::UInt32& B2FA2A8D8BA6CCE4, ::System::UInt32& AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::UInt32&, ::System::UInt32&, ::System::UInt32&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_GETKERNELTHREADGROUPSIZES_OFFSET))(this, A21511BECC557ACC, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		::System::Void SetFloat_1(::System::String* E72BDBB74FF9E4A2, ::System::Single B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETFLOAT_1_OFFSET))(this, E72BDBB74FF9E4A2, B46EDD121193FFAE);
+		}
+
+		::System::Void DisableKeyword_1(::UnityEngine::Rendering::LocalKeyword& B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_DISABLEKEYWORD_1_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void SetVector_1(::System::String* E72BDBB74FF9E4A2, ::UnityEngine::Vector4 B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETVECTOR_1_OFFSET))(this, E72BDBB74FF9E4A2, B46EDD121193FFAE);
+		}
+
+		::System::Void SetVector_Injected(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::Vector4& B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Vector4&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETVECTOR_INJECTED_OFFSET))(this, F3F2E19DEBAF7BE3, B46EDD121193FFAE);
+		}
+
+		::System::Void DisableLocalKeyword(::UnityEngine::Rendering::LocalKeyword B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_DISABLELOCALKEYWORD_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void Dispatch(::System::Int32 A21511BECC557ACC, ::System::Int32 F9B5CF12ADA4F070, ::System::Int32 E8BF4436D924A762, ::System::Int32 AC6674EF80EC0AC0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_DISPATCH_OFFSET))(this, A21511BECC557ACC, F9B5CF12ADA4F070, E8BF4436D924A762, AC6674EF80EC0AC0);
+		}
+
+		::System::Void SetFloatArray(::System::Int32 F3F2E19DEBAF7BE3, ::Il2CppArray<::System::Single>* A9379432D16BBB8D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Il2CppArray<::System::Single>*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETFLOATARRAY_OFFSET))(this, F3F2E19DEBAF7BE3, A9379432D16BBB8D);
+		}
+
+		::System::Void SetInt_1(::System::String* E72BDBB74FF9E4A2, ::System::Int32 B46EDD121193FFAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETINT_1_OFFSET))(this, E72BDBB74FF9E4A2, B46EDD121193FFAE);
+		}
+
+		::System::Void SetConstantBuffer(::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::ComputeBuffer* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETCONSTANTBUFFER_OFFSET))(this, F3F2E19DEBAF7BE3, BB05D173188559F3, A9B543FB0CE9D405, F0C4195D45FF4AC5);
+		}
+
+		::System::Void SetBuffer_1(::System::Int32 A21511BECC557ACC, ::System::Int32 F3F2E19DEBAF7BE3, ::UnityEngine::ComputeBuffer* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::ComputeBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETBUFFER_1_OFFSET))(this, A21511BECC557ACC, F3F2E19DEBAF7BE3, BB05D173188559F3);
+		}
+
+		::System::Void EnableLocalKeyword_Injected(::UnityEngine::Rendering::LocalKeyword& B62179664679D319)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::LocalKeyword&))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_ENABLELOCALKEYWORD_INJECTED_OFFSET))(this, B62179664679D319);
+		}
+
+		::System::Void SetFloats(::System::String* E72BDBB74FF9E4A2, ::Il2CppArray<::System::Single>* A9379432D16BBB8D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::Il2CppArray<::System::Single>*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTESHADER_SETFLOATS_OFFSET))(this, E72BDBB74FF9E4A2, A9379432D16BBB8D);
+		}
+	};
+}

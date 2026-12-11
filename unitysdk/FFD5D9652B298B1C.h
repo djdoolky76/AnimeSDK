@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace HYGProtoTool { template <typename T1, typename T2> class ProtoDict_2; }
+namespace Proto { class Recipe; }
+
+#define FFD5D9652B298B1C_A18B4643BBD98B74_OFFSET UNITYSDK_OFFSET(0xB39B1F0)
+#define FFD5D9652B298B1C_A56D3A043FB0EA77_OFFSET UNITYSDK_OFFSET(0xB39B340)
+#define FFD5D9652B298B1C_A6B28DC2CCE2815C_OFFSET UNITYSDK_OFFSET(0xB39BB10)
+#define FFD5D9652B298B1C_B270A0E4F853E63A_OFFSET UNITYSDK_OFFSET(0xB39B490)
+#define FFD5D9652B298B1C_B54452A04727931E_OFFSET UNITYSDK_OFFSET(0xB39B870)
+#define FFD5D9652B298B1C_B87B3DE97E90A33C_OFFSET UNITYSDK_OFFSET(0xB39BC60)
+#define FFD5D9652B298B1C_BFC0BF087F8BB30B_OFFSET UNITYSDK_OFFSET(0xB39B5E0)
+#define FFD5D9652B298B1C_EF1A4DF9C1F22561_OFFSET UNITYSDK_OFFSET(0xB39B9C0)
+#define FFD5D9652B298B1C_FB731D427E6075A4_OFFSET UNITYSDK_OFFSET(0xB39B730)
+#define FFD5D9652B298B1C__CTOR_OFFSET UNITYSDK_OFFSET(0xB39B1E0)
+
+inline static constexpr unsigned int FFD5D9652B298B1C_TypeDefinitionIndex = 7324;
+
+class FFD5D9652B298B1C : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Boolean A18B4643BBD98B74(::System::Int32 F6551991E808B202)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_A18B4643BBD98B74_OFFSET))(F6551991E808B202);
+	}
+
+	static ::System::Boolean A56D3A043FB0EA77(::System::Int32 F6551991E808B202)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_A56D3A043FB0EA77_OFFSET))(F6551991E808B202);
+	}
+
+	static ::System::Boolean B270A0E4F853E63A(::System::Int32 AA449585BBD9EC6A)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_B270A0E4F853E63A_OFFSET))(AA449585BBD9EC6A);
+	}
+
+	static ::Proto::Recipe* BFC0BF087F8BB30B(::System::Int32 F6551991E808B202)
+	{
+		return ((::Proto::Recipe*(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_BFC0BF087F8BB30B_OFFSET))(F6551991E808B202);
+	}
+
+	static ::HYGProtoTool::ProtoDict_2<::System::Int32, ::Proto::Recipe*>* FB731D427E6075A4()
+	{
+		return ((::HYGProtoTool::ProtoDict_2<::System::Int32, ::Proto::Recipe*>*(*)())((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_FB731D427E6075A4_OFFSET))();
+	}
+
+	static ::System::Boolean B54452A04727931E(::System::Int32 F6551991E808B202)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_B54452A04727931E_OFFSET))(F6551991E808B202);
+	}
+
+	static ::System::Boolean EF1A4DF9C1F22561(::System::Int32 F6551991E808B202)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_EF1A4DF9C1F22561_OFFSET))(F6551991E808B202);
+	}
+
+	static ::System::Boolean A6B28DC2CCE2815C(::System::UInt32 AA449585BBD9EC6A)
+	{
+		return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_A6B28DC2CCE2815C_OFFSET))(AA449585BBD9EC6A);
+	}
+
+	static ::System::Boolean B87B3DE97E90A33C(::System::Int32 F6551991E808B202)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + FFD5D9652B298B1C_B87B3DE97E90A33C_OFFSET))(F6551991E808B202);
+	}
+};

@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/VFXHandle.h"
+
+namespace B1D58FFEA8EB4731 { class A33026741439DF01; }
+namespace B1D58FFEA8EB4731 { class A33026741439DF01_F1FE6D367251D9F7; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define B1D58FFEA8EB4731_A33026741439DF01_AA1EB5E2236CDCDF_F21EC536374F278F_OFFSET UNITYSDK_OFFSET(0xACE7CF0)
+#define B1D58FFEA8EB4731_A33026741439DF01_AA1EB5E2236CDCDF__CTOR_OFFSET UNITYSDK_OFFSET(0xACE3E90)
+
+namespace B1D58FFEA8EB4731
+{
+	inline static constexpr unsigned int A33026741439DF01_AA1EB5E2236CDCDF_TypeDefinitionIndex = 4914;
+
+	class A33026741439DF01_AA1EB5E2236CDCDF : public ::System::Object
+	{
+	public:
+		::B1D58FFEA8EB4731::A33026741439DF01* BC616BB28EA26010; // 0x10
+		::B1D58FFEA8EB4731::A33026741439DF01_F1FE6D367251D9F7* F5E14C3B25E98BA9; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* E603E044955281A1; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B1D58FFEA8EB4731_A33026741439DF01_AA1EB5E2236CDCDF__CTOR_OFFSET))(this);
+		}
+
+		::System::Void F21EC536374F278F(::miHoYo::HYG::VFXHandle E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::VFXHandle))((::PBYTE)hIl2Cpp + B1D58FFEA8EB4731_A33026741439DF01_AA1EB5E2236CDCDF_F21EC536374F278F_OFFSET))(this, E60C781D5FF2FD9B);
+		}
+	};
+}

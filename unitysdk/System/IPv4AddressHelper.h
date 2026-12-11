@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/ReadOnlySpan_1.h"
+
+namespace System { class String; }
+
+#define SYSTEM_IPV4ADDRESSHELPER_ISVALIDCANONICAL_OFFSET UNITYSDK_OFFSET(0x14A14DA0)
+#define SYSTEM_IPV4ADDRESSHELPER_ISVALID_OFFSET UNITYSDK_OFFSET(0x14A14D70)
+#define SYSTEM_IPV4ADDRESSHELPER_PARSECANONICALNAME_OFFSET UNITYSDK_OFFSET(0x14A15610)
+#define SYSTEM_IPV4ADDRESSHELPER_PARSECANONICAL_OFFSET UNITYSDK_OFFSET(0x14A15420)
+#define SYSTEM_IPV4ADDRESSHELPER_PARSEHOSTNUMBER_OFFSET UNITYSDK_OFFSET(0x14A155D0)
+#define SYSTEM_IPV4ADDRESSHELPER_PARSENONCANONICAL_OFFSET UNITYSDK_OFFSET(0x14A15050)
+#define SYSTEM_IPV4ADDRESSHELPER_PARSE_OFFSET UNITYSDK_OFFSET(0x14A15590)
+
+namespace System
+{
+	inline static constexpr unsigned int IPv4AddressHelper_TypeDefinitionIndex = 49911;
+
+	class IPv4AddressHelper : public ::System::Object
+	{
+	public:
+		static ::System::Boolean IsValid(::PVOID E72BDBB74FF9E4A2, ::System::Int32 BE821AEA28752116, ::System::Int32& E45CE7A56D9DD493, ::System::Boolean F148FB823091FD82, ::System::Boolean FDB87D208E9DB496, ::System::Boolean F505E3DFF4B34E08)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32&, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_ISVALID_OFFSET))(E72BDBB74FF9E4A2, BE821AEA28752116, E45CE7A56D9DD493, F148FB823091FD82, FDB87D208E9DB496, F505E3DFF4B34E08);
+		}
+
+		static ::System::Boolean IsValidCanonical(::PVOID E72BDBB74FF9E4A2, ::System::Int32 BE821AEA28752116, ::System::Int32& E45CE7A56D9DD493, ::System::Boolean F148FB823091FD82, ::System::Boolean FDB87D208E9DB496)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32&, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_ISVALIDCANONICAL_OFFSET))(E72BDBB74FF9E4A2, BE821AEA28752116, E45CE7A56D9DD493, F148FB823091FD82, FDB87D208E9DB496);
+		}
+
+		static ::System::Boolean ParseCanonical(::System::ReadOnlySpan_1<::System::Char> E72BDBB74FF9E4A2, ::PVOID A1D6E01218C18D44, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493)
+		{
+			return ((::System::Boolean(*)(::System::ReadOnlySpan_1<::System::Char>, ::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_PARSECANONICAL_OFFSET))(E72BDBB74FF9E4A2, A1D6E01218C18D44, BE821AEA28752116, E45CE7A56D9DD493);
+		}
+
+		static ::System::Int64 ParseNonCanonical(::PVOID E72BDBB74FF9E4A2, ::System::Int32 BE821AEA28752116, ::System::Int32& E45CE7A56D9DD493, ::System::Boolean FDB87D208E9DB496)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int32, ::System::Int32&, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_PARSENONCANONICAL_OFFSET))(E72BDBB74FF9E4A2, BE821AEA28752116, E45CE7A56D9DD493, FDB87D208E9DB496);
+		}
+
+		static ::System::Boolean Parse(::System::String* E72BDBB74FF9E4A2, ::PVOID A1D6E01218C18D44, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_PARSE_OFFSET))(E72BDBB74FF9E4A2, A1D6E01218C18D44, BE821AEA28752116, E45CE7A56D9DD493);
+		}
+
+		static ::System::Int32 ParseHostNumber(::System::ReadOnlySpan_1<::System::Char> B672955B96487E21, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493)
+		{
+			return ((::System::Int32(*)(::System::ReadOnlySpan_1<::System::Char>, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_PARSEHOSTNUMBER_OFFSET))(B672955B96487E21, BE821AEA28752116, E45CE7A56D9DD493);
+		}
+
+		static ::System::String* ParseCanonicalName(::System::String* B672955B96487E21, ::System::Int32 BE821AEA28752116, ::System::Int32 E45CE7A56D9DD493, ::System::Boolean& F3BBC9797B84A608)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::Int32, ::System::Int32, ::System::Boolean&))((::PBYTE)hIl2Cpp + SYSTEM_IPV4ADDRESSHELPER_PARSECANONICALNAME_OFFSET))(B672955B96487E21, BE821AEA28752116, E45CE7A56D9DD493, F3BBC9797B84A608);
+		}
+	};
+}

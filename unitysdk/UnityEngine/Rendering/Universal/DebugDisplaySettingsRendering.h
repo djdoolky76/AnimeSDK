@@ -1,0 +1,277 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugDisplaySettingsRendering_TaaDebugMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugFullScreenMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugMipInfoMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugOverdrawMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugPostProcessingMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugSceneOverrideMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugValidationMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/DebugWireframeMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/PixelValidationChannels.h"
+#include "unitysdk/UnityEngine/Color.h"
+
+namespace UnityEngine::Rendering { class IDebugDisplaySettingsPanelDisposable; }
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_AREANYSETTINGSACTIVE_OFFSET UNITYSDK_OFFSET(0x14EC6500)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ENABLEHDR_OFFSET UNITYSDK_OFFSET(0x14EC6D00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ENABLEMSAA_OFFSET UNITYSDK_OFFSET(0x14EC6540)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_FULLSCREENDEBUGMODEOUTPUTSIZESCREENPERCENT_OFFSET UNITYSDK_OFFSET(0x14EC6BE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_FULLSCREENDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ISLIGHTINGACTIVE_OFFSET UNITYSDK_OFFSET(0x14EC6C80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ISPOSTPROCESSINGALLOWED_OFFSET UNITYSDK_OFFSET(0x14EC6450)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_MAXOVERDRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x14EC6430)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_MIPINFOMODE_OFFSET UNITYSDK_OFFSET(0x14EC6470)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_OVERDRAWMODE_OFFSET UNITYSDK_OFFSET(0x14EC6480)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_OVERDRAW_OFFSET UNITYSDK_OFFSET(0x14EC6CF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_POSTPROCESSINGDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_SCENEOVERRIDEMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_TAADEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6550)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONCHANNELS_OFFSET UNITYSDK_OFFSET(0x14EC6440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONMODE_OFFSET UNITYSDK_OFFSET(0x14EC64C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONRANGEMAX_OFFSET UNITYSDK_OFFSET(0x14EC6D40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONRANGEMIN_OFFSET UNITYSDK_OFFSET(0x14EC6CA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_WIREFRAMEMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_ENABLEHDR_OFFSET UNITYSDK_OFFSET(0x14EC6CE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_ENABLEMSAA_OFFSET UNITYSDK_OFFSET(0x14EC6D20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_FULLSCREENDEBUGMODEOUTPUTSIZESCREENPERCENT_OFFSET UNITYSDK_OFFSET(0x14EC6BD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_FULLSCREENDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6BF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_MAXOVERDRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x14EC6D10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_MIPINFOMODE_OFFSET UNITYSDK_OFFSET(0x14EC6D30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_OVERDRAWMODE_OFFSET UNITYSDK_OFFSET(0x14EC64D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_OVERDRAW_OFFSET UNITYSDK_OFFSET(0x14EC6CB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_POSTPROCESSINGDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6610)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_SCENEOVERRIDEMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_TAADEBUGMODE_OFFSET UNITYSDK_OFFSET(0x14EC6600)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONCHANNELS_OFFSET UNITYSDK_OFFSET(0x14EC6560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONRANGEMAX_OFFSET UNITYSDK_OFFSET(0x14EC6490)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONRANGEMIN_OFFSET UNITYSDK_OFFSET(0x14EC6CD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_WIREFRAMEMODE_OFFSET UNITYSDK_OFFSET(0x14EC6C60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_TRYGETSCREENCLEARCOLOR_OFFSET UNITYSDK_OFFSET(0x14EC6570)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_UNITYENGINE_RENDERING_IDEBUGDISPLAYSETTINGSDATA_CREATEPANEL_OFFSET UNITYSDK_OFFSET(0x14EC6650)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_UPDATEDEBUGSCENEOVERRIDEMODE_OFFSET UNITYSDK_OFFSET(0x14EC64A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING__CTOR_OFFSET UNITYSDK_OFFSET(0x14EC6620)
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int DebugDisplaySettingsRendering_TypeDefinitionIndex = 48295;
+
+	class DebugDisplaySettingsRendering : public ::System::Object
+	{
+	public:
+		::UnityEngine::Rendering::Universal::DebugSceneOverrideMode _sceneOverrideMode_k__BackingField; // 0x10
+		::System::Boolean _enableMsaa_k__BackingField; // 0x14
+		::System::Boolean _enableHDR_k__BackingField; // 0x15
+		::System::Boolean m_Overdraw; // 0x16
+		::System::Byte _padding0[0x1];
+		::UnityEngine::Rendering::Universal::DebugFullScreenMode _fullScreenDebugMode_k__BackingField; // 0x18
+		::UnityEngine::Rendering::Universal::DebugWireframeMode m_WireframeMode; // 0x1C
+		::System::Int32 _maxOverdrawCount_k__BackingField; // 0x20
+		::UnityEngine::Rendering::Universal::PixelValidationChannels _validationChannels_k__BackingField; // 0x24
+		::UnityEngine::Rendering::Universal::DebugOverdrawMode m_OverdrawMode; // 0x28
+		::UnityEngine::Rendering::Universal::DebugMipInfoMode _mipInfoMode_k__BackingField; // 0x2C
+		::UnityEngine::Rendering::Universal::DebugValidationMode _validationMode_k__BackingField; // 0x30
+		::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering_TaaDebugMode _taaDebugMode_k__BackingField; // 0x34
+		::UnityEngine::Rendering::Universal::DebugPostProcessingMode _postProcessingDebugMode_k__BackingField; // 0x38
+		::System::Int32 _fullScreenDebugModeOutputSizeScreenPercent_k__BackingField; // 0x3C
+		::System::Single _validationRangeMin_k__BackingField; // 0x40
+		::System::Single _validationRangeMax_k__BackingField; // 0x44
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 get_maxOverdrawCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_MAXOVERDRAWCOUNT_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::PixelValidationChannels get_validationChannels()
+		{
+			return ((::UnityEngine::Rendering::Universal::PixelValidationChannels(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONCHANNELS_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsPostProcessingAllowed()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ISPOSTPROCESSINGALLOWED_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugMipInfoMode get_mipInfoMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugMipInfoMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_MIPINFOMODE_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugOverdrawMode get_overdrawMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugOverdrawMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_OVERDRAWMODE_OFFSET))(this);
+		}
+
+		::System::Void set_validationRangeMax(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONRANGEMAX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UpdateDebugSceneOverrideMode()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_UPDATEDEBUGSCENEOVERRIDEMODE_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugValidationMode get_validationMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugValidationMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONMODE_OFFSET))(this);
+		}
+
+		::System::Void set_overdrawMode(::UnityEngine::Rendering::Universal::DebugOverdrawMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugOverdrawMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_OVERDRAWMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_AreAnySettingsActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_AREANYSETTINGSACTIVE_OFFSET))(this);
+		}
+
+		::System::Boolean get_enableMsaa()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ENABLEMSAA_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering_TaaDebugMode get_taaDebugMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering_TaaDebugMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_TAADEBUGMODE_OFFSET))(this);
+		}
+
+		::System::Void set_validationChannels(::UnityEngine::Rendering::Universal::PixelValidationChannels E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::PixelValidationChannels))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONCHANNELS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean TryGetScreenClearColor(::UnityEngine::Color& E82EDB15B6C516A7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Color&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_TRYGETSCREENCLEARCOLOR_OFFSET))(this, E82EDB15B6C516A7);
+		}
+
+		::System::Void set_taaDebugMode(::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering_TaaDebugMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering_TaaDebugMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_TAADEBUGMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_postProcessingDebugMode(::UnityEngine::Rendering::Universal::DebugPostProcessingMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugPostProcessingMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_POSTPROCESSINGDEBUGMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Rendering::IDebugDisplaySettingsPanelDisposable* UnityEngine_Rendering_IDebugDisplaySettingsData_CreatePanel()
+		{
+			return ((::UnityEngine::Rendering::IDebugDisplaySettingsPanelDisposable*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_UNITYENGINE_RENDERING_IDEBUGDISPLAYSETTINGSDATA_CREATEPANEL_OFFSET))(this);
+		}
+
+		::System::Void set_fullScreenDebugModeOutputSizeScreenPercent(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_FULLSCREENDEBUGMODEOUTPUTSIZESCREENPERCENT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_fullScreenDebugModeOutputSizeScreenPercent()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_FULLSCREENDEBUGMODEOUTPUTSIZESCREENPERCENT_OFFSET))(this);
+		}
+
+		::System::Void set_fullScreenDebugMode(::UnityEngine::Rendering::Universal::DebugFullScreenMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugFullScreenMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_FULLSCREENDEBUGMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugWireframeMode get_wireframeMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugWireframeMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_WIREFRAMEMODE_OFFSET))(this);
+		}
+
+		::System::Void set_sceneOverrideMode(::UnityEngine::Rendering::Universal::DebugSceneOverrideMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugSceneOverrideMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_SCENEOVERRIDEMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugPostProcessingMode get_postProcessingDebugMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugPostProcessingMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_POSTPROCESSINGDEBUGMODE_OFFSET))(this);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugFullScreenMode get_fullScreenDebugMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugFullScreenMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_FULLSCREENDEBUGMODE_OFFSET))(this);
+		}
+
+		::System::Void set_validationMode(::UnityEngine::Rendering::Universal::DebugValidationMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugValidationMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Rendering::Universal::DebugSceneOverrideMode get_sceneOverrideMode()
+		{
+			return ((::UnityEngine::Rendering::Universal::DebugSceneOverrideMode(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_SCENEOVERRIDEMODE_OFFSET))(this);
+		}
+
+		::System::Void set_wireframeMode(::UnityEngine::Rendering::Universal::DebugWireframeMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugWireframeMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_WIREFRAMEMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsLightingActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ISLIGHTINGACTIVE_OFFSET))(this);
+		}
+
+		::System::Single get_validationRangeMin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONRANGEMIN_OFFSET))(this);
+		}
+
+		::System::Void set_overdraw(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_OVERDRAW_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_validationRangeMin(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_VALIDATIONRANGEMIN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_enableHDR(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_ENABLEHDR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_overdraw()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_OVERDRAW_OFFSET))(this);
+		}
+
+		::System::Boolean get_enableHDR()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_ENABLEHDR_OFFSET))(this);
+		}
+
+		::System::Void set_maxOverdrawCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_MAXOVERDRAWCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_enableMsaa(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_ENABLEMSAA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_mipInfoMode(::UnityEngine::Rendering::Universal::DebugMipInfoMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::DebugMipInfoMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_SET_MIPINFOMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_validationRangeMax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSRENDERING_GET_VALIDATIONRANGEMAX_OFFSET))(this);
+		}
+	};
+}

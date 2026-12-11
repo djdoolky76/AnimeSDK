@@ -1,0 +1,83 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Rect.h"
+
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GETPOOLED_OFFSET UNITYSDK_OFFSET(0x15250610)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_LAYOUTPASS_OFFSET UNITYSDK_OFFSET(0x15250910)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_NEWRECT_OFFSET UNITYSDK_OFFSET(0x152506C0)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_OLDRECT_OFFSET UNITYSDK_OFFSET(0x15250680)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_INIT_OFFSET UNITYSDK_OFFSET(0x152507C0)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_LOCALINIT_OFFSET UNITYSDK_OFFSET(0x152507A0)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_LAYOUTPASS_OFFSET UNITYSDK_OFFSET(0x152506A0)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_NEWRECT_OFFSET UNITYSDK_OFFSET(0x152506B0)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_OLDRECT_OFFSET UNITYSDK_OFFSET(0x15250690)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x15250850)
+#define UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x152506D0)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int GeometryChangedEvent_TypeDefinitionIndex = 48999;
+
+	class GeometryChangedEvent
+	{
+	public:
+		::UnityEngine::Rect _oldRect_k__BackingField; // 0x88
+		::UnityEngine::Rect _newRect_k__BackingField; // 0x98
+		::System::Int32 _layoutPass_k__BackingField; // 0xA8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT__CCTOR_OFFSET))();
+		}
+
+		static ::UnityEngine::UIElements::GeometryChangedEvent* GetPooled(::UnityEngine::Rect B238B2082AB6D5FB, ::UnityEngine::Rect EB2B066576FD6642)
+		{
+			return ((::UnityEngine::UIElements::GeometryChangedEvent*(*)(::UnityEngine::Rect, ::UnityEngine::Rect))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GETPOOLED_OFFSET))(B238B2082AB6D5FB, EB2B066576FD6642);
+		}
+
+		::UnityEngine::Rect get_oldRect()
+		{
+			return ((::UnityEngine::Rect(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_OLDRECT_OFFSET))(this);
+		}
+
+		::System::Void set_oldRect(::UnityEngine::Rect E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_OLDRECT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_layoutPass(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_LAYOUTPASS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_newRect(::UnityEngine::Rect E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_SET_NEWRECT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Rect get_newRect()
+		{
+			return ((::UnityEngine::Rect(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_NEWRECT_OFFSET))(this);
+		}
+
+		::System::Void LocalInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_LOCALINIT_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_INIT_OFFSET))(this);
+		}
+
+		::System::Int32 get_layoutPass()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_GEOMETRYCHANGEDEVENT_GET_LAYOUTPASS_OFFSET))(this);
+		}
+	};
+}

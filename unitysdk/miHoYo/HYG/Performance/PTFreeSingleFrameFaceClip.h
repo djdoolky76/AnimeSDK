@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Performance/PTimelineClipBase.h"
+
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_INIT_OFFSET UNITYSDK_OFFSET(0xBA54EA0)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_SKIP_OFFSET UNITYSDK_OFFSET(0xBA55240)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_START_OFFSET UNITYSDK_OFFSET(0xBA54FC0)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0xBA55200)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xBA54E80)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_SKIP_OFFSET UNITYSDK_OFFSET(0xBA54E90)
+#define MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_START_OFFSET UNITYSDK_OFFSET(0xBA54FB0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PTFreeSingleFrameFaceClip_TypeDefinitionIndex = 9701;
+
+	class PTFreeSingleFrameFaceClip : public ::miHoYo::HYG::Performance::PTimelineClipBase
+	{
+	public:
+		::miHoYo::HYG::Entities::Entity _actor; // 0x28
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Skip()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_SKIP_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_INIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP___IFIXBASEPROXY_START_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_START_OFFSET))(this);
+		}
+
+		::System::Void Skip()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PTFREESINGLEFRAMEFACECLIP_SKIP_OFFSET))(this);
+		}
+	};
+}

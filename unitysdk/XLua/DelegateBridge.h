@@ -1,0 +1,1504 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/OpenStateType.h"
+#include "unitysdk/UnityEngine/LogType.h"
+#include "unitysdk/XLua/DelegateBridgeBase.h"
+#include "unitysdk/miHoYo/HYG/Album/FavoriteErrorCode.h"
+#include "unitysdk/miHoYo/HYG/Entities/BuffRemoveReason.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/GameplayAbilityDeactivationReason.h"
+#include "unitysdk/miHoYo/HYG/Input/ActionTriggerType.h"
+#include "unitysdk/A000C1D3B5C4BCF0.h"
+#include "unitysdk/F5AABF28CC7100FD.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Rect.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLEndInfo.h"
+#include "unitysdk/miHoYo/HYG/Audio/AudioManager_TtsSessionInfo.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/GameplayAbilityHandle.h"
+#include "unitysdk/miHoYo/HYG/Scripts/Config/ModelPreviewConfig_LoadRecord.h"
+
+class A2EC2EB0B7D7C2F8;
+class AFC22D5F1A6235AA;
+class ChatData_ChatTranslationResult;
+class ChatData_LiteTranslationBatchResult;
+class ChatData_LiteTranslationResult;
+class ChatData_TextTranslationResult;
+class ClothPreview;
+class F2586C3CF3F4196E;
+class FEFC8D2404F0C74A_F118DC0E37277A53;
+namespace DG::Tweening { class DOTweenAnimation; }
+namespace DG::Tweening { class DOTweenPath; }
+namespace Google::Protobuf { class IMessage; }
+namespace HYGProtoTool::Condition { class DetailCondition; }
+namespace HotProto { class IHotProtoFacade; }
+namespace HotProto { class ProtoAccessor; }
+namespace Proto { class ActivityGadgetChangeStateRsp; }
+namespace Proto { class AppearanceBatchEquipRsp; }
+namespace Proto { class ApplyClientAuthorityByGroupRsp; }
+namespace Proto { class ApplyClientAuthorityRsp; }
+namespace Proto { class ApplyClientAuthorityToGroupRsp; }
+namespace Proto { class ApplyEntityLockRsp; }
+namespace Proto { class AuthkeyRsp; }
+namespace Proto { class BazzarDailyRewardTakeRsp; }
+namespace Proto { class CatchInsectRsp; }
+namespace Proto { class ChangeHouseColorRsp; }
+namespace Proto { class CommitMitaiDecorationOrderRsp; }
+namespace Proto { class CommitPlayerHomeScoreRsp; }
+namespace Proto { class Condition; }
+namespace Proto { class CookAccelerateEndRsp; }
+namespace Proto { class CookAccelerateStartRsp; }
+namespace Proto { class CookFinishBatchRsp; }
+namespace Proto { class CookRecipeCollectRsp; }
+namespace Proto { class CookwareSwitchRsp; }
+namespace Proto { class CooperationActionRsp; }
+namespace Proto { class CurioShopGoodsData; }
+namespace Proto { class DeleteNewBlueprintRsp; }
+namespace Proto { class DestroyItemRsp; }
+namespace Proto { class FetchNewBlueprintRsp; }
+namespace Proto { class FinishBeginPlayRsp; }
+namespace Proto { class FireworkDestroyRsp; }
+namespace Proto { class FireworkShowCreateRsp; }
+namespace Proto { class FireworkShowDestroyRsp; }
+namespace Proto { class FoodItemRotRsp; }
+namespace Proto { class FoodQuickBarSetRsp; }
+namespace Proto { class FriendBestieAllMomentsRsp; }
+namespace Proto { class GMCmdRsp; }
+namespace Proto { class GadgetInteractRsp; }
+namespace Proto { class GetJellyItemDataRsp; }
+namespace Proto { class GetSceneAllUgcBlocksRsp; }
+namespace Proto { class HandleTaskItemRsp; }
+namespace Proto { class HarvestPlantRsp; }
+namespace Proto { class KickoutClientAuthorityFromGroupRsp; }
+namespace Proto { class LockClientAuthorityRsp; }
+namespace Proto { class LucaHeartDecorateResult; }
+namespace Proto { class LucaHeartLocation; }
+namespace Proto { class MainSceneCompanionStarRsp; }
+namespace Proto { class MapPlayAttackRsp; }
+namespace Proto { class MessageBoardAddMessageRsp; }
+namespace Proto { class MitaiOrderPurchaseSavingRsp; }
+namespace Proto { class NpcAffairSubmitItemRsp; }
+namespace Proto { class NpcDiaryUnlockSpecialRsp; }
+namespace Proto { class NpcGrowthLevelUpRsp; }
+namespace Proto { class NpcIncreaseFavorRsp; }
+namespace Proto { class NpcOpenSpecialActivityRsp; }
+namespace Proto { class NpcPlantCropRsp; }
+namespace Proto { class NpcSetStellarSeaStatusRsp; }
+namespace Proto { class NpcShopBuyRsp; }
+namespace Proto { class NpcUseItemRsp; }
+namespace Proto { class PhotoLikeRsp; }
+namespace Proto { class PhotoUnlikeRsp; }
+namespace Proto { class PickUpEntityRsp; }
+namespace Proto { class PlaceMitaiDecorationOrderRsp; }
+namespace Proto { class PrizeWheelPlayerTakeRewardRsp; }
+namespace Proto { class PurchaseSouvenirRsp; }
+namespace Proto { class QuerySceneBriefDataRsp; }
+namespace Proto { class ReleaseEntityLockRsp; }
+namespace Proto { class RenameNewBlueprintRsp; }
+namespace Proto { class RewardItems; }
+namespace Proto { class SaveMitaiDecorationOrderReq; }
+namespace Proto { class SceneBackEcologyDropPosNotify; }
+namespace Proto { class SceneBackEcologyTimeOutNotify; }
+namespace Proto { class SceneBuryItemToPitRsp; }
+namespace Proto { class SceneCreatureSpawnerCreatureEscapeRsp; }
+namespace Proto { class SceneDigPitRsp; }
+namespace Proto { class SceneEntityEscapeRsp; }
+namespace Proto { class SceneEntityHoldMoveRsp; }
+namespace Proto { class SceneEscapeStuckRsp; }
+namespace Proto { class SceneInteractiveActionRespondRsp; }
+namespace Proto { class SceneInteractiveActionStartRsp; }
+namespace Proto { class SceneInteractiveActionStopRsp; }
+namespace Proto { class SceneLoadingDoneRsp; }
+namespace Proto { class SendNpcGiftDoneRsp; }
+namespace Proto { class SetToolSkinRsp; }
+namespace Proto { class SocialPlayerSetRecommendUidVisitRsp; }
+namespace Proto { class StoreNewBlueprintRsp; }
+namespace Proto { class TVShopBuyGoodsRsp; }
+namespace Proto { class TakeBazzarStartupRewardRsp; }
+namespace Proto { class TakePhotoRsp; }
+namespace Proto { class TakeStellarBayStoryRewardRsp; }
+namespace Proto { class TakeTutorialGroupRewardRsp; }
+namespace Proto { class TrainGameDismissRsp; }
+namespace Proto { class TrainGameJoinRsp; }
+namespace Proto { class TrainGameQuitRsp; }
+namespace Proto { class TrainGameStartRsp; }
+namespace Proto { class TryDepositMaterialRsp; }
+namespace Proto { class TryEvaluatePlayerHomeScoreRsp; }
+namespace Proto { class TryPlaceMiTaiOrderRsp; }
+namespace Proto { class UnLockClientAuthorityByReasonRsp; }
+namespace Proto { class UnLockClientAuthorityRsp; }
+namespace Proto { class UpdateRoomObjRsp; }
+namespace Proto { class UploadGetParamRsp; }
+namespace Proto { class UseDestructibleHandheldItemRsp; }
+namespace Proto { class UseItemRsp; }
+namespace Proto { class ViewMiTaiOrderRsp; }
+namespace System { class Delegate; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace System::Reflection { class Assembly; }
+namespace System::Reflection { class AssemblyName; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class Material; }
+namespace UnityEngine { class RectOffset; }
+namespace UnityEngine { class Sprite; }
+namespace UnityEngine { class SpriteRenderer; }
+namespace UnityEngine { class Texture2D; }
+namespace UnityEngine { class Transform; }
+namespace UnityEngine::EventSystems { class BaseEventData; }
+namespace XLua { class LuaEnv; }
+namespace miHoYo::HYG { class ChildAngleFilter_ItemData; }
+namespace miHoYo::HYG { class GoodsItemData; }
+namespace miHoYo::HYG { class MallData; }
+namespace miHoYo::HYG { class SharedPrefabData; }
+namespace miHoYo::HYG::Album { class AlbumPhoto; }
+namespace miHoYo::HYG::Album { class MomentPhoto; }
+namespace miHoYo::HYG::Album { class XhsPostPhoto; }
+namespace miHoYo::HYG::Audio { class DubbingAsset; }
+namespace miHoYo::HYG::Audio { class EventAsset; }
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+namespace miHoYo::HYG::Input { class UINavigation; }
+
+#define XLUA_DELEGATEBRIDGE_ACTION_2_OFFSET UNITYSDK_OFFSET(0xCAE1E00)
+#define XLUA_DELEGATEBRIDGE_GETDELEGATEBYTYPE_OFFSET UNITYSDK_OFFSET(0xCABFF70)
+#define XLUA_DELEGATEBRIDGE_GETSTATEFORCALL_OFFSET UNITYSDK_OFFSET(0xCABEF10)
+#define XLUA_DELEGATEBRIDGE_PCALL_OFFSET UNITYSDK_OFFSET(0xCABEFB0)
+#define XLUA_DELEGATEBRIDGE__CCTOR_OFFSET UNITYSDK_OFFSET(0xCADA4B0)
+#define XLUA_DELEGATEBRIDGE__CTOR_OFFSET UNITYSDK_OFFSET(0xCAC6D10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP0_OFFSET UNITYSDK_OFFSET(0xCAC6430)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP100_OFFSET UNITYSDK_OFFSET(0xCADB2B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP101_OFFSET UNITYSDK_OFFSET(0xCAD2D60)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP102_OFFSET UNITYSDK_OFFSET(0xCADBAC0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP103_OFFSET UNITYSDK_OFFSET(0xCAD9380)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP104_OFFSET UNITYSDK_OFFSET(0xCAD5200)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP105_OFFSET UNITYSDK_OFFSET(0xCAC75D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP106_OFFSET UNITYSDK_OFFSET(0xCAE3B70)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP107_OFFSET UNITYSDK_OFFSET(0xCAD6BF0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP108_OFFSET UNITYSDK_OFFSET(0xCAC9FE0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP109_OFFSET UNITYSDK_OFFSET(0xCACB000)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP10_OFFSET UNITYSDK_OFFSET(0xCAD7170)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP110_OFFSET UNITYSDK_OFFSET(0xCAC7B30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP111_OFFSET UNITYSDK_OFFSET(0xCAE8530)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP112_OFFSET UNITYSDK_OFFSET(0xCAC3C60)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP113_OFFSET UNITYSDK_OFFSET(0xCAE3040)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP114_OFFSET UNITYSDK_OFFSET(0xCAC5ED0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP115_OFFSET UNITYSDK_OFFSET(0xCADC0D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP116_OFFSET UNITYSDK_OFFSET(0xCAE4F10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP117_OFFSET UNITYSDK_OFFSET(0xCAD3EF0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP118_OFFSET UNITYSDK_OFFSET(0xCAE09D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP119_OFFSET UNITYSDK_OFFSET(0xCAD22A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP11_OFFSET UNITYSDK_OFFSET(0xCADCBA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP120_OFFSET UNITYSDK_OFFSET(0xCAD8E20)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP121_OFFSET UNITYSDK_OFFSET(0xCAE1210)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP122_OFFSET UNITYSDK_OFFSET(0xCAD4CA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP123_OFFSET UNITYSDK_OFFSET(0xCAE65B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP124_OFFSET UNITYSDK_OFFSET(0xCAD5A10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP125_OFFSET UNITYSDK_OFFSET(0xCAC5040)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP126_OFFSET UNITYSDK_OFFSET(0xCAE6F30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP127_OFFSET UNITYSDK_OFFSET(0xCACB8B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP128_OFFSET UNITYSDK_OFFSET(0xCAC7050)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP129_OFFSET UNITYSDK_OFFSET(0xCAC9D30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP12_OFFSET UNITYSDK_OFFSET(0xCAE4900)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP130_OFFSET UNITYSDK_OFFSET(0xCACFC10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP131_OFFSET UNITYSDK_OFFSET(0xCADC640)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP132_OFFSET UNITYSDK_OFFSET(0xCAE3E20)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP133_OFFSET UNITYSDK_OFFSET(0xCAD2550)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP134_OFFSET UNITYSDK_OFFSET(0xCACA290)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP135_OFFSET UNITYSDK_OFFSET(0xCACCC60)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP136_OFFSET UNITYSDK_OFFSET(0xCAD7F30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP137_OFFSET UNITYSDK_OFFSET(0xCAD7750)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP138_OFFSET UNITYSDK_OFFSET(0xCAE57F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP139_OFFSET UNITYSDK_OFFSET(0xCAD7A00)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP13_OFFSET UNITYSDK_OFFSET(0xCAD7CB0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP140_OFFSET UNITYSDK_OFFSET(0xCAD33C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP141_OFFSET UNITYSDK_OFFSET(0xCAD74A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP142_OFFSET UNITYSDK_OFFSET(0xCAE38C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP143_OFFSET UNITYSDK_OFFSET(0xCAC9410)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP144_OFFSET UNITYSDK_OFFSET(0xCADB810)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP145_OFFSET UNITYSDK_OFFSET(0xCAC6180)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP146_OFFSET UNITYSDK_OFFSET(0xCAD0500)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP147_OFFSET UNITYSDK_OFFSET(0xCAE5D50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP148_OFFSET UNITYSDK_OFFSET(0xCADD990)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP149_OFFSET UNITYSDK_OFFSET(0xCADE4D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP14_OFFSET UNITYSDK_OFFSET(0xCAC52F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP150_OFFSET UNITYSDK_OFFSET(0xCAC8EA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP151_OFFSET UNITYSDK_OFFSET(0xCACA540)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP152_OFFSET UNITYSDK_OFFSET(0xCAD90D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP153_OFFSET UNITYSDK_OFFSET(0xCAD6330)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP154_OFFSET UNITYSDK_OFFSET(0xCACCF10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP155_OFFSET UNITYSDK_OFFSET(0xCAD0BA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP156_OFFSET UNITYSDK_OFFSET(0xCADB560)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP157_OFFSET UNITYSDK_OFFSET(0xCAD54B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP158_OFFSET UNITYSDK_OFFSET(0xCACAD50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP159_OFFSET UNITYSDK_OFFSET(0xCABF130)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP15_OFFSET UNITYSDK_OFFSET(0xCAE0190)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP160_OFFSET UNITYSDK_OFFSET(0xCADFEE0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP161_OFFSET UNITYSDK_OFFSET(0xCAC8090)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP162_OFFSET UNITYSDK_OFFSET(0xCACA7F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP163_OFFSET UNITYSDK_OFFSET(0xCACAAA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP164_OFFSET UNITYSDK_OFFSET(0xCAD3C40)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP165_OFFSET UNITYSDK_OFFSET(0xCAE7490)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP166_OFFSET UNITYSDK_OFFSET(0xCAE2790)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP167_OFFSET UNITYSDK_OFFSET(0xCAD1420)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP168_OFFSET UNITYSDK_OFFSET(0xCACE6D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP169_OFFSET UNITYSDK_OFFSET(0xCADD130)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP16_OFFSET UNITYSDK_OFFSET(0xCAC7300)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP170_OFFSET UNITYSDK_OFFSET(0xCAE40D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP171_OFFSET UNITYSDK_OFFSET(0xCAE0440)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP172_OFFSET UNITYSDK_OFFSET(0xCAC3F10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP173_OFFSET UNITYSDK_OFFSET(0xCADD400)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP174_OFFSET UNITYSDK_OFFSET(0xCADDC40)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP175_OFFSET UNITYSDK_OFFSET(0xCAE5530)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP176_OFFSET UNITYSDK_OFFSET(0xCACC0C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP177_OFFSET UNITYSDK_OFFSET(0xCAE24D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP178_OFFSET UNITYSDK_OFFSET(0xCADC380)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP179_OFFSET UNITYSDK_OFFSET(0xCABF3E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP17_OFFSET UNITYSDK_OFFSET(0xCAE0F30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP180_OFFSET UNITYSDK_OFFSET(0xCAD1700)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP181_OFFSET UNITYSDK_OFFSET(0xCAD6EA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP182_OFFSET UNITYSDK_OFFSET(0xCAC9150)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP183_OFFSET UNITYSDK_OFFSET(0xCADF960)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP184_OFFSET UNITYSDK_OFFSET(0xCABF6A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP185_OFFSET UNITYSDK_OFFSET(0xCAE7740)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP186_OFFSET UNITYSDK_OFFSET(0xCAC41E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP187_OFFSET UNITYSDK_OFFSET(0xCAE32F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP188_OFFSET UNITYSDK_OFFSET(0xCACC380)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP189_OFFSET UNITYSDK_OFFSET(0xCACF540)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP18_OFFSET UNITYSDK_OFFSET(0xCADF070)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP190_OFFSET UNITYSDK_OFFSET(0xCAE2170)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP191_OFFSET UNITYSDK_OFFSET(0xCACF290)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP192_OFFSET UNITYSDK_OFFSET(0xCAD4450)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP193_OFFSET UNITYSDK_OFFSET(0xCACE420)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP194_OFFSET UNITYSDK_OFFSET(0xCADE220)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP195_OFFSET UNITYSDK_OFFSET(0xCAD4F50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP196_OFFSET UNITYSDK_OFFSET(0xCAE51C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP197_OFFSET UNITYSDK_OFFSET(0xCADA8C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP198_OFFSET UNITYSDK_OFFSET(0xCADBD70)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP199_OFFSET UNITYSDK_OFFSET(0xCADD6B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP19_OFFSET UNITYSDK_OFFSET(0xCAD0E50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP1_OFFSET UNITYSDK_OFFSET(0xCAE2AE0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP200_OFFSET UNITYSDK_OFFSET(0xCAD6900)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP201_OFFSET UNITYSDK_OFFSET(0xCADAC40)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP202_OFFSET UNITYSDK_OFFSET(0xCADA4E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP203_OFFSET UNITYSDK_OFFSET(0xCAE6B10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP204_OFFSET UNITYSDK_OFFSET(0xCAD07B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP205_OFFSET UNITYSDK_OFFSET(0xCAC69C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP206_OFFSET UNITYSDK_OFFSET(0xCAC96C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP207_OFFSET UNITYSDK_OFFSET(0xCACE000)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP208_OFFSET UNITYSDK_OFFSET(0xCAD5CC0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP209_OFFSET UNITYSDK_OFFSET(0xCAE7CA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP20_OFFSET UNITYSDK_OFFSET(0xCAC9A40)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP210_OFFSET UNITYSDK_OFFSET(0xCAD65E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP211_OFFSET UNITYSDK_OFFSET(0xCACF8C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP212_OFFSET UNITYSDK_OFFSET(0xCADAF50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP21_OFFSET UNITYSDK_OFFSET(0xCADEAA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP22_OFFSET UNITYSDK_OFFSET(0xCAE14C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP23_OFFSET UNITYSDK_OFFSET(0xCAD8810)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP24_OFFSET UNITYSDK_OFFSET(0xCAD9EB0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP25_OFFSET UNITYSDK_OFFSET(0xCACE9B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP26_OFFSET UNITYSDK_OFFSET(0xCADDF10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP27_OFFSET UNITYSDK_OFFSET(0xCAC5910)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP28_OFFSET UNITYSDK_OFFSET(0xCACDC80)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP29_OFFSET UNITYSDK_OFFSET(0xCAE4BB0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP2_OFFSET UNITYSDK_OFFSET(0xCAC6D40)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP30_OFFSET UNITYSDK_OFFSET(0xCAD1FC0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP31_OFFSET UNITYSDK_OFFSET(0xCADA200)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP32_OFFSET UNITYSDK_OFFSET(0xCAC85F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP33_OFFSET UNITYSDK_OFFSET(0xCAE71E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP34_OFFSET UNITYSDK_OFFSET(0xCAE6000)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP35_OFFSET UNITYSDK_OFFSET(0xCADE780)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP36_OFFSET UNITYSDK_OFFSET(0xCAD8B70)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP37_OFFSET UNITYSDK_OFFSET(0xCAE0C80)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP38_OFFSET UNITYSDK_OFFSET(0xCACB2B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP39_OFFSET UNITYSDK_OFFSET(0xCAD1130)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP3_OFFSET UNITYSDK_OFFSET(0xCACEF80)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP40_OFFSET UNITYSDK_OFFSET(0xCAC6710)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP41_OFFSET UNITYSDK_OFFSET(0xCAC7880)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP42_OFFSET UNITYSDK_OFFSET(0xCAD9630)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP43_OFFSET UNITYSDK_OFFSET(0xCACD470)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP44_OFFSET UNITYSDK_OFFSET(0xCAD3670)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP45_OFFSET UNITYSDK_OFFSET(0xCACECD0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP46_OFFSET UNITYSDK_OFFSET(0xCACBE10)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP47_OFFSET UNITYSDK_OFFSET(0xCACC690)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP48_OFFSET UNITYSDK_OFFSET(0xCAE0720)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP49_OFFSET UNITYSDK_OFFSET(0xCAC88A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP4_OFFSET UNITYSDK_OFFSET(0xCAD81E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP50_OFFSET UNITYSDK_OFFSET(0xCACD1C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP51_OFFSET UNITYSDK_OFFSET(0xCADF6B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP52_OFFSET UNITYSDK_OFFSET(0xCAE87E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP53_OFFSET UNITYSDK_OFFSET(0xCAE4650)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP54_OFFSET UNITYSDK_OFFSET(0xCAD3010)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP55_OFFSET UNITYSDK_OFFSET(0xCAD1C70)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP56_OFFSET UNITYSDK_OFFSET(0xCAD9B90)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP57_OFFSET UNITYSDK_OFFSET(0xCAD8500)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP58_OFFSET UNITYSDK_OFFSET(0xCABFC30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP59_OFFSET UNITYSDK_OFFSET(0xCAD01E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP5_OFFSET UNITYSDK_OFFSET(0xCAC4550)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP60_OFFSET UNITYSDK_OFFSET(0xCAE1810)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP61_OFFSET UNITYSDK_OFFSET(0xCAD3920)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP62_OFFSET UNITYSDK_OFFSET(0xCAE35A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP63_OFFSET UNITYSDK_OFFSET(0xCAC5610)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP64_OFFSET UNITYSDK_OFFSET(0xCADF360)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP65_OFFSET UNITYSDK_OFFSET(0xCAD6010)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP66_OFFSET UNITYSDK_OFFSET(0xCAD4700)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP67_OFFSET UNITYSDK_OFFSET(0xCACBB60)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP68_OFFSET UNITYSDK_OFFSET(0xCACFEC0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP69_OFFSET UNITYSDK_OFFSET(0xCAD41A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP6_OFFSET UNITYSDK_OFFSET(0xCACB600)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP70_OFFSET UNITYSDK_OFFSET(0xCAC4830)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP71_OFFSET UNITYSDK_OFFSET(0xCAE79F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP72_OFFSET UNITYSDK_OFFSET(0xCABEC60)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP73_OFFSET UNITYSDK_OFFSET(0xCABF980)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP74_OFFSET UNITYSDK_OFFSET(0xCADFC30)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP75_OFFSET UNITYSDK_OFFSET(0xCADEDC0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP76_OFFSET UNITYSDK_OFFSET(0xCAE8280)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP77_OFFSET UNITYSDK_OFFSET(0xCACC9B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP78_OFFSET UNITYSDK_OFFSET(0xCAC7DE0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP79_OFFSET UNITYSDK_OFFSET(0xCADC8F0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP7_OFFSET UNITYSDK_OFFSET(0xCAC4D90)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP80_OFFSET UNITYSDK_OFFSET(0xCAD19C0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP81_OFFSET UNITYSDK_OFFSET(0xCAE5AA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP82_OFFSET UNITYSDK_OFFSET(0xCAE8AA0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP83_OFFSET UNITYSDK_OFFSET(0xCAD2AB0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP84_OFFSET UNITYSDK_OFFSET(0xCACD720)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP85_OFFSET UNITYSDK_OFFSET(0xCAD98E0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP86_OFFSET UNITYSDK_OFFSET(0xCAE6860)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP87_OFFSET UNITYSDK_OFFSET(0xCAD5760)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP88_OFFSET UNITYSDK_OFFSET(0xCAC39B0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP89_OFFSET UNITYSDK_OFFSET(0xCAC5C20)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP8_OFFSET UNITYSDK_OFFSET(0xCAE6300)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP90_OFFSET UNITYSDK_OFFSET(0xCAC4AE0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP91_OFFSET UNITYSDK_OFFSET(0xCAE2D90)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP92_OFFSET UNITYSDK_OFFSET(0xCAC8340)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP93_OFFSET UNITYSDK_OFFSET(0xCACD9D0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP94_OFFSET UNITYSDK_OFFSET(0xCAD2800)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP95_OFFSET UNITYSDK_OFFSET(0xCAC8B50)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP96_OFFSET UNITYSDK_OFFSET(0xCAD4980)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP97_OFFSET UNITYSDK_OFFSET(0xCAE1B00)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP98_OFFSET UNITYSDK_OFFSET(0xCADCE80)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP99_OFFSET UNITYSDK_OFFSET(0xCAE43A0)
+#define XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP9_OFFSET UNITYSDK_OFFSET(0xCAE7FC0)
+#define XLUA_DELEGATEBRIDGE___IFIXBASEPROXY_GETDELEGATEBYTYPE_OFFSET UNITYSDK_OFFSET(0xCAD7160)
+
+namespace XLua
+{
+	inline static constexpr unsigned int DelegateBridge_TypeDefinitionIndex = 1655;
+
+	class DelegateBridge : public ::XLua::DelegateBridgeBase
+	{
+	public:
+		static ::Il2CppArray<::XLua::DelegateBridge*>** StaticGet_DelegateBridgeList()
+		{
+			return (::Il2CppArray<::XLua::DelegateBridge*>**)Il2CppClass::FromTypeDefinitionIndex(DelegateBridge_TypeDefinitionIndex)->GetStaticField(0xB8F0, 2);
+		}
+		static ::System::Boolean* StaticGet_Gen_Flag()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DelegateBridge_TypeDefinitionIndex)->GetStaticField(0x7B90, 1);
+		}
+
+		::System::Void _ctor(::System::Int32 A8640032082FB9FD, ::XLua::LuaEnv* FAC67A1FBBE8F2FA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::XLua::LuaEnv*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE__CTOR_OFFSET))(this, A8640032082FB9FD, FAC67A1FBBE8F2FA);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE__CCTOR_OFFSET))();
+		}
+
+		::System::Void __Gen_Delegate_Imp72(::Proto::ChangeHouseColorRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ChangeHouseColorRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP72_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp159(::Proto::SceneEntityEscapeRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneEntityEscapeRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP159_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp179(::UnityEngine::Quaternion E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP179_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::UnityEngine::RectOffset* __Gen_Delegate_Imp184()
+		{
+			return ((::UnityEngine::RectOffset*(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP184_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp73(::Proto::MitaiOrderPurchaseSavingRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::MitaiOrderPurchaseSavingRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP73_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp58(::F5AABF28CC7100FD E9FAFB340516CF72, ::A000C1D3B5C4BCF0 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::F5AABF28CC7100FD, ::A000C1D3B5C4BCF0))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP58_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Delegate* GetDelegateByType(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Delegate*(*)(::PVOID, ::System::Type*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE_GETDELEGATEBYTYPE_OFFSET))(this, F001312809ED3B48);
+		}
+
+		::System::Void __Gen_Delegate_Imp88(::Proto::DestroyItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::DestroyItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP88_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp112(::Proto::UseDestructibleHandheldItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UseDestructibleHandheldItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP112_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::UInt64 __Gen_Delegate_Imp172()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP172_OFFSET))(this);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp186(::UnityEngine::LogType E9FAFB340516CF72, ::System::Object* F21A17B177942AF7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::LogType, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP186_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp5(::System::Int32 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP5_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp70(::Proto::TryDepositMaterialRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryDepositMaterialRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP70_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp90(::Proto::TakePhotoRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TakePhotoRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP90_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp7(::System::Collections::Generic::List_1<::Proto::LucaHeartDecorateResult*>* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Proto::LucaHeartDecorateResult*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP7_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp125(::Proto::KickoutClientAuthorityFromGroupRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::KickoutClientAuthorityFromGroupRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP125_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp14(::System::Int32 E9FAFB340516CF72, ::miHoYo::HYG::ChildAngleFilter_ItemData* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::miHoYo::HYG::ChildAngleFilter_ItemData*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP14_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp63(::System::String* E9FAFB340516CF72, ::miHoYo::HYG::Input::ActionTriggerType F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::miHoYo::HYG::Input::ActionTriggerType))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP63_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp27(::miHoYo::HYG::Album::MomentPhoto* E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Album::MomentPhoto*, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP27_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp89(::Proto::HandleTaskItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HandleTaskItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP89_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp114(::Proto::UpdateRoomObjRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UpdateRoomObjRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP114_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp145(::Proto::MessageBoardAddMessageRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::MessageBoardAddMessageRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP145_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp0(::System::Boolean E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP0_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp40(::UnityEngine::Texture2D* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture2D*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP40_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp205(::miHoYo::HYG::Entities::Entity E9FAFB340516CF72, ::System::UInt32 F21A17B177942AF7, ::miHoYo::HYG::Entities::BuffRemoveReason E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::miHoYo::HYG::Entities::BuffRemoveReason))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP205_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp2(::UnityEngine::GameObject* E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP2_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp128(::Proto::FinishBeginPlayRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FinishBeginPlayRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP128_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Int32 __Gen_Delegate_Imp16()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP16_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp105(::Proto::SceneEscapeStuckRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneEscapeStuckRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP105_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp41(::ChatData_ChatTranslationResult* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ChatData_ChatTranslationResult*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP41_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp110(::Proto::NpcPlantCropRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcPlantCropRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP110_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp78(::Proto::CommitPlayerHomeScoreRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CommitPlayerHomeScoreRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP78_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp161(::UnityEngine::EventSystems::BaseEventData* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::BaseEventData*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP161_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp92(::Proto::TVShopBuyGoodsRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TVShopBuyGoodsRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP92_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp32(::Proto::PhotoUnlikeRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PhotoUnlikeRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP32_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp49(::Proto::NpcDiaryUnlockSpecialRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcDiaryUnlockSpecialRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP49_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp95(::System::Boolean E9FAFB340516CF72, ::System::UInt32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::UInt32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP95_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp150(::Proto::TrainGameJoinRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TrainGameJoinRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP150_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::UnityEngine::Rect __Gen_Delegate_Imp182()
+		{
+			return ((::UnityEngine::Rect(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP182_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp143(::Proto::SceneInteractiveActionRespondRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneInteractiveActionRespondRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP143_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp206(::System::String* E9FAFB340516CF72, ::System::String* F21A17B177942AF7, ::System::Boolean E61E9154D7DC1815)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP206_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp20(::System::Boolean E9FAFB340516CF72, ::System::String* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP20_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp129(::Proto::GetSceneAllUgcBlocksRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetSceneAllUgcBlocksRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP129_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp108(::Proto::SceneBuryItemToPitRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneBuryItemToPitRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP108_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp134(::Proto::CookFinishBatchRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CookFinishBatchRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP134_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp151(::Proto::TrainGameQuitRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TrainGameQuitRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP151_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp162(::UnityEngine::Vector2 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP162_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp163(::AFC22D5F1A6235AA* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::AFC22D5F1A6235AA*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP163_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp158(::Proto::SceneCreatureSpawnerCreatureEscapeRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneCreatureSpawnerCreatureEscapeRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP158_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp109(::Proto::NpcUseItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcUseItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP109_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp38(::System::Int32 E9FAFB340516CF72, ::System::UInt32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP38_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp6(::HotProto::ProtoAccessor* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::HotProto::ProtoAccessor*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP6_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp127(::Proto::ReleaseEntityLockRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ReleaseEntityLockRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP127_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp67(::miHoYo::HYG::MallData* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::MallData*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP67_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp46(::Google::Protobuf::IMessage* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::IMessage*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP46_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::UnityEngine::Vector4 __Gen_Delegate_Imp176()
+		{
+			return ((::UnityEngine::Vector4(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP176_OFFSET))(this);
+		}
+
+		::System::Reflection::Assembly* __Gen_Delegate_Imp188(::System::Reflection::AssemblyName* E9FAFB340516CF72)
+		{
+			return ((::System::Reflection::Assembly*(*)(::PVOID, ::System::Reflection::AssemblyName*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP188_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp47(::System::Int32 E9FAFB340516CF72, ::Proto::RewardItems* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Proto::RewardItems*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP47_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp77(::Proto::TryEvaluatePlayerHomeScoreRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryEvaluatePlayerHomeScoreRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP77_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp135(::Proto::FoodQuickBarSetRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FoodQuickBarSetRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP135_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp154(::Proto::PrizeWheelPlayerTakeRewardRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PrizeWheelPlayerTakeRewardRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP154_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp50(::Proto::NpcGrowthLevelUpRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcGrowthLevelUpRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP50_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp43(::ChatData_LiteTranslationBatchResult* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ChatData_LiteTranslationBatchResult*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP43_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp84(::Proto::TakeStellarBayStoryRewardRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TakeStellarBayStoryRewardRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP84_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp93(::Proto::FriendBestieAllMomentsRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FriendBestieAllMomentsRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP93_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp28(::miHoYo::HYG::Album::MomentPhoto* E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7, ::System::Int32 E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Album::MomentPhoto*, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP28_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp207(::System::Int32 E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7, ::System::Boolean E61E9154D7DC1815)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP207_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp193(::UnityEngine::SpriteRenderer* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::SpriteRenderer*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP193_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp168(::System::Double E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP168_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp25(::System::Boolean E9FAFB340516CF72, ::System::Collections::Generic::List_1<::System::String*>* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP25_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp45(::ClothPreview* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ClothPreview*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP45_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp3(::UnityEngine::Transform* E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP3_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp191(::UnityEngine::Transform* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP191_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Type* __Gen_Delegate_Imp189(::System::Reflection::Assembly* E9FAFB340516CF72, ::System::String* F21A17B177942AF7, ::System::Boolean E61E9154D7DC1815)
+		{
+			return ((::System::Type*(*)(::PVOID, ::System::Reflection::Assembly*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP189_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp211(::miHoYo::HYG::Entities::Entity E9FAFB340516CF72, ::UnityEngine::GameObject* F21A17B177942AF7, ::System::Boolean E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::UnityEngine::GameObject*, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP211_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp130(::Proto::AuthkeyRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AuthkeyRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP130_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp68(::System::Int32 E9FAFB340516CF72, ::UnityEngine::Texture2D* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Texture2D*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP68_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp59(::System::Boolean E9FAFB340516CF72, ::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::GoodsItemData*>* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::GoodsItemData*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP59_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp146(::Proto::BazzarDailyRewardTakeRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::BazzarDailyRewardTakeRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP146_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp204(::miHoYo::HYG::Entities::Entity E9FAFB340516CF72, ::System::UInt32 F21A17B177942AF7, ::miHoYo::HYG::Entities::Entity E61E9154D7DC1815, ::System::Int32 F0E177F4603B454D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::miHoYo::HYG::Entities::Entity, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP204_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, F0E177F4603B454D);
+		}
+
+		::System::Void __Gen_Delegate_Imp155(::Proto::SocialPlayerSetRecommendUidVisitRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SocialPlayerSetRecommendUidVisitRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP155_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp19(::System::Single E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP19_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp39(::miHoYo::HYG::Audio::AudioManager_TtsSessionInfo E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Audio::AudioManager_TtsSessionInfo))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP39_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Double __Gen_Delegate_Imp167()
+		{
+			return ((::System::Double(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP167_OFFSET))(this);
+		}
+
+		::UnityEngine::Color __Gen_Delegate_Imp180()
+		{
+			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP180_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp80(::Proto::FetchNewBlueprintRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FetchNewBlueprintRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP80_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp55(::System::UInt32 E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP55_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp30(::System::UInt64 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP30_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp119(::Proto::ApplyClientAuthorityRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ApplyClientAuthorityRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP119_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp133(::Proto::FoodItemRotRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FoodItemRotRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP133_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp94(::Proto::NpcSetStellarSeaStatusRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcSetStellarSeaStatusRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP94_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp83(::FEFC8D2404F0C74A_F118DC0E37277A53* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::FEFC8D2404F0C74A_F118DC0E37277A53*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP83_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp101(::Proto::FireworkDestroyRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FireworkDestroyRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP101_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp54(::System::UInt32 E9FAFB340516CF72, ::System::UInt64 F21A17B177942AF7, ::System::Int32 E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP54_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp140(::Proto::TakeTutorialGroupRewardRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TakeTutorialGroupRewardRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP140_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp44(::ChatData_LiteTranslationResult* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ChatData_LiteTranslationResult*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP44_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp61(::System::Boolean E9FAFB340516CF72, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::Proto::CurioShopGoodsData*>* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::Proto::CurioShopGoodsData*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP61_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp164(::Proto::GMCmdRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GMCmdRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP164_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp117(::Proto::SceneBackEcologyDropPosNotify* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneBackEcologyDropPosNotify*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP117_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp69(::Proto::TryPlaceMiTaiOrderRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TryPlaceMiTaiOrderRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP69_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp192(::DG::Tweening::DOTweenPath* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::DG::Tweening::DOTweenPath*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP192_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp66(::System::String* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP66_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp96(::System::Int32 E9FAFB340516CF72, ::Il2CppArray<::System::String*>* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP96_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp122(::Proto::UnLockClientAuthorityByReasonRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UnLockClientAuthorityByReasonRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP122_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp195(::UnityEngine::Material* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP195_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp104(::Proto::SetToolSkinRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SetToolSkinRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP104_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp157(::Proto::NpcAffairSubmitItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcAffairSubmitItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP157_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp87(::miHoYo::HYG::SharedPrefabData* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::SharedPrefabData*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP87_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp124(::Proto::ApplyClientAuthorityToGroupRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ApplyClientAuthorityToGroupRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP124_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp208(::System::Int32 E9FAFB340516CF72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP208_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp65(::miHoYo::HYG::DataSharing::ConfigVarContext* E9FAFB340516CF72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::DataSharing::ConfigVarContext*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP65_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp153(::Proto::ActivityGadgetChangeStateRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ActivityGadgetChangeStateRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP153_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp210(::System::Boolean E9FAFB340516CF72, ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::UnityEngine::Texture2D*>* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::UnityEngine::Texture2D*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP210_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp200(::System::Object* E9FAFB340516CF72, ::System::Object* F21A17B177942AF7, ::System::Object* E61E9154D7DC1815, ::System::Object* F0E177F4603B454D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP200_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, F0E177F4603B454D);
+		}
+
+		::System::Void __Gen_Delegate_Imp107(::Proto::QuerySceneBriefDataRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::QuerySceneBriefDataRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP107_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp181(::UnityEngine::Color E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP181_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Delegate* __iFixBaseProxy_GetDelegateByType(::System::Type* BB578268137759BE)
+		{
+			return ((::System::Delegate*(*)(::PVOID, ::System::Type*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___IFIXBASEPROXY_GETDELEGATEBYTYPE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __Gen_Delegate_Imp10(::Proto::OpenStateType E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::OpenStateType, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP10_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp141(::Proto::SceneInteractiveActionStartRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneInteractiveActionStartRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP141_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp137(::Proto::CookAccelerateEndRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CookAccelerateEndRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP137_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp139(::Proto::CookRecipeCollectRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CookRecipeCollectRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP139_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::String* __Gen_Delegate_Imp13()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP13_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp136(::Proto::CookAccelerateStartRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CookAccelerateStartRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP136_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::IntPtr GetStateForCall()
+		{
+			return ((::System::IntPtr(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE_GETSTATEFORCALL_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp4(::System::Int32 E9FAFB340516CF72, ::miHoYo::HYG::Input::UINavigation* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::miHoYo::HYG::Input::UINavigation*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP4_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp57(::miHoYo::HYG::GameplayAbilities::GameplayAbilityHandle E9FAFB340516CF72, ::miHoYo::HYG::GameplayAbilities::GameplayAbilityDeactivationReason F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayAbilities::GameplayAbilityHandle, ::miHoYo::HYG::GameplayAbilities::GameplayAbilityDeactivationReason))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP57_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp23(::System::Int32 E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7, ::System::String* E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP23_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp36(::miHoYo::HYG::Audio::DubbingAsset* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Audio::DubbingAsset*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP36_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp120(::Proto::LockClientAuthorityRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::LockClientAuthorityRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP120_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp152(::Proto::TrainGameDismissRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TrainGameDismissRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP152_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp103(::Proto::FireworkShowDestroyRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FireworkShowDestroyRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP103_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp42(::ChatData_TextTranslationResult* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::ChatData_TextTranslationResult*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP42_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp85(::Proto::NpcIncreaseFavorRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcIncreaseFavorRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP85_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp56(::System::UInt32 E9FAFB340516CF72, ::miHoYo::HYG::Entities::BuffRemoveReason F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::Entities::BuffRemoveReason))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP56_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp24(::System::Int32 E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP24_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp31(::Proto::PhotoLikeRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PhotoLikeRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP31_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp202(::System::Int32 E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7, ::System::Single E61E9154D7DC1815, ::System::String* F0E177F4603B454D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Single, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP202_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, F0E177F4603B454D);
+		}
+
+		::System::Void __Gen_Delegate_Imp197(::UnityEngine::Transform* E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7, ::System::Int32 E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP197_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp201(::System::Object* E9FAFB340516CF72, ::System::Object* F21A17B177942AF7, ::System::Object* E61E9154D7DC1815, ::System::Object* F0E177F4603B454D, ::System::Object* EB1F30490358609D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Object*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP201_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, F0E177F4603B454D, EB1F30490358609D);
+		}
+
+		::System::Void __Gen_Delegate_Imp212(::System::UInt64 E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7, ::System::String* E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP212_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp100(::Proto::GadgetInteractRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GadgetInteractRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP100_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp156(::Proto::NpcOpenSpecialActivityRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcOpenSpecialActivityRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP156_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp144(::Proto::CooperationActionRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CooperationActionRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP144_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp102(::Proto::FireworkShowCreateRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FireworkShowCreateRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP102_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Single __Gen_Delegate_Imp198(::System::Int32 E9FAFB340516CF72)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP198_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp115(::Proto::PickUpEntityRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PickUpEntityRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP115_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::UnityEngine::Quaternion __Gen_Delegate_Imp178()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP178_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp131(::Proto::PurchaseSouvenirRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PurchaseSouvenirRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP131_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp79(::Proto::StoreNewBlueprintRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::StoreNewBlueprintRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP79_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp11(::System::UInt32 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP11_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp98(::HotProto::IHotProtoFacade* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::HotProto::IHotProtoFacade*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP98_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::UInt32 __Gen_Delegate_Imp169()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP169_OFFSET))(this);
+		}
+
+		::System::Void PCall(::System::IntPtr BD49DF749F26F80C, ::System::Int32 AA5B9F16F1B29463, ::System::Int32 ADE4F24D09E462FB, ::System::Int32 ABE6F9EDE8A5F657)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE_PCALL_OFFSET))(this, BD49DF749F26F80C, AA5B9F16F1B29463, ADE4F24D09E462FB, ABE6F9EDE8A5F657);
+		}
+
+		::UnityEngine::Vector2 __Gen_Delegate_Imp173()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP173_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp199(::System::Object* E9FAFB340516CF72, ::System::Object* F21A17B177942AF7, ::System::Object* E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP199_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp148(::Proto::GetJellyItemDataRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::GetJellyItemDataRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP148_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::UnityEngine::Vector3 __Gen_Delegate_Imp174()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP174_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp26(::System::Boolean E9FAFB340516CF72, ::System::String* F21A17B177942AF7, ::System::String* E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP26_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp194(::UnityEngine::Sprite* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Sprite*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP194_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp149(::Proto::TrainGameStartRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TrainGameStartRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP149_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp35(::System::Boolean E9FAFB340516CF72, ::F2586C3CF3F4196E* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::F2586C3CF3F4196E*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP35_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp21(::System::Boolean E9FAFB340516CF72, ::miHoYo::HYG::Album::AlbumPhoto* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::miHoYo::HYG::Album::AlbumPhoto*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP21_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp75(::Proto::CommitMitaiDecorationOrderRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CommitMitaiDecorationOrderRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP75_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Single __Gen_Delegate_Imp18()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP18_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp64(::System::Boolean E9FAFB340516CF72, ::System::Int32 F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP64_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp51(::Proto::Condition* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::Condition*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP51_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp183(::UnityEngine::Rect E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rect))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP183_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp74(::Proto::PlaceMitaiDecorationOrderRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::PlaceMitaiDecorationOrderRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP74_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp160(::Proto::CatchInsectRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CatchInsectRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP160_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp15(::Il2CppArray<::System::String*>* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP15_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp171(::System::Int64 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP171_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp48(::Proto::MainSceneCompanionStarRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::MainSceneCompanionStarRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP48_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp118(::Proto::MapPlayAttackRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::MapPlayAttackRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP118_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp37(::miHoYo::HYG::Audio::EventAsset* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Audio::EventAsset*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP37_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp17()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP17_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp121(::Proto::UnLockClientAuthorityRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UnLockClientAuthorityRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP121_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp22(::miHoYo::HYG::Album::FavoriteErrorCode E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Album::FavoriteErrorCode, ::System::Boolean))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP22_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp60(::System::Int32 E9FAFB340516CF72, ::System::String* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP60_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp97(::miHoYo::HYG::Scripts::Config::ModelPreviewConfig_LoadRecord E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Scripts::Config::ModelPreviewConfig_LoadRecord))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP97_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void Action_2()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE_ACTION_2_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp190(::System::String* E9FAFB340516CF72, ::System::Boolean F21A17B177942AF7, ::System::Double E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean, ::System::Double))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP190_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp177(::UnityEngine::Vector4 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP177_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Boolean __Gen_Delegate_Imp166(::System::UInt64 E9FAFB340516CF72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP166_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp1(::UnityEngine::GameObject* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP1_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp91(::Proto::TakeBazzarStartupRewardRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::TakeBazzarStartupRewardRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP91_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp113(::Proto::AppearanceBatchEquipRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AppearanceBatchEquipRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP113_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp187(::DG::Tweening::DOTweenAnimation* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::DG::Tweening::DOTweenAnimation*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP187_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp62(::System::Int32 E9FAFB340516CF72, ::Proto::CurioShopGoodsData* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Proto::CurioShopGoodsData*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP62_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp142(::Proto::SceneInteractiveActionStopRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneInteractiveActionStopRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP142_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp106(::Proto::SceneDigPitRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneDigPitRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP106_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp132(::Proto::SceneEntityHoldMoveRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneEntityHoldMoveRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP132_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Int64 __Gen_Delegate_Imp170()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP170_OFFSET))(this);
+		}
+
+		::System::Void __Gen_Delegate_Imp99(::Proto::SceneLoadingDoneRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneLoadingDoneRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP99_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp53(::A2EC2EB0B7D7C2F8* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::A2EC2EB0B7D7C2F8*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP53_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp12(::System::Object* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP12_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp29(::System::Boolean E9FAFB340516CF72, ::System::String* F21A17B177942AF7, ::System::Int64 E61E9154D7DC1815)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::String*, ::System::Int64))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP29_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815);
+		}
+
+		::System::Void __Gen_Delegate_Imp116(::Proto::SceneBackEcologyTimeOutNotify* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneBackEcologyTimeOutNotify*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP116_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp196(::System::Single E9FAFB340516CF72, ::System::Single F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP196_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp175(::UnityEngine::Vector3 E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP175_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp138(::Proto::CookwareSwitchRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::CookwareSwitchRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP138_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp81(::Proto::RenameNewBlueprintRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::RenameNewBlueprintRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP81_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp147(::Proto::SendNpcGiftDoneRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SendNpcGiftDoneRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP147_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp34(::miHoYo::HYG::ATL::ATLEndInfo E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::ATL::ATLEndInfo))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP34_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp8(::Proto::LucaHeartLocation* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::LucaHeartLocation*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP8_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp123(::Proto::ApplyClientAuthorityByGroupRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ApplyClientAuthorityByGroupRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP123_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp86(::Proto::UseItemRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UseItemRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP86_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp203(::miHoYo::HYG::Entities::Entity E9FAFB340516CF72, ::System::UInt32 F21A17B177942AF7, ::System::Int32 E61E9154D7DC1815, ::System::Int32 F0E177F4603B454D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP203_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, F0E177F4603B454D);
+		}
+
+		::System::Void __Gen_Delegate_Imp126(::Proto::ApplyEntityLockRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ApplyEntityLockRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP126_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp33(::Proto::UploadGetParamRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::UploadGetParamRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP33_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp165(::Proto::NpcShopBuyRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcShopBuyRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP165_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp185(::UnityEngine::RectOffset* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::RectOffset*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP185_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp71(::Proto::ViewMiTaiOrderRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ViewMiTaiOrderRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP71_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp209(::System::Boolean E9FAFB340516CF72, ::miHoYo::HYG::Album::XhsPostPhoto* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::miHoYo::HYG::Album::XhsPostPhoto*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP209_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp9(::System::Object* E9FAFB340516CF72, ::System::Object* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP9_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp76(::Proto::SaveMitaiDecorationOrderReq* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SaveMitaiDecorationOrderReq*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP76_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp111(::Proto::HarvestPlantRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HarvestPlantRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP111_OFFSET))(this, E9FAFB340516CF72);
+		}
+
+		::System::Void __Gen_Delegate_Imp52(::HYGProtoTool::Condition::DetailCondition* E9FAFB340516CF72, ::Proto::Condition* F21A17B177942AF7)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*, ::Proto::Condition*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP52_OFFSET))(this, E9FAFB340516CF72, F21A17B177942AF7);
+		}
+
+		::System::Void __Gen_Delegate_Imp82(::Proto::DeleteNewBlueprintRsp* E9FAFB340516CF72)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::DeleteNewBlueprintRsp*))((::PBYTE)hIl2Cpp + XLUA_DELEGATEBRIDGE___GEN_DELEGATE_IMP82_OFFSET))(this, E9FAFB340516CF72);
+		}
+	};
+}

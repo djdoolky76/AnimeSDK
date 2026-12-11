@@ -1,0 +1,488 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class RectTransform; }
+namespace UnityEngine { class Transform; }
+
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDCHILDFROMPREFAB_OFFSET UNITYSDK_OFFSET(0x8A0A2D0)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESX_OFFSET UNITYSDK_OFFSET(0x8A0B2C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESY_OFFSET UNITYSDK_OFFSET(0x8A09640)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESZ_OFFSET UNITYSDK_OFFSET(0x8A0BE80)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A09D10)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A08E80)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A0B7B0)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEX_OFFSET UNITYSDK_OFFSET(0x8A09900)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEY_OFFSET UNITYSDK_OFFSET(0x8A07930)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEZ_OFFSET UNITYSDK_OFFSET(0x8A0A1C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A074D0)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A0AB30)
+#define UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A09470)
+#define UNITYENGINE_TRANSFORMEXTENSION_DESTROYCHILDREN_OFFSET UNITYSDK_OFFSET(0x8A06F40)
+#define UNITYENGINE_TRANSFORMEXTENSION_FINDALLCHILDRENCONTAINSNAME_OFFSET UNITYSDK_OFFSET(0x8A07BD0)
+#define UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDCONTAINSNAME_OFFSET UNITYSDK_OFFSET(0x8A087F0)
+#define UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDREN_OFFSET UNITYSDK_OFFSET(0x8A0B8C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDWITHNAME_OFFSET UNITYSDK_OFFSET(0x8A07FB0)
+#define UNITYENGINE_TRANSFORMEXTENSION_FINDCHILD_OFFSET UNITYSDK_OFFSET(0x8A0BA10)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELYINTERNAL_OFFSET UNITYSDK_OFFSET(0x8A0B020)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELY_1_OFFSET UNITYSDK_OFFSET(0x8A0C430)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELY_OFFSET UNITYSDK_OFFSET(0x8A0AF40)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETFIRSTCHILD_OFFSET UNITYSDK_OFFSET(0x8A0CD30)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETLASTCHILD_OFFSET UNITYSDK_OFFSET(0x8A08250)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESX_OFFSET UNITYSDK_OFFSET(0x8A089C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESY_OFFSET UNITYSDK_OFFSET(0x8A09F70)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESZ_OFFSET UNITYSDK_OFFSET(0x8A090A0)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x8A0B1A0)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETPOSITION_OFFSET UNITYSDK_OFFSET(0x8A0C8F0)
+#define UNITYENGINE_TRANSFORMEXTENSION_GETRELATIVEPATH_OFFSET UNITYSDK_OFFSET(0x8A0A6B0)
+#define UNITYENGINE_TRANSFORMEXTENSION_HASDIRECTCHILD_OFFSET UNITYSDK_OFFSET(0x8A0C080)
+#define UNITYENGINE_TRANSFORMEXTENSION_RECURSIVEACTION_OFFSET UNITYSDK_OFFSET(0x8A0CC20)
+#define UNITYENGINE_TRANSFORMEXTENSION_RECURSIVECHILDCOUNT_OFFSET UNITYSDK_OFFSET(0x8A08310)
+#define UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALBFS_NOCALLBACKONPARENT_OFFSET UNITYSDK_OFFSET(0x8A072C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALBFS_OFFSET UNITYSDK_OFFSET(0x8A0D2A0)
+#define UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALDFS_OFFSET UNITYSDK_OFFSET(0x8A077C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x8A08B50)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETCHILDGRIDLAYOUTGROUPCELLSIZE_OFFSET UNITYSDK_OFFSET(0x8A0CFB0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLAYERWITHALLCHILDREN_OFFSET UNITYSDK_OFFSET(0x8A07DC0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLAYER_OFFSET UNITYSDK_OFFSET(0x8A075E0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESX_OFFSET UNITYSDK_OFFSET(0x8A0A420)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESY_OFFSET UNITYSDK_OFFSET(0x8A0AC50)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESZ_OFFSET UNITYSDK_OFFSET(0x8A08470)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLES_OFFSET UNITYSDK_OFFSET(0x8A09E20)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A0CA10)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A0BCA0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A08140)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x8A0BBA0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEX_OFFSET UNITYSDK_OFFSET(0x8A0C260)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEY_OFFSET UNITYSDK_OFFSET(0x8A0B5D0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEZ_OFFSET UNITYSDK_OFFSET(0x8A08CB0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALE_OFFSET UNITYSDK_OFFSET(0x8A0CB20)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPARENTANDRESETALL_OFFSET UNITYSDK_OFFSET(0x8A0D170)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPARENTANDRESET_OFFSET UNITYSDK_OFFSET(0x8A06E30)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A0CEA0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A0AE20)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A0B4C0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETPOSITION_OFFSET UNITYSDK_OFFSET(0x8A08FA0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONX_OFFSET UNITYSDK_OFFSET(0x8A0C580)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONY_OFFSET UNITYSDK_OFFSET(0x8A09A10)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONZ_OFFSET UNITYSDK_OFFSET(0x8A09230)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETROTATION_OFFSET UNITYSDK_OFFSET(0x8A08690)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTAX_OFFSET UNITYSDK_OFFSET(0x8A07A50)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTAY_OFFSET UNITYSDK_OFFSET(0x8A06CB0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTA_OFFSET UNITYSDK_OFFSET(0x89E3770)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESX_OFFSET UNITYSDK_OFFSET(0x8A0CDE0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESY_OFFSET UNITYSDK_OFFSET(0x8A09580)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESZ_OFFSET UNITYSDK_OFFSET(0x8A0BDC0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A09C50)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A08DC0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A0B6F0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEX_OFFSET UNITYSDK_OFFSET(0x8A0A5F0)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEY_OFFSET UNITYSDK_OFFSET(0x8A0C370)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEZ_OFFSET UNITYSDK_OFFSET(0x8A0A100)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONX_OFFSET UNITYSDK_OFFSET(0x8A09840)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONY_OFFSET UNITYSDK_OFFSET(0x8A0AA70)
+#define UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONZ_OFFSET UNITYSDK_OFFSET(0x8A0A9B0)
+#define UNITYENGINE_TRANSFORMEXTENSION_TRAVERSECHILDREN_OFFSET UNITYSDK_OFFSET(0x8A0C7C0)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int TransformExtension_TypeDefinitionIndex = 20160;
+
+	class TransformExtension : public ::System::Object
+	{
+	public:
+		static ::System::Void SetSizeDeltaY(::UnityEngine::Transform* A10143C709BB3C3D, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTAY_OFFSET))(A10143C709BB3C3D, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetParentAndReset(::UnityEngine::Transform* A10143C709BB3C3D, ::UnityEngine::Transform* EF161BAA3C9EB0E2)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPARENTANDRESET_OFFSET))(A10143C709BB3C3D, EF161BAA3C9EB0E2);
+		}
+
+		static ::System::Void SetSizeDelta(::UnityEngine::Transform* A10143C709BB3C3D, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTA_OFFSET))(A10143C709BB3C3D, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void DestroyChildren(::UnityEngine::Transform* A10143C709BB3C3D)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_DESTROYCHILDREN_OFFSET))(A10143C709BB3C3D);
+		}
+
+		static ::System::Void RecursiveTraversalBFS_NoCallbackOnParent(::UnityEngine::Transform* A8BA3DF72DCA74F3, ::System::Action_1<::UnityEngine::Transform*>* F6B29E8BA87E746F, ::System::Int32 A06CF4A603F88A5B)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Action_1<::UnityEngine::Transform*>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALBFS_NOCALLBACKONPARENT_OFFSET))(A8BA3DF72DCA74F3, F6B29E8BA87E746F, A06CF4A603F88A5B);
+		}
+
+		static ::System::Void AddPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::UnityEngine::GameObject* SetLayer(::UnityEngine::GameObject* BE688BEEBC74A929, ::System::Int32 B85D74BA09C7BCB4, ::System::Boolean A3A805D5D9718AF9)
+		{
+			return ((::UnityEngine::GameObject*(*)(::UnityEngine::GameObject*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLAYER_OFFSET))(BE688BEEBC74A929, B85D74BA09C7BCB4, A3A805D5D9718AF9);
+		}
+
+		static ::System::Void RecursiveTraversalDFS(::UnityEngine::Transform* A8BA3DF72DCA74F3, ::System::Action_1<::UnityEngine::Transform*>* F6B29E8BA87E746F, ::System::Int32 A06CF4A603F88A5B)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Action_1<::UnityEngine::Transform*>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALDFS_OFFSET))(A8BA3DF72DCA74F3, F6B29E8BA87E746F, A06CF4A603F88A5B);
+		}
+
+		static ::System::Void AddLocalScaleY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetSizeDeltaX(::UnityEngine::Transform* A10143C709BB3C3D, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETSIZEDELTAX_OFFSET))(A10143C709BB3C3D, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void FindAllChildrenContainsName(::UnityEngine::Transform* EF161BAA3C9EB0E2, ::System::String* E72BDBB74FF9E4A2, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>*& BAC84F7CC95263CF)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::String*, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>*&))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_FINDALLCHILDRENCONTAINSNAME_OFFSET))(EF161BAA3C9EB0E2, E72BDBB74FF9E4A2, BAC84F7CC95263CF);
+		}
+
+		static ::UnityEngine::GameObject* SetLayerWithAllChildren(::UnityEngine::GameObject* BE688BEEBC74A929, ::System::Int32 B85D74BA09C7BCB4)
+		{
+			return ((::UnityEngine::GameObject*(*)(::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLAYERWITHALLCHILDREN_OFFSET))(BE688BEEBC74A929, B85D74BA09C7BCB4);
+		}
+
+		static ::UnityEngine::Transform* FindChildWithName(::UnityEngine::Transform* A10143C709BB3C3D, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::UnityEngine::Transform*(*)(::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDWITHNAME_OFFSET))(A10143C709BB3C3D, E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void SetLocalPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::UnityEngine::Transform* GetLastChild(::UnityEngine::Transform* A10143C709BB3C3D)
+		{
+			return ((::UnityEngine::Transform*(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETLASTCHILD_OFFSET))(A10143C709BB3C3D);
+		}
+
+		static ::System::Int32 RecursiveChildCount(::UnityEngine::Transform* A8BA3DF72DCA74F3)
+		{
+			return ((::System::Int32(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_RECURSIVECHILDCOUNT_OFFSET))(A8BA3DF72DCA74F3);
+		}
+
+		static ::System::Void SetLocalEulerAnglesZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SetRotation(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETROTATION_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::UnityEngine::Transform* FindChildContainsName(::UnityEngine::Transform* A10143C709BB3C3D, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::UnityEngine::Transform*(*)(::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDCONTAINSNAME_OFFSET))(A10143C709BB3C3D, E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Single GetLocalEulerAnglesX(::UnityEngine::Transform* FC109E6EB61D841E)
+		{
+			return ((::System::Single(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESX_OFFSET))(FC109E6EB61D841E);
+		}
+
+		static ::System::Void SetActive(::UnityEngine::Transform* A10143C709BB3C3D, ::System::Boolean E6B76E4E056B1DF3)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETACTIVE_OFFSET))(A10143C709BB3C3D, E6B76E4E056B1DF3);
+		}
+
+		static ::System::Void SetLocalScaleZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SubLocalPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetPosition(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPOSITION_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Single GetLocalEulerAnglesZ(::UnityEngine::Transform* FC109E6EB61D841E)
+		{
+			return ((::System::Single(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESZ_OFFSET))(FC109E6EB61D841E);
+		}
+
+		static ::System::Void SetRotationZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void AddPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SubLocalEulerAnglesY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SubPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void AddLocalScaleX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SetRotationY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SubLocalPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SetLocalEulerAngles(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLES_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Single GetLocalEulerAnglesY(::UnityEngine::Transform* FC109E6EB61D841E)
+		{
+			return ((::System::Single(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETLOCALEULERANGLESY_OFFSET))(FC109E6EB61D841E);
+		}
+
+		static ::System::Void SubLocalScaleZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::UnityEngine::Transform* AddChildFromPrefab(::UnityEngine::Transform* A10143C709BB3C3D, ::UnityEngine::Transform* BBC8FC5B6B92A012, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::UnityEngine::Transform*(*)(::UnityEngine::Transform*, ::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDCHILDFROMPREFAB_OFFSET))(A10143C709BB3C3D, BBC8FC5B6B92A012, E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Void SetLocalEulerAnglesX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SubLocalScaleX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void AddLocalPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::String* GetRelativePath(::UnityEngine::Transform* A10143C709BB3C3D, ::UnityEngine::Transform* B0B56D58FBEBA5F7)
+		{
+			return ((::System::String*(*)(::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETRELATIVEPATH_OFFSET))(A10143C709BB3C3D, B0B56D58FBEBA5F7);
+		}
+
+		static ::System::Void SubPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SubPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetLocalEulerAnglesY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALEULERANGLESY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void GetAllChildrenRecursively(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>* FF0C6293D7C8C502)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELY_OFFSET))(FC109E6EB61D841E, FF0C6293D7C8C502);
+		}
+
+		static ::System::Void GetAllChildrenRecursivelyInternal(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>* FF0C6293D7C8C502)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELYINTERNAL_OFFSET))(FC109E6EB61D841E, FF0C6293D7C8C502);
+		}
+
+		static ::System::Void GetLocalPosition(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single& EFF1A49B2A0B062F, ::System::Single& B2FA2A8D8BA6CCE4, ::System::Single& AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single&, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETLOCALPOSITION_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Void AddLocalEulerAnglesX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SetPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SetLocalScaleY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SubLocalPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Transform*>* FindChildren(::UnityEngine::Transform* A10143C709BB3C3D)
+		{
+			return ((::System::Collections::Generic::List_1<::UnityEngine::Transform*>*(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_FINDCHILDREN_OFFSET))(A10143C709BB3C3D);
+		}
+
+		static ::System::Void SetLocalPosition(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITION_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Void SetLocalPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SubLocalEulerAnglesZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Boolean HasDirectChild(::UnityEngine::Transform* EF161BAA3C9EB0E2, ::UnityEngine::Transform* E2CEC2A6690E15E9)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_HASDIRECTCHILD_OFFSET))(EF161BAA3C9EB0E2, E2CEC2A6690E15E9);
+		}
+
+		static ::System::Void SetLocalScaleX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALEX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void AddLocalPositionZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void AddLocalPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SubLocalScaleY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALSCALEY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Transform*>* GetAllChildrenRecursively_1(::UnityEngine::Transform* FC109E6EB61D841E)
+		{
+			return ((::System::Collections::Generic::List_1<::UnityEngine::Transform*>*(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETALLCHILDRENRECURSIVELY_1_OFFSET))(FC109E6EB61D841E);
+		}
+
+		static ::System::Void SetRotationX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETROTATIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void TraverseChildren(::UnityEngine::Transform* A8BA3DF72DCA74F3, ::System::Action_1<::UnityEngine::Transform*>* B3D271288425E9AB, ::System::Boolean E5F20257817FE16C)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Action_1<::UnityEngine::Transform*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_TRAVERSECHILDREN_OFFSET))(A8BA3DF72DCA74F3, B3D271288425E9AB, E5F20257817FE16C);
+		}
+
+		static ::System::Void GetPosition(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single& EFF1A49B2A0B062F, ::System::Single& B2FA2A8D8BA6CCE4, ::System::Single& AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single&, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETPOSITION_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Void AddPositionY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDPOSITIONY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::System::Void SetLocalPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void AddLocalEulerAnglesZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SetLocalScale(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F, ::System::Single B2FA2A8D8BA6CCE4, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETLOCALSCALE_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4, AD411FDC6890B367);
+		}
+
+		static ::System::Void RecursiveAction(::UnityEngine::Transform* BC540AF61DCC47B7, ::System::Action_1<::UnityEngine::Transform*>* B68FE63E3C4511BA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Action_1<::UnityEngine::Transform*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_RECURSIVEACTION_OFFSET))(BC540AF61DCC47B7, B68FE63E3C4511BA);
+		}
+
+		static ::System::Void AddLocalEulerAnglesY(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALEULERANGLESY_OFFSET))(FC109E6EB61D841E, B2FA2A8D8BA6CCE4);
+		}
+
+		static ::UnityEngine::Transform* GetFirstChild(::UnityEngine::Transform* A10143C709BB3C3D)
+		{
+			return ((::UnityEngine::Transform*(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_GETFIRSTCHILD_OFFSET))(A10143C709BB3C3D);
+		}
+
+		static ::System::Void FindChild(::UnityEngine::Transform* BF6A57FA4811FF3F, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>* E35136D3F9C59332)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Collections::Generic::List_1<::UnityEngine::Transform*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_FINDCHILD_OFFSET))(BF6A57FA4811FF3F, E35136D3F9C59332);
+		}
+
+		static ::System::Void SubLocalEulerAnglesX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SUBLOCALEULERANGLESX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void SetPositionX(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single EFF1A49B2A0B062F)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPOSITIONX_OFFSET))(FC109E6EB61D841E, EFF1A49B2A0B062F);
+		}
+
+		static ::System::Void AddLocalScaleZ(::UnityEngine::Transform* FC109E6EB61D841E, ::System::Single AD411FDC6890B367)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_ADDLOCALSCALEZ_OFFSET))(FC109E6EB61D841E, AD411FDC6890B367);
+		}
+
+		static ::System::Void SetChildGridLayoutGroupCellSize(::UnityEngine::RectTransform* A8BA3DF72DCA74F3)
+		{
+			return ((::System::Void(*)(::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETCHILDGRIDLAYOUTGROUPCELLSIZE_OFFSET))(A8BA3DF72DCA74F3);
+		}
+
+		static ::System::Void SetParentAndResetAll(::UnityEngine::Transform* A10143C709BB3C3D, ::UnityEngine::Transform* EF161BAA3C9EB0E2)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_SETPARENTANDRESETALL_OFFSET))(A10143C709BB3C3D, EF161BAA3C9EB0E2);
+		}
+
+		static ::System::Void RecursiveTraversalBFS(::UnityEngine::Transform* A8BA3DF72DCA74F3, ::System::Action_1<::UnityEngine::Transform*>* F6B29E8BA87E746F, ::System::Int32 A06CF4A603F88A5B)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Action_1<::UnityEngine::Transform*>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_TRANSFORMEXTENSION_RECURSIVETRAVERSALBFS_OFFSET))(A8BA3DF72DCA74F3, F6B29E8BA87E746F, A06CF4A603F88A5B);
+		}
+	};
+}

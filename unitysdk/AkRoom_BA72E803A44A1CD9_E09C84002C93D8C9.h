@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AkRoom;
+
+#define AKROOM_BA72E803A44A1CD9_E09C84002C93D8C9_F7BBB46156606624_OFFSET UNITYSDK_OFFSET(0x617AC90)
+#define AKROOM_BA72E803A44A1CD9_E09C84002C93D8C9__CTOR_OFFSET UNITYSDK_OFFSET(0x617AC80)
+
+inline static constexpr unsigned int AkRoom_BA72E803A44A1CD9_E09C84002C93D8C9_TypeDefinitionIndex = 60214;
+
+class AkRoom_BA72E803A44A1CD9_E09C84002C93D8C9 : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKROOM_BA72E803A44A1CD9_E09C84002C93D8C9__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 F7BBB46156606624(::AkRoom* BF834F5665C88EA2, ::AkRoom* E127E220E7FA5ED0)
+	{
+		return ((::System::Int32(*)(::PVOID, ::AkRoom*, ::AkRoom*))((::PBYTE)hIl2Cpp + AKROOM_BA72E803A44A1CD9_E09C84002C93D8C9_F7BBB46156606624_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+	}
+};

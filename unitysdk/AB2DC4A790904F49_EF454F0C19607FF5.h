@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A0D0E6602D90BD4E_FB9D01B7E13D119C.h"
+#include "unitysdk/System/Object.h"
+
+class AB2DC4A790904F49;
+namespace Proto { class QuerySceneBriefDataRsp; }
+
+#define AB2DC4A790904F49_EF454F0C19607FF5_F7E8094EEEEC4F48_OFFSET UNITYSDK_OFFSET(0xC7A80C0)
+#define AB2DC4A790904F49_EF454F0C19607FF5__CTOR_OFFSET UNITYSDK_OFFSET(0xC7A8010)
+
+inline static constexpr unsigned int AB2DC4A790904F49_EF454F0C19607FF5_TypeDefinitionIndex = 14262;
+
+class AB2DC4A790904F49_EF454F0C19607FF5 : public ::System::Object
+{
+public:
+	::AB2DC4A790904F49* BC616BB28EA26010; // 0x10
+	::A0D0E6602D90BD4E_FB9D01B7E13D119C B689296A1EA608B3; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AB2DC4A790904F49_EF454F0C19607FF5__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F7E8094EEEEC4F48(::Proto::QuerySceneBriefDataRsp* B211F7802949BF11)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::QuerySceneBriefDataRsp*))((::PBYTE)hIl2Cpp + AB2DC4A790904F49_EF454F0C19607FF5_F7E8094EEEEC4F48_OFFSET))(this, B211F7802949BF11);
+	}
+};

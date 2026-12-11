@@ -1,0 +1,269 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AkFloorPlane.h"
+#include "unitysdk/System/Object.h"
+
+class AkOutputSettings;
+namespace System { class String; }
+
+#define AKINITSETTINGS_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x613B900)
+#define AKINITSETTINGS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x613B930)
+#define AKINITSETTINGS_FINALIZE_OFFSET UNITYSDK_OFFSET(0x613C040)
+#define AKINITSETTINGS_GETCPTR_OFFSET UNITYSDK_OFFSET(0x613C4A0)
+#define AKINITSETTINGS_GET_BDEBUGOUTOFRANGECHECKENABLED_OFFSET UNITYSDK_OFFSET(0x613B750)
+#define AKINITSETTINGS_GET_BENABLEGAMESYNCPREPARATION_OFFSET UNITYSDK_OFFSET(0x613C0C0)
+#define AKINITSETTINGS_GET_BOFFLINERENDERING_OFFSET UNITYSDK_OFFSET(0x613B490)
+#define AKINITSETTINGS_GET_BUSELENGINETHREAD_OFFSET UNITYSDK_OFFSET(0x613B7D0)
+#define AKINITSETTINGS_GET_BUSESOUNDBANKMGRTHREAD_OFFSET UNITYSDK_OFFSET(0x613BE30)
+#define AKINITSETTINGS_GET_EFLOORPLANE_OFFSET UNITYSDK_OFFSET(0x613B380)
+#define AKINITSETTINGS_GET_FDEBUGOUTOFRANGELIMIT_OFFSET UNITYSDK_OFFSET(0x613C230)
+#define AKINITSETTINGS_GET_FGAMEUNITSTOMETERS_OFFSET UNITYSDK_OFFSET(0x613BDC0)
+#define AKINITSETTINGS_GET_SETTINGSMAINOUTPUT_OFFSET UNITYSDK_OFFSET(0x613BEB0)
+#define AKINITSETTINGS_GET_SZPLUGINDLLPATH_OFFSET UNITYSDK_OFFSET(0x613B600)
+#define AKINITSETTINGS_GET_UBANKREADBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x613BC50)
+#define AKINITSETTINGS_GET_UCOMMANDQUEUESIZE_OFFSET UNITYSDK_OFFSET(0x613BB60)
+#define AKINITSETTINGS_GET_UCONTINUOUSPLAYBACKLOOKAHEAD_OFFSET UNITYSDK_OFFSET(0x613B850)
+#define AKINITSETTINGS_GET_UCPUMONITORQUEUEMAXSIZE_OFFSET UNITYSDK_OFFSET(0x613B510)
+#define AKINITSETTINGS_GET_UMAXHARDWARETIMEOUTMS_OFFSET UNITYSDK_OFFSET(0x613BFD0)
+#define AKINITSETTINGS_GET_UMAXNUMPATHS_OFFSET UNITYSDK_OFFSET(0x613C140)
+#define AKINITSETTINGS_GET_UMONITORQUEUEPOOLSIZE_OFFSET UNITYSDK_OFFSET(0x613BA80)
+#define AKINITSETTINGS_GET_UNUMSAMPLESPERFRAME_OFFSET UNITYSDK_OFFSET(0x613BAF0)
+#define AKINITSETTINGS_SETCPTR_OFFSET UNITYSDK_OFFSET(0x613B8C0)
+#define AKINITSETTINGS_SET_BDEBUGOUTOFRANGECHECKENABLED_OFFSET UNITYSDK_OFFSET(0x6109C20)
+#define AKINITSETTINGS_SET_BENABLEGAMESYNCPREPARATION_OFFSET UNITYSDK_OFFSET(0x6109A20)
+#define AKINITSETTINGS_SET_BOFFLINERENDERING_OFFSET UNITYSDK_OFFSET(0x613C320)
+#define AKINITSETTINGS_SET_BUSELENGINETHREAD_OFFSET UNITYSDK_OFFSET(0x613BCC0)
+#define AKINITSETTINGS_SET_BUSESOUNDBANKMGRTHREAD_OFFSET UNITYSDK_OFFSET(0x613C3A0)
+#define AKINITSETTINGS_SET_EFLOORPLANE_OFFSET UNITYSDK_OFFSET(0x613BBD0)
+#define AKINITSETTINGS_SET_FDEBUGOUTOFRANGELIMIT_OFFSET UNITYSDK_OFFSET(0x6109CA0)
+#define AKINITSETTINGS_SET_FGAMEUNITSTOMETERS_OFFSET UNITYSDK_OFFSET(0x613B580)
+#define AKINITSETTINGS_SET_SETTINGSMAINOUTPUT_OFFSET UNITYSDK_OFFSET(0x613B3F0)
+#define AKINITSETTINGS_SET_SZPLUGINDLLPATH_OFFSET UNITYSDK_OFFSET(0x613B6D0)
+#define AKINITSETTINGS_SET_UBANKREADBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x613C420)
+#define AKINITSETTINGS_SET_UCOMMANDQUEUESIZE_OFFSET UNITYSDK_OFFSET(0x613BD40)
+#define AKINITSETTINGS_SET_UCONTINUOUSPLAYBACKLOOKAHEAD_OFFSET UNITYSDK_OFFSET(0x6109AA0)
+#define AKINITSETTINGS_SET_UCPUMONITORQUEUEMAXSIZE_OFFSET UNITYSDK_OFFSET(0x613C2A0)
+#define AKINITSETTINGS_SET_UMAXHARDWARETIMEOUTMS_OFFSET UNITYSDK_OFFSET(0x6109BA0)
+#define AKINITSETTINGS_SET_UMAXNUMPATHS_OFFSET UNITYSDK_OFFSET(0x613C1B0)
+#define AKINITSETTINGS_SET_UMONITORQUEUEPOOLSIZE_OFFSET UNITYSDK_OFFSET(0x6109B20)
+#define AKINITSETTINGS_SET_UNUMSAMPLESPERFRAME_OFFSET UNITYSDK_OFFSET(0x613BF50)
+#define AKINITSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x613C0B0)
+
+inline static constexpr unsigned int AkInitSettings_TypeDefinitionIndex = 55872;
+
+class AkInitSettings : public ::System::Object
+{
+public:
+	::System::IntPtr swigCPtr; // 0x10
+	::System::Boolean swigCMemOwn; // 0x18
+
+	::System::Void _ctor(::System::IntPtr F338652CF3F6C758, ::System::Boolean BEB4C4BE4F0045D6)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS__CTOR_OFFSET))(this, F338652CF3F6C758, BEB4C4BE4F0045D6);
+	}
+
+	::System::Void set_uMonitorQueuePoolSize(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UMONITORQUEUEPOOLSIZE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::AkFloorPlane get_eFloorPlane()
+	{
+		return ((::AkFloorPlane(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_EFLOORPLANE_OFFSET))(this);
+	}
+
+	::System::Void set_settingsMainOutput(::AkOutputSettings* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkOutputSettings*))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_SETTINGSMAINOUTPUT_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_bOfflineRendering()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_BOFFLINERENDERING_OFFSET))(this);
+	}
+
+	::System::Void set_uMaxHardwareTimeoutMs(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UMAXHARDWARETIMEOUTMS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::UInt32 get_uCpuMonitorQueueMaxSize()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UCPUMONITORQUEUEMAXSIZE_OFFSET))(this);
+	}
+
+	::System::Void set_fGameUnitsToMeters(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_FGAMEUNITSTOMETERS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::String* get_szPluginDLLPath()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_SZPLUGINDLLPATH_OFFSET))(this);
+	}
+
+	::System::Void set_szPluginDLLPath(::System::String* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_SZPLUGINDLLPATH_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_bDebugOutOfRangeCheckEnabled()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_BDEBUGOUTOFRANGECHECKENABLED_OFFSET))(this);
+	}
+
+	::System::Boolean get_bUseLEngineThread()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_BUSELENGINETHREAD_OFFSET))(this);
+	}
+
+	::System::UInt32 get_uContinuousPlaybackLookAhead()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UCONTINUOUSPLAYBACKLOOKAHEAD_OFFSET))(this);
+	}
+
+	::System::Void setCPtr(::System::IntPtr F338652CF3F6C758)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SETCPTR_OFFSET))(this, F338652CF3F6C758);
+	}
+
+	::System::Void Dispose(::System::Boolean F11C664A89D48698)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_DISPOSE_OFFSET))(this, F11C664A89D48698);
+	}
+
+	::System::UInt32 get_uMonitorQueuePoolSize()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UMONITORQUEUEPOOLSIZE_OFFSET))(this);
+	}
+
+	::System::UInt32 get_uNumSamplesPerFrame()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UNUMSAMPLESPERFRAME_OFFSET))(this);
+	}
+
+	::System::UInt32 get_uCommandQueueSize()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UCOMMANDQUEUESIZE_OFFSET))(this);
+	}
+
+	::System::Void set_eFloorPlane(::AkFloorPlane E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkFloorPlane))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_EFLOORPLANE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::UInt32 get_uBankReadBufferSize()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UBANKREADBUFFERSIZE_OFFSET))(this);
+	}
+
+	::System::Void set_bUseLEngineThread(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_BUSELENGINETHREAD_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_uCommandQueueSize(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UCOMMANDQUEUESIZE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_uContinuousPlaybackLookAhead(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UCONTINUOUSPLAYBACKLOOKAHEAD_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_fGameUnitsToMeters()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_FGAMEUNITSTOMETERS_OFFSET))(this);
+	}
+
+	::System::Boolean get_bUseSoundBankMgrThread()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_BUSESOUNDBANKMGRTHREAD_OFFSET))(this);
+	}
+
+	::AkOutputSettings* get_settingsMainOutput()
+	{
+		return ((::AkOutputSettings*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_SETTINGSMAINOUTPUT_OFFSET))(this);
+	}
+
+	::System::Void set_uNumSamplesPerFrame(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UNUMSAMPLESPERFRAME_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::UInt32 get_uMaxHardwareTimeoutMs()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UMAXHARDWARETIMEOUTMS_OFFSET))(this);
+	}
+
+	::System::Void Finalize()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_FINALIZE_OFFSET))(this);
+	}
+
+	::System::Boolean get_bEnableGameSyncPreparation()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_BENABLEGAMESYNCPREPARATION_OFFSET))(this);
+	}
+
+	::System::UInt32 get_uMaxNumPaths()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_UMAXNUMPATHS_OFFSET))(this);
+	}
+
+	::System::Void set_bDebugOutOfRangeCheckEnabled(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_BDEBUGOUTOFRANGECHECKENABLED_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_uMaxNumPaths(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UMAXNUMPATHS_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_fDebugOutOfRangeLimit()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GET_FDEBUGOUTOFRANGELIMIT_OFFSET))(this);
+	}
+
+	::System::Void set_uCpuMonitorQueueMaxSize(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UCPUMONITORQUEUEMAXSIZE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_bEnableGameSyncPreparation(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_BENABLEGAMESYNCPREPARATION_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_bOfflineRendering(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_BOFFLINERENDERING_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void Dispose_1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKINITSETTINGS_DISPOSE_1_OFFSET))(this);
+	}
+
+	::System::Void set_bUseSoundBankMgrThread(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_BUSESOUNDBANKMGRTHREAD_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_uBankReadBufferSize(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_UBANKREADBUFFERSIZE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	static ::System::IntPtr getCPtr(::AkInitSettings* E6305A864FEE47A4)
+	{
+		return ((::System::IntPtr(*)(::AkInitSettings*))((::PBYTE)hIl2Cpp + AKINITSETTINGS_GETCPTR_OFFSET))(E6305A864FEE47A4);
+	}
+
+	::System::Void set_fDebugOutOfRangeLimit(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKINITSETTINGS_SET_FDEBUGOUTOFRANGELIMIT_OFFSET))(this, E195662459BB85EA);
+	}
+};

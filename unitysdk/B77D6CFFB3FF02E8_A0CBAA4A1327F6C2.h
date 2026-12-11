@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Tile/TileFeature.h"
+
+class B77D6CFFB3FF02E8;
+
+#define B77D6CFFB3FF02E8_A0CBAA4A1327F6C2_AD14C2D0B064CC94_OFFSET UNITYSDK_OFFSET(0x9824800)
+#define B77D6CFFB3FF02E8_A0CBAA4A1327F6C2__CTOR_OFFSET UNITYSDK_OFFSET(0x98247F0)
+
+inline static constexpr unsigned int B77D6CFFB3FF02E8_A0CBAA4A1327F6C2_TypeDefinitionIndex = 21751;
+
+class B77D6CFFB3FF02E8_A0CBAA4A1327F6C2 : public ::System::Object
+{
+public:
+	::B77D6CFFB3FF02E8* ED68A360C1883881; // 0x10
+	::System::Byte BBF6B6A0553996A7; // 0x18
+
+	::System::Void _ctor(::B77D6CFFB3FF02E8* B57A48BA7F25F541, ::System::Byte ECA37EE6E340211F)
+	{
+		return ((::System::Void(*)(::PVOID, ::B77D6CFFB3FF02E8*, ::System::Byte))((::PBYTE)hIl2Cpp + B77D6CFFB3FF02E8_A0CBAA4A1327F6C2__CTOR_OFFSET))(this, B57A48BA7F25F541, ECA37EE6E340211F);
+	}
+
+	::System::Boolean AD14C2D0B064CC94(::miHoYo::HYG::Tile::TileFeature FB1035D2C0ED555C)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Tile::TileFeature))((::PBYTE)hIl2Cpp + B77D6CFFB3FF02E8_A0CBAA4A1327F6C2_AD14C2D0B064CC94_OFFSET))(this, FB1035D2C0ED555C);
+	}
+};

@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class BC5A0AE02C8DA75C;
+class BEB99DBD0AFAF262;
+namespace System { template <typename T> class Action_1; }
+namespace miHoYo::HYG { class GameScene; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_CONVERTALLRENDERERSBRG_OFFSET UNITYSDK_OFFSET(0x99D03B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_FOREACHROOTAVATARRENDER_OFFSET UNITYSDK_OFFSET(0x99CFFD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_FOREACHROOTRENDERER_OFFSET UNITYSDK_OFFSET(0x99CFD80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETALLNONBRGRENDERERSENABLE_OFFSET UNITYSDK_OFFSET(0x99D0220)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETALLRENDERERSENABLE_OFFSET UNITYSDK_OFFSET(0x99CFBF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETRENDERERSENABLE_OFFSET UNITYSDK_OFFSET(0x99CFB10)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Render_TypeDefinitionIndex = 22170;
+
+	class GameplayUtilities_Render : public ::System::Object
+	{
+	public:
+		static ::System::Void SetRenderersEnable(::miHoYo::HYG::Entities::Entity B57A48BA7F25F541, ::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETRENDERERSENABLE_OFFSET))(B57A48BA7F25F541, B2496B24590517C5);
+		}
+
+		static ::System::Void SetAllRenderersEnable(::miHoYo::HYG::GameScene* BDBD2B196460936B, ::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETALLRENDERERSENABLE_OFFSET))(BDBD2B196460936B, B2496B24590517C5);
+		}
+
+		static ::System::Void SetAllNonBrgRenderersEnable(::miHoYo::HYG::GameScene* BDBD2B196460936B, ::System::Boolean B2496B24590517C5)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_SETALLNONBRGRENDERERSENABLE_OFFSET))(BDBD2B196460936B, B2496B24590517C5);
+		}
+
+		static ::System::Void ForEachRootAvatarRender(::miHoYo::HYG::GameScene* BDBD2B196460936B, ::System::Action_1<::BEB99DBD0AFAF262*>* B68FE63E3C4511BA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::System::Action_1<::BEB99DBD0AFAF262*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_FOREACHROOTAVATARRENDER_OFFSET))(BDBD2B196460936B, B68FE63E3C4511BA);
+		}
+
+		static ::System::Void ForEachRootRenderer(::miHoYo::HYG::GameScene* BDBD2B196460936B, ::System::Action_1<::BC5A0AE02C8DA75C*>* B68FE63E3C4511BA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::System::Action_1<::BC5A0AE02C8DA75C*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_FOREACHROOTRENDERER_OFFSET))(BDBD2B196460936B, B68FE63E3C4511BA);
+		}
+
+		static ::System::Void ConvertAllRenderersBRG(::miHoYo::HYG::GameScene* BDBD2B196460936B, ::System::Boolean A28AE8E25EF04884)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER_CONVERTALLRENDERERSBRG_OFFSET))(BDBD2B196460936B, A28AE8E25EF04884);
+		}
+	};
+}

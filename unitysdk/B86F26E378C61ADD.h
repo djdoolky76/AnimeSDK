@@ -1,0 +1,85 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Network/NetProcessBase.h"
+
+class BDB616655C443617;
+namespace Proto { class PlayerLoginRsp; }
+namespace System::Collections { class IEnumerator; }
+namespace miHoYo::HYG::Network { class NetManager; }
+
+#define B86F26E378C61ADD_A4645986C52619C7_OFFSET UNITYSDK_OFFSET(0xBD912B0)
+#define B86F26E378C61ADD_A5374302A8AE07C1_OFFSET UNITYSDK_OFFSET(0xBD91700)
+#define B86F26E378C61ADD_B973BED23CE36160_OFFSET UNITYSDK_OFFSET(0xBD912C0)
+#define B86F26E378C61ADD_E3C5B2E632F2C4DE_OFFSET UNITYSDK_OFFSET(0xBD92000)
+#define B86F26E378C61ADD_EC5EA1A879AD8E10_OFFSET UNITYSDK_OFFSET(0xBD91710)
+#define B86F26E378C61ADD_ECCE3C60825D1E48_OFFSET UNITYSDK_OFFSET(0xBD91F60)
+#define B86F26E378C61ADD_ECFE4AE5859A4F4A_OFFSET UNITYSDK_OFFSET(0xBD91660)
+#define B86F26E378C61ADD_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0xBD910B0)
+#define B86F26E378C61ADD_F9B458CA33ECADEC_OFFSET UNITYSDK_OFFSET(0xBD91560)
+#define B86F26E378C61ADD_FC84FF03317EFF14_OFFSET UNITYSDK_OFFSET(0xBD90FF0)
+#define B86F26E378C61ADD__CTOR_OFFSET UNITYSDK_OFFSET(0xBD91F00)
+
+inline static constexpr unsigned int B86F26E378C61ADD_TypeDefinitionIndex = 10752;
+
+class B86F26E378C61ADD : public ::miHoYo::HYG::Network::NetProcessBase
+{
+public:
+	::BDB616655C443617* B8E1691F92C0BAC8; // 0x40
+	::System::Boolean FD56FF60FDDAB453; // 0x48
+	::System::Boolean BC08F303DD0648B3; // 0x49
+
+	::System::Void _ctor(::miHoYo::HYG::Network::NetManager* E2A7541B53137C75, ::System::UInt32 AE26D563E3B1BDCE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Network::NetManager*, ::System::UInt32))((::PBYTE)hIl2Cpp + B86F26E378C61ADD__CTOR_OFFSET))(this, E2A7541B53137C75, AE26D563E3B1BDCE);
+	}
+
+	::System::Collections::IEnumerator* FC84FF03317EFF14()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_FC84FF03317EFF14_OFFSET))(this);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void A4645986C52619C7()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_A4645986C52619C7_OFFSET))(this);
+	}
+
+	::System::Void B973BED23CE36160()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_B973BED23CE36160_OFFSET))(this);
+	}
+
+	::System::Void F9B458CA33ECADEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_F9B458CA33ECADEC_OFFSET))(this);
+	}
+
+	::System::Boolean ECFE4AE5859A4F4A()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_ECFE4AE5859A4F4A_OFFSET))(this);
+	}
+
+	::System::Void A5374302A8AE07C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_A5374302A8AE07C1_OFFSET))(this);
+	}
+
+	::System::Void EC5EA1A879AD8E10(::Proto::PlayerLoginRsp* F07B6055D5A1CF3E)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::PlayerLoginRsp*))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_EC5EA1A879AD8E10_OFFSET))(this, F07B6055D5A1CF3E);
+	}
+
+	::System::Void ECCE3C60825D1E48()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_ECCE3C60825D1E48_OFFSET))(this);
+	}
+
+	::System::Void E3C5B2E632F2C4DE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B86F26E378C61ADD_E3C5B2E632F2C4DE_OFFSET))(this);
+	}
+};

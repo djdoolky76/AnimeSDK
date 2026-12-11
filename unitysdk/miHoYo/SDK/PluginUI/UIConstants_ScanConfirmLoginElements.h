@@ -1,0 +1,17 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK::PluginUI
+{
+	inline static constexpr unsigned int UIConstants_ScanConfirmLoginElements_TypeDefinitionIndex = 46982;
+
+	class UIConstants_ScanConfirmLoginElements : public ::System::Object
+	{
+	public:
+		// static const ::System::String* NOTICE_TEXT; // 0x0
+		// static const ::System::String* RISK_NOTE_TEXT; // 0x0
+		// static const ::System::String* LEFT_BUTTON; // 0x0
+		// static const ::System::String* RIGHT_BUTTON; // 0x0
+	};
+}

@@ -1,0 +1,115 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Reflection/MemberTypes.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::Reflection { class Assembly; }
+namespace System::Reflection { class MemberInfo; }
+
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSEMBLY_OFFSET UNITYSDK_OFFSET(0x1442DEC0)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSIGNABLETOTYPENAME_1_OFFSET UNITYSDK_OFFSET(0x143F2510)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSIGNABLETOTYPENAME_OFFSET UNITYSDK_OFFSET(0x143EA920)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_BASETYPE_OFFSET UNITYSDK_OFFSET(0x143F3030)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_CONTAINSGENERICPARAMETERS_OFFSET UNITYSDK_OFFSET(0x143EEBA0)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_IMPLEMENTINTERFACE_OFFSET UNITYSDK_OFFSET(0x1442FC50)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISABSTRACT_OFFSET UNITYSDK_OFFSET(0x143DF330)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISCLASS_OFFSET UNITYSDK_OFFSET(0x1442A4E0)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISENUM_OFFSET UNITYSDK_OFFSET(0x143DF060)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISGENERICTYPEDEFINITION_OFFSET UNITYSDK_OFFSET(0x143EEB70)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISGENERICTYPE_OFFSET UNITYSDK_OFFSET(0x143F0530)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISINTERFACE_OFFSET UNITYSDK_OFFSET(0x143DF300)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISSEALED_OFFSET UNITYSDK_OFFSET(0x143DF2D0)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISVALUETYPE_OFFSET UNITYSDK_OFFSET(0x143F32A0)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISVISIBLE_OFFSET UNITYSDK_OFFSET(0x1442FF80)
+#define NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_MEMBERTYPE_OFFSET UNITYSDK_OFFSET(0x143F24E0)
+
+namespace Newtonsoft::Json::Utilities
+{
+	inline static constexpr unsigned int TypeExtensions_TypeDefinitionIndex = 55486;
+
+	class TypeExtensions : public ::System::Object
+	{
+	public:
+		static ::System::Boolean IsGenericTypeDefinition(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISGENERICTYPEDEFINITION_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Reflection::Assembly* Assembly(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Reflection::Assembly*(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSEMBLY_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Reflection::MemberTypes MemberType(::System::Reflection::MemberInfo* EB5A91F0FF40CB5F)
+		{
+			return ((::System::Reflection::MemberTypes(*)(::System::Reflection::MemberInfo*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_MEMBERTYPE_OFFSET))(EB5A91F0FF40CB5F);
+		}
+
+		static ::System::Boolean ImplementInterface(::System::Type* F001312809ED3B48, ::System::Type* FD1166D47897DF84)
+		{
+			return ((::System::Boolean(*)(::System::Type*, ::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_IMPLEMENTINTERFACE_OFFSET))(F001312809ED3B48, FD1166D47897DF84);
+		}
+
+		static ::System::Boolean IsAbstract(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISABSTRACT_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsInterface(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISINTERFACE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean ContainsGenericParameters(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_CONTAINSGENERICPARAMETERS_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsEnum(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISENUM_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Type* BaseType(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Type*(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_BASETYPE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsGenericType(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISGENERICTYPE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean AssignableToTypeName(::System::Type* F001312809ED3B48, ::System::String* A66196A4A21319F8, ::System::Boolean FB275188C0FFD1A1)
+		{
+			return ((::System::Boolean(*)(::System::Type*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSIGNABLETOTYPENAME_OFFSET))(F001312809ED3B48, A66196A4A21319F8, FB275188C0FFD1A1);
+		}
+
+		static ::System::Boolean IsVisible(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISVISIBLE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsValueType(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISVALUETYPE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsSealed(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISSEALED_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean AssignableToTypeName_1(::System::Type* F001312809ED3B48, ::System::String* A66196A4A21319F8, ::System::Boolean FB275188C0FFD1A1, ::System::Type*& AA307A265394B8E3)
+		{
+			return ((::System::Boolean(*)(::System::Type*, ::System::String*, ::System::Boolean, ::System::Type*&))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ASSIGNABLETOTYPENAME_1_OFFSET))(F001312809ED3B48, A66196A4A21319F8, FB275188C0FFD1A1, AA307A265394B8E3);
+		}
+
+		static ::System::Boolean IsClass(::System::Type* F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::System::Type*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_UTILITIES_TYPEEXTENSIONS_ISCLASS_OFFSET))(F001312809ED3B48);
+		}
+	};
+}

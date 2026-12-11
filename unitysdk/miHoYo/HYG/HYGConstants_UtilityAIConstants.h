@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_ALWAYSCHOOSEBESTSCORE_OFFSET UNITYSDK_OFFSET(0x7299BA0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_DISABLESCORENORMALIZE_OFFSET UNITYSDK_OFFSET(0x7299C00)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_IGNORERANK_OFFSET UNITYSDK_OFFSET(0x7299B80)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_MINIMUMSELECTGOALCOUNT_OFFSET UNITYSDK_OFFSET(0x7299BE0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_TOPKPERCENTCONST_OFFSET UNITYSDK_OFFSET(0x7299BC0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x7299C20)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_ALWAYSCHOOSEBESTSCORE_OFFSET UNITYSDK_OFFSET(0x7299BB0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_DISABLESCORENORMALIZE_OFFSET UNITYSDK_OFFSET(0x7299C10)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_IGNORERANK_OFFSET UNITYSDK_OFFSET(0x7299B90)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_MINIMUMSELECTGOALCOUNT_OFFSET UNITYSDK_OFFSET(0x7299BF0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_TOPKPERCENTCONST_OFFSET UNITYSDK_OFFSET(0x7299BD0)
+#define MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x72994E0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int HYGConstants_UtilityAIConstants_TypeDefinitionIndex = 36861;
+
+	class HYGConstants_UtilityAIConstants : public ::System::Object
+	{
+	public:
+		::System::Single _TopKPercentConst_k__BackingField; // 0x10
+		::System::Int32 _MinimumSelectGoalCount_k__BackingField; // 0x14
+		::System::Boolean _AlwaysChooseBestScore_k__BackingField; // 0x18
+		::System::Boolean _DisableScoreNormalize_k__BackingField; // 0x19
+		::System::Boolean _IgnoreRank_k__BackingField; // 0x1A
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_IgnoreRank()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_IGNORERANK_OFFSET))(this);
+		}
+
+		::System::Void set_IgnoreRank(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_IGNORERANK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_AlwaysChooseBestScore()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_ALWAYSCHOOSEBESTSCORE_OFFSET))(this);
+		}
+
+		::System::Void set_AlwaysChooseBestScore(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_ALWAYSCHOOSEBESTSCORE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_TopKPercentConst()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_TOPKPERCENTCONST_OFFSET))(this);
+		}
+
+		::System::Void set_TopKPercentConst(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_TOPKPERCENTCONST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_MinimumSelectGoalCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_MINIMUMSELECTGOALCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_MinimumSelectGoalCount(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_MINIMUMSELECTGOALCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_DisableScoreNormalize()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_GET_DISABLESCORENORMALIZE_OFFSET))(this);
+		}
+
+		::System::Void set_DisableScoreNormalize(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_SET_DISABLESCORENORMALIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_UTILITYAICONSTANTS_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+	};
+}

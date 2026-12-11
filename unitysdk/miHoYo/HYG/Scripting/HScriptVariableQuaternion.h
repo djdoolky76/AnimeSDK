@@ -1,0 +1,119 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+namespace miHoYo::HYG::Scripting { class IHScriptVariable; }
+
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB56A980)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GENDELTA_OFFSET UNITYSDK_OFFSET(0xB56ABC0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GET_RAWVALUE_OFFSET UNITYSDK_OFFSET(0xB569EB0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xB569E80)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB56B480)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0xB569EF0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xB569FF0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xB56A790)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SET_RAWVALUE_OFFSET UNITYSDK_OFFSET(0xB569FB0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xB56A690)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0xB569EE0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB56A940)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0xB56A950)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB56B580)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xB56ABB0)
+#define MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xB569FE0)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int HScriptVariableQuaternion_TypeDefinitionIndex = 7940;
+
+	class HScriptVariableQuaternion
+	{
+	public:
+		::System::Single _z; // 0x18
+		::System::Single _w; // 0x1C
+		::System::Single _y; // 0x20
+		::System::Single _x; // 0x24
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::Quaternion get_Value()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GET_VALUE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Scripting::IHScriptVariable* Instantiate()
+		{
+			return ((::miHoYo::HYG::Scripting::IHScriptVariable*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_INSTANTIATE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void set_RawValue(::UnityEngine::Quaternion E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SET_RAWVALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Value(::UnityEngine::Quaternion E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SET_VALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::UnityEngine::Quaternion get_RawValue()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GET_RAWVALUE_OFFSET))(this);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_HSCRIPTVARIABLEQUATERNION___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

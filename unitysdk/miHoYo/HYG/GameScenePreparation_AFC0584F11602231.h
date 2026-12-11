@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameScenePreparation_Stage.h"
+
+namespace miHoYo::HYG { class PlaneManager; }
+
+#define MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_E12B5BC694D1978B_OFFSET UNITYSDK_OFFSET(0xA8D8350)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_E7D41DB8C485A915_OFFSET UNITYSDK_OFFSET(0xA8D82B0)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_FA48A07FA3B5EE50_OFFSET UNITYSDK_OFFSET(0xA8D8130)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231__CTOR_OFFSET UNITYSDK_OFFSET(0xA8CD8A0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int GameScenePreparation_AFC0584F11602231_TypeDefinitionIndex = 3460;
+
+	class GameScenePreparation_AFC0584F11602231 : public ::miHoYo::HYG::GameScenePreparation_Stage
+	{
+	public:
+		::miHoYo::HYG::PlaneManager* F1C990BBE4991D06; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231__CTOR_OFFSET))(this);
+		}
+
+		::System::Void FA48A07FA3B5EE50()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_FA48A07FA3B5EE50_OFFSET))(this);
+		}
+
+		::System::Boolean E7D41DB8C485A915()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_E7D41DB8C485A915_OFFSET))(this);
+		}
+
+		::System::Void E12B5BC694D1978B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_AFC0584F11602231_E12B5BC694D1978B_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BC2E78D9D2C4EFB1;
+namespace UnityEngine { class GameObject; }
+namespace miHoYo::HYG::Audio { class EventAsset; }
+
+#define BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_A6F8F3501099FD90_OFFSET UNITYSDK_OFFSET(0x9ABE430)
+#define BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_B1C6BD85E4407C0D_OFFSET UNITYSDK_OFFSET(0x9ABE350)
+#define BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_F588957C52B93770_OFFSET UNITYSDK_OFFSET(0x9ABE600)
+#define BC2E78D9D2C4EFB1_EC5DB6BA87907E3A__CTOR_OFFSET UNITYSDK_OFFSET(0x9ABCA10)
+
+inline static constexpr unsigned int BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_TypeDefinitionIndex = 2284;
+
+class BC2E78D9D2C4EFB1_EC5DB6BA87907E3A : public ::System::Object
+{
+public:
+	::BC2E78D9D2C4EFB1* BC616BB28EA26010; // 0x10
+	::System::UInt32 A802A0873C7995D6; // 0x18
+	::System::Byte _padding0[0x4];
+	::System::Int64 A49D34EC4D431153; // 0x20
+	::System::UInt32 AD78B7B722314821; // 0x28
+	::System::UInt32 E50AEA606948FE8C; // 0x2C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BC2E78D9D2C4EFB1_EC5DB6BA87907E3A__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B1C6BD85E4407C0D(::UnityEngine::GameObject* BCD1BCA41102DFEB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_B1C6BD85E4407C0D_OFFSET))(this, BCD1BCA41102DFEB);
+	}
+
+	::System::Void A6F8F3501099FD90(::miHoYo::HYG::Audio::EventAsset* A52CCABFBC212DEB)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Audio::EventAsset*))((::PBYTE)hIl2Cpp + BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_A6F8F3501099FD90_OFFSET))(this, A52CCABFBC212DEB);
+	}
+
+	::System::Void F588957C52B93770()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BC2E78D9D2C4EFB1_EC5DB6BA87907E3A_F588957C52B93770_OFFSET))(this);
+	}
+};

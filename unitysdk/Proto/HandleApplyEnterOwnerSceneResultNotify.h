@@ -1,0 +1,217 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x7F79D40)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x7F7A180)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CLEAR_OFFSET UNITYSDK_OFFSET(0x7F7A730)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CLONE_OFFSET UNITYSDK_OFFSET(0x7F79880)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x7F7A860)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x7F7A660)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_EQUALS_OFFSET UNITYSDK_OFFSET(0x7F7A850)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x7F79B80)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_ISACCEPT_OFFSET UNITYSDK_OFFSET(0x7F7A170)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_OWNERUID_OFFSET UNITYSDK_OFFSET(0x7F7A650)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x7F79D50)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_REASON_OFFSET UNITYSDK_OFFSET(0x7F79DA0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x7F7A800)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_SCENEINSTANCEID_OFFSET UNITYSDK_OFFSET(0x7F79860)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x7F7A4D0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x7F79CA0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_ONCLONE_OFFSET UNITYSDK_OFFSET(0x7F79920)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x7F7A600)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x7F79AA0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x7F79DB0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x7F7A810)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_ISACCEPT_OFFSET UNITYSDK_OFFSET(0x7F7A4C0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_OWNERUID_OFFSET UNITYSDK_OFFSET(0x7F79870)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_REASON_OFFSET UNITYSDK_OFFSET(0x7F7A7F0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_SCENEID_OFFSET UNITYSDK_OFFSET(0x7F79B70)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_SCENEINSTANCEID_OFFSET UNITYSDK_OFFSET(0x7F79D90)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7F79CE0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_WRITETO_OFFSET UNITYSDK_OFFSET(0x7F79D10)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CCTOR_OFFSET UNITYSDK_OFFSET(0x7F7A3F0)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7F79A40)
+#define PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x7F7A7D0)
+
+namespace Proto
+{
+	inline static constexpr unsigned int HandleApplyEnterOwnerSceneResultNotify_TypeDefinitionIndex = 39986;
+
+	class HandleApplyEnterOwnerSceneResultNotify : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(HandleApplyEnterOwnerSceneResultNotify_TypeDefinitionIndex)->GetStaticField(0x1F950, 2);
+		}
+		::System::UInt32 reason_; // 0x20
+		::System::UInt32 sceneId_; // 0x24
+		::System::UInt64 sceneInstanceId_; // 0x28
+		::System::UInt32 ownerUid_; // 0x30
+		::System::Boolean isAccept_; // 0x34
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::Proto::HandleApplyEnterOwnerSceneResultNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HandleApplyEnterOwnerSceneResultNotify*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::UInt64 get_SceneInstanceId()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_SCENEINSTANCEID_OFFSET))(this);
+		}
+
+		::System::Void set_OwnerUid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_OWNERUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Proto::HandleApplyEnterOwnerSceneResultNotify* Clone()
+		{
+			return ((::Proto::HandleApplyEnterOwnerSceneResultNotify*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_SceneId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_SCENEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void MergeFrom(::Proto::HandleApplyEnterOwnerSceneResultNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HandleApplyEnterOwnerSceneResultNotify*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_PARSER_OFFSET))();
+		}
+
+		::System::Void set_SceneInstanceId(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_SCENEINSTANCEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_Reason()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_REASON_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Boolean get_IsAccept()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_ISACCEPT_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void set_IsAccept(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_ISACCEPT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::HandleApplyEnterOwnerSceneResultNotify*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::HandleApplyEnterOwnerSceneResultNotify*&))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::UInt32 get_OwnerUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_OWNERUID_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::Proto::HandleApplyEnterOwnerSceneResultNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HandleApplyEnterOwnerSceneResultNotify*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void OnClone(::Proto::HandleApplyEnterOwnerSceneResultNotify*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::HandleApplyEnterOwnerSceneResultNotify*&))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void set_Reason(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_SET_REASON_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_SceneId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_GET_SCENEID_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::Proto::HandleApplyEnterOwnerSceneResultNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::HandleApplyEnterOwnerSceneResultNotify*))((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::Proto::HandleApplyEnterOwnerSceneResultNotify* CreateInstance()
+		{
+			return ((::Proto::HandleApplyEnterOwnerSceneResultNotify*(*)())((::PBYTE)hIl2Cpp + PROTO_HANDLEAPPLYENTEROWNERSCENERESULTNOTIFY_CREATEINSTANCE_OFFSET))();
+		}
+	};
+}

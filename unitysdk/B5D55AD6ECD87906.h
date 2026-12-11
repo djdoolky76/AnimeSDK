@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/B8F5FF139E8E2C23.h"
+
+#define B5D55AD6ECD87906_FD4264A2741A8E12_OFFSET UNITYSDK_OFFSET(0xD313510)
+#define B5D55AD6ECD87906_FD591D4AB96651DC_OFFSET UNITYSDK_OFFSET(0xD313E40)
+
+inline static constexpr unsigned int B5D55AD6ECD87906_TypeDefinitionIndex = 18053;
+
+class B5D55AD6ECD87906 : public ::System::Object
+{
+public:
+	static ::System::Boolean FD4264A2741A8E12(::System::UInt32 E3D42CC79ED7547D, ::B8F5FF139E8E2C23& AB86B43DFE29D347)
+	{
+		return ((::System::Boolean(*)(::System::UInt32, ::B8F5FF139E8E2C23&))((::PBYTE)hIl2Cpp + B5D55AD6ECD87906_FD4264A2741A8E12_OFFSET))(E3D42CC79ED7547D, AB86B43DFE29D347);
+	}
+
+	static ::System::Boolean FD591D4AB96651DC(::System::UInt32 E3D42CC79ED7547D, ::System::UInt32 BD0B27C74969F8D3)
+	{
+		return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + B5D55AD6ECD87906_FD591D4AB96651DC_OFFSET))(E3D42CC79ED7547D, BD0B27C74969F8D3);
+	}
+};

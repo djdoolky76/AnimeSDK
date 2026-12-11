@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/StellarSeaCollectSourceType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/StarExploreModule/StarExploreData_CollectTypeEnum.h"
+
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_GIVERNPCID_OFFSET UNITYSDK_OFFSET(0xA72ACC0)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISHANGOUTSOURCE_OFFSET UNITYSDK_OFFSET(0xA72AC90)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISNPCGIFT_OFFSET UNITYSDK_OFFSET(0xA72ACA0)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISNPCGIVEN_OFFSET UNITYSDK_OFFSET(0xA72ACB0)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_ISNPCCOLLECT_OFFSET UNITYSDK_OFFSET(0xA72ACD0)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_ISPLAYERCOLLECT_OFFSET UNITYSDK_OFFSET(0xA72AD70)
+#define MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xA72AC50)
+
+namespace miHoYo::HYG::StarExploreModule
+{
+	inline static constexpr unsigned int StarExploreData_MaterialStarExploreData_TypeDefinitionIndex = 25915;
+
+	class StarExploreData_MaterialStarExploreData : public ::System::Object
+	{
+	public:
+		::System::UInt32 ConfigId; // 0x10
+		::miHoYo::HYG::StarExploreModule::StarExploreData_CollectTypeEnum CollectType; // 0x14
+		::System::UInt32 GiftNpcId; // 0x18
+		::System::UInt32 CollectId; // 0x1C
+		::Proto::StellarSeaCollectSourceType SourceType; // 0x20
+		::System::Byte _padding0[0x4];
+		::System::UInt64 CollectedItemGuid; // 0x28
+		::System::UInt32 Count; // 0x30
+		::System::Boolean IsNew; // 0x34
+
+		::System::Void _ctor(::System::UInt64 FF7E1AD0894B51A1, ::System::UInt32 A798D77589A1327C, ::System::Boolean E95848D480F343AD, ::System::UInt32 A8641AFB2F850245, ::miHoYo::HYG::StarExploreModule::StarExploreData_CollectTypeEnum EB9669F447AE2DDF, ::System::UInt32 AE9F08B76F55D75B, ::Proto::StellarSeaCollectSourceType E98ECB21E1E98506, ::System::UInt32 B18F444FD3858D3F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt32, ::System::Boolean, ::System::UInt32, ::miHoYo::HYG::StarExploreModule::StarExploreData_CollectTypeEnum, ::System::UInt32, ::Proto::StellarSeaCollectSourceType, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA__CTOR_OFFSET))(this, FF7E1AD0894B51A1, A798D77589A1327C, E95848D480F343AD, A8641AFB2F850245, EB9669F447AE2DDF, AE9F08B76F55D75B, E98ECB21E1E98506, B18F444FD3858D3F);
+		}
+
+		::System::Boolean get_IsHangoutSource()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISHANGOUTSOURCE_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNpcGift()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISNPCGIFT_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNpcGiven()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_ISNPCGIVEN_OFFSET))(this);
+		}
+
+		::System::UInt32 get_GiverNpcId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_GET_GIVERNPCID_OFFSET))(this);
+		}
+
+		::System::Boolean IsNpcCollect()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_ISNPCCOLLECT_OFFSET))(this);
+		}
+
+		::System::Boolean IsPlayerCollect()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_STAREXPLOREMODULE_STAREXPLOREDATA_MATERIALSTAREXPLOREDATA_ISPLAYERCOLLECT_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,140 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F1F685904B0FA58E.h"
+#include "unitysdk/miHoYo/HYG/Entities/CommonEntityInterfaceComponent.h"
+#include "unitysdk/miHoYo/HYG/Entities/EndPlayReason.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/EF281C34FF401B8C.h"
+
+class A24219C263317701;
+class A56DA81467C31124;
+class BCDA160A4A9E3F4B;
+namespace System { template <typename T> class Action_1; }
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+namespace miHoYo::HYG::Entities { class LCInteractionSlot; }
+
+#define E2EFE47D7A37B211_A033DF0085C1DB18_OFFSET UNITYSDK_OFFSET(0xC880CF0)
+#define E2EFE47D7A37B211_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xC880350)
+#define E2EFE47D7A37B211_B2C582AE00558D76_OFFSET UNITYSDK_OFFSET(0xC880270)
+#define E2EFE47D7A37B211_B7FC9FEF21894BDE_OFFSET UNITYSDK_OFFSET(0xC87FE50)
+#define E2EFE47D7A37B211_B9CE1357341DEB46_OFFSET UNITYSDK_OFFSET(0xC87FE40)
+#define E2EFE47D7A37B211_BB8BF304DFFACA3B_OFFSET UNITYSDK_OFFSET(0xC880360)
+#define E2EFE47D7A37B211_E86C84802C306884_OFFSET UNITYSDK_OFFSET(0xC880FB0)
+#define E2EFE47D7A37B211_EA738FEEACA41080_OFFSET UNITYSDK_OFFSET(0xC87FE60)
+#define E2EFE47D7A37B211_EFEB913DDBA997F2_OFFSET UNITYSDK_OFFSET(0xC880C20)
+#define E2EFE47D7A37B211_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xC880490)
+#define E2EFE47D7A37B211_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xC880040)
+#define E2EFE47D7A37B211_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xC8802A0)
+#define E2EFE47D7A37B211_FA5239CF636D2EA7_OFFSET UNITYSDK_OFFSET(0xC880050)
+#define E2EFE47D7A37B211_FCB1D27C84675187_OFFSET UNITYSDK_OFFSET(0xC880060)
+#define E2EFE47D7A37B211_FDF4759C0D74B2A1_OFFSET UNITYSDK_OFFSET(0xC8801A0)
+#define E2EFE47D7A37B211__CCTOR_OFFSET UNITYSDK_OFFSET(0xC880010)
+#define E2EFE47D7A37B211__CTOR_OFFSET UNITYSDK_OFFSET(0xC880FA0)
+
+inline static constexpr unsigned int E2EFE47D7A37B211_TypeDefinitionIndex = 14625;
+
+class E2EFE47D7A37B211 : public ::miHoYo::HYG::Entities::CommonEntityInterfaceComponent
+{
+public:
+	static ::miHoYo::HYG::GameplayTags::GameplayTag* StaticGet_E9C755C4D4309585()
+	{
+		return (::miHoYo::HYG::GameplayTags::GameplayTag*)Il2CppClass::FromTypeDefinitionIndex(E2EFE47D7A37B211_TypeDefinitionIndex)->GetStaticField(0x8C30, 1);
+	}
+	::BCDA160A4A9E3F4B* F5DF1973F78A10BC; // 0xA0
+	::System::Action_1<::F1F685904B0FA58E>* B67D577943B9C7F4; // 0xA8
+	::A24219C263317701* BE292CC759589610; // 0xB0
+	::A56DA81467C31124* AC445CDE0857814D; // 0xB8
+	::miHoYo::HYG::Entities::LCInteractionSlot* AAA915DA1FFDDC97; // 0xC0
+	::System::Single FCCDC98BEE63C4A2; // 0xC8
+	::System::Single AE410AEAAA0C0C28; // 0xCC
+	::miHoYo::HYG::GameplayTags::GameplayTag E4E5B3D388302C87; // 0xD0
+	::System::Single A0C73D960BDDE195; // 0xD4
+	::System::Single A6BD51247C93D082; // 0xD8
+	::System::Boolean FD74D0CBF7704116; // 0xDC
+	::System::Boolean A4F1F67281D73BED; // 0xDD
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + E2EFE47D7A37B211__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B9CE1357341DEB46(::miHoYo::HYG::Entities::EndPlayReason BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EndPlayReason))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_B9CE1357341DEB46_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void B7FC9FEF21894BDE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_B7FC9FEF21894BDE_OFFSET))(this);
+	}
+
+	::System::Void EA738FEEACA41080()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_EA738FEEACA41080_OFFSET))(this);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void FA5239CF636D2EA7()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_FA5239CF636D2EA7_OFFSET))(this);
+	}
+
+	::System::Boolean FCB1D27C84675187()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_FCB1D27C84675187_OFFSET))(this);
+	}
+
+	::System::Void FDF4759C0D74B2A1(::EF281C34FF401B8C& B8F6AA2B7F58BE14)
+	{
+		return ((::System::Void(*)(::PVOID, ::EF281C34FF401B8C&))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_FDF4759C0D74B2A1_OFFSET))(this, B8F6AA2B7F58BE14);
+	}
+
+	::System::Single B2C582AE00558D76()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_B2C582AE00558D76_OFFSET))(this);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void BB8BF304DFFACA3B(::miHoYo::HYG::Entities::EndPlayReason ABF0A19B81CAB3C5)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EndPlayReason))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_BB8BF304DFFACA3B_OFFSET))(this, ABF0A19B81CAB3C5);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void EFEB913DDBA997F2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_EFEB913DDBA997F2_OFFSET))(this);
+	}
+
+	::System::Void E86C84802C306884(::F1F685904B0FA58E F292D0538C50B485)
+	{
+		return ((::System::Void(*)(::PVOID, ::F1F685904B0FA58E))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_E86C84802C306884_OFFSET))(this, F292D0538C50B485);
+	}
+
+	::System::Void A033DF0085C1DB18()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E2EFE47D7A37B211_A033DF0085C1DB18_OFFSET))(this);
+	}
+};

@@ -1,0 +1,505 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Newtonsoft/Json/Utilities/StringBuffer.h"
+#include "unitysdk/Newtonsoft/Json/Utilities/StringReference.h"
+#include "unitysdk/Newtonsoft/Json/JsonReader.h"
+#include "unitysdk/Newtonsoft/Json/ReadType.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/DateTimeOffset.h"
+#include "unitysdk/System/Decimal.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Newtonsoft::Json { class JsonNameTable; }
+namespace Newtonsoft::Json { class JsonReaderException; }
+namespace Newtonsoft::Json { template <typename T> class IArrayPool_1; }
+namespace System { class Exception; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Globalization { class CultureInfo; }
+namespace System::IO { class TextReader; }
+
+#define NEWTONSOFT_JSON_JSONTEXTREADER_BIGINTEGERPARSE_OFFSET UNITYSDK_OFFSET(0x14448540)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_BLOCKCOPYCHARS_OFFSET UNITYSDK_OFFSET(0x144348E0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_CLEARRECENTSTRING_OFFSET UNITYSDK_OFFSET(0x14449860)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_CLOSE_OFFSET UNITYSDK_OFFSET(0x14461D80)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_CONVERTUNICODE_OFFSET UNITYSDK_OFFSET(0x14455680)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_CREATEUNEXPECTEDCHARACTEREXCEPTION_OFFSET UNITYSDK_OFFSET(0x14434900)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_EATWHITESPACE_OFFSET UNITYSDK_OFFSET(0x144305D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ENDCOMMENT_OFFSET UNITYSDK_OFFSET(0x14448590)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ENSUREBUFFERNOTEMPTY_OFFSET UNITYSDK_OFFSET(0x144540C0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ENSUREBUFFER_OFFSET UNITYSDK_OFFSET(0x14449BD0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ENSURECHARS_OFFSET UNITYSDK_OFFSET(0x144301A0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADQUOTEDNUMBER_OFFSET UNITYSDK_OFFSET(0x14454940)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADQUOTEDSTRINGVALUE_OFFSET UNITYSDK_OFFSET(0x14461ED0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADSTRINGINTOBUFFER_OFFSET UNITYSDK_OFFSET(0x14452D90)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_GET_LINENUMBER_OFFSET UNITYSDK_OFFSET(0x144349C0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_GET_LINEPOSITION_OFFSET UNITYSDK_OFFSET(0x14434A10)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_GET_PROPERTYNAMETABLE_OFFSET UNITYSDK_OFFSET(0x14455490)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_HANDLENULL_OFFSET UNITYSDK_OFFSET(0x14460260)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_HASLINEINFO_OFFSET UNITYSDK_OFFSET(0x14461770)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ISSEPARATOR_OFFSET UNITYSDK_OFFSET(0x14461190)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUEWITHTRAILINGSEPARATOR_OFFSET UNITYSDK_OFFSET(0x14432560)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUE_1_OFFSET UNITYSDK_OFFSET(0x14455150)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUE_OFFSET UNITYSDK_OFFSET(0x144547D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_ONNEWLINE_OFFSET UNITYSDK_OFFSET(0x144554A0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSECOMMENT_OFFSET UNITYSDK_OFFSET(0x14432170)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSECONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x144560F0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEFALSE_OFFSET UNITYSDK_OFFSET(0x14451170)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENULL_OFFSET UNITYSDK_OFFSET(0x14434530)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNAN_1_OFFSET UNITYSDK_OFFSET(0x14451260)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNAN_OFFSET UNITYSDK_OFFSET(0x14451210)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNEGATIVEINFINITY_1_OFFSET UNITYSDK_OFFSET(0x14461140)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNEGATIVEINFINITY_OFFSET UNITYSDK_OFFSET(0x14449880)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERPOSITIVEINFINITY_1_OFFSET UNITYSDK_OFFSET(0x144610F0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERPOSITIVEINFINITY_OFFSET UNITYSDK_OFFSET(0x14454640)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBER_OFFSET UNITYSDK_OFFSET(0x144513F0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEOBJECT_OFFSET UNITYSDK_OFFSET(0x14435380)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEPOSTVALUE_OFFSET UNITYSDK_OFFSET(0x14450F60)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEPROPERTY_OFFSET UNITYSDK_OFFSET(0x144482E0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEREADNUMBER_OFFSET UNITYSDK_OFFSET(0x144485D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEREADSTRING_OFFSET UNITYSDK_OFFSET(0x14455820)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSESTRING_OFFSET UNITYSDK_OFFSET(0x144563C0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSETRUE_OFFSET UNITYSDK_OFFSET(0x144616D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNDEFINED_OFFSET UNITYSDK_OFFSET(0x144324B0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNICODE_OFFSET UNITYSDK_OFFSET(0x14455FC0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNQUOTEDPROPERTY_OFFSET UNITYSDK_OFFSET(0x14461500)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x1444A2B0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PREPAREBUFFERFORREADDATA_OFFSET UNITYSDK_OFFSET(0x144345C0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSCARRIAGERETURN_OFFSET UNITYSDK_OFFSET(0x14434A20)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSLINEFEED_OFFSET UNITYSDK_OFFSET(0x144482C0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSVALUECOMMA_OFFSET UNITYSDK_OFFSET(0x14435330)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASBOOLEAN_OFFSET UNITYSDK_OFFSET(0x14461780)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASBYTES_OFFSET UNITYSDK_OFFSET(0x14462050)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASDATETIMEOFFSET_OFFSET UNITYSDK_OFFSET(0x14461400)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASDATETIME_OFFSET UNITYSDK_OFFSET(0x14454B40)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASDECIMAL_OFFSET UNITYSDK_OFFSET(0x14454170)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASDOUBLE_OFFSET UNITYSDK_OFFSET(0x14461C90)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASINT32_OFFSET UNITYSDK_OFFSET(0x14454880)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READASSTRING_OFFSET UNITYSDK_OFFSET(0x144613D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READCHARS_OFFSET UNITYSDK_OFFSET(0x14454A30)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READDATA_1_OFFSET UNITYSDK_OFFSET(0x14434F70)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READDATA_OFFSET UNITYSDK_OFFSET(0x14452CE0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READFINISHED_OFFSET UNITYSDK_OFFSET(0x144300B0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READNULLCHAR_OFFSET UNITYSDK_OFFSET(0x14434F20)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERCHARINTOBUFFER_OFFSET UNITYSDK_OFFSET(0x144554B0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERINTOBUFFER_OFFSET UNITYSDK_OFFSET(0x14452990)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERVALUE_OFFSET UNITYSDK_OFFSET(0x14454270)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READSTRINGINTOBUFFER_OFFSET UNITYSDK_OFFSET(0x14455B10)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READSTRINGVALUE_OFFSET UNITYSDK_OFFSET(0x14454C30)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READUNQUOTEDPROPERTYREPORTIFDONE_OFFSET UNITYSDK_OFFSET(0x144615E0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_READ_OFFSET UNITYSDK_OFFSET(0x14449A10)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_SETNEWLINE_OFFSET UNITYSDK_OFFSET(0x14434EB0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_SET_PROPERTYNAMETABLE_OFFSET UNITYSDK_OFFSET(0x14461C80)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_SHIFTBUFFERIFNEEDED_OFFSET UNITYSDK_OFFSET(0x144526A0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_THROWREADERERROR_OFFSET UNITYSDK_OFFSET(0x144497D0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_VALIDIDENTIFIERCHAR_OFFSET UNITYSDK_OFFSET(0x14455650)
+#define NEWTONSOFT_JSON_JSONTEXTREADER_WRITECHARTOBUFFER_OFFSET UNITYSDK_OFFSET(0x14455FF0)
+#define NEWTONSOFT_JSON_JSONTEXTREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x144555A0)
+
+namespace Newtonsoft::Json
+{
+	inline static constexpr unsigned int JsonTextReader_TypeDefinitionIndex = 55491;
+
+	class JsonTextReader : public ::Newtonsoft::Json::JsonReader
+	{
+	public:
+		::Newtonsoft::Json::JsonNameTable* _PropertyNameTable_k__BackingField; // 0x70
+		::Newtonsoft::Json::Utilities::StringBuffer _stringBuffer; // 0x78
+		::Newtonsoft::Json::IArrayPool_1<::System::Char>* _arrayPool; // 0x88
+		::Il2CppArray<::System::Char>* _chars; // 0x90
+		::System::IO::TextReader* _reader; // 0x98
+		::Newtonsoft::Json::Utilities::StringReference _stringReference; // 0xA0
+		::System::Int32 _charsUsed; // 0xB0
+		::System::Int32 _charPos; // 0xB4
+		::System::Int32 _lineNumber; // 0xB8
+		::System::Boolean _safeAsync; // 0xBC
+		::System::Boolean _isEndOfFile; // 0xBD
+		::System::Byte _padding0[0x2];
+		::System::Int32 _lineStartPos; // 0xC0
+
+		::System::Void _ctor(::System::IO::TextReader* E7463CBF5EA2F720)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::TextReader*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER__CTOR_OFFSET))(this, E7463CBF5EA2F720);
+		}
+
+		::System::Void ReadFinished()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READFINISHED_OFFSET))(this);
+		}
+
+		::System::Void ParseUndefined()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNDEFINED_OFFSET))(this);
+		}
+
+		::System::Void ParseNull()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENULL_OFFSET))(this);
+		}
+
+		::System::Void PrepareBufferForReadData(::System::Boolean BC65CCA6E5994225, ::System::Int32 F931DFE7835EEA12)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PREPAREBUFFERFORREADDATA_OFFSET))(this, BC65CCA6E5994225, F931DFE7835EEA12);
+		}
+
+		::Newtonsoft::Json::JsonReaderException* CreateUnexpectedCharacterException(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::Newtonsoft::Json::JsonReaderException*(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_CREATEUNEXPECTEDCHARACTEREXCEPTION_OFFSET))(this, A9CF98C4ADA39894);
+		}
+
+		::System::Int32 get_LineNumber()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_GET_LINENUMBER_OFFSET))(this);
+		}
+
+		::System::Void ProcessCarriageReturn(::System::Boolean BC65CCA6E5994225)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSCARRIAGERETURN_OFFSET))(this, BC65CCA6E5994225);
+		}
+
+		::System::Boolean ReadNullChar()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READNULLCHAR_OFFSET))(this);
+		}
+
+		::System::Void ProcessValueComma()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSVALUECOMMA_OFFSET))(this);
+		}
+
+		::System::Boolean ParseObject()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEOBJECT_OFFSET))(this);
+		}
+
+		static ::System::Object* BigIntegerParse(::System::String* AE15C5AA9A92795E, ::System::Globalization::CultureInfo* B098E1F4900EE37A)
+		{
+			return ((::System::Object*(*)(::System::String*, ::System::Globalization::CultureInfo*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_BIGINTEGERPARSE_OFFSET))(AE15C5AA9A92795E, B098E1F4900EE37A);
+		}
+
+		::System::Void EndComment(::System::Boolean AE612BDD20D21A10, ::System::Int32 AE0510F63763E964, ::System::Int32 F24DF4D24F44FEC3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ENDCOMMENT_OFFSET))(this, AE612BDD20D21A10, AE0510F63763E964, F24DF4D24F44FEC3);
+		}
+
+		::System::Void ParseReadNumber(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4, ::System::Char AED7A70F1A8FA545, ::System::Int32 AE0510F63763E964)
+		{
+			return ((::System::Void(*)(::PVOID, ::Newtonsoft::Json::ReadType, ::System::Char, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEREADNUMBER_OFFSET))(this, EABB7B9121C4BFD4, AED7A70F1A8FA545, AE0510F63763E964);
+		}
+
+		::System::Object* ParseNumberNegativeInfinity(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4, ::System::Boolean A41FCC7ADA9FBD2B)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNEGATIVEINFINITY_OFFSET))(this, EABB7B9121C4BFD4, A41FCC7ADA9FBD2B);
+		}
+
+		::System::Boolean Read()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READ_OFFSET))(this);
+		}
+
+		::System::Void ParseFalse()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEFALSE_OFFSET))(this);
+		}
+
+		::System::Object* ParseNumberNaN(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNAN_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Void ParseNumber(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Void(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBER_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Int32 ReadData(::System::Boolean BC65CCA6E5994225, ::System::Int32 F931DFE7835EEA12)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READDATA_OFFSET))(this, BC65CCA6E5994225, F931DFE7835EEA12);
+		}
+
+		::System::Void FinishReadStringIntoBuffer(::System::Int32 F8848F64E8987672, ::System::Int32 AE0510F63763E964, ::System::Int32 E5BBE8676FAB05DE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADSTRINGINTOBUFFER_OFFSET))(this, F8848F64E8987672, AE0510F63763E964, E5BBE8676FAB05DE);
+		}
+
+		::System::Nullable_1<::System::Decimal> ReadAsDecimal()
+		{
+			return ((::System::Nullable_1<::System::Decimal>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASDECIMAL_OFFSET))(this);
+		}
+
+		::System::Void ShiftBufferIfNeeded()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_SHIFTBUFFERIFNEEDED_OFFSET))(this);
+		}
+
+		::System::Object* ParseNumberPositiveInfinity(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4, ::System::Boolean A41FCC7ADA9FBD2B)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERPOSITIVEINFINITY_OFFSET))(this, EABB7B9121C4BFD4, A41FCC7ADA9FBD2B);
+		}
+
+		::System::Boolean MatchValue(::System::Boolean E6A1F088B6167C71, ::System::String* E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUE_OFFSET))(this, E6A1F088B6167C71, E195662459BB85EA);
+		}
+
+		::System::Nullable_1<::System::Int32> ReadAsInt32()
+		{
+			return ((::System::Nullable_1<::System::Int32>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASINT32_OFFSET))(this);
+		}
+
+		::System::Object* FinishReadQuotedNumber(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADQUOTEDNUMBER_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Boolean EnsureChars(::System::Int32 E569816124EA42BD, ::System::Boolean BC65CCA6E5994225)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ENSURECHARS_OFFSET))(this, E569816124EA42BD, BC65CCA6E5994225);
+		}
+
+		::System::Nullable_1<::System::DateTime> ReadAsDateTime()
+		{
+			return ((::System::Nullable_1<::System::DateTime>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASDATETIME_OFFSET))(this);
+		}
+
+		::System::Boolean MatchValue_1(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUE_1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void EnsureBuffer()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ENSUREBUFFER_OFFSET))(this);
+		}
+
+		::System::Void ParseComment(::System::Boolean AE612BDD20D21A10)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSECOMMENT_OFFSET))(this, AE612BDD20D21A10);
+		}
+
+		::Newtonsoft::Json::JsonNameTable* get_PropertyNameTable()
+		{
+			return ((::Newtonsoft::Json::JsonNameTable*(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_GET_PROPERTYNAMETABLE_OFFSET))(this);
+		}
+
+		::System::Void SetNewLine(::System::Boolean ABC9C01F57AD91C3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_SETNEWLINE_OFFSET))(this, ABC9C01F57AD91C3);
+		}
+
+		::System::Boolean ReadNumberCharIntoBuffer(::System::Char A3D16D62D215ECB4, ::System::Int32 F8848F64E8987672)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Char, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERCHARINTOBUFFER_OFFSET))(this, A3D16D62D215ECB4, F8848F64E8987672);
+		}
+
+		::System::Boolean ValidIdentifierChar(::System::Char E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_VALIDIDENTIFIERCHAR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Newtonsoft::Json::JsonReaderException* ThrowReaderError(::System::String* E4F2DCCA5EBA2BCF, ::System::Exception* BCE23960CECEBA60)
+		{
+			return ((::Newtonsoft::Json::JsonReaderException*(*)(::PVOID, ::System::String*, ::System::Exception*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_THROWREADERERROR_OFFSET))(this, E4F2DCCA5EBA2BCF, BCE23960CECEBA60);
+		}
+
+		::System::Char ConvertUnicode(::System::Boolean E6A1F088B6167C71)
+		{
+			return ((::System::Char(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_CONVERTUNICODE_OFFSET))(this, E6A1F088B6167C71);
+		}
+
+		::System::Void ParseReadString(::System::Char E495A3C6E6BB4831, ::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEREADSTRING_OFFSET))(this, E495A3C6E6BB4831, EABB7B9121C4BFD4);
+		}
+
+		::System::Void ReadStringIntoBuffer(::System::Char E495A3C6E6BB4831)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READSTRINGINTOBUFFER_OFFSET))(this, E495A3C6E6BB4831);
+		}
+
+		::System::Void EatWhitespace()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_EATWHITESPACE_OFFSET))(this);
+		}
+
+		::System::Void ParseConstructor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSECONSTRUCTOR_OFFSET))(this);
+		}
+
+		::System::Object* ReadNumberValue(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERVALUE_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Boolean IsSeparator(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ISSEPARATOR_OFFSET))(this, A9CF98C4ADA39894);
+		}
+
+		::System::String* ReadAsString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASSTRING_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::System::DateTimeOffset> ReadAsDateTimeOffset()
+		{
+			return ((::System::Nullable_1<::System::DateTimeOffset>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASDATETIMEOFFSET_OFFSET))(this);
+		}
+
+		::System::Object* ParseNumberNegativeInfinity_1(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNEGATIVEINFINITY_1_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Boolean ParseProperty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEPROPERTY_OFFSET))(this);
+		}
+
+		::System::Boolean ReadUnquotedPropertyReportIfDone(::System::Char A3D16D62D215ECB4, ::System::Int32 AE0510F63763E964)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Char, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READUNQUOTEDPROPERTYREPORTIFDONE_OFFSET))(this, A3D16D62D215ECB4, AE0510F63763E964);
+		}
+
+		::System::Boolean MatchValueWithTrailingSeparator(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_MATCHVALUEWITHTRAILINGSEPARATOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Object* ParseNumberPositiveInfinity_1(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERPOSITIVEINFINITY_1_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Int32 get_LinePosition()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_GET_LINEPOSITION_OFFSET))(this);
+		}
+
+		::System::Char ParseUnicode()
+		{
+			return ((::System::Char(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNICODE_OFFSET))(this);
+		}
+
+		::System::Void ParseString(::System::Char E495A3C6E6BB4831, ::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSESTRING_OFFSET))(this, E495A3C6E6BB4831, EABB7B9121C4BFD4);
+		}
+
+		::System::Int32 ReadData_1(::System::Boolean BC65CCA6E5994225)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READDATA_1_OFFSET))(this, BC65CCA6E5994225);
+		}
+
+		::System::Boolean ParsePostValue(::System::Boolean B62E374D53AA2C72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEPOSTVALUE_OFFSET))(this, B62E374D53AA2C72);
+		}
+
+		static ::System::Void BlockCopyChars(::Il2CppArray<::System::Char>* FB7E3A88246FD4A5, ::System::Int32 F244B64C57359A8F, ::Il2CppArray<::System::Char>* A096B8638B8E9B9C, ::System::Int32 F8700A7D02E48AEF, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::Il2CppArray<::System::Char>*, ::System::Int32, ::Il2CppArray<::System::Char>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_BLOCKCOPYCHARS_OFFSET))(FB7E3A88246FD4A5, F244B64C57359A8F, A096B8638B8E9B9C, F8700A7D02E48AEF, A8641AFB2F850245);
+		}
+
+		::System::Void ProcessLineFeed()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PROCESSLINEFEED_OFFSET))(this);
+		}
+
+		::System::Boolean ReadChars(::System::Int32 E569816124EA42BD, ::System::Boolean BC65CCA6E5994225)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READCHARS_OFFSET))(this, E569816124EA42BD, BC65CCA6E5994225);
+		}
+
+		::System::Boolean ParseValue()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEVALUE_OFFSET))(this);
+		}
+
+		::System::Void HandleNull()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_HANDLENULL_OFFSET))(this);
+		}
+
+		::System::Boolean HasLineInfo()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_HASLINEINFO_OFFSET))(this);
+		}
+
+		::System::Object* ParseNumberNaN_1(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4, ::System::Boolean A41FCC7ADA9FBD2B)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType, ::System::Boolean))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSENUMBERNAN_1_OFFSET))(this, EABB7B9121C4BFD4, A41FCC7ADA9FBD2B);
+		}
+
+		::System::Nullable_1<::System::Boolean> ReadAsBoolean()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASBOOLEAN_OFFSET))(this);
+		}
+
+		::System::Void ParseUnquotedProperty()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSEUNQUOTEDPROPERTY_OFFSET))(this);
+		}
+
+		::System::Void set_PropertyNameTable(::Newtonsoft::Json::JsonNameTable* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Newtonsoft::Json::JsonNameTable*))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_SET_PROPERTYNAMETABLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void EnsureBufferNotEmpty()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ENSUREBUFFERNOTEMPTY_OFFSET))(this);
+		}
+
+		::System::Void WriteCharToBuffer(::System::Char AB4B9FDB58C134BB, ::System::Int32 E5BBE8676FAB05DE, ::System::Int32 ED4B42FCA9F9508C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Char, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_WRITECHARTOBUFFER_OFFSET))(this, AB4B9FDB58C134BB, E5BBE8676FAB05DE, ED4B42FCA9F9508C);
+		}
+
+		::System::Nullable_1<::System::Double> ReadAsDouble()
+		{
+			return ((::System::Nullable_1<::System::Double>(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASDOUBLE_OFFSET))(this);
+		}
+
+		::System::Void Close()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_CLOSE_OFFSET))(this);
+		}
+
+		::System::Object* ReadStringValue(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READSTRINGVALUE_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+
+		::System::Void ParseTrue()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_PARSETRUE_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* ReadAsBytes()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READASBYTES_OFFSET))(this);
+		}
+
+		::System::Void OnNewLine(::System::Int32 AF78CCBDE604A425)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_ONNEWLINE_OFFSET))(this, AF78CCBDE604A425);
+		}
+
+		::System::Void ClearRecentString()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_CLEARRECENTSTRING_OFFSET))(this);
+		}
+
+		::System::Void ReadNumberIntoBuffer()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_READNUMBERINTOBUFFER_OFFSET))(this);
+		}
+
+		::System::Object* FinishReadQuotedStringValue(::Newtonsoft::Json::ReadType EABB7B9121C4BFD4)
+		{
+			return ((::System::Object*(*)(::PVOID, ::Newtonsoft::Json::ReadType))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_JSONTEXTREADER_FINISHREADQUOTEDSTRINGVALUE_OFFSET))(this, EABB7B9121C4BFD4);
+		}
+	};
+}

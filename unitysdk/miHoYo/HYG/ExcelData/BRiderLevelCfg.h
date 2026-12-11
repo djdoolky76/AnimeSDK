@@ -1,0 +1,327 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E17490)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7E175A0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7E17670)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETREWARDITEMCOUNT_OFFSET UNITYSDK_OFFSET(0x7E18ED0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETREWARDITEMS_OFFSET UNITYSDK_OFFSET(0x7E18750)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_HOMEORDERMAXNUM_OFFSET UNITYSDK_OFFSET(0x7E18D00)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x7E177C0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x7E17CE0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_MAXORDERNUM_OFFSET UNITYSDK_OFFSET(0x7E183B0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_PLANETEXTRAFEE_OFFSET UNITYSDK_OFFSET(0x7E17860)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_PLANETFEE_OFFSET UNITYSDK_OFFSET(0x7E17560)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_RAREORDERPROB_OFFSET UNITYSDK_OFFSET(0x7E18450)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REQUIREDORDERS_OFFSET UNITYSDK_OFFSET(0x7E16A90)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REWARDITEMCOUNTLENGTH_OFFSET UNITYSDK_OFFSET(0x7E173A0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REWARDITEMSLENGTH_OFFSET UNITYSDK_OFFSET(0x7E16D70)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEEXTRAFEE_OFFSET UNITYSDK_OFFSET(0x7E180C0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEFEE_OFFSET UNITYSDK_OFFSET(0x7E16D30)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEORDERMAXNUM_OFFSET UNITYSDK_OFFSET(0x7E19170)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEORDERPROB_OFFSET UNITYSDK_OFFSET(0x7E17050)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_TITLEICON_OFFSET UNITYSDK_OFFSET(0x7E17EB0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_TITLENAME_OFFSET UNITYSDK_OFFSET(0x7E18860)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_UPGRADEDESC_OFFSET UNITYSDK_OFFSET(0x7E16B30)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7E17390)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7E17380)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x7E16FD0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7E172B0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7E18FE0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7E16E60)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7E189D0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x7E17F50)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETEXTRAFEE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E17960)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETEXTRAFEE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E18100)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETFEE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E18BD0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETFEE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E172C0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_RAREORDERPROB_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E18280)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_RAREORDERPROB_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E16DA0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_REWARDITEMCOUNT_OFFSET UNITYSDK_OFFSET(0x7E16B70)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_REWARDITEMS_OFFSET UNITYSDK_OFFSET(0x7E170F0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEEXTRAFEE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E18AA0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEEXTRAFEE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E178A0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEFEE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E18DA0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEFEE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E190B0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_TITLENAME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E17D80)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_TITLENAME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E173D0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_UPGRADEDESC_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E188A0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_UPGRADEDESC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7E181C0)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7E17A90)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7E17C20)
+#define MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7E18490)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BRiderLevelCfg_TypeDefinitionIndex = 39423;
+
+	struct alignas(4) BRiderLevelCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 get_requiredorders()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REQUIREDORDERS_OFFSET))(this);
+		}
+
+		::System::String* get_upgradedesc()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_UPGRADEDESC_OFFSET))(this);
+		}
+
+		::System::UInt32 rewarditemcount(::System::Int32 E529A3C82D2B0608)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_REWARDITEMCOUNT_OFFSET))(this, E529A3C82D2B0608);
+		}
+
+		::System::String* get_spacefee()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEFEE_OFFSET))(this);
+		}
+
+		::System::Int32 get_rewarditemsLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REWARDITEMSLENGTH_OFFSET))(this);
+		}
+
+		::System::Boolean rareorderprob_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_RAREORDERPROB_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BRiderLevelCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRiderLevelCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRiderLevelCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRiderLevelCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_spaceorderprob()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEORDERPROB_OFFSET))(this);
+		}
+
+		::System::UInt32 rewarditems(::System::Int32 E529A3C82D2B0608)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_REWARDITEMS_OFFSET))(this, E529A3C82D2B0608);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean planetfee_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETFEE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Int32 get_rewarditemcountLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_REWARDITEMCOUNTLENGTH_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean titlename_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_TITLENAME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::String* get_planetfee()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_PLANETFEE_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_planetextrafee()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_PLANETEXTRAFEE_OFFSET))(this);
+		}
+
+		::System::Boolean spaceextrafee_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEEXTRAFEE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean planetextrafee_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETEXTRAFEE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BRiderLevelCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BRiderLevelCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::UInt32 get_level()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_LEVEL_OFFSET))(this);
+		}
+
+		::System::Boolean titlename_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_TITLENAME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_titleicon()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_TITLEICON_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BRiderLevelCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRiderLevelCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRiderLevelCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BRiderLevelCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_spaceextrafee()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEEXTRAFEE_OFFSET))(this);
+		}
+
+		::System::Boolean planetextrafee_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETEXTRAFEE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean upgradedesc_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_UPGRADEDESC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean rareorderprob_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_RAREORDERPROB_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_maxordernum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_MAXORDERNUM_OFFSET))(this);
+		}
+
+		::System::String* get_rareorderprob()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_RAREORDERPROB_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BRiderLevelCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BRiderLevelCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Collections::Generic::IEnumerable_1<::System::UInt32>* Getrewarditems()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETREWARDITEMS_OFFSET))(this);
+		}
+
+		::System::String* get_titlename()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_TITLENAME_OFFSET))(this);
+		}
+
+		::System::Boolean upgradedesc_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_UPGRADEDESC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BRiderLevelCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BRiderLevelCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRiderLevelCfg, ::miHoYo::HYG::ExcelData::BRiderLevelCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean spaceextrafee_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEEXTRAFEE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean planetfee_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_PLANETFEE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_homeordermaxnum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_HOMEORDERMAXNUM_OFFSET))(this);
+		}
+
+		::System::Boolean spacefee_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEFEE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::System::UInt32>* Getrewarditemcount()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GETREWARDITEMCOUNT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BRiderLevelCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BRiderLevelCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BRiderLevelCfg, ::miHoYo::HYG::ExcelData::BRiderLevelCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean spacefee_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_SPACEFEE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_spaceordermaxnum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BRIDERLEVELCFG_GET_SPACEORDERMAXNUM_OFFSET))(this);
+		}
+	};
+}

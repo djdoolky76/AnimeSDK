@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/AI/NavMeshBuildSource.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG { class NavmeshManager; }
+
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xB0E6E90)
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xB0E6E80)
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xB0E7B30)
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xB0E7B00)
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_EEB88BFC87B3797A_OFFSET UNITYSDK_OFFSET(0xB0E7AF0)
+#define MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32__CTOR_OFFSET UNITYSDK_OFFSET(0xB0D7430)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int NavmeshManager_EF31346CB2A7DD32_TypeDefinitionIndex = 6264;
+
+	class NavmeshManager_EF31346CB2A7DD32 : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::NavmeshManager* BC616BB28EA26010; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::AI::NavMeshBuildSource>* F89E2134B90D6206; // 0x18
+		::System::Object* AC3EC705822FB9AD; // 0x20
+		::System::Int32 E4D79C9F8DCE8F33; // 0x28
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void AB9F6505FD7CB752()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_AB9F6505FD7CB752_OFFSET))(this);
+		}
+
+		::System::Boolean A5513C38E79C17FF()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_A5513C38E79C17FF_OFFSET))(this);
+		}
+
+		::System::Object* EEB88BFC87B3797A()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_EEB88BFC87B3797A_OFFSET))(this);
+		}
+
+		::System::Void BD5CD81D1E33F13B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_BD5CD81D1E33F13B_OFFSET))(this);
+		}
+
+		::System::Object* B7756E220A545CE7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NAVMESHMANAGER_EF31346CB2A7DD32_B7756E220A545CE7_OFFSET))(this);
+		}
+	};
+}

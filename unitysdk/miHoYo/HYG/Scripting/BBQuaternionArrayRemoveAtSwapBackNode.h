@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xBA09380)
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xBA09360)
+#define MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE___IFIXBASEPROXY_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xBA09370)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int BBQuaternionArrayRemoveAtSwapBackNode_TypeDefinitionIndex = 9621;
+
+	class BBQuaternionArrayRemoveAtSwapBackNode
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE___IFIXBASEPROXY_EXECUTEIMPL_OFFSET))(this);
+		}
+
+		::System::Void ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBQUATERNIONARRAYREMOVEATSWAPBACKNODE_EXECUTEIMPL_OFFSET))(this);
+		}
+	};
+}

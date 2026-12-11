@@ -1,0 +1,89 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/IO/SeekOrigin.h"
+#include "unitysdk/System/IO/Stream.h"
+
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_FLUSH_OFFSET UNITYSDK_OFFSET(0x13C8FC30)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANREAD_OFFSET UNITYSDK_OFFSET(0x13C8FB30)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANSEEK_OFFSET UNITYSDK_OFFSET(0x13C8FB20)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANWRITE_OFFSET UNITYSDK_OFFSET(0x13C8FC40)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_LENGTH_OFFSET UNITYSDK_OFFSET(0x13C8FC00)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0x13C8FC50)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_READ_OFFSET UNITYSDK_OFFSET(0x13C8FB40)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SEEK_OFFSET UNITYSDK_OFFSET(0x13C8FAF0)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SETLENGTH_OFFSET UNITYSDK_OFFSET(0x13C8FC80)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SET_POSITION_OFFSET UNITYSDK_OFFSET(0x13C8FB90)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_WRITE_OFFSET UNITYSDK_OFFSET(0x13C8FCB0)
+#define GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM__CTOR_OFFSET UNITYSDK_OFFSET(0x13C8FBC0)
+
+namespace Google::Protobuf
+{
+	inline static constexpr unsigned int LimitedInputStream_TypeDefinitionIndex = 56173;
+
+	class LimitedInputStream : public ::System::IO::Stream
+	{
+	public:
+		::System::IO::Stream* proxied; // 0x28
+		::System::Int32 bytesLeft; // 0x30
+
+		::System::Void _ctor(::System::IO::Stream* A30B1577DCAE1F32, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IO::Stream*, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM__CTOR_OFFSET))(this, A30B1577DCAE1F32, F0C4195D45FF4AC5);
+		}
+
+		::System::Int64 Seek(::System::Int64 A9B543FB0CE9D405, ::System::IO::SeekOrigin A1E9FC52BB90CAF8)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int64, ::System::IO::SeekOrigin))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SEEK_OFFSET))(this, A9B543FB0CE9D405, A1E9FC52BB90CAF8);
+		}
+
+		::System::Boolean get_CanSeek()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANSEEK_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanRead()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANREAD_OFFSET))(this);
+		}
+
+		::System::Int32 Read(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_READ_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+
+		::System::Void set_Position(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SET_POSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_Length()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_LENGTH_OFFSET))(this);
+		}
+
+		::System::Void Flush()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_FLUSH_OFFSET))(this);
+		}
+
+		::System::Boolean get_CanWrite()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_CANWRITE_OFFSET))(this);
+		}
+
+		::System::Int64 get_Position()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_GET_POSITION_OFFSET))(this);
+		}
+
+		::System::Void SetLength(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_SETLENGTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Write(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_LIMITEDINPUTSTREAM_WRITE_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, A8641AFB2F850245);
+		}
+	};
+}

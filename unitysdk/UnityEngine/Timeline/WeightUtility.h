@@ -1,0 +1,20 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Playables/Playable.h"
+
+#define UNITYENGINE_TIMELINE_WEIGHTUTILITY_NORMALIZEMIXER_OFFSET UNITYSDK_OFFSET(0x14FE62F0)
+
+namespace UnityEngine::Timeline
+{
+	inline static constexpr unsigned int WeightUtility_TypeDefinitionIndex = 59226;
+
+	class WeightUtility : public ::System::Object
+	{
+	public:
+		static ::System::Single NormalizeMixer(::UnityEngine::Playables::Playable B02554AF90436A2E)
+		{
+			return ((::System::Single(*)(::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_WEIGHTUTILITY_NORMALIZEMIXER_OFFSET))(B02554AF90436A2E);
+		}
+	};
+}

@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class EB196AC39F57C22E;
+
+#define EB196AC39F57C22E_B05243D7BE938D54_A69AC0AA7FEC6A6D_OFFSET UNITYSDK_OFFSET(0xB2ACAF0)
+#define EB196AC39F57C22E_B05243D7BE938D54_EB40E8C534F58FDB_OFFSET UNITYSDK_OFFSET(0xB2AC9B0)
+#define EB196AC39F57C22E_B05243D7BE938D54__CTOR_OFFSET UNITYSDK_OFFSET(0xB2AB360)
+
+inline static constexpr unsigned int EB196AC39F57C22E_B05243D7BE938D54_TypeDefinitionIndex = 6945;
+
+class EB196AC39F57C22E_B05243D7BE938D54 : public ::System::Object
+{
+public:
+	::EB196AC39F57C22E* BC616BB28EA26010; // 0x10
+	::System::Int32 E17A35E91D899C60; // 0x18
+	::System::Byte _padding0[0x4];
+	::miHoYo::HYG::Entities::Entity E2BC5F5CB3DD818F; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB196AC39F57C22E_B05243D7BE938D54__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean EB40E8C534F58FDB()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EB196AC39F57C22E_B05243D7BE938D54_EB40E8C534F58FDB_OFFSET))(this);
+	}
+
+	::System::Void A69AC0AA7FEC6A6D(::System::Boolean F60224A0BF10C6B4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + EB196AC39F57C22E_B05243D7BE938D54_A69AC0AA7FEC6A6D_OFFSET))(this, F60224A0BF10C6B4);
+	}
+};

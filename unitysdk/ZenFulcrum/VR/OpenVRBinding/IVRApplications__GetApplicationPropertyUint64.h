@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+#include "unitysdk/ZenFulcrum/VR/OpenVRBinding/EVRApplicationError.h"
+#include "unitysdk/ZenFulcrum/VR/OpenVRBinding/EVRApplicationProperty.h"
+
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1538BB90)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1538BC30)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_INVOKE_OFFSET UNITYSDK_OFFSET(0x1538BB70)
+#define ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64__CTOR_OFFSET UNITYSDK_OFFSET(0x1538BAF0)
+
+namespace ZenFulcrum::VR::OpenVRBinding
+{
+	inline static constexpr unsigned int IVRApplications__GetApplicationPropertyUint64_TypeDefinitionIndex = 56468;
+
+	class IVRApplications__GetApplicationPropertyUint64 : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::UInt64 Invoke(::System::String* FDA36B80D1E7FF35, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationProperty FE7783E88419124A, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError& E0BCC9D765C4115A)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::String*, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationProperty, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError&))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_INVOKE_OFFSET))(this, FDA36B80D1E7FF35, FE7783E88419124A, E0BCC9D765C4115A);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::System::String* FDA36B80D1E7FF35, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationProperty FE7783E88419124A, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError& E0BCC9D765C4115A, ::System::AsyncCallback* B3D271288425E9AB, ::System::Object* A3EF192D4A4811CA)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::System::String*, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationProperty, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError&, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_BEGININVOKE_OFFSET))(this, FDA36B80D1E7FF35, FE7783E88419124A, E0BCC9D765C4115A, B3D271288425E9AB, A3EF192D4A4811CA);
+		}
+
+		::System::UInt64 EndInvoke(::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError& E0BCC9D765C4115A, ::System::IAsyncResult* EA4F97DD668BF1E6)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::ZenFulcrum::VR::OpenVRBinding::EVRApplicationError&, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + ZENFULCRUM_VR_OPENVRBINDING_IVRAPPLICATIONS__GETAPPLICATIONPROPERTYUINT64_ENDINVOKE_OFFSET))(this, E0BCC9D765C4115A, EA4F97DD668BF1E6);
+		}
+	};
+}

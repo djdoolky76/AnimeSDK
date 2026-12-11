@@ -1,0 +1,122 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Runtime/CompilerServices/AsyncIteratorMethodBuilder.h"
+#include "unitysdk/System/Threading/Tasks/Sources/ManualResetValueTaskSourceCore_1.h"
+#include "unitysdk/System/Threading/Tasks/Sources/ValueTaskSourceOnCompletedFlags.h"
+#include "unitysdk/System/Threading/Tasks/Sources/ValueTaskSourceStatus.h"
+#include "unitysdk/System/Threading/CancellationToken.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/Threading/Tasks/ValueTask.h"
+#include "unitysdk/System/Threading/Tasks/ValueTask_1.h"
+
+namespace Amazon::S3::Model { class ListBucketsPaginator; }
+namespace Amazon::S3::Model { class ListBucketsResponse; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class IAsyncEnumerator_1; }
+namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
+namespace System::Threading { class CancellationTokenSource; }
+
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xD6BECF0)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0xD6BF230)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERABLE_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0xD6BF240)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD6BF520)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__MOVENEXTASYNC_OFFSET UNITYSDK_OFFSET(0xD6BF430)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_IASYNCDISPOSABLE_DISPOSEASYNC_OFFSET UNITYSDK_OFFSET(0xD6BF590)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_GETRESULT_OFFSET UNITYSDK_OFFSET(0xD6BF560)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0xD6BF570)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0xD6BF580)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__GETRESULT_OFFSET UNITYSDK_OFFSET(0xD6BF530)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__GETSTATUS_OFFSET UNITYSDK_OFFSET(0xD6BF540)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0xD6BF550)
+#define AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8__CTOR_OFFSET UNITYSDK_OFFSET(0xD6BEB50)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int ListBucketsPaginator__Amazon_Runtime_IPaginator_Amazon_S3_Model_ListBucketsResponse__PaginateAsync_d__8_TypeDefinitionIndex = 53136;
+
+	class ListBucketsPaginator__Amazon_Runtime_IPaginator_Amazon_S3_Model_ListBucketsResponse__PaginateAsync_d__8 : public ::System::Object
+	{
+	public:
+		::System::Runtime::CompilerServices::AsyncIteratorMethodBuilder __t__builder; // 0x10
+		::System::Threading::Tasks::Sources::ManualResetValueTaskSourceCore_1<::System::Boolean> __v__promiseOfValueOrEnd; // 0x30
+		::System::Byte _padding0[0x28];
+		::Amazon::S3::Model::ListBucketsResponse* __2__current; // 0x60
+		::System::Threading::CancellationTokenSource* __x__combinedTokens; // 0x68
+		::System::String* _continuationToken_5__2; // 0x70
+		::Amazon::S3::Model::ListBucketsPaginator* __4__this; // 0x78
+		::System::Threading::CancellationToken cancellationToken; // 0x80
+		::System::Threading::CancellationToken __3__cancellationToken; // 0x88
+		::System::Object* __u__1; // 0x90
+		::System::Byte _padding1[0x8];
+		::System::Int32 __l__initialThreadId; // 0xA0
+		::System::Boolean __w__disposeMode; // 0xA4
+		::System::Byte _padding2[0x3];
+		::System::Int32 __1__state; // 0xA8
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void MoveNext()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* FB9B5D8637BA9317)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Runtime::CompilerServices::IAsyncStateMachine*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SETSTATEMACHINE_OFFSET))(this, FB9B5D8637BA9317);
+		}
+
+		::System::Collections::Generic::IAsyncEnumerator_1<::Amazon::S3::Model::ListBucketsResponse*>* System_Collections_Generic_IAsyncEnumerable_Amazon_S3_Model_ListBucketsResponse__GetAsyncEnumerator(::System::Threading::CancellationToken F1DBA2B15F6F3AC5)
+		{
+			return ((::System::Collections::Generic::IAsyncEnumerator_1<::Amazon::S3::Model::ListBucketsResponse*>*(*)(::PVOID, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERABLE_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__GETASYNCENUMERATOR_OFFSET))(this, F1DBA2B15F6F3AC5);
+		}
+
+		::System::Threading::Tasks::ValueTask_1<::System::Boolean> System_Collections_Generic_IAsyncEnumerator_Amazon_S3_Model_ListBucketsResponse__MoveNextAsync()
+		{
+			return ((::System::Threading::Tasks::ValueTask_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__MOVENEXTASYNC_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::ListBucketsResponse* System_Collections_Generic_IAsyncEnumerator_Amazon_S3_Model_ListBucketsResponse__get_Current()
+		{
+			return ((::Amazon::S3::Model::ListBucketsResponse*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_COLLECTIONS_GENERIC_IASYNCENUMERATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Boolean System_Threading_Tasks_Sources_IValueTaskSource_System_Boolean__GetResult(::System::Int16 A4C19CAA06F8B520)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__GETRESULT_OFFSET))(this, A4C19CAA06F8B520);
+		}
+
+		::System::Threading::Tasks::Sources::ValueTaskSourceStatus System_Threading_Tasks_Sources_IValueTaskSource_System_Boolean__GetStatus(::System::Int16 A4C19CAA06F8B520)
+		{
+			return ((::System::Threading::Tasks::Sources::ValueTaskSourceStatus(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__GETSTATUS_OFFSET))(this, A4C19CAA06F8B520);
+		}
+
+		::System::Void System_Threading_Tasks_Sources_IValueTaskSource_System_Boolean__OnCompleted(::System::Action_1<::System::Object*>* A01485BFD898381A, ::System::Object* E4A1E691C4AF0F81, ::System::Int16 A4C19CAA06F8B520, ::System::Threading::Tasks::Sources::ValueTaskSourceOnCompletedFlags A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*, ::System::Object*, ::System::Int16, ::System::Threading::Tasks::Sources::ValueTaskSourceOnCompletedFlags))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_SYSTEM_BOOLEAN__ONCOMPLETED_OFFSET))(this, A01485BFD898381A, E4A1E691C4AF0F81, A4C19CAA06F8B520, A7D557BFE69CBB13);
+		}
+
+		::System::Void System_Threading_Tasks_Sources_IValueTaskSource_GetResult(::System::Int16 A4C19CAA06F8B520)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_GETRESULT_OFFSET))(this, A4C19CAA06F8B520);
+		}
+
+		::System::Threading::Tasks::Sources::ValueTaskSourceStatus System_Threading_Tasks_Sources_IValueTaskSource_GetStatus(::System::Int16 A4C19CAA06F8B520)
+		{
+			return ((::System::Threading::Tasks::Sources::ValueTaskSourceStatus(*)(::PVOID, ::System::Int16))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_GETSTATUS_OFFSET))(this, A4C19CAA06F8B520);
+		}
+
+		::System::Void System_Threading_Tasks_Sources_IValueTaskSource_OnCompleted(::System::Action_1<::System::Object*>* A01485BFD898381A, ::System::Object* E4A1E691C4AF0F81, ::System::Int16 A4C19CAA06F8B520, ::System::Threading::Tasks::Sources::ValueTaskSourceOnCompletedFlags A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*, ::System::Object*, ::System::Int16, ::System::Threading::Tasks::Sources::ValueTaskSourceOnCompletedFlags))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_THREADING_TASKS_SOURCES_IVALUETASKSOURCE_ONCOMPLETED_OFFSET))(this, A01485BFD898381A, E4A1E691C4AF0F81, A4C19CAA06F8B520, A7D557BFE69CBB13);
+		}
+
+		::System::Threading::Tasks::ValueTask System_IAsyncDisposable_DisposeAsync()
+		{
+			return ((::System::Threading::Tasks::ValueTask(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETSPAGINATOR__AMAZON_RUNTIME_IPAGINATOR_AMAZON_S3_MODEL_LISTBUCKETSRESPONSE__PAGINATEASYNC_D__8_SYSTEM_IASYNCDISPOSABLE_DISPOSEASYNC_OFFSET))(this);
+		}
+	};
+}

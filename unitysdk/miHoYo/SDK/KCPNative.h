@@ -1,0 +1,215 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK { class KcpOutput; }
+
+#define MIHOYO_SDK_KCPNATIVE_IKCP_CHECK_OFFSET UNITYSDK_OFFSET(0x83D5050)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_CREATE_OFFSET UNITYSDK_OFFSET(0x83D5B80)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_FLUSH_OFFSET UNITYSDK_OFFSET(0x83D5A70)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_GETCONV_OFFSET UNITYSDK_OFFSET(0x83D4FD0)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_INPUT_OFFSET UNITYSDK_OFFSET(0x83D5F70)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_NODELAY_OFFSET UNITYSDK_OFFSET(0x83D5550)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_PEEKSIZE_OFFSET UNITYSDK_OFFSET(0x83D4F50)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_RECV_OFFSET UNITYSDK_OFFSET(0x83D5AF0)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_RELEASE_OFFSET UNITYSDK_OFFSET(0x83D5450)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_SEND_OFFSET UNITYSDK_OFFSET(0x83D5690)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_SETMINRTO_OFFSET UNITYSDK_OFFSET(0x83D5150)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_SETMTU_OFFSET UNITYSDK_OFFSET(0x83D53D0)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_SETOUTPUT_OFFSET UNITYSDK_OFFSET(0x83D5720)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_UPDATE_OFFSET UNITYSDK_OFFSET(0x83D5C80)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_WAITSND_OFFSET UNITYSDK_OFFSET(0x83D52D0)
+#define MIHOYO_SDK_KCPNATIVE_IKCP_WNDSIZE_OFFSET UNITYSDK_OFFSET(0x83D5970)
+#define MIHOYO_SDK_KCPNATIVE_KCPCHECK_OFFSET UNITYSDK_OFFSET(0x83D5250)
+#define MIHOYO_SDK_KCPNATIVE_KCPCREATE_OFFSET UNITYSDK_OFFSET(0x83D5E40)
+#define MIHOYO_SDK_KCPNATIVE_KCPFLUSH_OFFSET UNITYSDK_OFFSET(0x83D59F0)
+#define MIHOYO_SDK_KCPNATIVE_KCPGETCONV_OFFSET UNITYSDK_OFFSET(0x83D51D0)
+#define MIHOYO_SDK_KCPNATIVE_KCPINPUT_OFFSET UNITYSDK_OFFSET(0x83D5EC0)
+#define MIHOYO_SDK_KCPNATIVE_KCPNODELAY_OFFSET UNITYSDK_OFFSET(0x83D57B0)
+#define MIHOYO_SDK_KCPNATIVE_KCPPEEKSIZE_OFFSET UNITYSDK_OFFSET(0x83D4ED0)
+#define MIHOYO_SDK_KCPNATIVE_KCPRECV_OFFSET UNITYSDK_OFFSET(0x83D5DA0)
+#define MIHOYO_SDK_KCPNATIVE_KCPRELEASE_OFFSET UNITYSDK_OFFSET(0x83D54D0)
+#define MIHOYO_SDK_KCPNATIVE_KCPSEND_OFFSET UNITYSDK_OFFSET(0x83D55F0)
+#define MIHOYO_SDK_KCPNATIVE_KCPSETMINRTO_OFFSET UNITYSDK_OFFSET(0x83D50D0)
+#define MIHOYO_SDK_KCPNATIVE_KCPSETMTU_OFFSET UNITYSDK_OFFSET(0x83D5350)
+#define MIHOYO_SDK_KCPNATIVE_KCPSETOUTPUT_OFFSET UNITYSDK_OFFSET(0x83D5D00)
+#define MIHOYO_SDK_KCPNATIVE_KCPUPDATE_OFFSET UNITYSDK_OFFSET(0x83D5C00)
+#define MIHOYO_SDK_KCPNATIVE_KCPWAITSND_OFFSET UNITYSDK_OFFSET(0x83D5860)
+#define MIHOYO_SDK_KCPNATIVE_KCPWNDSIZE_OFFSET UNITYSDK_OFFSET(0x83D58E0)
+#define MIHOYO_SDK_KCPNATIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x83D5D90)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int KCPNative_TypeDefinitionIndex = 46184;
+
+	class KCPNative : public ::System::Object
+	{
+	public:
+		// static const ::System::String* KcpDLL; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 KcpPeeksize(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPPEEKSIZE_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::UInt32 ikcp_getconv(::System::IntPtr B1A3E144B1059284)
+		{
+			return ((::System::UInt32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_GETCONV_OFFSET))(B1A3E144B1059284);
+		}
+
+		static ::System::UInt32 ikcp_check(::System::IntPtr E58C2E9887F4DAE8, ::System::UInt32 E8EE855F8FC58C4C)
+		{
+			return ((::System::UInt32(*)(::System::IntPtr, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_CHECK_OFFSET))(E58C2E9887F4DAE8, E8EE855F8FC58C4C);
+		}
+
+		static ::System::Void KcpSetminrto(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 B117B45620E33269)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPSETMINRTO_OFFSET))(E58C2E9887F4DAE8, B117B45620E33269);
+		}
+
+		static ::System::UInt32 KcpGetconv(::System::IntPtr B1A3E144B1059284)
+		{
+			return ((::System::UInt32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPGETCONV_OFFSET))(B1A3E144B1059284);
+		}
+
+		static ::System::UInt32 KcpCheck(::System::IntPtr E58C2E9887F4DAE8, ::System::UInt32 E8EE855F8FC58C4C)
+		{
+			return ((::System::UInt32(*)(::System::IntPtr, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPCHECK_OFFSET))(E58C2E9887F4DAE8, E8EE855F8FC58C4C);
+		}
+
+		static ::System::Int32 ikcp_waitsnd(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_WAITSND_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Int32 KcpSetmtu(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 E27160A4FA52C3C0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPSETMTU_OFFSET))(E58C2E9887F4DAE8, E27160A4FA52C3C0);
+		}
+
+		static ::System::Void ikcp_setminrto(::System::IntPtr B1A3E144B1059284, ::System::Int32 B117B45620E33269)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_SETMINRTO_OFFSET))(B1A3E144B1059284, B117B45620E33269);
+		}
+
+		static ::System::Void ikcp_release(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_RELEASE_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Void KcpRelease(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPRELEASE_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Int32 ikcp_nodelay(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 B5BC08B1AB0A162F, ::System::Int32 A464EDA5FEB20ECB, ::System::Int32 FD00D7D98B0F4187, ::System::Int32 E8A1A7A677C1C305)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_NODELAY_OFFSET))(E58C2E9887F4DAE8, B5BC08B1AB0A162F, A464EDA5FEB20ECB, FD00D7D98B0F4187, E8A1A7A677C1C305);
+		}
+
+		static ::System::Int32 KcpSend(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPSEND_OFFSET))(E58C2E9887F4DAE8, BB05D173188559F3, E79DE4D13BA0C0E0);
+		}
+
+		static ::System::Void ikcp_setoutput(::System::IntPtr E58C2E9887F4DAE8, ::MiHoYo::SDK::KcpOutput* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::MiHoYo::SDK::KcpOutput*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_SETOUTPUT_OFFSET))(E58C2E9887F4DAE8, F846B53F2831829D);
+		}
+
+		static ::System::Int32 KcpNodelay(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 B5BC08B1AB0A162F, ::System::Int32 A464EDA5FEB20ECB, ::System::Int32 FD00D7D98B0F4187, ::System::Int32 E8A1A7A677C1C305)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPNODELAY_OFFSET))(E58C2E9887F4DAE8, B5BC08B1AB0A162F, A464EDA5FEB20ECB, FD00D7D98B0F4187, E8A1A7A677C1C305);
+		}
+
+		static ::System::Int32 KcpWaitsnd(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPWAITSND_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Int32 KcpWndsize(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 EF8D4370C6A66759, ::System::Int32 BFF87B4DE6588CE2)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPWNDSIZE_OFFSET))(E58C2E9887F4DAE8, EF8D4370C6A66759, BFF87B4DE6588CE2);
+		}
+
+		static ::System::Void KcpFlush(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPFLUSH_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Int32 ikcp_recv(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_RECV_OFFSET))(E58C2E9887F4DAE8, BB05D173188559F3, E79DE4D13BA0C0E0);
+		}
+
+		static ::System::Int32 ikcp_peeksize(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_PEEKSIZE_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::Int32 ikcp_send(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_SEND_OFFSET))(E58C2E9887F4DAE8, BB05D173188559F3, E79DE4D13BA0C0E0);
+		}
+
+		static ::System::IntPtr ikcp_create(::System::UInt32 A1E230E2495D5C6F, ::System::IntPtr B4A4ADC9C7216334)
+		{
+			return ((::System::IntPtr(*)(::System::UInt32, ::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_CREATE_OFFSET))(A1E230E2495D5C6F, B4A4ADC9C7216334);
+		}
+
+		static ::System::Void KcpUpdate(::System::IntPtr E58C2E9887F4DAE8, ::System::UInt32 E8EE855F8FC58C4C)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPUPDATE_OFFSET))(E58C2E9887F4DAE8, E8EE855F8FC58C4C);
+		}
+
+		static ::System::Void KcpSetoutput(::System::IntPtr E58C2E9887F4DAE8, ::MiHoYo::SDK::KcpOutput* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::MiHoYo::SDK::KcpOutput*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPSETOUTPUT_OFFSET))(E58C2E9887F4DAE8, F846B53F2831829D);
+		}
+
+		static ::System::Int32 ikcp_setmtu(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 E27160A4FA52C3C0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_SETMTU_OFFSET))(E58C2E9887F4DAE8, E27160A4FA52C3C0);
+		}
+
+		static ::System::Void ikcp_update(::System::IntPtr E58C2E9887F4DAE8, ::System::UInt32 E8EE855F8FC58C4C)
+		{
+			return ((::System::Void(*)(::System::IntPtr, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_UPDATE_OFFSET))(E58C2E9887F4DAE8, E8EE855F8FC58C4C);
+		}
+
+		static ::System::Int32 KcpRecv(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 E79DE4D13BA0C0E0)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPRECV_OFFSET))(E58C2E9887F4DAE8, BB05D173188559F3, E79DE4D13BA0C0E0);
+		}
+
+		static ::System::Void ikcp_flush(::System::IntPtr E58C2E9887F4DAE8)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_FLUSH_OFFSET))(E58C2E9887F4DAE8);
+		}
+
+		static ::System::IntPtr KcpCreate(::System::UInt32 A1E230E2495D5C6F, ::System::IntPtr B4A4ADC9C7216334)
+		{
+			return ((::System::IntPtr(*)(::System::UInt32, ::System::IntPtr))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPCREATE_OFFSET))(A1E230E2495D5C6F, B4A4ADC9C7216334);
+		}
+
+		static ::System::Int32 KcpInput(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_KCPINPUT_OFFSET))(E58C2E9887F4DAE8, AB86B43DFE29D347, A9B543FB0CE9D405, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Int32 ikcp_input(::System::IntPtr E58C2E9887F4DAE8, ::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 A9B543FB0CE9D405, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_INPUT_OFFSET))(E58C2E9887F4DAE8, AB86B43DFE29D347, A9B543FB0CE9D405, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Int32 ikcp_wndsize(::System::IntPtr E58C2E9887F4DAE8, ::System::Int32 EF8D4370C6A66759, ::System::Int32 BFF87B4DE6588CE2)
+		{
+			return ((::System::Int32(*)(::System::IntPtr, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_KCPNATIVE_IKCP_WNDSIZE_OFFSET))(E58C2E9887F4DAE8, EF8D4370C6A66759, BFF87B4DE6588CE2);
+		}
+	};
+}

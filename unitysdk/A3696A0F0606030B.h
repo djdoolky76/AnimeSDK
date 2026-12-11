@@ -1,0 +1,72 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/Entities/CommonEntityInterfaceComponent.h"
+
+class B5BC5960FD0E048B;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+namespace miHoYo::HYG::Entities { class LCInteractionSlot; }
+
+#define A3696A0F0606030B_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0xB8E9AE0)
+#define A3696A0F0606030B_A5F9892FC1EA66A3_OFFSET UNITYSDK_OFFSET(0xB8E9CD0)
+#define A3696A0F0606030B_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xB8E9690)
+#define A3696A0F0606030B_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xB8E9D70)
+#define A3696A0F0606030B_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xB8E9B00)
+#define A3696A0F0606030B_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xB8E9AF0)
+#define A3696A0F0606030B_F739C6FC143EEA0E_OFFSET UNITYSDK_OFFSET(0xB8E96A0)
+#define A3696A0F0606030B_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0xB8E9C20)
+#define A3696A0F0606030B__CTOR_OFFSET UNITYSDK_OFFSET(0xB8E9F00)
+
+inline static constexpr unsigned int A3696A0F0606030B_TypeDefinitionIndex = 9362;
+
+class A3696A0F0606030B : public ::miHoYo::HYG::Entities::CommonEntityInterfaceComponent
+{
+public:
+	::miHoYo::HYG::Entities::LCInteractionSlot* AAA915DA1FFDDC97; // 0xA0
+	::UnityEngine::Vector2 E5614FA643465761; // 0xA8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A3696A0F0606030B__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A3696A0F0606030B_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void F739C6FC143EEA0E(::B5BC5960FD0E048B* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::B5BC5960FD0E048B*))((::PBYTE)hIl2Cpp + A3696A0F0606030B_F739C6FC143EEA0E_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A3696A0F0606030B_A27B4288015A37D4_OFFSET))(this);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + A3696A0F0606030B_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + A3696A0F0606030B_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A3696A0F0606030B_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Void A5F9892FC1EA66A3(::B5BC5960FD0E048B* AB86B43DFE29D347)
+	{
+		return ((::System::Void(*)(::PVOID, ::B5BC5960FD0E048B*))((::PBYTE)hIl2Cpp + A3696A0F0606030B_A5F9892FC1EA66A3_OFFSET))(this, AB86B43DFE29D347);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A3696A0F0606030B_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+};

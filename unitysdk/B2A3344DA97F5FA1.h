@@ -1,0 +1,225 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/InputSystem/Key.h"
+#include "unitysdk/UnityEngine/KeyCode.h"
+#include "unitysdk/miHoYo/HYG/InputFramework/AxisComponent.h"
+#include "unitysdk/miHoYo/HYG/InputFramework/AxisSource.h"
+#include "unitysdk/miHoYo/HYG/InputFramework/InputDeviceKind.h"
+#include "unitysdk/miHoYo/HYG/InputFramework/PointerHoldStyle.h"
+#include "unitysdk/A9492B2059F76179.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/InputFramework/DeviceBinding.h"
+
+namespace UnityEngine::InputSystem::Controls { class ButtonControl; }
+
+#define B2A3344DA97F5FA1_A02CEFEE6B38A9E7_OFFSET UNITYSDK_OFFSET(0xCBD4600)
+#define B2A3344DA97F5FA1_A3500D9967A38BC6_OFFSET UNITYSDK_OFFSET(0xCBD3240)
+#define B2A3344DA97F5FA1_A35AAB7DBA264A9F_OFFSET UNITYSDK_OFFSET(0xCBD41D0)
+#define B2A3344DA97F5FA1_A3B1E79612DCA1D2_OFFSET UNITYSDK_OFFSET(0xCBD32F0)
+#define B2A3344DA97F5FA1_AAE1A2F517A49A4E_OFFSET UNITYSDK_OFFSET(0xCBD2D10)
+#define B2A3344DA97F5FA1_AF3B2D2228F6A0F1_OFFSET UNITYSDK_OFFSET(0xCBD2B70)
+#define B2A3344DA97F5FA1_B0955FCF7FF85E8D_OFFSET UNITYSDK_OFFSET(0xCBD3EE0)
+#define B2A3344DA97F5FA1_B17BAE8C7ED39686_OFFSET UNITYSDK_OFFSET(0xCBD3490)
+#define B2A3344DA97F5FA1_B237B141E1772D4E_OFFSET UNITYSDK_OFFSET(0xCBD3630)
+#define B2A3344DA97F5FA1_B44DA05E7FDD8B90_OFFSET UNITYSDK_OFFSET(0xCBD45F0)
+#define B2A3344DA97F5FA1_B4E40FC141FFAE19_OFFSET UNITYSDK_OFFSET(0xCBD3D40)
+#define B2A3344DA97F5FA1_B961F3ABE9C991A7_OFFSET UNITYSDK_OFFSET(0xCBD3A70)
+#define B2A3344DA97F5FA1_B9ED904E330AAEB8_OFFSET UNITYSDK_OFFSET(0xCBD4470)
+#define B2A3344DA97F5FA1_BA7458BFF1E9C256_OFFSET UNITYSDK_OFFSET(0xCBD2730)
+#define B2A3344DA97F5FA1_E36C4C4E07B6F036_OFFSET UNITYSDK_OFFSET(0xCBD23F0)
+#define B2A3344DA97F5FA1_E3ECEC0A81EB9E7E_OFFSET UNITYSDK_OFFSET(0xCBD42D0)
+#define B2A3344DA97F5FA1_E57B196AB9DEF998_OFFSET UNITYSDK_OFFSET(0xCBD3D30)
+#define B2A3344DA97F5FA1_E5C35AEA1C5CBC02_OFFSET UNITYSDK_OFFSET(0xCBD2930)
+#define B2A3344DA97F5FA1_E68EB4343B54CE5C_OFFSET UNITYSDK_OFFSET(0xCBD41C0)
+#define B2A3344DA97F5FA1_E82F46B632A9F942_OFFSET UNITYSDK_OFFSET(0xCBD4050)
+#define B2A3344DA97F5FA1_E889840933F2C2CF_OFFSET UNITYSDK_OFFSET(0xCBD24E0)
+#define B2A3344DA97F5FA1_E9122D1569EAA64D_OFFSET UNITYSDK_OFFSET(0xCBD2590)
+#define B2A3344DA97F5FA1_EEFBED15F40B9308_OFFSET UNITYSDK_OFFSET(0xCBD2AD0)
+#define B2A3344DA97F5FA1_F0D8138EBB79FD04_OFFSET UNITYSDK_OFFSET(0xCBD38A0)
+#define B2A3344DA97F5FA1_F1EE3AEDDD3BFF22_OFFSET UNITYSDK_OFFSET(0xCBD3B10)
+#define B2A3344DA97F5FA1_F603BA56DA3E3050_OFFSET UNITYSDK_OFFSET(0xCBD45B0)
+#define B2A3344DA97F5FA1_F91AFC6EE9FB2A7C_OFFSET UNITYSDK_OFFSET(0xCBD3100)
+#define B2A3344DA97F5FA1_FA286E487313A3EC_OFFSET UNITYSDK_OFFSET(0xCBD45E0)
+#define B2A3344DA97F5FA1_FD35DD2CF0C7C917_OFFSET UNITYSDK_OFFSET(0xCBD41E0)
+#define B2A3344DA97F5FA1_FD9F8A31B77F2A92_OFFSET UNITYSDK_OFFSET(0xCBD36E0)
+#define B2A3344DA97F5FA1_FE7DECC042B205F9_OFFSET UNITYSDK_OFFSET(0xCBD3C70)
+#define B2A3344DA97F5FA1_FF51627F9A04EE81_OFFSET UNITYSDK_OFFSET(0xCBD45D0)
+#define B2A3344DA97F5FA1_FFCEBD65A1309856_OFFSET UNITYSDK_OFFSET(0xCBD2880)
+#define B2A3344DA97F5FA1__CTOR_OFFSET UNITYSDK_OFFSET(0xCBD2870)
+
+inline static constexpr unsigned int B2A3344DA97F5FA1_TypeDefinitionIndex = 15617;
+
+class B2A3344DA97F5FA1 : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1__CTOR_OFFSET))(this);
+	}
+
+	static ::UnityEngine::InputSystem::Controls::ButtonControl* E36C4C4E07B6F036(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::UnityEngine::InputSystem::Controls::ButtonControl*(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E36C4C4E07B6F036_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::System::Boolean E889840933F2C2CF(::miHoYo::HYG::InputFramework::DeviceBinding& E127E220E7FA5ED0)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E889840933F2C2CF_OFFSET))(this, E127E220E7FA5ED0);
+	}
+
+	::System::Boolean BA7458BFF1E9C256(::miHoYo::HYG::InputFramework::DeviceBinding& F50ADAA8F2C8B162)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_BA7458BFF1E9C256_OFFSET))(this, F50ADAA8F2C8B162);
+	}
+
+	::System::Boolean FFCEBD65A1309856(::miHoYo::HYG::InputFramework::DeviceBinding& E127E220E7FA5ED0)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FFCEBD65A1309856_OFFSET))(this, E127E220E7FA5ED0);
+	}
+
+	static ::System::Boolean E9122D1569EAA64D(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E9122D1569EAA64D_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::System::Boolean F91AFC6EE9FB2A7C(::miHoYo::HYG::InputFramework::DeviceBinding& F50ADAA8F2C8B162)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_F91AFC6EE9FB2A7C_OFFSET))(this, F50ADAA8F2C8B162);
+	}
+
+	static ::System::Boolean A3B1E79612DCA1D2(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_A3B1E79612DCA1D2_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::System::Single B237B141E1772D4E(::miHoYo::HYG::InputFramework::DeviceBinding& F50ADAA8F2C8B162)
+	{
+		return ((::System::Single(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B237B141E1772D4E_OFFSET))(this, F50ADAA8F2C8B162);
+	}
+
+	::A9492B2059F76179 F0D8138EBB79FD04()
+	{
+		return ((::A9492B2059F76179(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_F0D8138EBB79FD04_OFFSET))(this);
+	}
+
+	::System::Int32 B961F3ABE9C991A7()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B961F3ABE9C991A7_OFFSET))(this);
+	}
+
+	::System::Boolean F1EE3AEDDD3BFF22(::miHoYo::HYG::InputFramework::DeviceBinding& F50ADAA8F2C8B162)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_F1EE3AEDDD3BFF22_OFFSET))(this, F50ADAA8F2C8B162);
+	}
+
+	::System::Int32 E57B196AB9DEF998()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E57B196AB9DEF998_OFFSET))(this);
+	}
+
+	static ::System::Boolean B4E40FC141FFAE19(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B4E40FC141FFAE19_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::UnityEngine::Vector2 B0955FCF7FF85E8D()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B0955FCF7FF85E8D_OFFSET))(this);
+	}
+
+	::System::Boolean FE7DECC042B205F9(::miHoYo::HYG::InputFramework::DeviceBinding& E127E220E7FA5ED0)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FE7DECC042B205F9_OFFSET))(this, E127E220E7FA5ED0);
+	}
+
+	::UnityEngine::Vector2 E82F46B632A9F942()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E82F46B632A9F942_OFFSET))(this);
+	}
+
+	::System::Boolean A3500D9967A38BC6(::miHoYo::HYG::InputFramework::DeviceBinding& E127E220E7FA5ED0)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_A3500D9967A38BC6_OFFSET))(this, E127E220E7FA5ED0);
+	}
+
+	::UnityEngine::KeyCode E68EB4343B54CE5C()
+	{
+		return ((::UnityEngine::KeyCode(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E68EB4343B54CE5C_OFFSET))(this);
+	}
+
+	static ::System::Boolean E5C35AEA1C5CBC02(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E5C35AEA1C5CBC02_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::miHoYo::HYG::InputFramework::InputDeviceKind A35AAB7DBA264A9F()
+	{
+		return ((::miHoYo::HYG::InputFramework::InputDeviceKind(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_A35AAB7DBA264A9F_OFFSET))(this);
+	}
+
+	static ::System::Single FD35DD2CF0C7C917(::miHoYo::HYG::InputFramework::AxisSource FF234AD3F764F6AB, ::miHoYo::HYG::InputFramework::AxisComponent E840D415314A6831)
+	{
+		return ((::System::Single(*)(::miHoYo::HYG::InputFramework::AxisSource, ::miHoYo::HYG::InputFramework::AxisComponent))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FD35DD2CF0C7C917_OFFSET))(FF234AD3F764F6AB, E840D415314A6831);
+	}
+
+	::System::Single FD9F8A31B77F2A92(::miHoYo::HYG::InputFramework::DeviceBinding& E127E220E7FA5ED0)
+	{
+		return ((::System::Single(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FD9F8A31B77F2A92_OFFSET))(this, E127E220E7FA5ED0);
+	}
+
+	::System::Boolean B9ED904E330AAEB8(::miHoYo::HYG::InputFramework::DeviceBinding& F50ADAA8F2C8B162)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::InputFramework::DeviceBinding&))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B9ED904E330AAEB8_OFFSET))(this, F50ADAA8F2C8B162);
+	}
+
+	::System::Boolean F603BA56DA3E3050()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_F603BA56DA3E3050_OFFSET))(this);
+	}
+
+	static ::System::Boolean EEFBED15F40B9308(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_EEFBED15F40B9308_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::miHoYo::HYG::InputFramework::PointerHoldStyle FF51627F9A04EE81()
+	{
+		return ((::miHoYo::HYG::InputFramework::PointerHoldStyle(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FF51627F9A04EE81_OFFSET))(this);
+	}
+
+	::System::Boolean FA286E487313A3EC()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_FA286E487313A3EC_OFFSET))(this);
+	}
+
+	static ::UnityEngine::Vector2 E3ECEC0A81EB9E7E(::miHoYo::HYG::InputFramework::AxisSource FF234AD3F764F6AB)
+	{
+		return ((::UnityEngine::Vector2(*)(::miHoYo::HYG::InputFramework::AxisSource))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_E3ECEC0A81EB9E7E_OFFSET))(FF234AD3F764F6AB);
+	}
+
+	::System::Boolean B44DA05E7FDD8B90()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B44DA05E7FDD8B90_OFFSET))(this);
+	}
+
+	static ::UnityEngine::InputSystem::Key AAE1A2F517A49A4E(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::UnityEngine::InputSystem::Key(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_AAE1A2F517A49A4E_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	::UnityEngine::Vector2 A02CEFEE6B38A9E7()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_A02CEFEE6B38A9E7_OFFSET))(this);
+	}
+
+	static ::System::Boolean B17BAE8C7ED39686(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_B17BAE8C7ED39686_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+
+	static ::System::Boolean AF3B2D2228F6A0F1(::UnityEngine::KeyCode EBBD8DFCBC8D82B0)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::KeyCode))((::PBYTE)hIl2Cpp + B2A3344DA97F5FA1_AF3B2D2228F6A0F1_OFFSET))(EBBD8DFCBC8D82B0);
+	}
+};

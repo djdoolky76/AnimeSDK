@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace miHoYo::HYG::Entities { class EntityInterfaceComponent; }
+
+#define BCFDD8E3E276C633_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0xC0BE400)
+#define BCFDD8E3E276C633_AD4D1C4FC6959F1E_OFFSET UNITYSDK_OFFSET(0xC0BE5B0)
+#define BCFDD8E3E276C633_BC6200357D723360_OFFSET UNITYSDK_OFFSET(0xC0BE5D0)
+#define BCFDD8E3E276C633_F2656F2C069AA332_OFFSET UNITYSDK_OFFSET(0xC0BE5A0)
+#define BCFDD8E3E276C633_FBB7C82D280CD775_OFFSET UNITYSDK_OFFSET(0xC0BE5E0)
+#define BCFDD8E3E276C633__CTOR_OFFSET UNITYSDK_OFFSET(0xC0BE5C0)
+
+inline static constexpr unsigned int BCFDD8E3E276C633_TypeDefinitionIndex = 11501;
+
+struct alignas(4) BCFDD8E3E276C633
+{
+	::System::UInt32 EE78210D4F175385; // 0x10
+	::System::Byte _padding0[0x4];
+	::System::UInt64 A42534A759E8C311; // 0x18
+
+	::System::Void _ctor(::System::UInt32 B735DB4F607D987E, ::System::UInt64 B2D62237EE0A46E8)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633__CTOR_OFFSET))(this, B735DB4F607D987E, B2D62237EE0A46E8);
+	}
+
+	::System::Boolean A7534EF53CEEEB06(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633_A7534EF53CEEEB06_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::UInt64 F2656F2C069AA332()
+	{
+		return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633_F2656F2C069AA332_OFFSET))(this);
+	}
+
+	::System::Void AD4D1C4FC6959F1E(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633_AD4D1C4FC6959F1E_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::UInt32 BC6200357D723360()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633_BC6200357D723360_OFFSET))(this);
+	}
+
+	::System::Void FBB7C82D280CD775(::System::UInt64 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BCFDD8E3E276C633_FBB7C82D280CD775_OFFSET))(this, E195662459BB85EA);
+	}
+};

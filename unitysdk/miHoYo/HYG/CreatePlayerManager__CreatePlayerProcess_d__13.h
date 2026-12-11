@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace miHoYo::HYG { class CreatePlayerManager; }
+
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xA602330)
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xA6029D0)
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xA602A10)
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xA6029E0)
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA602320)
+#define MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13__CTOR_OFFSET UNITYSDK_OFFSET(0xA601B20)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CreatePlayerManager__CreatePlayerProcess_d__13_TypeDefinitionIndex = 2763;
+
+	class CreatePlayerManager__CreatePlayerProcess_d__13 : public ::System::Object
+	{
+	public:
+		::System::Object* __2__current; // 0x10
+		::miHoYo::HYG::CreatePlayerManager* __4__this; // 0x18
+		::System::Int32 __1__state; // 0x20
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CREATEPLAYERMANAGER__CREATEPLAYERPROCESS_D__13_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

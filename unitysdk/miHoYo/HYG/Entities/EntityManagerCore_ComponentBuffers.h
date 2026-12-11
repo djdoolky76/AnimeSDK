@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+#define MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_REVERSE_OFFSET UNITYSDK_OFFSET(0xA05C4F0)
+#define MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_SORTASCENDING_OFFSET UNITYSDK_OFFSET(0xA05BCD0)
+#define MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_SORTDECENDING_OFFSET UNITYSDK_OFFSET(0xA05C0E0)
+#define MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS__CTOR_OFFSET UNITYSDK_OFFSET(0xA05BCC0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int EntityManagerCore_ComponentBuffers_TypeDefinitionIndex = 2419;
+
+	class EntityManagerCore_ComponentBuffers
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS__CTOR_OFFSET))(this);
+		}
+
+		::System::Void SortAscending()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_SORTASCENDING_OFFSET))(this);
+		}
+
+		::System::Void SortDecending()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_SORTDECENDING_OFFSET))(this);
+		}
+
+		::System::Void Reverse()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_ENTITYMANAGERCORE_COMPONENTBUFFERS_REVERSE_OFFSET))(this);
+		}
+	};
+}

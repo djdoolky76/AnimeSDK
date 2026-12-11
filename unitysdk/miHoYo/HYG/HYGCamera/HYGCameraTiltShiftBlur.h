@@ -1,0 +1,108 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+#include "unitysdk/A65049DC272E3E68.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class MHYDepthOfField;
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_HANDLEZOOM_OFFSET UNITYSDK_OFFSET(0x8E2CBE0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8E2CD50)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0x8E2D470)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0x8E2D0A0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0x8E2D630)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0x8E2CE40)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_SETPARAMETERS_OFFSET UNITYSDK_OFFSET(0x8E2CF80)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x8E2D030)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x8E2D020)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0x8E2D070)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0x8E2D090)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0x8E2CD40)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0x8E2D080)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraTiltShiftBlur_TypeDefinitionIndex = 21479;
+
+	class HYGCameraTiltShiftBlur : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		::MHYDepthOfField* _dof; // 0x18
+		::System::Single _blurRadius; // 0x20
+		::System::Int32 _iteration; // 0x24
+		::System::Single blurRadius; // 0x28
+		::System::Single _tiltShiftBlurTriggerZoom; // 0x2C
+		::System::Single _areaSmooth; // 0x30
+		::System::Single _centerOffset; // 0x34
+		::System::Boolean _isValid; // 0x38
+		::System::Byte _padding0[0x3];
+		::System::Int32 iteration; // 0x3C
+		::System::Single centerOffset; // 0x40
+		::System::Single areaSmooth; // 0x44
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR__CTOR_OFFSET))(this);
+		}
+
+		::System::Void HandleZoom(::A65049DC272E3E68 BA7C6ED53DB25D8F)
+		{
+			return ((::System::Void(*)(::PVOID, ::A65049DC272E3E68))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_HANDLEZOOM_OFFSET))(this, BA7C6ED53DB25D8F);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEENTER_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void OnStateExit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEEXIT_OFFSET))(this);
+		}
+
+		::System::Void SetParameters()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_SETPARAMETERS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateExit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEEXIT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR___IFIXBASEPROXY_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERATILTSHIFTBLUR_ONSTATEENTER_OFFSET))(this);
+		}
+	};
+}

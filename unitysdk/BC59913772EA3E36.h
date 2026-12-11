@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/PhotoEntityConditionStatus.h"
+
+class F9B5E8698816C04C;
+class FCBB81A03D79F771;
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+
+#define BC59913772EA3E36_ABB14D4F28E27FB5_OFFSET UNITYSDK_OFFSET(0x8BD41E0)
+#define BC59913772EA3E36_B192AB74034AEF01_OFFSET UNITYSDK_OFFSET(0x8BD4170)
+#define BC59913772EA3E36_E75C6ABF5BE41BB7_OFFSET UNITYSDK_OFFSET(0x8BD4190)
+#define BC59913772EA3E36_EB3AFF35728DC982_OFFSET UNITYSDK_OFFSET(0x8BD41C0)
+#define BC59913772EA3E36_ED2F3E5C77ECCC0D_OFFSET UNITYSDK_OFFSET(0x8BD41A0)
+#define BC59913772EA3E36_FBFA914E6070E03C_OFFSET UNITYSDK_OFFSET(0x8BD41B0)
+#define BC59913772EA3E36_FEE14E44B2B67872_OFFSET UNITYSDK_OFFSET(0x8BD4180)
+#define BC59913772EA3E36__CTOR_OFFSET UNITYSDK_OFFSET(0x8BD41D0)
+
+inline static constexpr unsigned int BC59913772EA3E36_TypeDefinitionIndex = 20746;
+
+class BC59913772EA3E36 : public ::System::Object
+{
+public:
+	::System::Collections::Generic::IReadOnlyList_1<::F9B5E8698816C04C*>* A45F5C4C9E1D188D; // 0x10
+	::FCBB81A03D79F771* F6CFB289E3D1F329; // 0x18
+	::miHoYo::HYG::PhotoEntityConditionStatus BFC0F0B4AD927557; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BC59913772EA3E36__CTOR_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::PhotoEntityConditionStatus B192AB74034AEF01()
+	{
+		return ((::miHoYo::HYG::PhotoEntityConditionStatus(*)(::PVOID))((::PBYTE)hIl2Cpp + BC59913772EA3E36_B192AB74034AEF01_OFFSET))(this);
+	}
+
+	::FCBB81A03D79F771* FEE14E44B2B67872()
+	{
+		return ((::FCBB81A03D79F771*(*)(::PVOID))((::PBYTE)hIl2Cpp + BC59913772EA3E36_FEE14E44B2B67872_OFFSET))(this);
+	}
+
+	::System::Void E75C6ABF5BE41BB7(::miHoYo::HYG::PhotoEntityConditionStatus E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::PhotoEntityConditionStatus))((::PBYTE)hIl2Cpp + BC59913772EA3E36_E75C6ABF5BE41BB7_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void ED2F3E5C77ECCC0D(::FCBB81A03D79F771* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::FCBB81A03D79F771*))((::PBYTE)hIl2Cpp + BC59913772EA3E36_ED2F3E5C77ECCC0D_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean FBFA914E6070E03C()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BC59913772EA3E36_FBFA914E6070E03C_OFFSET))(this);
+	}
+
+	::System::Void EB3AFF35728DC982(::System::Collections::Generic::IReadOnlyList_1<::F9B5E8698816C04C*>* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::F9B5E8698816C04C*>*))((::PBYTE)hIl2Cpp + BC59913772EA3E36_EB3AFF35728DC982_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Collections::Generic::IReadOnlyList_1<::F9B5E8698816C04C*>* ABB14D4F28E27FB5()
+	{
+		return ((::System::Collections::Generic::IReadOnlyList_1<::F9B5E8698816C04C*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BC59913772EA3E36_ABB14D4F28E27FB5_OFFSET))(this);
+	}
+};

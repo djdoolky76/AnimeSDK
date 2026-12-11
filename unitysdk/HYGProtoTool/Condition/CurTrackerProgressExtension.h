@@ -1,0 +1,185 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x8EB4230)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x8EB4B10)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0x8EB44E0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0x8EB4C50)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8EB3E30)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x8EB42F0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0x8EB42E0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8EB3D70)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_ONLYINSELFWORLD_OFFSET UNITYSDK_OFFSET(0x8EB49E0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x8EB4F30)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_TRACKERID_OFFSET UNITYSDK_OFFSET(0x8EB4620)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x8EB46F0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x8EB4630)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0x8EB49F0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x8EB3F30)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x8EB48C0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x8EB4F70)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x8EB4180)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_SET_ONLYINSELFWORLD_OFFSET UNITYSDK_OFFSET(0x8EB4C40)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_SET_TRACKERID_OFFSET UNITYSDK_OFFSET(0x8EB4F60)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8EB40D0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0x8EB4DB0)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0x8EB4030)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x8EB4D60)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x8EB4010)
+#define HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8EB5180)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int CurTrackerProgressExtension_TypeDefinitionIndex = 21684;
+
+	class CurTrackerProgressExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(CurTrackerProgressExtension_TypeDefinitionIndex)->GetStaticField(0x7F68, 2);
+		}
+		::System::Boolean onlyInSelfWorld_; // 0x20
+		::System::Byte _padding0[0x3];
+		::System::UInt32 trackerId_; // 0x24
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::CurTrackerProgressExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		static ::HYGProtoTool::Condition::CurTrackerProgressExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::CurTrackerProgressExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::CurTrackerProgressExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::CurTrackerProgressExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::UInt32 get_TrackerId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_TRACKERID_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::HYGProtoTool::Condition::CurTrackerProgressExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Boolean get_OnlyInSelfWorld()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_ONLYINSELFWORLD_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::CurTrackerProgressExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::Void set_OnlyInSelfWorld(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_SET_ONLYINSELFWORLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CurTrackerProgressExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::CurTrackerProgressExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::CurTrackerProgressExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::CurTrackerProgressExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::System::Void set_TrackerId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_SET_TRACKERID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_CURTRACKERPROGRESSEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ACC26B6EA498B8E6_A7B3F4B095EF4D19.h"
+#include "unitysdk/ACC26B6EA498B8E6_AppraisalMembershipState.h"
+#include "unitysdk/ACC26B6EA498B8E6_AppraisalRosterFact.h"
+#include "unitysdk/System/ValueType.h"
+
+#define ACC26B6EA498B8E6_B127F6C50D147C98_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0xA525C00)
+#define ACC26B6EA498B8E6_B127F6C50D147C98_FBC64EF66CDF7123_OFFSET UNITYSDK_OFFSET(0xA525BF0)
+
+inline static constexpr unsigned int ACC26B6EA498B8E6_B127F6C50D147C98_TypeDefinitionIndex = 25203;
+
+struct alignas(4) ACC26B6EA498B8E6_B127F6C50D147C98
+{
+	::ACC26B6EA498B8E6_AppraisalMembershipState A92D38EFFC0BE1D4; // 0x10
+	::ACC26B6EA498B8E6_AppraisalRosterFact BA12B83F09CDA2C9; // 0x11
+	::System::Boolean B3C9F2B2B0D435A0; // 0x12
+	::System::Byte _padding0[0x5];
+	::ACC26B6EA498B8E6_A7B3F4B095EF4D19 FF965BC87763860D; // 0x18
+
+	::System::Boolean FBC64EF66CDF7123()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + ACC26B6EA498B8E6_B127F6C50D147C98_FBC64EF66CDF7123_OFFSET))(this);
+	}
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACC26B6EA498B8E6_B127F6C50D147C98_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+};

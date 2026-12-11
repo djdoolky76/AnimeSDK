@@ -1,0 +1,159 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FlyingWormConsole3/LiteNetLib/PacketProperty.h"
+#include "unitysdk/System/Object.h"
+
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GETHEADERSIZE_1_OFFSET UNITYSDK_OFFSET(0x82F8BB0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GETHEADERSIZE_OFFSET UNITYSDK_OFFSET(0x82F7150)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_CHANNELID_OFFSET UNITYSDK_OFFSET(0x82FE440)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_CONNECTIONNUMBER_OFFSET UNITYSDK_OFFSET(0x82E7F70)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTID_OFFSET UNITYSDK_OFFSET(0x82FE220)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTPART_OFFSET UNITYSDK_OFFSET(0x82FE3A0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTSTOTAL_OFFSET UNITYSDK_OFFSET(0x82FE3F0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_ISFRAGMENTED_OFFSET UNITYSDK_OFFSET(0x82FE140)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_PROPERTY_OFFSET UNITYSDK_OFFSET(0x82FA0F0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_SEQUENCE_OFFSET UNITYSDK_OFFSET(0x82FE270)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_MARKFRAGMENTED_OFFSET UNITYSDK_OFFSET(0x82FE2C0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_CHANNELID_OFFSET UNITYSDK_OFFSET(0x82FE480)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_CONNECTIONNUMBER_OFFSET UNITYSDK_OFFSET(0x82F98A0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTID_OFFSET UNITYSDK_OFFSET(0x82FE1D0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTPART_OFFSET UNITYSDK_OFFSET(0x82FE180)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTSTOTAL_OFFSET UNITYSDK_OFFSET(0x82FE350)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_PROPERTY_OFFSET UNITYSDK_OFFSET(0x82F71D0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_SEQUENCE_OFFSET UNITYSDK_OFFSET(0x82FE300)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_VERIFY_OFFSET UNITYSDK_OFFSET(0x82F9FC0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CCTOR_OFFSET UNITYSDK_OFFSET(0x82FE4C0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CTOR_1_OFFSET UNITYSDK_OFFSET(0x82E7CC0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CTOR_OFFSET UNITYSDK_OFFSET(0x82FE110)
+
+namespace FlyingWormConsole3::LiteNetLib
+{
+	inline static constexpr unsigned int NetPacket_TypeDefinitionIndex = 45645;
+
+	class NetPacket : public ::System::Object
+	{
+	public:
+		static ::Il2CppArray<::System::Int32>** StaticGet_HeaderSizes()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NetPacket_TypeDefinitionIndex)->GetStaticField(0x4468, 2);
+		}
+		static ::System::Int32* StaticGet_LastProperty()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NetPacket_TypeDefinitionIndex)->GetStaticField(0x30C, 1);
+		}
+		::FlyingWormConsole3::LiteNetLib::NetPacket* Next; // 0x10
+		::Il2CppArray<::System::Byte>* RawData; // 0x18
+		::System::Object* UserData; // 0x20
+		::System::Int32 Size; // 0x28
+
+		::System::Void _ctor(::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CTOR_OFFSET))(this, F0C4195D45FF4AC5);
+		}
+
+		::System::Void _ctor_1(::FlyingWormConsole3::LiteNetLib::PacketProperty E4A14B299BA7D990, ::System::Int32 F0C4195D45FF4AC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::FlyingWormConsole3::LiteNetLib::PacketProperty, ::System::Int32))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CTOR_1_OFFSET))(this, E4A14B299BA7D990, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET__CCTOR_OFFSET))();
+		}
+
+		::System::Byte get_ConnectionNumber()
+		{
+			return ((::System::Byte(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_CONNECTIONNUMBER_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsFragmented()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_ISFRAGMENTED_OFFSET))(this);
+		}
+
+		::System::Void set_FragmentPart(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTPART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ConnectionNumber(::System::Byte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Byte))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_CONNECTIONNUMBER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Verify()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_VERIFY_OFFSET))(this);
+		}
+
+		::System::Void set_FragmentId(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt16 get_FragmentId()
+		{
+			return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTID_OFFSET))(this);
+		}
+
+		::System::Void set_Property(::FlyingWormConsole3::LiteNetLib::PacketProperty E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::FlyingWormConsole3::LiteNetLib::PacketProperty))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_PROPERTY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Int32 GetHeaderSize(::FlyingWormConsole3::LiteNetLib::PacketProperty E4A14B299BA7D990)
+		{
+			return ((::System::Int32(*)(::FlyingWormConsole3::LiteNetLib::PacketProperty))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GETHEADERSIZE_OFFSET))(E4A14B299BA7D990);
+		}
+
+		::System::UInt16 get_Sequence()
+		{
+			return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_SEQUENCE_OFFSET))(this);
+		}
+
+		::System::Void MarkFragmented()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_MARKFRAGMENTED_OFFSET))(this);
+		}
+
+		::System::Int32 GetHeaderSize_1()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GETHEADERSIZE_1_OFFSET))(this);
+		}
+
+		::System::Void set_Sequence(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_SEQUENCE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FragmentsTotal(::System::UInt16 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_FRAGMENTSTOTAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt16 get_FragmentPart()
+		{
+			return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTPART_OFFSET))(this);
+		}
+
+		::System::UInt16 get_FragmentsTotal()
+		{
+			return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_FRAGMENTSTOTAL_OFFSET))(this);
+		}
+
+		::System::Byte get_ChannelId()
+		{
+			return ((::System::Byte(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_CHANNELID_OFFSET))(this);
+		}
+
+		::System::Void set_ChannelId(::System::Byte E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Byte))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_SET_CHANNELID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::FlyingWormConsole3::LiteNetLib::PacketProperty get_Property()
+		{
+			return ((::FlyingWormConsole3::LiteNetLib::PacketProperty(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NETPACKET_GET_PROPERTY_OFFSET))(this);
+		}
+	};
+}

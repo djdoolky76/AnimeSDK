@@ -1,0 +1,237 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHDISPLAY_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BBDAA0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHDISPLAY_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6BBD9E0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHFACETAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BBC980)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHFACETAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6BBD4A0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHPOSE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BBCCE0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHPOSE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6BBE100)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BBD020)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6BBD0F0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x6BBC6D0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHDISPLAY_OFFSET UNITYSDK_OFFSET(0x6BBCCA0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHFACETAG_OFFSET UNITYSDK_OFFSET(0x6BBE0C0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHPOSE_OFFSET UNITYSDK_OFFSET(0x6BBD9A0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SCETYPEICON_OFFSET UNITYSDK_OFFSET(0x6BBD960)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SECTYPENAME_OFFSET UNITYSDK_OFFSET(0x6BBD240)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SHOWTAB_OFFSET UNITYSDK_OFFSET(0x6BBD560)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SORTID_OFFSET UNITYSDK_OFFSET(0x6BBC8D0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SORT_OFFSET UNITYSDK_OFFSET(0x6BBC820)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_STYLETYPE_OFFSET UNITYSDK_OFFSET(0x6BBCE10)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_TEXTID_SECTYPENAME_OFFSET UNITYSDK_OFFSET(0x6BBD1C0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_UNLOCKTYPE_COLOR_OFFSET UNITYSDK_OFFSET(0x6BBD600)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_UNLOCKTYPE_ITEM_OFFSET UNITYSDK_OFFSET(0x6BBCEB0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x6BBD300)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x6BBC8C0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6BBCC20)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x6BBC970)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6BBD310)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x6BBCAB0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6BBDBD0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6BBCF50)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_SCETYPEICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BBD830)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_SCETYPEICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6BBDD40)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6BBD6A0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___INIT_OFFSET UNITYSDK_OFFSET(0x6BBD3E0)
+#define MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x6BBDE00)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BChangeOutfitCfg_TypeDefinitionIndex = 33567;
+
+	struct alignas(4) BChangeOutfitCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_sortid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SORTID_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean clothfacetag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHFACETAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BChangeOutfitCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BChangeOutfitCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BChangeOutfitCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BChangeOutfitCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_clothdisplay()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHDISPLAY_OFFSET))(this);
+		}
+
+		::System::Boolean clothpose_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHPOSE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_styletype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_STYLETYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_unlocktype_item()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_UNLOCKTYPE_ITEM_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BChangeOutfitCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BChangeOutfitCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BChangeOutfitCfg, ::miHoYo::HYG::ExcelData::BChangeOutfitCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::UInt32 get_sort()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SORT_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_sectypename()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_TEXTID_SECTYPENAME_OFFSET))(this);
+		}
+
+		::System::String* get_sectypename()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SECTYPENAME_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BChangeOutfitCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BChangeOutfitCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BChangeOutfitCfg, ::miHoYo::HYG::ExcelData::BChangeOutfitCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean clothfacetag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHFACETAG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_showtab()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SHOWTAB_OFFSET))(this);
+		}
+
+		::System::UInt32 get_unlocktype_color()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_UNLOCKTYPE_COLOR_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BChangeOutfitCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BChangeOutfitCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean scetypeicon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_SCETYPEICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_scetypeicon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_SCETYPEICON_OFFSET))(this);
+		}
+
+		::System::String* get_clothpose()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean clothdisplay_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHDISPLAY_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean clothdisplay_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHDISPLAY_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BChangeOutfitCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BChangeOutfitCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BChangeOutfitCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BChangeOutfitCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean scetypeicon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_SCETYPEICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BChangeOutfitCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 B81E636EB41FEE2E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BChangeOutfitCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, B81E636EB41FEE2E, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::String* get_clothfacetag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_GET_CLOTHFACETAG_OFFSET))(this);
+		}
+
+		::System::Boolean clothpose_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BCHANGEOUTFITCFG_CLOTHPOSE_IS_EMPTY_OFFSET))(this);
+		}
+	};
+}

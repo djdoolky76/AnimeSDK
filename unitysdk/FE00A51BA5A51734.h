@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class F14153724FBB4353;
+
+#define FE00A51BA5A51734_A32FE79259A7334D_OFFSET UNITYSDK_OFFSET(0xCD768E0)
+#define FE00A51BA5A51734_B37C86A513CECFC4_OFFSET UNITYSDK_OFFSET(0xCD768B0)
+#define FE00A51BA5A51734_E50F800B8BE473C9_OFFSET UNITYSDK_OFFSET(0xCD76890)
+#define FE00A51BA5A51734__CTOR_OFFSET UNITYSDK_OFFSET(0xCD768C0)
+
+inline static constexpr unsigned int FE00A51BA5A51734_TypeDefinitionIndex = 16193;
+
+struct alignas(8) FE00A51BA5A51734
+{
+	::F14153724FBB4353* B1E8F90DE7EE71AA; // 0x10
+	::System::Boolean FB2ABBCB091F1624; // 0x18
+	::System::Byte _padding0[0x3];
+	::UnityEngine::Vector3 E65B76024E691346; // 0x1C
+
+	::System::Void _ctor(::F14153724FBB4353* E60C781D5FF2FD9B, ::System::Boolean AA690DF54C47B41E, ::UnityEngine::Vector3 EF2448335A3EA7B1)
+	{
+		return ((::System::Void(*)(::PVOID, ::F14153724FBB4353*, ::System::Boolean, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + FE00A51BA5A51734__CTOR_OFFSET))(this, E60C781D5FF2FD9B, AA690DF54C47B41E, EF2448335A3EA7B1);
+	}
+
+	::UnityEngine::Vector3 E50F800B8BE473C9()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + FE00A51BA5A51734_E50F800B8BE473C9_OFFSET))(this);
+	}
+
+	::System::Boolean B37C86A513CECFC4()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FE00A51BA5A51734_B37C86A513CECFC4_OFFSET))(this);
+	}
+
+	::F14153724FBB4353* A32FE79259A7334D()
+	{
+		return ((::F14153724FBB4353*(*)(::PVOID))((::PBYTE)hIl2Cpp + FE00A51BA5A51734_A32FE79259A7334D_OFFSET))(this);
+	}
+};

@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AkDragDropTriggerHandler.h"
+
+namespace AK::Wwise { class BaseType; }
+namespace AK::Wwise { class State; }
+namespace UnityEngine { class GameObject; }
+
+#define AKSTATE_AWAKE_OFFSET UNITYSDK_OFFSET(0x6189600)
+#define AKSTATE_GET_GROUPGUID_OFFSET UNITYSDK_OFFSET(0x6189900)
+#define AKSTATE_GET_GROUPID_OFFSET UNITYSDK_OFFSET(0x61896B0)
+#define AKSTATE_GET_VALUEGUID_OFFSET UNITYSDK_OFFSET(0x61897D0)
+#define AKSTATE_GET_VALUEID_OFFSET UNITYSDK_OFFSET(0x61896C0)
+#define AKSTATE_GET_WWISETYPE_OFFSET UNITYSDK_OFFSET(0x61897C0)
+#define AKSTATE_HANDLEEVENT_OFFSET UNITYSDK_OFFSET(0x6189720)
+#define AKSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x6189740)
+
+inline static constexpr unsigned int AkState_TypeDefinitionIndex = 60258;
+
+class AkState : public ::AkDragDropTriggerHandler
+{
+public:
+	::AK::Wwise::State* data; // 0x38
+	::System::Int32 valueIdInternal; // 0x40
+	::System::Int32 groupIdInternal; // 0x44
+	::Il2CppArray<::System::Byte>* valueGuidInternal; // 0x48
+	::Il2CppArray<::System::Byte>* groupGuidInternal; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void Awake()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_AWAKE_OFFSET))(this);
+	}
+
+	::System::Int32 get_groupID()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_GET_GROUPID_OFFSET))(this);
+	}
+
+	::System::Int32 get_valueID()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_GET_VALUEID_OFFSET))(this);
+	}
+
+	::System::Void HandleEvent(::UnityEngine::GameObject* B1A56E228351F3E3)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + AKSTATE_HANDLEEVENT_OFFSET))(this, B1A56E228351F3E3);
+	}
+
+	::AK::Wwise::BaseType* get_WwiseType()
+	{
+		return ((::AK::Wwise::BaseType*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_GET_WWISETYPE_OFFSET))(this);
+	}
+
+	::Il2CppArray<::System::Byte>* get_valueGuid()
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_GET_VALUEGUID_OFFSET))(this);
+	}
+
+	::Il2CppArray<::System::Byte>* get_groupGuid()
+	{
+		return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKSTATE_GET_GROUPGUID_OFFSET))(this);
+	}
+};

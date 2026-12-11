@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BC5A0AE02C8DA75C;
+class BEB99DBD0AFAF262;
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x99D03A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__SETALLNONBRGRENDERERSENABLE_B__0_OFFSET UNITYSDK_OFFSET(0x99D0640)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__SETALLNONBRGRENDERERSENABLE_B__1_OFFSET UNITYSDK_OFFSET(0x99D0660)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Render___c__DisplayClass2_0_TypeDefinitionIndex = 22169;
+
+	class GameplayUtilities_Render___c__DisplayClass2_0 : public ::System::Object
+	{
+	public:
+		::System::Boolean enable; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _SetAllNonBrgRenderersEnable_b__0(::BC5A0AE02C8DA75C* EDBAAFDD5CC831D9)
+		{
+			return ((::System::Void(*)(::PVOID, ::BC5A0AE02C8DA75C*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__SETALLNONBRGRENDERERSENABLE_B__0_OFFSET))(this, EDBAAFDD5CC831D9);
+		}
+
+		::System::Void _SetAllNonBrgRenderersEnable_b__1(::BEB99DBD0AFAF262* B4DE1B186E29F95F)
+		{
+			return ((::System::Void(*)(::PVOID, ::BEB99DBD0AFAF262*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_RENDER___C__DISPLAYCLASS2_0__SETALLNONBRGRENDERERSENABLE_B__1_OFFSET))(this, B4DE1B186E29F95F);
+		}
+	};
+}

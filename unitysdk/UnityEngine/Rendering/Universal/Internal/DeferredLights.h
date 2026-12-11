@@ -1,0 +1,108 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/GraphicsFormat.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/GBufferData.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/Internal/DeferredLights___c__DisplayClass18_0.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/RenderingData.h"
+#include "unitysdk/UnityEngine/Rendering/ScriptableRenderContext.h"
+
+namespace UnityEngine { class Material; }
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_CREATEGBUFFERRESOURCES_OFFSET UNITYSDK_OFFSET(0x14E64510)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GETGBUFFERFORMAT_OFFSET UNITYSDK_OFFSET(0x14E64440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERALBEDOINDEX_OFFSET UNITYSDK_OFFSET(0x14E644D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERLIGHTINGINDEX_OFFSET UNITYSDK_OFFSET(0x14E644F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERMATERIALTAGINDEX_OFFSET UNITYSDK_OFFSET(0x14E643E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERNORMALINDEX_OFFSET UNITYSDK_OFFSET(0x14E640C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERRAMPIDINDEX_OFFSET UNITYSDK_OFFSET(0x14E640D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERRMSAINDEX_OFFSET UNITYSDK_OFFSET(0x14E643F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERSLICECOUNT_OFFSET UNITYSDK_OFFSET(0x14E644E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_RELEASEGBUFFERRESOURCES_OFFSET UNITYSDK_OFFSET(0x14E64500)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_RENDERDEFERREDLIGHTS_OFFSET UNITYSDK_OFFSET(0x14E640E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x14E64580)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__CTOR_OFFSET UNITYSDK_OFFSET(0x14E64400)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__RENDERDEFERREDLIGHTS_G__BASEDRAWFUNC_18_0_OFFSET UNITYSDK_OFFSET(0x14E641C0)
+
+namespace UnityEngine::Rendering::Universal::Internal
+{
+	inline static constexpr unsigned int DeferredLights_TypeDefinitionIndex = 48061;
+
+	class DeferredLights : public ::UnityEngine::Rendering::Universal::GBufferData
+	{
+	public:
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_DepthRefs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(DeferredLights_TypeDefinitionIndex)->GetStaticField(0x298F0, 2);
+		}
+
+		::System::Void _ctor(::UnityEngine::Material* B81365029BF3C26C)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__CTOR_OFFSET))(this, B81365029BF3C26C);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__CCTOR_OFFSET))();
+		}
+
+		::System::Int32 get_GBufferNormalIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERNORMALINDEX_OFFSET))(this);
+		}
+
+		::System::Int32 get_GBufferRampIDIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERRAMPIDINDEX_OFFSET))(this);
+		}
+
+		::System::Void RenderDeferredLights(::UnityEngine::Rendering::ScriptableRenderContext EFF8DE3240CAF48C, ::UnityEngine::Rendering::Universal::RenderingData& EF964BCCCCCC3214)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::ScriptableRenderContext, ::UnityEngine::Rendering::Universal::RenderingData&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_RENDERDEFERREDLIGHTS_OFFSET))(this, EFF8DE3240CAF48C, EF964BCCCCCC3214);
+		}
+
+		::System::Void _RenderDeferredLights_g__BaseDrawFunc_18_0(::System::Int32 A9C7618D29BF4DC0, ::UnityEngine::Rendering::Universal::Internal::DeferredLights___c__DisplayClass18_0& param_1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Rendering::Universal::Internal::DeferredLights___c__DisplayClass18_0&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS__RENDERDEFERREDLIGHTS_G__BASEDRAWFUNC_18_0_OFFSET))(this, A9C7618D29BF4DC0, param_1);
+		}
+
+		::System::Int32 get_GBufferMaterialTagIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERMATERIALTAGINDEX_OFFSET))(this);
+		}
+
+		::System::Int32 get_GBufferRMSAIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERRMSAINDEX_OFFSET))(this);
+		}
+
+		::UnityEngine::Experimental::Rendering::GraphicsFormat GetGBufferFormat(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::UnityEngine::Experimental::Rendering::GraphicsFormat(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GETGBUFFERFORMAT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Int32 get_GBufferAlbedoIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERALBEDOINDEX_OFFSET))(this);
+		}
+
+		::System::Int32 get_GBufferSliceCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERSLICECOUNT_OFFSET))(this);
+		}
+
+		::System::Int32 get_GBufferLightingIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_GET_GBUFFERLIGHTINGINDEX_OFFSET))(this);
+		}
+
+		::System::Void ReleaseGBufferResources()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_RELEASEGBUFFERRESOURCES_OFFSET))(this);
+		}
+
+		::System::Void CreateGBufferResources()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DEFERREDLIGHTS_CREATEGBUFFERRESOURCES_OFFSET))(this);
+		}
+	};
+}

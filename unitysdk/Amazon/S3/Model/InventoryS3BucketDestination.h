@@ -1,0 +1,119 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Amazon::S3 { class InventoryFormat; }
+namespace Amazon::S3::Model { class InventoryEncryption; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_ACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD6BC120)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6BC070)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_INVENTORYENCRYPTION_OFFSET UNITYSDK_OFFSET(0xD6BC060)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_INVENTORYFORMAT_OFFSET UNITYSDK_OFFSET(0xD6BC0A0)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD6BC030)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD6BC0E0)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6BC0B0)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETINVENTORYENCRYPTION_OFFSET UNITYSDK_OFFSET(0xD6BC0D0)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETINVENTORYFORMAT_OFFSET UNITYSDK_OFFSET(0xD6BBF80)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETPREFIX_OFFSET UNITYSDK_OFFSET(0xD6BC100)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_ACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD6BC090)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6BC080)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_INVENTORYENCRYPTION_OFFSET UNITYSDK_OFFSET(0xD6BBF70)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_INVENTORYFORMAT_OFFSET UNITYSDK_OFFSET(0xD6BC040)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD6BC050)
+#define AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION__CTOR_OFFSET UNITYSDK_OFFSET(0xD694E80)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int InventoryS3BucketDestination_TypeDefinitionIndex = 53122;
+
+	class InventoryS3BucketDestination : public ::System::Object
+	{
+	public:
+		::System::String* bucketName; // 0x10
+		::Amazon::S3::Model::InventoryEncryption* inventoryEncryption; // 0x18
+		::Amazon::S3::InventoryFormat* inventoryFormat; // 0x20
+		::System::String* accountId; // 0x28
+		::System::String* prefix; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_InventoryEncryption(::Amazon::S3::Model::InventoryEncryption* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::InventoryEncryption*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_INVENTORYENCRYPTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetInventoryFormat()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETINVENTORYFORMAT_OFFSET))(this);
+		}
+
+		::System::String* get_Prefix()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_PREFIX_OFFSET))(this);
+		}
+
+		::System::Void set_InventoryFormat(::Amazon::S3::InventoryFormat* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::InventoryFormat*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_INVENTORYFORMAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Prefix(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_PREFIX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::Model::InventoryEncryption* get_InventoryEncryption()
+		{
+			return ((::Amazon::S3::Model::InventoryEncryption*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_INVENTORYENCRYPTION_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_AccountId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_SET_ACCOUNTID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::InventoryFormat* get_InventoryFormat()
+		{
+			return ((::Amazon::S3::InventoryFormat*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_INVENTORYFORMAT_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetInventoryEncryption()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETINVENTORYENCRYPTION_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetAccountId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETACCOUNTID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetPrefix()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_ISSETPREFIX_OFFSET))(this);
+		}
+
+		::System::String* get_AccountId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_INVENTORYS3BUCKETDESTINATION_GET_ACCOUNTID_OFFSET))(this);
+		}
+	};
+}

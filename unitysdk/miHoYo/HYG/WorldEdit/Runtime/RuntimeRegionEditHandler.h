@@ -1,0 +1,87 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/WorldEdit/EditHandler.h"
+#include "unitysdk/miHoYo/HYG/UGC/Region/RegionId.h"
+
+class BAA556FBCBD30A13;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::WorldEdit::Runtime { class RuntimeRegionEditCtrl; }
+
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_CLEAREXISTING_OFFSET UNITYSDK_OFFSET(0xAFC49D0)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_GET_REGIONEDITCTRL_OFFSET UNITYSDK_OFFSET(0xAFC4D90)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONCREATE_OFFSET UNITYSDK_OFFSET(0xAFC4B30)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xAFC48F0)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xAFC4CE0)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xAFC4E60)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_PREPAREEDITREGIONS_OFFSET UNITYSDK_OFFSET(0xAFC4A80)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_RESNAPSHOTREGIONS_OFFSET UNITYSDK_OFFSET(0xAFC4C30)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_SET_REGIONEDITCTRL_OFFSET UNITYSDK_OFFSET(0xAFC4C20)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_TRYPACKEDITEDREGIONS_OFFSET UNITYSDK_OFFSET(0xAFC4DA0)
+#define MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0xAFC49A0)
+
+namespace miHoYo::HYG::WorldEdit::Runtime
+{
+	inline static constexpr unsigned int RuntimeRegionEditHandler_TypeDefinitionIndex = 5759;
+
+	class RuntimeRegionEditHandler : public ::miHoYo::HYG::WorldEdit::EditHandler
+	{
+	public:
+		::BAA556FBCBD30A13* _dataHandler; // 0x18
+		::miHoYo::HYG::WorldEdit::Runtime::RuntimeRegionEditCtrl* _regionEditCtrl_k__BackingField; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void ClearExisting()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_CLEAREXISTING_OFFSET))(this);
+		}
+
+		::System::Void PrepareEditRegions()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_PREPAREEDITREGIONS_OFFSET))(this);
+		}
+
+		::System::Void OnCreate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONCREATE_OFFSET))(this);
+		}
+
+		::System::Void set_regionEditCtrl(::miHoYo::HYG::WorldEdit::Runtime::RuntimeRegionEditCtrl* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::WorldEdit::Runtime::RuntimeRegionEditCtrl*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_SET_REGIONEDITCTRL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ResnapshotRegions()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_RESNAPSHOTREGIONS_OFFSET))(this);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONDISABLE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::WorldEdit::Runtime::RuntimeRegionEditCtrl* get_regionEditCtrl()
+		{
+			return ((::miHoYo::HYG::WorldEdit::Runtime::RuntimeRegionEditCtrl*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_GET_REGIONEDITCTRL_OFFSET))(this);
+		}
+
+		::System::Boolean TryPackEditedRegions(::System::Collections::Generic::List_1<::miHoYo::HYG::UGC::Region::RegionId>*& F556B093A67E3FC1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::List_1<::miHoYo::HYG::UGC::Region::RegionId>*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_TRYPACKEDITEDREGIONS_OFFSET))(this, F556B093A67E3FC1);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_RUNTIME_RUNTIMEREGIONEDITHANDLER_ONENABLE_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EC93848C8D4FDC93.h"
+
+class EDE7B0BBDD13D109;
+
+#define ECE6D1E2BB41D184_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0x9AE1A50)
+#define ECE6D1E2BB41D184_F86C5D467503C278_OFFSET UNITYSDK_OFFSET(0x9AE1AF0)
+#define ECE6D1E2BB41D184__CTOR_OFFSET UNITYSDK_OFFSET(0x9AE1A40)
+
+inline static constexpr unsigned int ECE6D1E2BB41D184_TypeDefinitionIndex = 2375;
+
+class ECE6D1E2BB41D184 : public ::EC93848C8D4FDC93
+{
+public:
+	::System::Void _ctor(::EDE7B0BBDD13D109* F957D1B059A3E30B)
+	{
+		return ((::System::Void(*)(::PVOID, ::EDE7B0BBDD13D109*))((::PBYTE)hIl2Cpp + ECE6D1E2BB41D184__CTOR_OFFSET))(this, F957D1B059A3E30B);
+	}
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ECE6D1E2BB41D184_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+
+	::System::Void F86C5D467503C278()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ECE6D1E2BB41D184_F86C5D467503C278_OFFSET))(this);
+	}
+};

@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Mono/Math/Prime/ConfidenceFactor_0966535D9A2748BB.h"
+#include "unitysdk/System/Object.h"
+
+namespace Mono::Math::Prime { class PrimalityTest_7FE7A321218F5A22; }
+
+#define MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_CONFIDENCE_OFFSET UNITYSDK_OFFSET(0x1412A3D0)
+#define MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_PRIMALITYTEST_OFFSET UNITYSDK_OFFSET(0x1412A350)
+#define MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_TRIALDIVISIONBOUNDS_OFFSET UNITYSDK_OFFSET(0x1412A3E0)
+#define MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA__CTOR_OFFSET UNITYSDK_OFFSET(0x1412A3C0)
+
+namespace Mono::Math::Prime::Generator
+{
+	inline static constexpr unsigned int PrimeGeneratorBase_94B8A14696BF4CAA_TypeDefinitionIndex = 58939;
+
+	class PrimeGeneratorBase_94B8A14696BF4CAA : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA__CTOR_OFFSET))(this);
+		}
+
+		::Mono::Math::Prime::PrimalityTest_7FE7A321218F5A22* get_PrimalityTest()
+		{
+			return ((::Mono::Math::Prime::PrimalityTest_7FE7A321218F5A22*(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_PRIMALITYTEST_OFFSET))(this);
+		}
+
+		::Mono::Math::Prime::ConfidenceFactor_0966535D9A2748BB get_Confidence()
+		{
+			return ((::Mono::Math::Prime::ConfidenceFactor_0966535D9A2748BB(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_CONFIDENCE_OFFSET))(this);
+		}
+
+		::System::Int32 get_TrialDivisionBounds()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_MATH_PRIME_GENERATOR_PRIMEGENERATORBASE_94B8A14696BF4CAA_GET_TRIALDIVISIONBOUNDS_OFFSET))(this);
+		}
+	};
+}

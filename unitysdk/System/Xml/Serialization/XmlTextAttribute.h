@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::Text { class StringBuilder; }
+
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x148F9770)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x148E2BC0)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x148F9760)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x148F9840)
+
+namespace System::Xml::Serialization
+{
+	inline static constexpr unsigned int XmlTextAttribute_TypeDefinitionIndex = 51018;
+
+	class XmlTextAttribute : public ::System::Attribute
+	{
+	public:
+		::System::Type* type; // 0x10
+		::System::String* dataType; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE__CTOR_OFFSET))(this);
+		}
+
+		::System::Type* get_Type()
+		{
+			return ((::System::Type*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_TYPE_OFFSET))(this);
+		}
+
+		::System::String* get_DataType()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_DATATYPE_OFFSET))(this);
+		}
+
+		::System::Void AddKeyHash(::System::Text::StringBuilder* F6B9AE4BB8478CD7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_ADDKEYHASH_OFFSET))(this, F6B9AE4BB8478CD7);
+		}
+	};
+}

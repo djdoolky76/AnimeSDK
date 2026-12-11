@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Hash128.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_ACCEPTCHARACTER_OFFSET UNITYSDK_OFFSET(0x152EDAE0)
+#define UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_GET_ALLOWEDCHARACTERS_OFFSET UNITYSDK_OFFSET(0x152EDAB0)
+#define UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_PARSE_OFFSET UNITYSDK_OFFSET(0x152ED220)
+#define UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_STRINGTOVALUE_OFFSET UNITYSDK_OFFSET(0x152EDBC0)
+#define UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x152ED580)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int Hash128Field_Hash128Input_TypeDefinitionIndex = 49352;
+
+	class Hash128Field_Hash128Input
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_allowedCharacters()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_GET_ALLOWEDCHARACTERS_OFFSET))(this);
+		}
+
+		::System::Boolean AcceptCharacter(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Char))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_ACCEPTCHARACTER_OFFSET))(this, A9CF98C4ADA39894);
+		}
+
+		::UnityEngine::Hash128 StringToValue(::System::String* B672955B96487E21)
+		{
+			return ((::UnityEngine::Hash128(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_STRINGTOVALUE_OFFSET))(this, B672955B96487E21);
+		}
+
+		static ::UnityEngine::Hash128 Parse(::System::String* B672955B96487E21)
+		{
+			return ((::UnityEngine::Hash128(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_HASH128FIELD_HASH128INPUT_PARSE_OFFSET))(B672955B96487E21);
+		}
+	};
+}

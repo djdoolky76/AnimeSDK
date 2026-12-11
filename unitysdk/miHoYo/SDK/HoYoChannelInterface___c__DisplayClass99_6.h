@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK::PC::OS { class HoYoChannelConsumeResult; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS99_6__CLEANUPTIMEDOUTCALLBACKS_B__6_OFFSET UNITYSDK_OFFSET(0x849F490)
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS99_6__CTOR_OFFSET UNITYSDK_OFFSET(0x8497410)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int HoYoChannelInterface___c__DisplayClass99_6_TypeDefinitionIndex = 46617;
+
+	class HoYoChannelInterface___c__DisplayClass99_6 : public ::System::Object
+	{
+	public:
+		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*>* callback; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS99_6__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _CleanupTimedOutCallbacks_b__6()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS99_6__CLEANUPTIMEDOUTCALLBACKS_B__6_OFFSET))(this);
+		}
+	};
+}

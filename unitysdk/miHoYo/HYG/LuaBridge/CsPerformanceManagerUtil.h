@@ -1,0 +1,137 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Performance/PerformanceStandbyState.h"
+#include "unitysdk/miHoYo/HYG/Performance/PerformanceType.h"
+
+namespace System { class Action; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+namespace miHoYo::HYG::DataSharing { class MirroredUnion; }
+namespace miHoYo::HYG::Performance { class BlendShapeJob; }
+namespace miHoYo::HYG::Performance { class PTimelineJob; }
+namespace miHoYo::HYG::Performance { class PerformanceGraphInstance; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_BEGINDIALOGSCOPE_OFFSET UNITYSDK_OFFSET(0xCEB4AD0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_CHECKNPCINFOUNLOCK_OFFSET UNITYSDK_OFFSET(0xCEB4590)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_DOBSJOB_OFFSET UNITYSDK_OFFSET(0xCEB4970)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_DOPTJOB_OFFSET UNITYSDK_OFFSET(0xCEB4690)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ENDDIALOGSCOPE_OFFSET UNITYSDK_OFFSET(0xCEB4BB0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_FORCEFINISH_OFFSET UNITYSDK_OFFSET(0xCEB47A0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETCURGRAPH_OFFSET UNITYSDK_OFFSET(0xCEB4ED0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETCURSPEAKERENTITYGUID_OFFSET UNITYSDK_OFFSET(0xCEB43D0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETSPEAKERCONFIGID_OFFSET UNITYSDK_OFFSET(0xCEB42D0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_DEBUGDIALOGSPEEDSWITCH_OFFSET UNITYSDK_OFFSET(0xCEB4EC0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_INITIATOR_OFFSET UNITYSDK_OFFSET(0xCEB50F0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_STANDBYSTATE_OFFSET UNITYSDK_OFFSET(0xCEB4A80)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISCURDIALOGNODENOOUPUT_OFFSET UNITYSDK_OFFSET(0xCEB4DE0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xCEB4FB0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISPERFORMANCESHOWING_OFFSET UNITYSDK_OFFSET(0xCEB44B0)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_SET_DEBUGDIALOGSPEEDSWITCH_OFFSET UNITYSDK_OFFSET(0xCEB4960)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_SHOWPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xCEB4C90)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_STARTTOTALK_OFFSET UNITYSDK_OFFSET(0xCEB4880)
+#define MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xCEB43C0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsPerformanceManagerUtil_TypeDefinitionIndex = 16617;
+
+	class CsPerformanceManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::UInt32 GetSpeakerConfigId(::System::String* B6729908E9D11477)
+		{
+			return ((::System::UInt32(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETSPEAKERCONFIGID_OFFSET))(B6729908E9D11477);
+		}
+
+		static ::System::UInt64 GetCurSpeakerEntityGuid()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETCURSPEAKERENTITYGUID_OFFSET))();
+		}
+
+		static ::System::Boolean IsPerformanceShowing()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISPERFORMANCESHOWING_OFFSET))();
+		}
+
+		static ::System::Void CheckNpcInfoUnlock(::System::String* B6729908E9D11477, ::System::UInt32 BC4F77BB67ACD319)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_CHECKNPCINFOUNLOCK_OFFSET))(B6729908E9D11477, BC4F77BB67ACD319);
+		}
+
+		static ::miHoYo::HYG::Performance::PTimelineJob* DoPTJob(::System::String* F91819856C862CCF, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::miHoYo::HYG::Performance::PTimelineJob*(*)(::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_DOPTJOB_OFFSET))(F91819856C862CCF, B3D271288425E9AB);
+		}
+
+		static ::System::Void ForceFinish(::System::Boolean AEC6C5373C323DC0)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_FORCEFINISH_OFFSET))(AEC6C5373C323DC0);
+		}
+
+		static ::System::Void StartToTalk(::System::String* B6729908E9D11477)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_STARTTOTALK_OFFSET))(B6729908E9D11477);
+		}
+
+		static ::System::Void set_DebugDialogSpeedSwitch(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_SET_DEBUGDIALOGSPEEDSWITCH_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::miHoYo::HYG::Performance::BlendShapeJob* DoBSJob(::System::String* B6729908E9D11477, ::System::String* F91819856C862CCF)
+		{
+			return ((::miHoYo::HYG::Performance::BlendShapeJob*(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_DOBSJOB_OFFSET))(B6729908E9D11477, F91819856C862CCF);
+		}
+
+		static ::miHoYo::HYG::Performance::PerformanceStandbyState get_StandbyState()
+		{
+			return ((::miHoYo::HYG::Performance::PerformanceStandbyState(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_STANDBYSTATE_OFFSET))();
+		}
+
+		static ::System::Void BeginDialogScope(::System::UInt32 BC4F77BB67ACD319)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_BEGINDIALOGSCOPE_OFFSET))(BC4F77BB67ACD319);
+		}
+
+		static ::System::Void EndDialogScope(::System::UInt32 BC4F77BB67ACD319)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ENDDIALOGSCOPE_OFFSET))(BC4F77BB67ACD319);
+		}
+
+		static ::System::Void ShowPerformance(::System::UInt64 F91819856C862CCF, ::System::Action* B3D271288425E9AB, ::System::UInt64 ABCFD71CB7BFE33F, ::miHoYo::HYG::Performance::PerformanceType F001312809ED3B48, ::Il2CppArray<::System::UInt64>* A6898111599DA86F, ::System::Collections::Generic::IList_1<::miHoYo::HYG::DataSharing::MirroredUnion*>* E5732A9137EABA9E)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Action*, ::System::UInt64, ::miHoYo::HYG::Performance::PerformanceType, ::Il2CppArray<::System::UInt64>*, ::System::Collections::Generic::IList_1<::miHoYo::HYG::DataSharing::MirroredUnion*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_SHOWPERFORMANCE_OFFSET))(F91819856C862CCF, B3D271288425E9AB, ABCFD71CB7BFE33F, F001312809ED3B48, A6898111599DA86F, E5732A9137EABA9E);
+		}
+
+		static ::System::Boolean IsCurDialogNodeNoOuput()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISCURDIALOGNODENOOUPUT_OFFSET))();
+		}
+
+		static ::System::Boolean get_DebugDialogSpeedSwitch()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_DEBUGDIALOGSPEEDSWITCH_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Performance::PerformanceGraphInstance* GetCurGraph()
+		{
+			return ((::miHoYo::HYG::Performance::PerformanceGraphInstance*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GETCURGRAPH_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::UInt64 get_Initiator()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPERFORMANCEMANAGERUTIL_GET_INITIATOR_OFFSET))();
+		}
+	};
+}

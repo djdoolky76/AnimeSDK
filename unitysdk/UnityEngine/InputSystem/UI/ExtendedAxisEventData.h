@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/EventSystems/AxisEventData.h"
+
+namespace System { class String; }
+namespace UnityEngine::EventSystems { class EventSystem; }
+
+#define UNITYENGINE_INPUTSYSTEM_UI_EXTENDEDAXISEVENTDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x14B62160)
+#define UNITYENGINE_INPUTSYSTEM_UI_EXTENDEDAXISEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14B48CE0)
+
+namespace UnityEngine::InputSystem::UI
+{
+	inline static constexpr unsigned int ExtendedAxisEventData_TypeDefinitionIndex = 51383;
+
+	class ExtendedAxisEventData : public ::UnityEngine::EventSystems::AxisEventData
+	{
+	public:
+		::System::Void _ctor(::UnityEngine::EventSystems::EventSystem* A2E4C36B3BF870BA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::EventSystem*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UI_EXTENDEDAXISEVENTDATA__CTOR_OFFSET))(this, A2E4C36B3BF870BA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UI_EXTENDEDAXISEVENTDATA_TOSTRING_OFFSET))(this);
+		}
+	};
+}

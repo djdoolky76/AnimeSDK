@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Action; }
+namespace miHoYo::HYG::Performance { class PersistentScreenEffect; }
+
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xB7695B0)
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xB769640)
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xB769680)
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xB769650)
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB7695A0)
+#define MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19__CTOR_OFFSET UNITYSDK_OFFSET(0xB7694B0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int PersistentScreenEffect__StartTickRoutine_d__19_TypeDefinitionIndex = 8687;
+
+	class PersistentScreenEffect__StartTickRoutine_d__19 : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::Performance::PersistentScreenEffect* __4__this; // 0x10
+		::System::Object* __2__current; // 0x18
+		::System::Action* onFinished; // 0x20
+		::System::Int32 __1__state; // 0x28
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_PERSISTENTSCREENEFFECT__STARTTICKROUTINE_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

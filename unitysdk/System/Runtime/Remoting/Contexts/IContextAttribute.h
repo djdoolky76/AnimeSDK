@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace System::Runtime::Remoting::Contexts
+{
+	inline static constexpr unsigned int IContextAttribute_TypeDefinitionIndex = 42314;
+
+	class IContextAttribute
+	{
+	public:
+	};
+}

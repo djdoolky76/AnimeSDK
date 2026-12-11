@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameScenePreparation_Stage.h"
+
+namespace Proto { class SceneClientActionData; }
+namespace miHoYo::HYG { class GameScene; }
+namespace miHoYo::HYG { class GameSceneServerData; }
+namespace miHoYo::HYG::Entities { class EntityManager; }
+
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_A817E928A7EC7670_OFFSET UNITYSDK_OFFSET(0xA8E08B0)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E12B5BC694D1978B_OFFSET UNITYSDK_OFFSET(0xA8E0810)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E3BADFF825740C7A_OFFSET UNITYSDK_OFFSET(0xA8E0AC0)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E7D41DB8C485A915_OFFSET UNITYSDK_OFFSET(0xA8E0770)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_FA48A07FA3B5EE50_OFFSET UNITYSDK_OFFSET(0xA8E05A0)
+#define MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137__CTOR_OFFSET UNITYSDK_OFFSET(0xA8CE590)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int GameScenePreparation_B9D3FE1BE7F77137_TypeDefinitionIndex = 3486;
+
+	class GameScenePreparation_B9D3FE1BE7F77137 : public ::miHoYo::HYG::GameScenePreparation_Stage
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137__CTOR_OFFSET))(this);
+		}
+
+		::System::Void FA48A07FA3B5EE50()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_FA48A07FA3B5EE50_OFFSET))(this);
+		}
+
+		::System::Boolean E7D41DB8C485A915()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E7D41DB8C485A915_OFFSET))(this);
+		}
+
+		::System::Void E12B5BC694D1978B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E12B5BC694D1978B_OFFSET))(this);
+		}
+
+		static ::System::Void A817E928A7EC7670(::miHoYo::HYG::GameScene* E15E6FFE3340D730)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_A817E928A7EC7670_OFFSET))(E15E6FFE3340D730);
+		}
+
+		static ::System::Void E3BADFF825740C7A(::miHoYo::HYG::GameScene* E15E6FFE3340D730, ::miHoYo::HYG::Entities::EntityManager* E0243EE8D003509F, ::miHoYo::HYG::GameSceneServerData* EA474D7D34342B9C, ::Proto::SceneClientActionData* F76C8F475C44B6CA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::GameScene*, ::miHoYo::HYG::Entities::EntityManager*, ::miHoYo::HYG::GameSceneServerData*, ::Proto::SceneClientActionData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMESCENEPREPARATION_B9D3FE1BE7F77137_E3BADFF825740C7A_OFFSET))(E15E6FFE3340D730, E0243EE8D003509F, EA474D7D34342B9C, F76C8F475C44B6CA);
+		}
+	};
+}

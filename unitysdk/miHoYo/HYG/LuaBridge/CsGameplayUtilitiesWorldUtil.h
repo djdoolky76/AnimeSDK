@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayUtilities_World_WorldSeasonBriefInfo.h"
+
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_GETACTIVEWORLDCALENDARSEASON_OFFSET UNITYSDK_OFFSET(0xB583090)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_GETLATESTWORLDCALENDARSEASON_OFFSET UNITYSDK_OFFSET(0xB583240)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISPUBLICWORLD_OFFSET UNITYSDK_OFFSET(0xB583000)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISSELFORPUBLICWORLD_OFFSET UNITYSDK_OFFSET(0xB5831B0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISSELFWORLD_OFFSET UNITYSDK_OFFSET(0xB5832E0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_TRYMARKACTIVEWORLDCALENDARTRANSITION_OFFSET UNITYSDK_OFFSET(0xB582F70)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_TRYMARKLATESTWORLDCALENDARTRANSITION_OFFSET UNITYSDK_OFFSET(0xB583120)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xB5832D0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsGameplayUtilitiesWorldUtil_TypeDefinitionIndex = 8007;
+
+	class CsGameplayUtilitiesWorldUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean TryMarkActiveWorldCalendarTransition()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_TRYMARKACTIVEWORLDCALENDARTRANSITION_OFFSET))();
+		}
+
+		static ::System::Boolean IsPublicWorld()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISPUBLICWORLD_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Entities::GameplayUtilities_World_WorldSeasonBriefInfo GetActiveWorldCalendarSeason()
+		{
+			return ((::miHoYo::HYG::Entities::GameplayUtilities_World_WorldSeasonBriefInfo(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_GETACTIVEWORLDCALENDARSEASON_OFFSET))();
+		}
+
+		static ::System::Boolean TryMarkLatestWorldCalendarTransition()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_TRYMARKLATESTWORLDCALENDARTRANSITION_OFFSET))();
+		}
+
+		static ::System::Boolean IsSelfOrPublicWorld()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISSELFORPUBLICWORLD_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Entities::GameplayUtilities_World_WorldSeasonBriefInfo GetLatestWorldCalendarSeason()
+		{
+			return ((::miHoYo::HYG::Entities::GameplayUtilities_World_WorldSeasonBriefInfo(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_GETLATESTWORLDCALENDARSEASON_OFFSET))();
+		}
+
+		static ::System::Boolean IsSelfWorld()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESWORLDUTIL_ISSELFWORLD_OFFSET))();
+		}
+	};
+}

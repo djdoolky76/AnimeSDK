@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+#define MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xD236830)
+#define MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xD236820)
+#define MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE___IFIXBASEPROXY_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xD236990)
+
+namespace miHoYo::HYG::Scripting
+{
+	inline static constexpr unsigned int BBGameplayTagArrayRemoveAtSwapBackNode_TypeDefinitionIndex = 17726;
+
+	class BBGameplayTagArrayRemoveAtSwapBackNode
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE_EXECUTEIMPL_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_SCRIPTING_BBGAMEPLAYTAGARRAYREMOVEATSWAPBACKNODE___IFIXBASEPROXY_EXECUTEIMPL_OFFSET))(this);
+		}
+	};
+}

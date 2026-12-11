@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Newtonsoft::Json::Linq { class JProperty_JPropertyList; }
+namespace Newtonsoft::Json::Linq { class JToken; }
+
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x14477B50)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_NEWTONSOFT_JSON_LINQ_JTOKEN__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14477BA0)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14477BE0)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x14477BB0)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14477B40)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1__CTOR_OFFSET UNITYSDK_OFFSET(0x14477960)
+
+namespace Newtonsoft::Json::Linq
+{
+	inline static constexpr unsigned int JProperty_JPropertyList__GetEnumerator_d__1_TypeDefinitionIndex = 55527;
+
+	class JProperty_JPropertyList__GetEnumerator_d__1 : public ::System::Object
+	{
+	public:
+		::Newtonsoft::Json::Linq::JToken* __2__current; // 0x10
+		::Newtonsoft::Json::Linq::JProperty_JPropertyList* __4__this; // 0x18
+		::System::Int32 __1__state; // 0x20
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_MOVENEXT_OFFSET))(this);
+		}
+
+		::Newtonsoft::Json::Linq::JToken* System_Collections_Generic_IEnumerator_Newtonsoft_Json_Linq_JToken__get_Current()
+		{
+			return ((::Newtonsoft::Json::Linq::JToken*(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_NEWTONSOFT_JSON_LINQ_JTOKEN__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_LINQ_JPROPERTY_JPROPERTYLIST__GETENUMERATOR_D__1_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

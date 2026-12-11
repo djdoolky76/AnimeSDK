@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+
+namespace System { class Object; }
+
+#define UNITYENGINE_UIELEMENTS_TIMEMSFUNCTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1533A9B0)
+#define UNITYENGINE_UIELEMENTS_TIMEMSFUNCTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1533A950)
+
+namespace UnityEngine::UIElements
+{
+	inline static constexpr unsigned int TimeMsFunction_TypeDefinitionIndex = 49545;
+
+	class TimeMsFunction : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* A3EF192D4A4811CA, ::System::IntPtr E9D95F37F8454EEA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_TIMEMSFUNCTION__CTOR_OFFSET))(this, A3EF192D4A4811CA, E9D95F37F8454EEA);
+		}
+
+		::System::Int64 Invoke()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_UIELEMENTS_TIMEMSFUNCTION_INVOKE_OFFSET))(this);
+		}
+	};
+}

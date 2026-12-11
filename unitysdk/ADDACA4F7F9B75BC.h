@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F52FC0D6676F30D4.h"
+
+namespace miHoYo::HYG::Network { class NetManager; }
+
+#define ADDACA4F7F9B75BC_BADDD21668EA8F40_OFFSET UNITYSDK_OFFSET(0xBAA6A30)
+#define ADDACA4F7F9B75BC_BB9EF5A0364409CB_OFFSET UNITYSDK_OFFSET(0xBAA67B0)
+#define ADDACA4F7F9B75BC_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0xBAA6A40)
+#define ADDACA4F7F9B75BC_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xBAA67C0)
+#define ADDACA4F7F9B75BC_F732B3813ABEC335_OFFSET UNITYSDK_OFFSET(0xBAA6980)
+#define ADDACA4F7F9B75BC_F86C5D467503C278_OFFSET UNITYSDK_OFFSET(0xBAA6AE0)
+#define ADDACA4F7F9B75BC__CTOR_OFFSET UNITYSDK_OFFSET(0xBAA6B90)
+
+inline static constexpr unsigned int ADDACA4F7F9B75BC_TypeDefinitionIndex = 9810;
+
+class ADDACA4F7F9B75BC : public ::F52FC0D6676F30D4
+{
+public:
+	// static const ::System::Int32 B3116F45FD2F079D = 0x5; // 0x0
+	// static const ::System::Int32 A150E2F03BA8337C = 0x96; // 0x0
+	::System::Int32 BE7259A6521FCE15; // 0x20
+	::System::Byte _padding0[0x4];
+	::System::Double E626DA4E772608E3; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BB9EF5A0364409CB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_BB9EF5A0364409CB_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void BADDD21668EA8F40(::miHoYo::HYG::Network::NetManager* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Network::NetManager*))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_BADDD21668EA8F40_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void F732B3813ABEC335()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_F732B3813ABEC335_OFFSET))(this);
+	}
+
+	::System::Void F86C5D467503C278(::miHoYo::HYG::Network::NetManager* E2A7541B53137C75)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Network::NetManager*))((::PBYTE)hIl2Cpp + ADDACA4F7F9B75BC_F86C5D467503C278_OFFSET))(this, E2A7541B53137C75);
+	}
+};

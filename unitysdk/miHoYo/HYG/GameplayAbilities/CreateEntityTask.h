@@ -1,0 +1,177 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EC1BAA223ADBAB47.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/CreateEntityTask_CreateType.h"
+#include "unitysdk/BCD90F8D9F27B09A.h"
+#include "unitysdk/miHoYo/HYG/Events/HEventSubscriber_1.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+class AF2008D5CF2D06C9;
+namespace System { class String; }
+namespace miHoYo::HYG { class RepSerializeContext; }
+namespace miHoYo::HYG::Events { template <typename T> class HEvent_1; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONACTIVATE_OFFSET UNITYSDK_OFFSET(0xB0F8770)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xB0F92F0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONTICK_OFFSET UNITYSDK_OFFSET(0xB0F88B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DEACTIVATESELF_OFFSET UNITYSDK_OFFSET(0xB0F8470)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB0F9390)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DESTROYNEWENTITY_OFFSET UNITYSDK_OFFSET(0xB0F8F10)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GENDELTA_OFFSET UNITYSDK_OFFSET(0xB0F9790)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GET_ONENTITYCREATEDEVENT_OFFSET UNITYSDK_OFFSET(0xB0F8950)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GET_ONENTITYCREATEFAILEVENT_OFFSET UNITYSDK_OFFSET(0xB0F8710)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xB0F89A0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_ONREMOTEBECOMEAUTHORITY_OFFSET UNITYSDK_OFFSET(0xB0F8560)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONACTIVATE_OFFSET UNITYSDK_OFFSET(0xB0F8810)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xB0F9F60)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONTICK_OFFSET UNITYSDK_OFFSET(0xB0F9EC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xB0F95B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_TRYCREATENEWENTITY_OFFSET UNITYSDK_OFFSET(0xB0F7B90)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK__CCTOR_OFFSET UNITYSDK_OFFSET(0xB0F9110)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK__CTOR_OFFSET UNITYSDK_OFFSET(0xB0F8650)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB0F8F00)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0xB0F92C0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xB0F9590)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xB0F95A0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___INITREPSERIALIZER_OFFSET UNITYSDK_OFFSET(0xB0F9130)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int CreateEntityTask_TypeDefinitionIndex = 6323;
+
+	class CreateEntityTask : public ::EC1BAA223ADBAB47
+	{
+	public:
+		static ::System::Boolean* StaticGet___repRegistered()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(CreateEntityTask_TypeDefinitionIndex)->GetStaticField(0x7C0C, 1);
+		}
+		::AF2008D5CF2D06C9* _onEntityCreateFail; // 0x48
+		::miHoYo::HYG::Events::HEvent_1<::miHoYo::HYG::Entities::Entity>* _onEntityCreated; // 0x50
+		::System::String* assetPath; // 0x58
+		::miHoYo::HYG::GameplayAbilities::CreateEntityTask_CreateType createType; // 0x60
+		::System::Single scale; // 0x64
+		::UnityEngine::Vector3 position; // 0x68
+		::UnityEngine::Vector3 rotation; // 0x74
+		::System::UInt32 configId; // 0x80
+		::System::Byte _padding0[0x4];
+		::miHoYo::HYG::Entities::Entity _createdEntity; // 0x88
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK__CCTOR_OFFSET))();
+		}
+
+		::System::Void TryCreateNewEntity()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_TRYCREATENEWENTITY_OFFSET))(this);
+		}
+
+		::System::Void OnRemoteBecomeAuthority(::EC1BAA223ADBAB47* E2297B4184A25434)
+		{
+			return ((::System::Void(*)(::PVOID, ::EC1BAA223ADBAB47*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_ONREMOTEBECOMEAUTHORITY_OFFSET))(this, E2297B4184A25434);
+		}
+
+		::BCD90F8D9F27B09A get_OnEntityCreateFailEvent()
+		{
+			return ((::BCD90F8D9F27B09A(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GET_ONENTITYCREATEFAILEVENT_OFFSET))(this);
+		}
+
+		::System::Void AuthorityOnActivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONACTIVATE_OFFSET))(this);
+		}
+
+		::System::Boolean RemoteOnActivate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void AuthorityOnTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONTICK_OFFSET))(this);
+		}
+
+		::System::Void DeactivateSelf(::System::Boolean B43ACA30C7AD4716)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DEACTIVATESELF_OFFSET))(this, B43ACA30C7AD4716);
+		}
+
+		::miHoYo::HYG::Events::HEventSubscriber_1<::miHoYo::HYG::Entities::Entity> get_OnEntityCreatedEvent()
+		{
+			return ((::miHoYo::HYG::Events::HEventSubscriber_1<::miHoYo::HYG::Entities::Entity>(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GET_ONENTITYCREATEDEVENT_OFFSET))(this);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void DestroyNewEntity()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DESTROYNEWENTITY_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void AuthorityOnDeactivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_AUTHORITYONDEACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		static ::System::Boolean __InitRepSerializer()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___INITREPSERIALIZER_OFFSET))();
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void RemoteOnTick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONTICK_OFFSET))(this);
+		}
+
+		::System::Void RemoteOnDeactivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_CREATEENTITYTASK_REMOTEONDEACTIVATE_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,105 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayEvents/IGameplayEventCustomData.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x98A8A80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GENDELTA_OFFSET UNITYSDK_OFFSET(0x98A7ED0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GET_CUTTERPOSITION_OFFSET UNITYSDK_OFFSET(0x98A8460)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GET_CUTTERROTATION_OFFSET UNITYSDK_OFFSET(0x98A88B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x98A8490)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_RESET_OFFSET UNITYSDK_OFFSET(0x98A7BD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x98A8910)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SET_CUTTERPOSITION_OFFSET UNITYSDK_OFFSET(0x98A88A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SET_CUTTERROTATION_OFFSET UNITYSDK_OFFSET(0x98A7D70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x98A7EA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x98A7E60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0x98A7E70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x98A8480)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x98A7E50)
+
+namespace miHoYo::HYG::Entities::GameplayEvents
+{
+	inline static constexpr unsigned int AxeCutEventData_TypeDefinitionIndex = 22007;
+
+	class AxeCutEventData : public ::miHoYo::HYG::Entities::GameplayEvents::IGameplayEventCustomData
+	{
+	public:
+		::UnityEngine::Vector3 _CutterPosition_k__BackingField; // 0x10
+		::UnityEngine::Vector3 _cutterEulerAngles; // 0x1C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_RESET_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::UnityEngine::Vector3 get_CutterPosition()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GET_CUTTERPOSITION_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void set_CutterPosition(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SET_CUTTERPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Quaternion get_CutterRotation()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_GET_CUTTERROTATION_OFFSET))(this);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void set_CutterRotation(::UnityEngine::Quaternion E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_SET_CUTTERROTATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXECUTEVENTDATA_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+	};
+}

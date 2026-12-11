@@ -1,0 +1,501 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class RequestPayer; }
+namespace Amazon::S3 { class ServerSideEncryptionCustomerMethod; }
+namespace Amazon::S3 { class ServerSideEncryptionMethod; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6000)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A6BC0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A6530)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DESTINATIONBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A60B0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DESTINATIONKEY_OFFSET UNITYSDK_OFFSET(0xD7A6BE0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DISABLETRIMMINGLEADINGSLASH_OFFSET UNITYSDK_OFFSET(0xD7A6030)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_ETAGSTONOTMATCH_OFFSET UNITYSDK_OFFSET(0xD7A68D0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_ETAGTOMATCH_OFFSET UNITYSDK_OFFSET(0xD7A6100)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A6010)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_EXPECTEDSOURCEBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A64D0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_FIRSTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A6200)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_LASTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A6D90)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_MODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A6C50)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD7A6CF0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD7A6130)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6190)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A6C60)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A6CC0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD7A6230)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6BB0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A6BD0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEKEY_OFFSET UNITYSDK_OFFSET(0xD7A6D80)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEVERSIONID_OFFSET UNITYSDK_OFFSET(0xD7A64E0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_UNMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A6DA0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_GET_UPLOADID_OFFSET UNITYSDK_OFFSET(0xD7A6070)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6250)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A6210)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A6C30)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETDESTINATIONBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A6150)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETDESTINATIONKEY_OFFSET UNITYSDK_OFFSET(0xD7A6D60)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETETAGTOMATCH_OFFSET UNITYSDK_OFFSET(0xD7A6C80)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETETAGTONOTMATCH_OFFSET UNITYSDK_OFFSET(0xD7A6080)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A6CD0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETEXPECTEDSOURCEBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A6110)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETFIRSTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A68E0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETLASTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A60A0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A6BA0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETPARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD7A6BF0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETREQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD7A6400)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6550)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A64B0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A64F0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD7A61B0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6700)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A61D0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEKEY_OFFSET UNITYSDK_OFFSET(0xD7A6D40)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEVERSIONID_OFFSET UNITYSDK_OFFSET(0xD7A6170)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETUNMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A6C00)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETUPLOADID_OFFSET UNITYSDK_OFFSET(0xD7A6C10)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6D30)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A6CA0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A61F0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DESTINATIONBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A61A0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DESTINATIONKEY_OFFSET UNITYSDK_OFFSET(0xD7A6140)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DISABLETRIMMINGLEADINGSLASH_OFFSET UNITYSDK_OFFSET(0xD7A6510)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_ETAGSTONOTMATCH_OFFSET UNITYSDK_OFFSET(0xD7A6CB0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_ETAGTOMATCH_OFFSET UNITYSDK_OFFSET(0xD7A6540)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A6040)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_EXPECTEDSOURCEBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7A6060)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_FIRSTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A6910)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_LASTBYTE_OFFSET UNITYSDK_OFFSET(0xD7A60E0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_MODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A6D00)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD7A6240)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD7A60D0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A6520)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD7A6050)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD7A5FF0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD7A68B0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONMETHOD_OFFSET UNITYSDK_OFFSET(0xD7A68C0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEBUCKET_OFFSET UNITYSDK_OFFSET(0xD7A6C70)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEKEY_OFFSET UNITYSDK_OFFSET(0xD7A60C0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEVERSIONID_OFFSET UNITYSDK_OFFSET(0xD7A6D20)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_UNMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7A68F0)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST_SET_UPLOADID_OFFSET UNITYSDK_OFFSET(0xD7A6020)
+#define AMAZON_S3_MODEL_COPYPARTREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD7A6930)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int CopyPartRequest_TypeDefinitionIndex = 53756;
+
+	class CopyPartRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* serverSideEncryptionKeyManagementServiceKeyId; // 0x40
+		::System::Collections::Generic::List_1<::System::String*>* etagsToNotMatch; // 0x48
+		::System::String* srcKey; // 0x50
+		::System::String* dstBucket; // 0x58
+		::Amazon::S3::ServerSideEncryptionMethod* serverSideEncryption; // 0x60
+		::System::String* dstKey; // 0x68
+		::Amazon::S3::RequestPayer* requestPayer; // 0x70
+		::System::String* serverSideEncryptionCustomerProvidedKey; // 0x78
+		::System::String* srcBucket; // 0x80
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* copySourceServerSideCustomerEncryption; // 0x88
+		::System::String* copySourceServerSideEncryptionCustomerProvidedKey; // 0x90
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* serverSideCustomerEncryption; // 0x98
+		::System::String* srcVersionId; // 0xA0
+		::System::String* uploadId; // 0xA8
+		::System::String* expectedBucketOwner; // 0xB0
+		::System::String* serverSideEncryptionCustomerProvidedKeyMD5; // 0xB8
+		::System::String* expectedSourceBucketOwner; // 0xC0
+		::System::Collections::Generic::List_1<::System::String*>* etagsToMatch; // 0xC8
+		::System::String* copySourceServerSideEncryptionCustomerProvidedKeyMD5; // 0xD0
+		::System::Nullable_1<::System::Int64> lastByte; // 0xD8
+		::System::Byte _padding0[0x8];
+		::System::Nullable_1<::System::DateTime> modifiedSinceDate; // 0xE8
+		::System::Byte _padding1[0x8];
+		::System::Nullable_1<::System::Int32> partNumber; // 0xF8
+		::System::Nullable_1<::System::Int64> firstByte; // 0x100
+		::System::Byte _padding2[0x8];
+		::System::Nullable_1<::System::DateTime> unmodifiedSinceDate; // 0x110
+		::System::Byte _padding3[0x8];
+		::System::Boolean disableTrimmingLeadingSlash; // 0x120
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* get_CopySourceServerSideEncryptionCustomerMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionCustomerMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_UploadId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_UPLOADID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_DisableTrimmingLeadingSlash()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DISABLETRIMMINGLEADINGSLASH_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKeyMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ExpectedSourceBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_EXPECTEDSOURCEBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_UploadId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_UPLOADID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetETagToNotMatch()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETETAGTONOTMATCH_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetLastByte()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETLASTBYTE_OFFSET))(this);
+		}
+
+		::System::String* get_DestinationBucket()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DESTINATIONBUCKET_OFFSET))(this);
+		}
+
+		::System::Void set_SourceKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LastByte(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_LASTBYTE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Collections::Generic::List_1<::System::String*>* get_ETagToMatch()
+		{
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_ETAGTOMATCH_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedSourceBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETEXPECTEDSOURCEBUCKETOWNER_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Void set_DestinationKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DESTINATIONKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetDestinationBucket()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETDESTINATIONBUCKET_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetSourceVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEVERSIONID_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* get_ServerSideEncryptionCustomerMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionCustomerMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Void set_DestinationBucket(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DESTINATIONBUCKET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionKeyManagementServiceKeyId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetSourceBucket()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEBUCKET_OFFSET))(this);
+		}
+
+		::System::Void set_CopySourceServerSideEncryptionCustomerProvidedKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_FirstByte()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_FIRSTBYTE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetCopySourceServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionKeyManagementServiceKeyId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this);
+		}
+
+		::System::Void set_PartNumber(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_PARTNUMBER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetCopySourceServerSideEncryptionCustomerMethod()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetRequestPayer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETREQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedSourceBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_EXPECTEDSOURCEBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::String* get_SourceVersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEVERSIONID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::Void set_DisableTrimmingLeadingSlash(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_DISABLETRIMMINGLEADINGSLASH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerMethod(::Amazon::S3::ServerSideEncryptionCustomerMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionCustomerMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_CopySourceServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::Void set_ETagToMatch(::System::Collections::Generic::List_1<::System::String*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_ETAGTOMATCH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionCustomerMethod()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionMethod()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSERVERSIDEENCRYPTIONMETHOD_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionKeyManagementServiceKeyId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionMethod(::Amazon::S3::ServerSideEncryptionMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SERVERSIDEENCRYPTIONMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Collections::Generic::List_1<::System::String*>* get_ETagsToNotMatch()
+		{
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_ETAGSTONOTMATCH_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetFirstByte()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETFIRSTBYTE_OFFSET))(this);
+		}
+
+		::System::Void set_UnmodifiedSinceDate(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_UNMODIFIEDSINCEDATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FirstByte(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_FIRSTBYTE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetModifiedSinceDate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETMODIFIEDSINCEDATE_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionMethod* get_ServerSideEncryptionMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONMETHOD_OFFSET))(this);
+		}
+
+		::System::String* get_CopySourceServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::String* get_SourceBucket()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEBUCKET_OFFSET))(this);
+		}
+
+		::System::String* get_DestinationKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_DESTINATIONKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetPartNumber()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETPARTNUMBER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetUnmodifiedSinceDate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETUNMODIFIEDSINCEDATE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetUploadId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETUPLOADID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetCopySourceServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETCOPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::DateTime get_ModifiedSinceDate()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_MODIFIEDSINCEDATE_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::Void set_SourceBucket(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEBUCKET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetETagToMatch()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETETAGTOMATCH_OFFSET))(this);
+		}
+
+		::System::Void set_CopySourceServerSideEncryptionCustomerProvidedKeyMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ETagsToNotMatch(::System::Collections::Generic::List_1<::System::String*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_ETAGSTONOTMATCH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Int32 get_PartNumber()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_PARTNUMBER_OFFSET))(this);
+		}
+
+		::System::Void set_ModifiedSinceDate(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_MODIFIEDSINCEDATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SourceVersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_SOURCEVERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CopySourceServerSideEncryptionCustomerMethod(::Amazon::S3::ServerSideEncryptionCustomerMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionCustomerMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_SET_COPYSOURCESERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetSourceKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETSOURCEKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetDestinationKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_ISSETDESTINATIONKEY_OFFSET))(this);
+		}
+
+		::System::String* get_SourceKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_SOURCEKEY_OFFSET))(this);
+		}
+
+		::System::Int64 get_LastByte()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_LASTBYTE_OFFSET))(this);
+		}
+
+		::System::DateTime get_UnmodifiedSinceDate()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_COPYPARTREQUEST_GET_UNMODIFIEDSINCEDATE_OFFSET))(this);
+		}
+	};
+}

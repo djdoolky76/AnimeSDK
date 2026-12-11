@@ -1,0 +1,1079 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A4EAEB09F0E8A7EC.h"
+#include "unitysdk/UnityEngine/Bounds.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/UnityEngine/Vector4.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/HYGMaterialMod/DitherSource.h"
+#include "unitysdk/miHoYo/HYG/FishTankRuntime_RuntimeStartResult.h"
+#include "unitysdk/miHoYo/HYG/GameSceneAccessor.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace Newtonsoft::Json::Linq { class JArray; }
+namespace Newtonsoft::Json::Linq { class JObject; }
+namespace Newtonsoft::Json::Linq { class JToken; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace System::Collections::Generic { template <typename T> class Queue_1; }
+namespace UnityEngine { class Mesh; }
+namespace UnityEngine { class TextAsset; }
+namespace miHoYo::HYG { class FishTankBakedFile; }
+namespace miHoYo::HYG { class FishTankBakedFish; }
+namespace miHoYo::HYG { class FishTankEuler; }
+namespace miHoYo::HYG { class FishTankNamedPoint; }
+namespace miHoYo::HYG { class FishTankPerfTrack; }
+namespace miHoYo::HYG { class FishTankPerfTracksFile; }
+namespace miHoYo::HYG { class FishTankRuntime_A170B9C0CF1CAC7B; }
+namespace miHoYo::HYG { class FishTankRuntime_A4DD1219ED6D25D1; }
+namespace miHoYo::HYG { class FishTankRuntime_AED66639A0630701; }
+namespace miHoYo::HYG { class FishTankRuntime_AEF960EA8551AB71; }
+namespace miHoYo::HYG { class FishTankRuntime_BD1325EBF74918BF; }
+namespace miHoYo::HYG { class FishTankRuntime_E47E2EDE5770BE85; }
+namespace miHoYo::HYG { class FishTankRuntime_RuntimeFile; }
+namespace miHoYo::HYG { class FishTankRuntime_RuntimeFish; }
+namespace miHoYo::HYG { class FishTankRuntime_RuntimeTriggerConfig; }
+namespace miHoYo::HYG { class FishTankTrigger; }
+namespace miHoYo::HYG { class FishTankV2Mono_MultiBezierPathData; }
+namespace miHoYo::HYG { class GalleryFishResidentSnapshot; }
+namespace miHoYo::HYG::Entities { class EntityManager; }
+
+#define MIHOYO_HYG_FISHTANKRUNTIME_ADVANCEQUADRATICBEZIERBYDISTANCE_OFFSET UNITYSDK_OFFSET(0x8CCDF00)
+#define MIHOYO_HYG_FISHTANKRUNTIME_APPLYGALLERYRESIDENTS_OFFSET UNITYSDK_OFFSET(0x8CDE150)
+#define MIHOYO_HYG_FISHTANKRUNTIME_APPLYIDLEPOINTASSIGNMENT_OFFSET UNITYSDK_OFFSET(0x8CC6F30)
+#define MIHOYO_HYG_FISHTANKRUNTIME_APPLYPERFTRACKSDTO_OFFSET UNITYSDK_OFFSET(0x8CDEC60)
+#define MIHOYO_HYG_FISHTANKRUNTIME_APPLYSPEEDPROFILEFORSPAWN_OFFSET UNITYSDK_OFFSET(0x8CC66F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_APPLYTRACKBODYCENTER_OFFSET UNITYSDK_OFFSET(0x8CCE350)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ARESTRICTLYINCREASINGFINITE_OFFSET UNITYSDK_OFFSET(0x8CE3920)
+#define MIHOYO_HYG_FISHTANKRUNTIME_AREVALIDINTEGRALKEYS_OFFSET UNITYSDK_OFFSET(0x8CE7F90)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BAKEDLOCALTOWORLD_OFFSET UNITYSDK_OFFSET(0x8CC69A0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BAKEDRESKEY_OFFSET UNITYSDK_OFFSET(0x8CE67F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDCURVE_OFFSET UNITYSDK_OFFSET(0x8CDD360)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDLAYERCAPACITYCOUNTS_OFFSET UNITYSDK_OFFSET(0x8CCE5C0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDLAYERUSECOUNTS_OFFSET UNITYSDK_OFFSET(0x8CDFFA0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDLIVEBOUNDARYXZSEGMENTS_OFFSET UNITYSDK_OFFSET(0x8CE7120)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDPOINTS_OFFSET UNITYSDK_OFFSET(0x8CD88B0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDTRACK_OFFSET UNITYSDK_OFFSET(0x8CDEF50)
+#define MIHOYO_HYG_FISHTANKRUNTIME_BUILDTRIGGER_OFFSET UNITYSDK_OFFSET(0x8CDF910)
+#define MIHOYO_HYG_FISHTANKRUNTIME_CLOSESTLIVEPOINTONTRIANGLE_OFFSET UNITYSDK_OFFSET(0x8CE6180)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COMPLETEPERFORMANCEEVENT_OFFSET UNITYSDK_OFFSET(0x8CD1900)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COMPLETEPOINTPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CD1B20)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COMPLETETRACKPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CC2140)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COMPUTEKEPTENTRYSCALE_OFFSET UNITYSDK_OFFSET(0x8CCDBC0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COMPUTELIVEBOUNDARYAABB_OFFSET UNITYSDK_OFFSET(0x8CE2660)
+#define MIHOYO_HYG_FISHTANKRUNTIME_COVERSVELOCITYPERIOD_OFFSET UNITYSDK_OFFSET(0x8CE7C20)
+#define MIHOYO_HYG_FISHTANKRUNTIME_CROSSLIVEEDGE_OFFSET UNITYSDK_OFFSET(0x8CE1E40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DECREMENTLAYERUSE_OFFSET UNITYSDK_OFFSET(0x8CD74A0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DESTROYENTRIES_OFFSET UNITYSDK_OFFSET(0x8CC1BD0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DESTROYENTRYSINGLE_OFFSET UNITYSDK_OFFSET(0x8CD3930)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DESTROYLIVESIMENTRIES_OFFSET UNITYSDK_OFFSET(0x8CD0120)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DIDCROSSTRIGGERTIME_OFFSET UNITYSDK_OFFSET(0x8CC90E0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_DIRECTIONTOROTATION_OFFSET UNITYSDK_OFFSET(0x8CC6BF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ENSURESPAWNHIDEREGISTERED_OFFSET UNITYSDK_OFFSET(0x8CD9D60)
+#define MIHOYO_HYG_FISHTANKRUNTIME_FILLROUTEYIELDPROBES_OFFSET UNITYSDK_OFFSET(0x8CC96D0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_FINDNEARESTPOINT_OFFSET UNITYSDK_OFFSET(0x8CDFA70)
+#define MIHOYO_HYG_FISHTANKRUNTIME_FINDPERFORMANCETRACK_OFFSET UNITYSDK_OFFSET(0x8CDAE70)
+#define MIHOYO_HYG_FISHTANKRUNTIME_GETCREATUREENTITYBYCONFIGID_OFFSET UNITYSDK_OFFSET(0x8CD9970)
+#define MIHOYO_HYG_FISHTANKRUNTIME_GETLAYERUSE_OFFSET UNITYSDK_OFFSET(0x8CD5730)
+#define MIHOYO_HYG_FISHTANKRUNTIME_GETSTABLEPOINTINDEX_OFFSET UNITYSDK_OFFSET(0x8CCE260)
+#define MIHOYO_HYG_FISHTANKRUNTIME_INCREMENTLAYERUSE_OFFSET UNITYSDK_OFFSET(0x8CCE750)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ISENTRYCONFIGANDIDLE_OFFSET UNITYSDK_OFFSET(0x8CDCCF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ISFINITE_1_OFFSET UNITYSDK_OFFSET(0x8CC80C0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ISFINITE_OFFSET UNITYSDK_OFFSET(0x8CC7DC0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ISROUTEAVAILABLE_OFFSET UNITYSDK_OFFSET(0x8CD4D20)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ISVALIDSIZECLASS_OFFSET UNITYSDK_OFFSET(0x8CE4AA0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLAMPLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCC440)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLAMPWORLD_OFFSET UNITYSDK_OFFSET(0x8CCC230)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLOSESTPOINTLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCF520)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLOSESTXZLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCEDD0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYDISTANCEXZLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCD1C0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYINSIDEANDDISTLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCF0C0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYINSIDEXZLOCAL_OFFSET UNITYSDK_OFFSET(0x8CCE8F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LOADPERFTRACKS_OFFSET UNITYSDK_OFFSET(0x8CC9A90)
+#define MIHOYO_HYG_FISHTANKRUNTIME_LOGSTARTFAILUREONCE_OFFSET UNITYSDK_OFFSET(0x8CCDE30)
+#define MIHOYO_HYG_FISHTANKRUNTIME_MEASUREWINDOWTURNDEG_OFFSET UNITYSDK_OFFSET(0x8CCFCF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x8CDD0D0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x8CC8180)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONENABLE_OFFSET UNITYSDK_OFFSET(0x8CD87E0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONPERFORMANCEATLENDED_OFFSET UNITYSDK_OFFSET(0x8CE7710)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONPOINTATLENDED_OFFSET UNITYSDK_OFFSET(0x8CD0040)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ONTRACKATLENDED_OFFSET UNITYSDK_OFFSET(0x8CD8C40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PARSEGAMEPLAYTAG_OFFSET UNITYSDK_OFFSET(0x8CCD100)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PARSENAMEDPOINTS_OFFSET UNITYSDK_OFFSET(0x8CCBA90)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PARSETRIGGERTAG_OFFSET UNITYSDK_OFFSET(0x8CCBFF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PERFTRACKLOOKROTATION_OFFSET UNITYSDK_OFFSET(0x8CC8440)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PERFTRACKUPVECTORWORLD_OFFSET UNITYSDK_OFFSET(0x8CC85F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PICKPREFERLOWER_OFFSET UNITYSDK_OFFSET(0x8CD4F70)
+#define MIHOYO_HYG_FISHTANKRUNTIME_POINTLIVETRIANGLEDISTANCE_OFFSET UNITYSDK_OFFSET(0x8CD0D80)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PREFERSLOWERLAYERS_OFFSET UNITYSDK_OFFSET(0x8CE0140)
+#define MIHOYO_HYG_FISHTANKRUNTIME_PREPARELIVEBOUNDARYMESH_OFFSET UNITYSDK_OFFSET(0x8CE3BE0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_QUERYWHOLESOURCES_OFFSET UNITYSDK_OFFSET(0x8CDA060)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RAYHITSLIVETRIANGLE2D_OFFSET UNITYSDK_OFFSET(0x8CDFCB0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_READEULERROTATION_1_OFFSET UNITYSDK_OFFSET(0x8CDCA60)
+#define MIHOYO_HYG_FISHTANKRUNTIME_READEULERROTATION_OFFSET UNITYSDK_OFFSET(0x8CE1520)
+#define MIHOYO_HYG_FISHTANKRUNTIME_REBUILDRUNTIMEENTRYLOOKUPS_OFFSET UNITYSDK_OFFSET(0x8CD4360)
+#define MIHOYO_HYG_FISHTANKRUNTIME_REGIONUSEKEY_OFFSET UNITYSDK_OFFSET(0x8CDCC40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_REMOVEFROMCONFIGQUEUE_OFFSET UNITYSDK_OFFSET(0x8CE0400)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESETENTRYPERFORMANCESTATE_OFFSET UNITYSDK_OFFSET(0x8CD0C90)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESETPERFORMANCESCHEDULESTATE_OFFSET UNITYSDK_OFFSET(0x8CCD6E0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEANCHOROFFSET_OFFSET UNITYSDK_OFFSET(0x8CDD280)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEPERFORMANCEHOLDDURATION_OFFSET UNITYSDK_OFFSET(0x8CD2480)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESOLVERUNTIMETRIGGER_OFFSET UNITYSDK_OFFSET(0x8CD2650)
+#define MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEVISUALSCALE_OFFSET UNITYSDK_OFFSET(0x8CC6DF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_ROUTESAMPLEY_OFFSET UNITYSDK_OFFSET(0x8CDD170)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SCHEDULESPAWNSWIMDELAY_OFFSET UNITYSDK_OFFSET(0x8CE2340)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTHITSLIVEXZRAY_OFFSET UNITYSDK_OFFSET(0x8CDAFD0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTLIVEXZCLOSEST_OFFSET UNITYSDK_OFFSET(0x8CDCF10)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTLIVEXZDISTANCE_OFFSET UNITYSDK_OFFSET(0x8CCD510)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SETGALLERYOWNED_OFFSET UNITYSDK_OFFSET(0x8CD9C40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SETREQUESTEDCOMPOSITION_OFFSET UNITYSDK_OFFSET(0x8CE20D0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SLERPTRACKROTATION_OFFSET UNITYSDK_OFFSET(0x8CD8670)
+#define MIHOYO_HYG_FISHTANKRUNTIME_SOURCEARRAYCONTAINS_OFFSET UNITYSDK_OFFSET(0x8CDA280)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STARTPERFORMANCEEVENT_OFFSET UNITYSDK_OFFSET(0x8CC91F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STARTPOINTATL_OFFSET UNITYSDK_OFFSET(0x8CD8440)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STARTRUNTIME_OFFSET UNITYSDK_OFFSET(0x8CE2290)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STARTSTAYATL_OFFSET UNITYSDK_OFFSET(0x8CC7450)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STARTTRACKPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CD0460)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STOPATL_OFFSET UNITYSDK_OFFSET(0x8CC7790)
+#define MIHOYO_HYG_FISHTANKRUNTIME_STOPRUNTIME_OFFSET UNITYSDK_OFFSET(0x8CC8220)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYALLOCATEPOOLFISH_OFFSET UNITYSDK_OFFSET(0x8CD3C50)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYAPPLYINCREMENTALRESIDENTS_OFFSET UNITYSDK_OFFSET(0x8CD2840)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYAPPLYKEPTRESIDENTSTATE_OFFSET UNITYSDK_OFFSET(0x8CCD870)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDGALLERYPLANSFROMPOOL_OFFSET UNITYSDK_OFFSET(0x8CE1740)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDGALLERYSPAWNPLANS_OFFSET UNITYSDK_OFFSET(0x8CDE7B0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDRUNTIMEFILE_OFFSET UNITYSDK_OFFSET(0x8CE6900)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDSPAWNPLANS_OFFSET UNITYSDK_OFFSET(0x8CD70B0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYGETIDLEENTRYBYTAG_OFFSET UNITYSDK_OFFSET(0x8CE0850)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYGETPLAYERPOSITION_OFFSET UNITYSDK_OFFSET(0x8CE1650)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYGETSCENEANDENTITYMANAGER_OFFSET UNITYSDK_OFFSET(0x8CD3770)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADBAKEDFILE_OFFSET UNITYSDK_OFFSET(0x8CD6210)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADPERFTRACKSFROMDTO_OFFSET UNITYSDK_OFFSET(0x8CCA2A0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADRUNTIMEJSON_OFFSET UNITYSDK_OFFSET(0x8CCA510)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADSPEEDPROFILEJSON_OFFSET UNITYSDK_OFFSET(0x8CE7D50)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSECURVE_OFFSET UNITYSDK_OFFSET(0x8CC3CD0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSEPERFORMANCETRACK_OFFSET UNITYSDK_OFFSET(0x8CCA6F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSERUNTIMEFILE_OFFSET UNITYSDK_OFFSET(0x8CDB160)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPICKRANDOMBALANCEDUNUSEDROUTE_OFFSET UNITYSDK_OFFSET(0x8CD4600)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPLAYNEXTPERFORMANCEATL_OFFSET UNITYSDK_OFFSET(0x8CD58F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYPLAYNEXTTRACKATL_OFFSET UNITYSDK_OFFSET(0x8CD8D50)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYREADVECTOR2LIST_OFFSET UNITYSDK_OFFSET(0x8CC4C70)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYREADVECTOR3_OFFSET UNITYSDK_OFFSET(0x8CC4920)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYRESOLVEBODYCENTEROFFSET_OFFSET UNITYSDK_OFFSET(0x8CE3490)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYRESOLVERUNTIMEJSON_OFFSET UNITYSDK_OFFSET(0x8CDDE80)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNATLCALLBACKFALLBACK_OFFSET UNITYSDK_OFFSET(0x8CD1450)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNENTRYFORRESIDENT_OFFSET UNITYSDK_OFFSET(0x8CD3F40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNENTRY_OFFSET UNITYSDK_OFFSET(0x8CC5110)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNLIVESIMFISH_OFFSET UNITYSDK_OFFSET(0x8CE3FF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTLIVESIMFALLBACK_OFFSET UNITYSDK_OFFSET(0x8CD6410)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTNEARESTPERFORMANCEPOINT_OFFSET UNITYSDK_OFFSET(0x8CE0B80)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CDAB40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTRUNTIME_OFFSET UNITYSDK_OFFSET(0x8CD5DF0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTSWIMATL_OFFSET UNITYSDK_OFFSET(0x8CD1690)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATEENTRY_OFFSET UNITYSDK_OFFSET(0x8CE2830)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATELIVESIM_OFFSET UNITYSDK_OFFSET(0x8CE5730)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPERFORMANCESCHEDULE_OFFSET UNITYSDK_OFFSET(0x8CC8C20)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPERFORMANCESTATE_OFFSET UNITYSDK_OFFSET(0x8CE3370)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPOINTPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CD75D0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATEROUTEFISHYIELD_OFFSET UNITYSDK_OFFSET(0x8CC9460)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATESPAWNSWIMDELAY_OFFSET UNITYSDK_OFFSET(0x8CDD820)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x8CC1FA0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASEAPPROACH_OFFSET UNITYSDK_OFFSET(0x8CC2380)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASEPERFORM_OFFSET UNITYSDK_OFFSET(0x8CC2CC0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASERETURN_OFFSET UNITYSDK_OFFSET(0x8CC34A0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASESETTLE_OFFSET UNITYSDK_OFFSET(0x8CC2660)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRIGGERBYPLAYERPROXIMITY_OFFSET UNITYSDK_OFFSET(0x8CE0580)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATETURNSLOW_OFFSET UNITYSDK_OFFSET(0x8CCFB00)
+#define MIHOYO_HYG_FISHTANKRUNTIME_UPDATE_OFFSET UNITYSDK_OFFSET(0x8CE7830)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VALIDATECURVECONTRACT_OFFSET UNITYSDK_OFFSET(0x8CE4D30)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFORMANCEEVENTS_OFFSET UNITYSDK_OFFSET(0x8CD1D40)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFORMANCETRACKS_OFFSET UNITYSDK_OFFSET(0x8CDA380)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFTRACKCURVE_OFFSET UNITYSDK_OFFSET(0x8CC79E0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VALIDATERUNTIMEFILE_OFFSET UNITYSDK_OFFSET(0x8CD67F0)
+#define MIHOYO_HYG_FISHTANKRUNTIME_VERIFYSPAWNREVEAL_OFFSET UNITYSDK_OFFSET(0x8CDDB30)
+#define MIHOYO_HYG_FISHTANKRUNTIME_WORLDTOBAKEDLOCAL_OFFSET UNITYSDK_OFFSET(0x8CE80B0)
+#define MIHOYO_HYG_FISHTANKRUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x8CD9340)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int FishTankRuntime_TypeDefinitionIndex = 20916;
+
+	class FishTankRuntime : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		// static const ::System::String* RuntimeJsonRoot; // 0x0
+		// static const ::System::Single DefaultSpawnSizeScale; // 0x0
+		// static const ::System::Single TallTankRouteYSpan; // 0x0
+		// static const ::System::Single PreferLowerReserveRatio; // 0x0
+		// static const ::System::Int32 BodyCenterProbeFrameLimit = 0x78; // 0x0
+		::System::Boolean _autoStart; // 0x20
+		::System::Byte _padding0[0x7];
+		::UnityEngine::TextAsset* _bakedJsonAsset; // 0x28
+		::System::Boolean _legacySingleAssetMode; // 0x30
+		::System::Byte _padding1[0x3];
+		::System::Int32 _requestedLarge; // 0x34
+		::System::Int32 _requestedMedium; // 0x38
+		::System::Int32 _requestedSmall; // 0x3C
+		::System::Single _playSpeed; // 0x40
+		::System::Single _rotationSharpness; // 0x44
+		::System::Boolean _playSwimAtl; // 0x48
+		::System::Byte _padding2[0x3];
+		::miHoYo::HYG::GameplayTags::GameplayTag _swimAtlTag; // 0x4C
+		::System::Single _spawnSwimDelayMin; // 0x50
+		::System::Single _spawnSwimDelayMax; // 0x54
+		::System::Single _spawnRevealDitherTime; // 0x58
+		::System::Single _startRetrySeconds; // 0x5C
+		::System::String* _tankId; // 0x60
+		::UnityEngine::Vector3 _fallbackContainerSize; // 0x68
+		::System::Byte _padding3[0x4];
+		::System::Collections::Generic::List_1<::System::UInt32>* _fallbackFishConfigIds; // 0x78
+		::System::Single _liveSimSpeedScale; // 0x80
+		::System::Byte _padding4[0x4];
+		::UnityEngine::Mesh* _liveSimBoundaryMesh; // 0x88
+		::System::Single _liveSimBoundaryMargin; // 0x90
+		::System::Boolean _routeYieldEnabled; // 0x94
+		::System::Byte _padding5[0x3];
+		::System::Single _routeYieldEngageGap; // 0x98
+		::System::Single _routeYieldSlowFactor; // 0x9C
+		::System::Single _routeYieldRadiusMargin; // 0xA0
+		::System::Single _routeYieldFrontHalfDeg; // 0xA4
+		::System::Single _routeYieldLayerHalfY; // 0xA8
+		::System::Boolean _turnSlowEnabled; // 0xAC
+		::System::Byte _padding6[0x3];
+		::System::Single _turnProbeLength; // 0xB0
+		::System::Single _turnSlowStartDeg; // 0xB4
+		::System::Single _turnSlowFullDeg; // 0xB8
+		::System::Single _turnSlowFactor; // 0xBC
+		::System::Single _turnSlowEnterRate; // 0xC0
+		::System::Single _turnSlowExitRate; // 0xC4
+		::System::Boolean _loadPerfTracks; // 0xC8
+		::System::Byte _padding7[0x7];
+		::UnityEngine::TextAsset* _perfTracksJsonAsset; // 0xD0
+		::System::Boolean _triggerPerfByPlayer; // 0xD8
+		::System::Byte _padding8[0x3];
+		::System::Single _triggerPlayerDistance; // 0xDC
+		::System::Single _triggerIntervalSeconds; // 0xE0
+		::miHoYo::HYG::GameplayTags::GameplayTag _triggerFishTag; // 0xE4
+		::miHoYo::HYG::GameplayTags::GameplayTag _triggerAtlTag; // 0xE8
+		::System::Byte _padding9[0x4];
+		::System::Collections::Generic::List_1<::System::Object*>* _entries; // 0xF0
+		::Il2CppArray<::A4EAEB09F0E8A7EC>* _routeYieldProbeBuf; // 0xF8
+		::miHoYo::HYG::GameSceneAccessor _scene; // 0x100
+		::miHoYo::HYG::Entities::EntityManager* _entityManager; // 0x108
+		::miHoYo::HYG::FishTankRuntime_RuntimeFile* _file; // 0x110
+		::System::Single _groupTime; // 0x118
+		::System::Boolean _running; // 0x11C
+		::System::Byte _padding10[0x3];
+		::System::Single _startRetryDeadline; // 0x120
+		::System::Single _lastTriggerTime; // 0x124
+		::System::Boolean _startPending; // 0x128
+		::System::Byte _padding11[0x3];
+		::miHoYo::HYG::FishTankRuntime_RuntimeStartResult _lastStartResult; // 0x12C
+		::System::Boolean _startFailureLogged; // 0x130
+		::System::Byte _padding12[0x7];
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* _entriesByResidentId; // 0x138
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* _entriesByStableInstanceId; // 0x140
+		::System::Collections::Generic::HashSet_1<::System::String*>* _triggeredPerformanceEventIds; // 0x148
+		::System::Collections::Generic::List_1<::System::Object*>* _liveSimEntries; // 0x150
+		::System::Boolean _liveSimRunning; // 0x158
+		::System::Byte _padding13[0x3];
+		::UnityEngine::Vector3 _boundaryAnchorOffset; // 0x15C
+		::System::Boolean _useBoundaryAnchorOffset; // 0x168
+		::System::Byte _padding14[0x7];
+		::System::Collections::Generic::HashSet_1<::System::String*>* _validatedResidentIdsCache; // 0x170
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::GalleryFishResidentSnapshot*>* _incrementalResidentById; // 0x178
+		::System::Collections::Generic::List_1<::System::Object*>* _incrementalRemovedEntries; // 0x180
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::miHoYo::HYG::GalleryFishResidentSnapshot*>* _incrementalReplacedResidents; // 0x188
+		::System::Collections::Generic::List_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>* _incrementalAddedResidents; // 0x190
+		::System::Collections::Generic::HashSet_1<::System::Object*>* _incrementalDestroyedEntries; // 0x198
+		::System::Collections::Generic::HashSet_1<::System::String*>* _incrementalKeepStableIds; // 0x1A0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>* _incrementalPoolByConfig; // 0x1A8
+		::System::Collections::Generic::List_1<::System::Object*>* _incrementalTemplateMembers; // 0x1B0
+		::System::Boolean _galleryOwned; // 0x1B8
+		::System::Boolean _liveBoundaryActive; // 0x1B9
+		::System::Byte _padding15[0x6];
+		::Il2CppArray<::UnityEngine::Vector3>* _liveBoundaryVertsLocal; // 0x1C0
+		::Il2CppArray<::System::Int32>* _liveBoundaryTris; // 0x1C8
+		::UnityEngine::Bounds _liveBoundaryLocalAabb; // 0x1D0
+		::System::Boolean _liveXzOnlyMode; // 0x1E8
+		::System::Byte _padding16[0x3];
+		::System::Single _liveXzCenterY; // 0x1EC
+		::System::Collections::Generic::List_1<::UnityEngine::Vector4>* _liveBoundaryXzSegs; // 0x1F0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void DestroyEntries(::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418, ::System::Collections::Generic::List_1<::System::Object*>* B9FD62C3E0159C3B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::EntityManager*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DESTROYENTRIES_OFFSET))(E2A68BFF96216418, B9FD62C3E0159C3B);
+		}
+
+		::System::Void UpdateTrackPerformance(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPERFORMANCE_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		static ::System::Boolean TryParseCurve(::Newtonsoft::Json::Linq::JObject* FF234AD3F764F6AB, ::System::Int32 BA5D5CDA73A672EC, ::System::Single B21468AB8BDEF346, ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*& FF7CBD80374EBF06, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::Newtonsoft::Json::Linq::JObject*, ::System::Int32, ::System::Single, ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSECURVE_OFFSET))(FF234AD3F764F6AB, BA5D5CDA73A672EC, B21468AB8BDEF346, FF7CBD80374EBF06, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TrySpawnEntry(::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418, ::miHoYo::HYG::FishTankRuntime_E47E2EDE5770BE85* FBE11F3EB4654601, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*& A01AB0D7C9C0C53B, ::System::String*& BF2D9C596B514F72, ::System::Single AE5E823E0D1823E3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityManager*, ::miHoYo::HYG::FishTankRuntime_E47E2EDE5770BE85*, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*&, ::System::String*&, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNENTRY_OFFSET))(this, E2A68BFF96216418, FBE11F3EB4654601, A01AB0D7C9C0C53B, BF2D9C596B514F72, AE5E823E0D1823E3);
+		}
+
+		static ::System::Boolean ValidatePerfTrackCurve(::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData* FF7CBD80374EBF06, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFTRACKCURVE_OFFSET))(FF7CBD80374EBF06, BF2D9C596B514F72);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONDISABLE_OFFSET))(this);
+		}
+
+		::UnityEngine::Quaternion PerfTrackLookRotation(::UnityEngine::Vector3 F73FAE8127CAD413, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID, ::UnityEngine::Vector3, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PERFTRACKLOOKROTATION_OFFSET))(this, F73FAE8127CAD413, A01AB0D7C9C0C53B);
+		}
+
+		::System::Void UpdatePerformanceSchedule(::System::Single A234F25551A02D1E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPERFORMANCESCHEDULE_OFFSET))(this, A234F25551A02D1E);
+		}
+
+		::System::Boolean UpdateRouteFishYield(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A8BA3DF72DCA74F3, ::UnityEngine::Vector3 B4FE2178049E4534)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATEROUTEFISHYIELD_OFFSET))(this, A8BA3DF72DCA74F3, B4FE2178049E4534);
+		}
+
+		::System::Void LoadPerfTracks(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LOADPERFTRACKS_OFFSET))(this, BEFB0C0C19424156);
+		}
+
+		::UnityEngine::Vector3 LiveBoundaryClampWorld(::UnityEngine::Vector3 FBF52C6C55151B2D, ::System::Single AD4685B9D31C01D3)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLAMPWORLD_OFFSET))(this, FBF52C6C55151B2D, AD4685B9D31C01D3);
+		}
+
+		static ::miHoYo::HYG::GameplayTags::GameplayTag ParseGameplayTag(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520)
+		{
+			return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::Newtonsoft::Json::Linq::JToken*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PARSEGAMEPLAYTAG_OFFSET))(A4C19CAA06F8B520);
+		}
+
+		::System::Single LiveBoundaryDistanceXZLocal(::UnityEngine::Vector3 A1602CC9D020D358)
+		{
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYDISTANCEXZLOCAL_OFFSET))(this, A1602CC9D020D358);
+		}
+
+		::System::Void ResetPerformanceScheduleState()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESETPERFORMANCESCHEDULESTATE_OFFSET))(this);
+		}
+
+		::System::Boolean TryApplyKeptResidentState(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::GalleryFishResidentSnapshot* BB59F910B5085BB3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::GalleryFishResidentSnapshot*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYAPPLYKEPTRESIDENTSTATE_OFFSET))(this, A01AB0D7C9C0C53B, BB59F910B5085BB3);
+		}
+
+		::System::Void LogStartFailureOnce(::miHoYo::HYG::FishTankRuntime_RuntimeStartResult EA4F97DD668BF1E6, ::System::String* BF2D9C596B514F72)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeStartResult, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LOGSTARTFAILUREONCE_OFFSET))(this, EA4F97DD668BF1E6, BF2D9C596B514F72);
+		}
+
+		static ::System::Single AdvanceQuadraticBezierByDistance(::UnityEngine::Vector3 E9FAFB340516CF72, ::UnityEngine::Vector3 F21A17B177942AF7, ::UnityEngine::Vector3 E61E9154D7DC1815, ::System::Single E3528DD04464D710, ::System::Single A1201F449943CDAB, ::UnityEngine::Vector3& E9B0D312D0999C8E, ::UnityEngine::Vector3& FAB81EFAC1901F98)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::UnityEngine::Vector3&, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ADVANCEQUADRATICBEZIERBYDISTANCE_OFFSET))(E9FAFB340516CF72, F21A17B177942AF7, E61E9154D7DC1815, E3528DD04464D710, A1201F449943CDAB, E9B0D312D0999C8E, FAB81EFAC1901F98);
+		}
+
+		::System::Void ApplyIdlePointAssignment(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_APPLYIDLEPOINTASSIGNMENT_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* BuildLayerCapacityCounts(::System::Collections::Generic::List_1<::System::Object*>* BF47803AD237A017)
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDLAYERCAPACITYCOUNTS_OFFSET))(BF47803AD237A017);
+		}
+
+		::UnityEngine::Vector3 LiveBoundaryClampLocal(::UnityEngine::Vector3 A1602CC9D020D358, ::System::Single AD4685B9D31C01D3)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLAMPLOCAL_OFFSET))(this, A1602CC9D020D358, AD4685B9D31C01D3);
+		}
+
+		::System::Void UpdateTurnSlow(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData* FF7CBD80374EBF06, ::System::Single BD42F009B59E4028, ::System::Single& B700CF493F718980)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*, ::System::Single, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETURNSLOW_OFFSET))(this, A01AB0D7C9C0C53B, FF7CBD80374EBF06, BD42F009B59E4028, B700CF493F718980);
+		}
+
+		::System::Void OnPointAtlEnded(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::UInt64 E46D7C817EAF9FD1)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONPOINTATLENDED_OFFSET))(this, A01AB0D7C9C0C53B, E46D7C817EAF9FD1);
+		}
+
+		::System::Void DestroyLiveSimEntries()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DESTROYLIVESIMENTRIES_OFFSET))(this);
+		}
+
+		::System::Boolean StartTrackPerformance(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF* B5FB78D0DF844180)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STARTTRACKPERFORMANCE_OFFSET))(this, A01AB0D7C9C0C53B, B5FB78D0DF844180);
+		}
+
+		static ::System::Void ResetEntryPerformanceState(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESETENTRYPERFORMANCESTATE_OFFSET))(A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Single PointLiveTriangleDistance(::UnityEngine::Vector3 A1602CC9D020D358, ::UnityEngine::Vector3 BF834F5665C88EA2, ::UnityEngine::Vector3 E127E220E7FA5ED0, ::UnityEngine::Vector3 A9CF98C4ADA39894)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_POINTLIVETRIANGLEDISTANCE_OFFSET))(A1602CC9D020D358, BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894);
+		}
+
+		::System::Void TrySpawnAtlCallbackFallback(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNATLCALLBACKFALLBACK_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		::System::Void StartStayAtl(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::GameplayTags::GameplayTag ED45BCFA55F0A09C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STARTSTAYATL_OFFSET))(this, A01AB0D7C9C0C53B, ED45BCFA55F0A09C);
+		}
+
+		::System::Void CompletePerformanceEvent(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::String* B743FBF898CA0C43)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COMPLETEPERFORMANCEEVENT_OFFSET))(this, A01AB0D7C9C0C53B, B743FBF898CA0C43);
+		}
+
+		static ::System::Int32 GetStablePointIndex(::System::String* B9E75BAB144B30D6, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Int32(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_GETSTABLEPOINTINDEX_OFFSET))(B9E75BAB144B30D6, A8641AFB2F850245);
+		}
+
+		::System::Void CompletePointPerformance(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COMPLETEPOINTPERFORMANCE_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Boolean ValidatePerformanceEvents(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156, ::System::Collections::Generic::HashSet_1<::System::String*>* A1E1FFDA58F9BDFF, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankRuntime_RuntimeFile*, ::System::Collections::Generic::HashSet_1<::System::String*>*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFORMANCEEVENTS_OFFSET))(BEFB0C0C19424156, A1E1FFDA58F9BDFF, BF2D9C596B514F72);
+		}
+
+		::System::Single ResolvePerformanceHoldDuration(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEPERFORMANCEHOLDDURATION_OFFSET))(this, A798D77589A1327C);
+		}
+
+		::System::Boolean TryApplyIncrementalResidents(::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>* A3072335DB17D9E1, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYAPPLYINCREMENTALRESIDENTS_OFFSET))(this, A3072335DB17D9E1, BF2D9C596B514F72);
+		}
+
+		static ::miHoYo::HYG::FishTankRuntime_RuntimeFish* TryPickRandomBalancedUnusedRoute(::System::Collections::Generic::List_1<::System::Object*>* BF47803AD237A017, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>* A1B9E01B9E76600A, ::System::Collections::Generic::HashSet_1<::System::String*>* ADFACF7E7D92C3CB, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* A96D0DFEABDF6580, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* EE9E1D86E005E0FC, ::System::String* F0A2A63BC08DAF83, ::System::UInt32 A1F2DB808CE21273, ::System::Boolean AEC6630F526D8338)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeFish*(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>*, ::System::Collections::Generic::HashSet_1<::System::String*>*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*, ::System::String*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPICKRANDOMBALANCEDUNUSEDROUTE_OFFSET))(BF47803AD237A017, A1B9E01B9E76600A, ADFACF7E7D92C3CB, A96D0DFEABDF6580, EE9E1D86E005E0FC, F0A2A63BC08DAF83, A1F2DB808CE21273, AEC6630F526D8338);
+		}
+
+		static ::System::Boolean TryReadVector3(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520, ::UnityEngine::Vector3& EA4F97DD668BF1E6)
+		{
+			return ((::System::Boolean(*)(::Newtonsoft::Json::Linq::JToken*, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYREADVECTOR3_OFFSET))(A4C19CAA06F8B520, EA4F97DD668BF1E6);
+		}
+
+		::System::Void StartPerformanceEvent(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::FishTankRuntime_A170B9C0CF1CAC7B* F21F4B65CB07976D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::FishTankRuntime_A170B9C0CF1CAC7B*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STARTPERFORMANCEEVENT_OFFSET))(this, A01AB0D7C9C0C53B, F21F4B65CB07976D);
+		}
+
+		::miHoYo::HYG::FishTankRuntime_RuntimeStartResult TryStartRuntime(::System::String*& BF2D9C596B514F72)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeStartResult(*)(::PVOID, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTRUNTIME_OFFSET))(this, BF2D9C596B514F72);
+		}
+
+		::miHoYo::HYG::FishTankRuntime_RuntimeTriggerConfig* ResolveRuntimeTrigger()
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeTriggerConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESOLVERUNTIMETRIGGER_OFFSET))(this);
+		}
+
+		static ::System::Void DecrementLayerUse(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* E7128B22D0D9E797, ::System::Int32 B85D74BA09C7BCB4)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DECREMENTLAYERUSE_OFFSET))(E7128B22D0D9E797, B85D74BA09C7BCB4);
+		}
+
+		::System::Void UpdatePointPerformance(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPOINTPERFORMANCE_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		::System::Void UpdateTrackPhaseReturn(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASERETURN_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		static ::System::Boolean IsFinite(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ISFINITE_OFFSET))(E195662459BB85EA);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONENABLE_OFFSET))(this);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Object*>* BuildPoints(::System::Collections::Generic::List_1<::miHoYo::HYG::FishTankNamedPoint*>* A1E22BC3888DC01F)
+		{
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::System::Collections::Generic::List_1<::miHoYo::HYG::FishTankNamedPoint*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDPOINTS_OFFSET))(A1E22BC3888DC01F);
+		}
+
+		::System::Void OnTrackAtlEnded(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::UInt64 E46D7C817EAF9FD1)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONTRACKATLENDED_OFFSET))(this, A01AB0D7C9C0C53B, E46D7C817EAF9FD1);
+		}
+
+		::miHoYo::HYG::Entities::Entity GetCreatureEntityByConfigId(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_GETCREATUREENTITYBYCONFIGID_OFFSET))(this, A798D77589A1327C);
+		}
+
+		static ::System::Single SegmentLiveXZDistance(::System::Single B083990181FCAD4F, ::System::Single B3B4CD5887EB25B3, ::System::Single EF7C30EF045EE939, ::System::Single F0EF01CE4547B0FE, ::System::Single AC7E22146152EC0D, ::System::Single A0FB4C6F0320BF54)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTLIVEXZDISTANCE_OFFSET))(B083990181FCAD4F, B3B4CD5887EB25B3, EF7C30EF045EE939, F0EF01CE4547B0FE, AC7E22146152EC0D, A0FB4C6F0320BF54);
+		}
+
+		::System::Void SetGalleryOwned()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SETGALLERYOWNED_OFFSET))(this);
+		}
+
+		::System::Void EnsureSpawnHideRegistered(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ENSURESPAWNHIDEREGISTERED_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Boolean ValidatePerformanceTracks(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankRuntime_RuntimeFile*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VALIDATEPERFORMANCETRACKS_OFFSET))(BEFB0C0C19424156, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TryStartPerformance(::System::UInt32 A798D77589A1327C, ::System::UInt32 EE21E251FD4EDE9A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTPERFORMANCE_OFFSET))(this, A798D77589A1327C, EE21E251FD4EDE9A);
+		}
+
+		static ::System::Boolean SegmentHitsLiveXZRay(::System::Single B083990181FCAD4F, ::System::Single B3B4CD5887EB25B3, ::System::Single ED6F5E1CA95C4BD8, ::System::Single E4792A691920D921, ::System::Single AFB97D837BC6BA20, ::System::Single E5A0E1D0CB6CCE24)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTHITSLIVEXZRAY_OFFSET))(B083990181FCAD4F, B3B4CD5887EB25B3, ED6F5E1CA95C4BD8, E4792A691920D921, AFB97D837BC6BA20, E5A0E1D0CB6CCE24);
+		}
+
+		static ::System::Boolean TryParseRuntimeFile(::System::String* A218E90267692F4A, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*& BEFB0C0C19424156, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSERUNTIMEFILE_OFFSET))(A218E90267692F4A, BEFB0C0C19424156, BF2D9C596B514F72);
+		}
+
+		::System::Void RebuildRuntimeEntryLookups()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_REBUILDRUNTIMEENTRYLOOKUPS_OFFSET))(this);
+		}
+
+		static ::System::Int32 GetLayerUse(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* E7128B22D0D9E797, ::System::Int32 B85D74BA09C7BCB4, ::System::Int32 FB4A3C55DE66C4A2)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_GETLAYERUSE_OFFSET))(E7128B22D0D9E797, B85D74BA09C7BCB4, FB4A3C55DE66C4A2);
+		}
+
+		::System::Boolean IsEntryConfigAndIdle(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ISENTRYCONFIGANDIDLE_OFFSET))(this, A01AB0D7C9C0C53B, A798D77589A1327C);
+		}
+
+		::UnityEngine::Vector3 LiveBoundaryClosestXZLocal(::UnityEngine::Vector3 A1602CC9D020D358, ::UnityEngine::Vector3& A16C9FE1A1C920BD)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLOSESTXZLOCAL_OFFSET))(this, A1602CC9D020D358, A16C9FE1A1C920BD);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void UpdateTrackPhasePerform(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASEPERFORM_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		::System::Void UpdateTrackPhaseSettle(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASESETTLE_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		static ::miHoYo::HYG::FishTankRuntime_RuntimeFish* PickPreferLower(::System::Collections::Generic::List_1<::System::Object*>* A9DC000687D79722, ::System::Collections::Generic::List_1<::System::Object*>* FEE34E4EC4A34E03)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeFish*(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PICKPREFERLOWER_OFFSET))(A9DC000687D79722, FEE34E4EC4A34E03);
+		}
+
+		static ::System::Int32 RegionUseKey(::System::Int32 B85D74BA09C7BCB4, ::System::Int32 FB4A3C55DE66C4A2)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_REGIONUSEKEY_OFFSET))(B85D74BA09C7BCB4, FB4A3C55DE66C4A2);
+		}
+
+		::System::Single MeasureWindowTurnDeg(::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData* FF7CBD80374EBF06, ::System::Single A304563C19C0F5A9)
+		{
+			return ((::System::Single(*)(::PVOID, ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_MEASUREWINDOWTURNDEG_OFFSET))(this, FF7CBD80374EBF06, A304563C19C0F5A9);
+		}
+
+		::System::Void TryStartSwimAtl(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTSWIMATL_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		::UnityEngine::Vector3 ResolveAnchorOffset()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEANCHOROFFSET_OFFSET))(this);
+		}
+
+		static ::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData* BuildCurve(::miHoYo::HYG::FishTankBakedFish* F90DB48AA708249E)
+		{
+			return ((::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*(*)(::miHoYo::HYG::FishTankBakedFish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDCURVE_OFFSET))(F90DB48AA708249E);
+		}
+
+		::System::Void UpdateSpawnSwimDelay(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATESPAWNSWIMDELAY_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		::System::Boolean TryResolveRuntimeJson(::System::String*& A218E90267692F4A, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYRESOLVERUNTIMEJSON_OFFSET))(this, A218E90267692F4A, BF2D9C596B514F72);
+		}
+
+		::System::Boolean ApplyGalleryResidents(::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>* A3072335DB17D9E1, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_APPLYGALLERYRESIDENTS_OFFSET))(this, A3072335DB17D9E1, BF2D9C596B514F72);
+		}
+
+		::System::Void ApplyPerfTracksDto(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156, ::miHoYo::HYG::FishTankPerfTracksFile* E0F44D00DF116C02)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*, ::miHoYo::HYG::FishTankPerfTracksFile*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_APPLYPERFTRACKSDTO_OFFSET))(this, BEFB0C0C19424156, E0F44D00DF116C02);
+		}
+
+		::miHoYo::HYG::FishTankRuntime_A4DD1219ED6D25D1* FindNearestPoint(::System::Collections::Generic::List_1<::System::Object*>* A73673CEA1F7D31D, ::UnityEngine::Vector3 A6B1D35EF4AEB7CB)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_A4DD1219ED6D25D1*(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_FINDNEARESTPOINT_OFFSET))(this, A73673CEA1F7D31D, A6B1D35EF4AEB7CB);
+		}
+
+		::System::Boolean TrySpawnEntryForResident(::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418, ::miHoYo::HYG::FishTankRuntime_RuntimeFish* A249A05F15788902, ::miHoYo::HYG::GalleryFishResidentSnapshot* BB59F910B5085BB3, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityManager*, ::miHoYo::HYG::FishTankRuntime_RuntimeFish*, ::miHoYo::HYG::GalleryFishResidentSnapshot*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNENTRYFORRESIDENT_OFFSET))(this, E2A68BFF96216418, A249A05F15788902, BB59F910B5085BB3, BF2D9C596B514F72);
+		}
+
+		static ::System::Void DestroyEntrySingle(::miHoYo::HYG::Entities::EntityManager* E2A68BFF96216418, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::EntityManager*, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DESTROYENTRYSINGLE_OFFSET))(E2A68BFF96216418, A01AB0D7C9C0C53B);
+		}
+
+		::System::Int32 FillRouteYieldProbes(::System::Int32 EF8770D84246E117)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_FILLROUTEYIELDPROBES_OFFSET))(this, EF8770D84246E117);
+		}
+
+		::System::Boolean LiveBoundaryInsideAndDistLocal(::UnityEngine::Vector3 A1602CC9D020D358, ::System::Single& A794AC2DE7AD10EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYINSIDEANDDISTLOCAL_OFFSET))(this, A1602CC9D020D358, A794AC2DE7AD10EA);
+		}
+
+		static ::miHoYo::HYG::FishTankRuntime_RuntimeTriggerConfig* BuildTrigger(::miHoYo::HYG::FishTankTrigger* E0F44D00DF116C02)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeTriggerConfig*(*)(::miHoYo::HYG::FishTankTrigger*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDTRIGGER_OFFSET))(E0F44D00DF116C02);
+		}
+
+		::miHoYo::HYG::FishTankRuntime_RuntimeFish* TryAllocatePoolFish(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>* B839E32EDD5B2C10, ::System::Collections::Generic::List_1<::System::Object*>* E31157FA4C2FC79F, ::miHoYo::HYG::GalleryFishResidentSnapshot* BB59F910B5085BB3, ::System::String* F0A2A63BC08DAF83)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_RuntimeFish*(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>*, ::System::Collections::Generic::List_1<::System::Object*>*, ::miHoYo::HYG::GalleryFishResidentSnapshot*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYALLOCATEPOOLFISH_OFFSET))(this, B839E32EDD5B2C10, E31157FA4C2FC79F, BB59F910B5085BB3, F0A2A63BC08DAF83);
+		}
+
+		static ::System::Single RouteSampleY(::miHoYo::HYG::FishTankRuntime_RuntimeFish* E058E0BDAA560C6C)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::FishTankRuntime_RuntimeFish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ROUTESAMPLEY_OFFSET))(E058E0BDAA560C6C);
+		}
+
+		::System::Void UpdateTriggerByPlayerProximity()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRIGGERBYPLAYERPROXIMITY_OFFSET))(this);
+		}
+
+		static ::System::Void RemoveFromConfigQueue(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>* E7449DF8D5075274, ::miHoYo::HYG::FishTankRuntime_RuntimeFish* A249A05F15788902)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>*, ::miHoYo::HYG::FishTankRuntime_RuntimeFish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_REMOVEFROMCONFIGQUEUE_OFFSET))(E7449DF8D5075274, A249A05F15788902);
+		}
+
+		::UnityEngine::Vector3 BakedLocalToWorld(::UnityEngine::Vector3 EAD381797FE6FE6D)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BAKEDLOCALTOWORLD_OFFSET))(this, EAD381797FE6FE6D);
+		}
+
+		static ::UnityEngine::Quaternion ReadEulerRotation(::miHoYo::HYG::FishTankEuler* A496E560CE9683F0)
+		{
+			return ((::UnityEngine::Quaternion(*)(::miHoYo::HYG::FishTankEuler*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_READEULERROTATION_OFFSET))(A496E560CE9683F0);
+		}
+
+		::System::Boolean TryGetPlayerPosition(::UnityEngine::Vector3& E9B0D312D0999C8E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYGETPLAYERPOSITION_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		static ::System::Boolean TryBuildGalleryPlansFromPool(::System::Collections::Generic::List_1<::System::Object*>* FBD4C448C2649CAE, ::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>* A3072335DB17D9E1, ::System::Collections::Generic::List_1<::System::Object*>*& BAAA8E59949DF66A, ::System::Boolean AEC6630F526D8338)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>*, ::System::Collections::Generic::List_1<::System::Object*>*&, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDGALLERYPLANSFROMPOOL_OFFSET))(FBD4C448C2649CAE, A3072335DB17D9E1, BAAA8E59949DF66A, AEC6630F526D8338);
+		}
+
+		static ::System::Void CrossLiveEdge(::UnityEngine::Vector3 BF834F5665C88EA2, ::UnityEngine::Vector3 E127E220E7FA5ED0, ::System::Single ED421DBDCD55F1E5, ::Il2CppArray<::UnityEngine::Vector3>* F8A18CF303651A4B, ::System::Int32& FE6160C56CD6FF71)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::Il2CppArray<::UnityEngine::Vector3>*, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_CROSSLIVEEDGE_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, ED421DBDCD55F1E5, F8A18CF303651A4B, FE6160C56CD6FF71);
+		}
+
+		static ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF* BuildTrack(::miHoYo::HYG::FishTankPerfTrack* E0F44D00DF116C02, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*(*)(::miHoYo::HYG::FishTankPerfTrack*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDTRACK_OFFSET))(E0F44D00DF116C02, BF2D9C596B514F72);
+		}
+
+		static ::System::Single ResolveVisualScale(::System::Single EEE25E615FE2E954)
+		{
+			return ((::System::Single(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RESOLVEVISUALSCALE_OFFSET))(EEE25E615FE2E954);
+		}
+
+		::System::Single ComputeKeptEntryScale(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::GalleryFishResidentSnapshot* BB59F910B5085BB3)
+		{
+			return ((::System::Single(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::GalleryFishResidentSnapshot*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COMPUTEKEPTENTRYSCALE_OFFSET))(this, A01AB0D7C9C0C53B, BB59F910B5085BB3);
+		}
+
+		::System::Void SetRequestedComposition(::System::Int32 BDB7B3C7D4FD0782, ::System::Int32 ABF7CDA09614583C, ::System::Int32 ABEB4C309A9FD766, ::System::Boolean A3D6638F1079ED64)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SETREQUESTEDCOMPOSITION_OFFSET))(this, BDB7B3C7D4FD0782, ABF7CDA09614583C, ABEB4C309A9FD766, A3D6638F1079ED64);
+		}
+
+		::System::Boolean TryLoadPerfTracksFromDto(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADPERFTRACKSFROMDTO_OFFSET))(this, BEFB0C0C19424156);
+		}
+
+		::System::Void ScheduleSpawnSwimDelay(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SCHEDULESPAWNSWIMDELAY_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		static ::UnityEngine::Bounds ComputeLiveBoundaryAabb(::Il2CppArray<::UnityEngine::Vector3>* F3CA59C82ECDBCF1)
+		{
+			return ((::UnityEngine::Bounds(*)(::Il2CppArray<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COMPUTELIVEBOUNDARYAABB_OFFSET))(F3CA59C82ECDBCF1);
+		}
+
+		::System::Void UpdateEntry(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATEENTRY_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* BuildLayerUseCounts(::System::Collections::Generic::List_1<::System::Object*>* B9FD62C3E0159C3B)
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDLAYERUSECOUNTS_OFFSET))(B9FD62C3E0159C3B);
+		}
+
+		::System::Void StartRuntime()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STARTRUNTIME_OFFSET))(this);
+		}
+
+		::System::Void ApplySpeedProfileForSpawn(::miHoYo::HYG::FishTankRuntime_RuntimeFish* A249A05F15788902, ::System::UInt32 F07D30A81E13F533)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFish*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_APPLYSPEEDPROFILEFORSPAWN_OFFSET))(this, A249A05F15788902, F07D30A81E13F533);
+		}
+
+		static ::System::Boolean RayHitsLiveTriangle2D(::UnityEngine::Vector3 A1602CC9D020D358, ::UnityEngine::Vector3 BF834F5665C88EA2, ::UnityEngine::Vector3 E127E220E7FA5ED0, ::UnityEngine::Vector3 A9CF98C4ADA39894, ::System::Int32 EC12E2CAB40B9172)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_RAYHITSLIVETRIANGLE2D_OFFSET))(A1602CC9D020D358, BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894, EC12E2CAB40B9172);
+		}
+
+		static ::System::Boolean AreStrictlyIncreasingFinite(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* B5B009C02E580B9F)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ARESTRICTLYINCREASINGFINITE_OFFSET))(B5B009C02E580B9F);
+		}
+
+		::System::Void VerifySpawnReveal(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VERIFYSPAWNREVEAL_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		::System::Boolean TryStartLiveSimFallback(::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTLIVESIMFALLBACK_OFFSET))(this, BF2D9C596B514F72);
+		}
+
+		static ::System::Boolean QueryWholeSources(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::Il2CppArray<::miHoYo::HYG::HYGMaterialMod::DitherSource>*& B699831AFB557E5D)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::Il2CppArray<::miHoYo::HYG::HYGMaterialMod::DitherSource>*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_QUERYWHOLESOURCES_OFFSET))(EE32B1CCBFAD5A5B, B699831AFB557E5D);
+		}
+
+		::System::Boolean TrySpawnLiveSimFish(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::FishTankRuntime_AED66639A0630701*& A01AB0D7C9C0C53B, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::FishTankRuntime_AED66639A0630701*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSPAWNLIVESIMFISH_OFFSET))(this, A798D77589A1327C, A01AB0D7C9C0C53B, BF2D9C596B514F72);
+		}
+
+		static ::System::Boolean ValidateRuntimeFile(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankRuntime_RuntimeFile*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VALIDATERUNTIMEFILE_OFFSET))(BEFB0C0C19424156, BF2D9C596B514F72);
+		}
+
+		static ::miHoYo::HYG::GameplayTags::GameplayTag ParseTriggerTag(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520, ::miHoYo::HYG::GameplayTags::GameplayTag B3833554704017BC)
+		{
+			return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::Newtonsoft::Json::Linq::JToken*, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PARSETRIGGERTAG_OFFSET))(A4C19CAA06F8B520, B3833554704017BC);
+		}
+
+		::System::Void CompleteTrackPerformance(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::String* B743FBF898CA0C43)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COMPLETETRACKPERFORMANCE_OFFSET))(this, A01AB0D7C9C0C53B, B743FBF898CA0C43);
+		}
+
+		static ::System::Boolean SourceArrayContains(::Il2CppArray<::miHoYo::HYG::HYGMaterialMod::DitherSource>* B699831AFB557E5D, ::miHoYo::HYG::HYGMaterialMod::DitherSource A729875DF9D84702)
+		{
+			return ((::System::Boolean(*)(::Il2CppArray<::miHoYo::HYG::HYGMaterialMod::DitherSource>*, ::miHoYo::HYG::HYGMaterialMod::DitherSource))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SOURCEARRAYCONTAINS_OFFSET))(B699831AFB557E5D, A729875DF9D84702);
+		}
+
+		static ::UnityEngine::Quaternion DirectionToRotation(::UnityEngine::Vector3 EB43923D60F530A4)
+		{
+			return ((::UnityEngine::Quaternion(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DIRECTIONTOROTATION_OFFSET))(EB43923D60F530A4);
+		}
+
+		::System::Void UpdateTrackPhaseApproach(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATETRACKPHASEAPPROACH_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		static ::System::Void ParseNamedPoints(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520, ::System::Collections::Generic::List_1<::System::Object*>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::Newtonsoft::Json::Linq::JToken*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PARSENAMEDPOINTS_OFFSET))(A4C19CAA06F8B520, F846B53F2831829D);
+		}
+
+		::System::Void ApplyTrackBodyCenter(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::UnityEngine::Vector3 FC081AE387C6005E, ::UnityEngine::Quaternion B2FCE2F5AE4B192B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_APPLYTRACKBODYCENTER_OFFSET))(this, A01AB0D7C9C0C53B, FC081AE387C6005E, B2FCE2F5AE4B192B);
+		}
+
+		::System::Boolean TryPlayNextPerformanceAtl(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPLAYNEXTPERFORMANCEATL_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		::System::Void UpdateLiveSim(::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATELIVESIM_OFFSET))(this, BD42F009B59E4028);
+		}
+
+		static ::System::Boolean TryParsePerformanceTrack(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520, ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*& B5FB78D0DF844180, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::Newtonsoft::Json::Linq::JToken*, ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPARSEPERFORMANCETRACK_OFFSET))(A4C19CAA06F8B520, B5FB78D0DF844180, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TryPlayNextTrackAtl(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYPLAYNEXTTRACKATL_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF* FindPerformanceTrack(::System::UInt32 EE21E251FD4EDE9A)
+		{
+			return ((::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_FINDPERFORMANCETRACK_OFFSET))(this, EE21E251FD4EDE9A);
+		}
+
+		static ::System::Boolean IsFinite_1(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ISFINITE_1_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean TryReadVector2List(::Newtonsoft::Json::Linq::JArray* FF234AD3F764F6AB, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* A729875DF9D84702)
+		{
+			return ((::System::Boolean(*)(::Newtonsoft::Json::Linq::JArray*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYREADVECTOR2LIST_OFFSET))(FF234AD3F764F6AB, A729875DF9D84702);
+		}
+
+		static ::System::Void StopAtl(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt64& A3DFFE34416F5618)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt64&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STOPATL_OFFSET))(EE32B1CCBFAD5A5B, A3DFFE34416F5618);
+		}
+
+		static ::System::Boolean PrefersLowerLayers(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankRuntime_RuntimeFile*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PREFERSLOWERLAYERS_OFFSET))(BEFB0C0C19424156);
+		}
+
+		::System::Boolean TryGetIdleEntryByTag(::miHoYo::HYG::GameplayTags::GameplayTag AB907F7845FF1B46, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*& EA4F97DD668BF1E6)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::GameplayTags::GameplayTag, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYGETIDLEENTRYBYTAG_OFFSET))(this, AB907F7845FF1B46, EA4F97DD668BF1E6);
+		}
+
+		::System::Boolean TryBuildSpawnPlans(::miHoYo::HYG::FishTankRuntime_RuntimeFile* BEFB0C0C19424156, ::System::Collections::Generic::List_1<::System::Object*>*& BAAA8E59949DF66A, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*, ::System::Collections::Generic::List_1<::System::Object*>*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDSPAWNPLANS_OFFSET))(this, BEFB0C0C19424156, BAAA8E59949DF66A, BF2D9C596B514F72);
+		}
+
+		::UnityEngine::Vector3 PerfTrackUpVectorWorld(::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF* B5FB78D0DF844180)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_BD1325EBF74918BF*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PERFTRACKUPVECTORWORLD_OFFSET))(this, B5FB78D0DF844180);
+		}
+
+		::UnityEngine::Vector3 LiveBoundaryClosestPointLocal(::UnityEngine::Vector3 A1602CC9D020D358, ::UnityEngine::Vector3& F759DBE7323C3CDF)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYCLOSESTPOINTLOCAL_OFFSET))(this, A1602CC9D020D358, F759DBE7323C3CDF);
+		}
+
+		::System::String* BakedResKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BAKEDRESKEY_OFFSET))(this);
+		}
+
+		::System::Void SlerpTrackRotation(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::UnityEngine::Quaternion A729875DF9D84702, ::System::Single F05C4959BE01AF3E, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::UnityEngine::Quaternion, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SLERPTRACKROTATION_OFFSET))(this, A01AB0D7C9C0C53B, A729875DF9D84702, F05C4959BE01AF3E, BD42F009B59E4028);
+		}
+
+		static ::System::Boolean TryBuildRuntimeFile(::miHoYo::HYG::FishTankBakedFile* E0F44D00DF116C02, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*& BEFB0C0C19424156, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankBakedFile*, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDRUNTIMEFILE_OFFSET))(E0F44D00DF116C02, BEFB0C0C19424156, BF2D9C596B514F72);
+		}
+
+		static ::System::Boolean IsValidSizeClass(::System::String* A4C5F2ACBF160A36)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ISVALIDSIZECLASS_OFFSET))(A4C5F2ACBF160A36);
+		}
+
+		::System::Void PrepareLiveBoundaryMesh()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_PREPARELIVEBOUNDARYMESH_OFFSET))(this);
+		}
+
+		::System::Void OnPerformanceAtlEnded(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::FishTankRuntime_A170B9C0CF1CAC7B* F21F4B65CB07976D, ::System::UInt64 E46D7C817EAF9FD1)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::FishTankRuntime_A170B9C0CF1CAC7B*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ONPERFORMANCEATLENDED_OFFSET))(this, A01AB0D7C9C0C53B, F21F4B65CB07976D, E46D7C817EAF9FD1);
+		}
+
+		static ::System::Boolean TryLoadRuntimeJson(::System::String* F13DBDEDEC1CD97D, ::System::String*& A218E90267692F4A)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADRUNTIMEJSON_OFFSET))(F13DBDEDEC1CD97D, A218E90267692F4A);
+		}
+
+		static ::UnityEngine::Quaternion ReadEulerRotation_1(::Newtonsoft::Json::Linq::JToken* A4C19CAA06F8B520)
+		{
+			return ((::UnityEngine::Quaternion(*)(::Newtonsoft::Json::Linq::JToken*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_READEULERROTATION_1_OFFSET))(A4C19CAA06F8B520);
+		}
+
+		::System::Boolean TryBuildGallerySpawnPlans(::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>* A3072335DB17D9E1, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*& B3520FD730246973, ::System::Collections::Generic::List_1<::System::Object*>*& BAAA8E59949DF66A, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::GalleryFishResidentSnapshot*>*, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*&, ::System::Collections::Generic::List_1<::System::Object*>*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYBUILDGALLERYSPAWNPLANS_OFFSET))(this, A3072335DB17D9E1, B3520FD730246973, BAAA8E59949DF66A, BF2D9C596B514F72);
+		}
+
+		::System::Boolean TryStartNearestPerformancePoint(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYSTARTNEARESTPERFORMANCEPOINT_OFFSET))(this, A798D77589A1327C);
+		}
+
+		static ::System::Boolean IsRouteAvailable(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>* A1B9E01B9E76600A, ::miHoYo::HYG::FishTankRuntime_RuntimeFish* E058E0BDAA560C6C)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Queue_1<::System::Object*>*>*, ::miHoYo::HYG::FishTankRuntime_RuntimeFish*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_ISROUTEAVAILABLE_OFFSET))(A1B9E01B9E76600A, E058E0BDAA560C6C);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATE_OFFSET))(this);
+		}
+
+		static ::System::Boolean CoversVelocityPeriod(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* B5B009C02E580B9F, ::System::Single FADEAD14D278D499)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_COVERSVELOCITYPERIOD_OFFSET))(B5B009C02E580B9F, FADEAD14D278D499);
+		}
+
+		::System::Void BuildLiveBoundaryXzSegments(::System::Single ED421DBDCD55F1E5, ::System::Collections::Generic::List_1<::UnityEngine::Vector4>* AFE520526953B1C3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector4>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_BUILDLIVEBOUNDARYXZSEGMENTS_OFFSET))(this, ED421DBDCD55F1E5, AFE520526953B1C3);
+		}
+
+		static ::UnityEngine::Vector3 ClosestLivePointOnTriangle(::UnityEngine::Vector3 A1602CC9D020D358, ::UnityEngine::Vector3 BF834F5665C88EA2, ::UnityEngine::Vector3 E127E220E7FA5ED0, ::UnityEngine::Vector3 A9CF98C4ADA39894)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_CLOSESTLIVEPOINTONTRIANGLE_OFFSET))(A1602CC9D020D358, BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894);
+		}
+
+		static ::System::Boolean TryLoadSpeedProfileJson(::System::UInt32 A798D77589A1327C, ::System::String*& A218E90267692F4A)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADSPEEDPROFILEJSON_OFFSET))(A798D77589A1327C, A218E90267692F4A);
+		}
+
+		static ::System::Boolean AreValidIntegralKeys(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* B5B009C02E580B9F)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_AREVALIDINTEGRALKEYS_OFFSET))(B5B009C02E580B9F);
+		}
+
+		::System::Void TryResolveBodyCenterOffset(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYRESOLVEBODYCENTEROFFSET_OFFSET))(this, A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Void IncrementLayerUse(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* E7128B22D0D9E797, ::System::Int32 B85D74BA09C7BCB4, ::System::Int32 FB4A3C55DE66C4A2)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_INCREMENTLAYERUSE_OFFSET))(E7128B22D0D9E797, B85D74BA09C7BCB4, FB4A3C55DE66C4A2);
+		}
+
+		static ::System::Boolean ValidateCurveContract(::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData* FF7CBD80374EBF06, ::System::Single AFD5C6E23FE127FA, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FishTankV2Mono_MultiBezierPathData*, ::System::Single, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_VALIDATECURVECONTRACT_OFFSET))(FF7CBD80374EBF06, AFD5C6E23FE127FA, BF2D9C596B514F72);
+		}
+
+		static ::System::Boolean DidCrossTriggerTime(::System::Single A234F25551A02D1E, ::System::Single B92059AE8493A6B5, ::System::Single F1FFC36DDAA8A234)
+		{
+			return ((::System::Boolean(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_DIDCROSSTRIGGERTIME_OFFSET))(A234F25551A02D1E, B92059AE8493A6B5, F1FFC36DDAA8A234);
+		}
+
+		::System::Boolean TryGetSceneAndEntityManager(::miHoYo::HYG::GameSceneAccessor& E15E6FFE3340D730, ::miHoYo::HYG::Entities::EntityManager*& E2A68BFF96216418, ::System::String*& BF2D9C596B514F72)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::GameSceneAccessor&, ::miHoYo::HYG::Entities::EntityManager*&, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYGETSCENEANDENTITYMANAGER_OFFSET))(this, E15E6FFE3340D730, E2A68BFF96216418, BF2D9C596B514F72);
+		}
+
+		::UnityEngine::Vector3 WorldToBakedLocal(::UnityEngine::Vector3 FA154F5302D23026)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_WORLDTOBAKEDLOCAL_OFFSET))(this, FA154F5302D23026);
+		}
+
+		::System::Void UpdatePerformanceState(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::System::Single BD42F009B59E4028)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_UPDATEPERFORMANCESTATE_OFFSET))(this, A01AB0D7C9C0C53B, BD42F009B59E4028);
+		}
+
+		::System::Void StartPointAtl(::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71* A01AB0D7C9C0C53B, ::miHoYo::HYG::GameplayTags::GameplayTag AE3EDE2EB4DC8564)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_AEF960EA8551AB71*, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STARTPOINTATL_OFFSET))(this, A01AB0D7C9C0C53B, AE3EDE2EB4DC8564);
+		}
+
+		::System::Boolean LiveBoundaryInsideXZLocal(::UnityEngine::Vector3 A1602CC9D020D358)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_LIVEBOUNDARYINSIDEXZLOCAL_OFFSET))(this, A1602CC9D020D358);
+		}
+
+		static ::UnityEngine::Vector3 SegmentLiveXZClosest(::System::Single B083990181FCAD4F, ::System::Single B3B4CD5887EB25B3, ::UnityEngine::Vector4 A800D318A037FF60, ::System::Single& A794AC2DE7AD10EA)
+		{
+			return ((::UnityEngine::Vector3(*)(::System::Single, ::System::Single, ::UnityEngine::Vector4, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_SEGMENTLIVEXZCLOSEST_OFFSET))(B083990181FCAD4F, B3B4CD5887EB25B3, A800D318A037FF60, A794AC2DE7AD10EA);
+		}
+
+		::System::Boolean TryLoadBakedFile(::miHoYo::HYG::FishTankRuntime_RuntimeFile*& BEFB0C0C19424156, ::System::String*& BF2D9C596B514F72, ::System::Boolean& B3621D2923D5C6CE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::FishTankRuntime_RuntimeFile*&, ::System::String*&, ::System::Boolean&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_TRYLOADBAKEDFILE_OFFSET))(this, BEFB0C0C19424156, BF2D9C596B514F72, B3621D2923D5C6CE);
+		}
+
+		::System::Void StopRuntime()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FISHTANKRUNTIME_STOPRUNTIME_OFFSET))(this);
+		}
+	};
+}

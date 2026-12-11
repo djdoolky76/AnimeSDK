@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace System { class Object; }
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xCE329B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xCE327B0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_EQUALS_OFFSET UNITYSDK_OFFSET(0xCE327A0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GENDELTA_OFFSET UNITYSDK_OFFSET(0xCE32AC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xCE327F0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0xCE32780)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0xCE32E20)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0xCE30040)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0xCE32800)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_SERIALIZE_OFFSET UNITYSDK_OFFSET(0xCE328C0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0xCE33050)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0xCE32790)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int LCAvatarAbilitySystem_AttemptedActionHandle_TypeDefinitionIndex = 16444;
+
+	struct alignas(4) LCAvatarAbilitySystem_AttemptedActionHandle
+	{
+		static ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle* StaticGet_Invalid()
+		{
+			return (::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle*)Il2CppClass::FromTypeDefinitionIndex(LCAvatarAbilitySystem_AttemptedActionHandle_TypeDefinitionIndex)->GetStaticField(0x8F68, 1);
+		}
+		::System::UInt32 _handle; // 0x10
+
+		::System::Void _ctor(::System::UInt32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE__CTOR_OFFSET))(this, E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE__CCTOR_OFFSET))();
+		}
+
+		::System::UInt32 get_Handle()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GET_HANDLE_OFFSET))(this);
+		}
+
+		/*
+		::System::Boolean Equals(::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+		*/
+
+		::System::Boolean Equals_1(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_EQUALS_1_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle BF834F5665C88EA2, ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle, ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_OP_EQUALITY_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle BF834F5665C88EA2, ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle E127E220E7FA5ED0)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle, ::miHoYo::HYG::GameplayAbilities::LCAvatarAbilitySystem_AttemptedActionHandle))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_OP_INEQUALITY_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0);
+		}
+		*/
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_LCAVATARABILITYSYSTEM_ATTEMPTEDACTIONHANDLE_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+	};
+}

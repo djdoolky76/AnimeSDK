@@ -1,0 +1,346 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/LayerMask.h"
+#include "unitysdk/miHoYo/HYG/Entities/KinematicObjectCliffEdgeBehavior.h"
+#include "unitysdk/miHoYo/HYG/Entities/KinematicObjectCollisionBehavior.h"
+#include "unitysdk/miHoYo/HYG/Entities/KinematicObjectOrientationMode.h"
+#include "unitysdk/miHoYo/HYG/Entities/KinematicObjectShapeType.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_CREATEDEFAULT_OFFSET UNITYSDK_OFFSET(0xC5EE0B0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_BUOYANCY_OFFSET UNITYSDK_OFFSET(0xC5EDFA0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_CLIFFBEHAVIOR_OFFSET UNITYSDK_OFFSET(0xC5EDCC0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_COLLISIONBEHAVIOR_OFFSET UNITYSDK_OFFSET(0xC5EE1E0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_COLLISIONLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EE1D0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_DYNAMICFRICTION_OFFSET UNITYSDK_OFFSET(0xC5EDB90)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_FLUIDDRAGCOEFFICIENT_OFFSET UNITYSDK_OFFSET(0xC5EE050)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_FLUIDLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EDBB0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GRAVITY_OFFSET UNITYSDK_OFFSET(0xC5EDC30)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EDC20)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDPOSITIONOFFSET_OFFSET UNITYSDK_OFFSET(0xC5EDBC0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDPROBERANGE_OFFSET UNITYSDK_OFFSET(0xC5EDFD0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_INITIALGROUNDPROBERANGE_OFFSET UNITYSDK_OFFSET(0xC5EDF80)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_LAUNCHTHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EE070)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXANGULARSPEED_OFFSET UNITYSDK_OFFSET(0xC5EDFC0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXSLOPETHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EDC80)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXSPEED_OFFSET UNITYSDK_OFFSET(0xC5EE080)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MINSLOPETHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EDBF0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_ORIENTATIONMODE_OFFSET UNITYSDK_OFFSET(0xC5EE010)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0xC5EDBA0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_RESTITUTION_OFFSET UNITYSDK_OFFSET(0xC5EE1F0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_SHAPETYPE_OFFSET UNITYSDK_OFFSET(0xC5EDF90)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_STATICFRICTION_OFFSET UNITYSDK_OFFSET(0xC5EE030)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_STEPHEIGHT_OFFSET UNITYSDK_OFFSET(0xC5EDC00)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_USEGRAVITY_OFFSET UNITYSDK_OFFSET(0xC5EDC10)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xC5EDCD0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_BUOYANCY_OFFSET UNITYSDK_OFFSET(0xC5EDFE0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_CLIFFBEHAVIOR_OFFSET UNITYSDK_OFFSET(0xC5EDC50)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_COLLISIONBEHAVIOR_OFFSET UNITYSDK_OFFSET(0xC5EDCA0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_COLLISIONLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EE060)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_DYNAMICFRICTION_OFFSET UNITYSDK_OFFSET(0xC5EDC90)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_FLUIDDRAGCOEFFICIENT_OFFSET UNITYSDK_OFFSET(0xC5EDC40)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_FLUIDLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EDCB0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GRAVITY_OFFSET UNITYSDK_OFFSET(0xC5EDC60)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDLAYERMASK_OFFSET UNITYSDK_OFFSET(0xC5EE040)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDPOSITIONOFFSET_OFFSET UNITYSDK_OFFSET(0xC5EDFF0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDPROBERANGE_OFFSET UNITYSDK_OFFSET(0xC5EDF50)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_INITIALGROUNDPROBERANGE_OFFSET UNITYSDK_OFFSET(0xC5EDFB0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_LAUNCHTHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EDC70)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXANGULARSPEED_OFFSET UNITYSDK_OFFSET(0xC5EE020)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXSLOPETHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EE000)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXSPEED_OFFSET UNITYSDK_OFFSET(0xC5EDF70)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MINSLOPETHRESHOLD_OFFSET UNITYSDK_OFFSET(0xC5EE090)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_ORIENTATIONMODE_OFFSET UNITYSDK_OFFSET(0xC5EDF60)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_RADIUS_OFFSET UNITYSDK_OFFSET(0xC5EDF10)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_RESTITUTION_OFFSET UNITYSDK_OFFSET(0xC5EDF30)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_SHAPETYPE_OFFSET UNITYSDK_OFFSET(0xC5EDBD0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_STATICFRICTION_OFFSET UNITYSDK_OFFSET(0xC5EE0A0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_STEPHEIGHT_OFFSET UNITYSDK_OFFSET(0xC5EDBE0)
+#define MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_USEGRAVITY_OFFSET UNITYSDK_OFFSET(0xC5EDB80)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int KinematicMoveAuthoring_TypeDefinitionIndex = 13437;
+
+	struct alignas(4) KinematicMoveAuthoring
+	{
+		::System::Boolean _useGravity; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Single _gravity; // 0x14
+		::System::Single _maxSpeed; // 0x18
+		::miHoYo::HYG::Entities::KinematicObjectShapeType _shapeType; // 0x1C
+		::System::Single _radius; // 0x20
+		::System::Single _maxAngularSpeed; // 0x24
+		::miHoYo::HYG::Entities::KinematicObjectOrientationMode _orientationMode; // 0x28
+		::miHoYo::HYG::Entities::KinematicObjectCliffEdgeBehavior _cliffBehavior; // 0x2C
+		::UnityEngine::LayerMask _collisionLayerMask; // 0x30
+		::miHoYo::HYG::Entities::KinematicObjectCollisionBehavior _collisionBehavior; // 0x34
+		::System::Single _restitution; // 0x38
+		::System::Single _minSlopeThreshold; // 0x3C
+		::System::Single _maxSlopeThreshold; // 0x40
+		::System::Single _initialGroundProbeRange; // 0x44
+		::System::Single _groundProbeRange; // 0x48
+		::System::Single _groundPositionOffset; // 0x4C
+		::UnityEngine::LayerMask _groundLayerMask; // 0x50
+		::System::Single _launchThreshold; // 0x54
+		::System::Single _dynamicFriction; // 0x58
+		::System::Single _staticFriction; // 0x5C
+		::System::Single _buoyancy; // 0x60
+		::System::Single _fluidDragCoefficient; // 0x64
+		::UnityEngine::LayerMask _fluidLayerMask; // 0x68
+		::System::Single _stepHeight; // 0x6C
+
+		::System::Void set_UseGravity(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_USEGRAVITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_DynamicFriction()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_DYNAMICFRICTION_OFFSET))(this);
+		}
+
+		::System::Single get_Radius()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_RADIUS_OFFSET))(this);
+		}
+
+		::UnityEngine::LayerMask get_FluidLayerMask()
+		{
+			return ((::UnityEngine::LayerMask(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_FLUIDLAYERMASK_OFFSET))(this);
+		}
+
+		::System::Single get_GroundPositionOffset()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDPOSITIONOFFSET_OFFSET))(this);
+		}
+
+		::System::Void set_ShapeType(::miHoYo::HYG::Entities::KinematicObjectShapeType E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::KinematicObjectShapeType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_SHAPETYPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StepHeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_STEPHEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_MinSlopeThreshold()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MINSLOPETHRESHOLD_OFFSET))(this);
+		}
+
+		::System::Single get_StepHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_STEPHEIGHT_OFFSET))(this);
+		}
+
+		::System::Boolean get_UseGravity()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_USEGRAVITY_OFFSET))(this);
+		}
+
+		::UnityEngine::LayerMask get_GroundLayerMask()
+		{
+			return ((::UnityEngine::LayerMask(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDLAYERMASK_OFFSET))(this);
+		}
+
+		::System::Single get_Gravity()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GRAVITY_OFFSET))(this);
+		}
+
+		::System::Void set_FluidDragCoefficient(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_FLUIDDRAGCOEFFICIENT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CliffBehavior(::miHoYo::HYG::Entities::KinematicObjectCliffEdgeBehavior E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::KinematicObjectCliffEdgeBehavior))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_CLIFFBEHAVIOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Gravity(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GRAVITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LaunchThreshold(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_LAUNCHTHRESHOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_MaxSlopeThreshold()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXSLOPETHRESHOLD_OFFSET))(this);
+		}
+
+		::System::Void set_DynamicFriction(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_DYNAMICFRICTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CollisionBehavior(::miHoYo::HYG::Entities::KinematicObjectCollisionBehavior E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::KinematicObjectCollisionBehavior))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_COLLISIONBEHAVIOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FluidLayerMask(::UnityEngine::LayerMask E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::LayerMask))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_FLUIDLAYERMASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::Entities::KinematicObjectCliffEdgeBehavior get_CliffBehavior()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicObjectCliffEdgeBehavior(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_CLIFFBEHAVIOR_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void set_Radius(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_RADIUS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Restitution(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_RESTITUTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_GroundProbeRange(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDPROBERANGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_OrientationMode(::miHoYo::HYG::Entities::KinematicObjectOrientationMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::KinematicObjectOrientationMode))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_ORIENTATIONMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_InitialGroundProbeRange()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_INITIALGROUNDPROBERANGE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::KinematicObjectShapeType get_ShapeType()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicObjectShapeType(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_SHAPETYPE_OFFSET))(this);
+		}
+
+		::System::Single get_Buoyancy()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_BUOYANCY_OFFSET))(this);
+		}
+
+		::System::Void set_InitialGroundProbeRange(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_INITIALGROUNDPROBERANGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_MaxAngularSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXANGULARSPEED_OFFSET))(this);
+		}
+
+		::System::Single get_GroundProbeRange()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_GROUNDPROBERANGE_OFFSET))(this);
+		}
+
+		::System::Void set_Buoyancy(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_BUOYANCY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_GroundPositionOffset(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDPOSITIONOFFSET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxSlopeThreshold(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXSLOPETHRESHOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::Entities::KinematicObjectOrientationMode get_OrientationMode()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicObjectOrientationMode(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_ORIENTATIONMODE_OFFSET))(this);
+		}
+
+		::System::Void set_MaxAngularSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MAXANGULARSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_StaticFriction()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_STATICFRICTION_OFFSET))(this);
+		}
+
+		::System::Void set_GroundLayerMask(::UnityEngine::LayerMask E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::LayerMask))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_GROUNDLAYERMASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_FluidDragCoefficient()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_FLUIDDRAGCOEFFICIENT_OFFSET))(this);
+		}
+
+		::System::Void set_CollisionLayerMask(::UnityEngine::LayerMask E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::LayerMask))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_COLLISIONLAYERMASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_LaunchThreshold()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_LAUNCHTHRESHOLD_OFFSET))(this);
+		}
+
+		::System::Single get_MaxSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_MAXSPEED_OFFSET))(this);
+		}
+
+		::System::Void set_MinSlopeThreshold(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_MINSLOPETHRESHOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StaticFriction(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_SET_STATICFRICTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		/*
+		static ::miHoYo::HYG::Entities::KinematicMoveAuthoring CreateDefault()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicMoveAuthoring(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_CREATEDEFAULT_OFFSET))();
+		}
+		*/
+
+		::UnityEngine::LayerMask get_CollisionLayerMask()
+		{
+			return ((::UnityEngine::LayerMask(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_COLLISIONLAYERMASK_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::KinematicObjectCollisionBehavior get_CollisionBehavior()
+		{
+			return ((::miHoYo::HYG::Entities::KinematicObjectCollisionBehavior(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_COLLISIONBEHAVIOR_OFFSET))(this);
+		}
+
+		::System::Single get_Restitution()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_KINEMATICMOVEAUTHORING_GET_RESTITUTION_OFFSET))(this);
+		}
+	};
+}

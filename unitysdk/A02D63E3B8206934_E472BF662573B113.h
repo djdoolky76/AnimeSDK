@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F1EB747C25E43566.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/FaceDir.h"
+
+class A02D63E3B8206934_A80AAFB8CB3AFCA1;
+class B572A7FF1215DC4B;
+namespace UnityEngine { class Material; }
+
+#define A02D63E3B8206934_E472BF662573B113_E8B0BC2B69A7C69E_OFFSET UNITYSDK_OFFSET(0xB8826C0)
+#define A02D63E3B8206934_E472BF662573B113__CTOR_OFFSET UNITYSDK_OFFSET(0xB87C3F0)
+
+inline static constexpr unsigned int A02D63E3B8206934_E472BF662573B113_TypeDefinitionIndex = 9188;
+
+class A02D63E3B8206934_E472BF662573B113 : public ::System::Object
+{
+public:
+	::UnityEngine::Material* A50E5E88A385F2D7; // 0x10
+	::B572A7FF1215DC4B* B6C1F58957DAAAF5; // 0x18
+	::System::UInt32 E7A5091D47F176AE; // 0x20
+	::System::Byte _padding0[0x4];
+	::F1EB747C25E43566 EFF8DE3240CAF48C; // 0x28
+	::miHoYo::HYG::FaceDir FC7F4FB5C0819442; // 0x68
+	::miHoYo::HYG::FaceDir F84C380B5F37F4C4; // 0x6C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A02D63E3B8206934_E472BF662573B113__CTOR_OFFSET))(this);
+	}
+
+	::A02D63E3B8206934_A80AAFB8CB3AFCA1* E8B0BC2B69A7C69E()
+	{
+		return ((::A02D63E3B8206934_A80AAFB8CB3AFCA1*(*)(::PVOID))((::PBYTE)hIl2Cpp + A02D63E3B8206934_E472BF662573B113_E8B0BC2B69A7C69E_OFFSET))(this);
+	}
+};

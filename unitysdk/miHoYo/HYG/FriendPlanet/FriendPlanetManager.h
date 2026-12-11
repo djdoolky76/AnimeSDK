@@ -1,0 +1,602 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/FriendPlanet/PlanetEntityType.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/FriendPlanet/FriendPlanetManager_PlanetPlayerFollow.h"
+
+class E4A9FDA29EA55B2D;
+namespace Proto { class PlayerModelData; }
+namespace Proto { class PlayerSyncData; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class Transform; }
+namespace miHoYo::HYG::Entities { class HillockResourceConfig; }
+namespace miHoYo::HYG::FriendPlanet { class FriendPlanetManager_FriendPlanet; }
+namespace miHoYo::HYG::FriendPlanet { class SocialPlayerSimpleBriefInfo; }
+namespace miHoYo::HYG::FriendPlanet { class StaticPlanetEntityInfo; }
+
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_BUILDPLAYERMODELDATA_OFFSET UNITYSDK_OFFSET(0x8BAD640)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_BUILDPLAYERSYNCDATA_OFFSET UNITYSDK_OFFSET(0x8BAD300)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CALCPLANETPLAYERFIXEDSCALE_OFFSET UNITYSDK_OFFSET(0x8BA9350)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CANSENDNOTIFICATION_OFFSET UNITYSDK_OFFSET(0x8BB1A20)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CLEARPLANETPLAYERTRACKING_OFFSET UNITYSDK_OFFSET(0x8BA7DF0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CONVERTFOLLOWTOATTACH_OFFSET UNITYSDK_OFFSET(0x8BA8950)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CREATEPLAYERENTITYFORPLANET_OFFSET UNITYSDK_OFFSET(0x8BB0DC0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CREATESTATICPLANETENTITY_OFFSET UNITYSDK_OFFSET(0x8BB4980)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_DESTROYSTATICPLANETENTITY_OFFSET UNITYSDK_OFFSET(0x8BB13A0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_FINDCHILDBYNAME_OFFSET UNITYSDK_OFFSET(0x8BB3B30)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GENERATEPLAYERENTITYCALLBACK_OFFSET UNITYSDK_OFFSET(0x8BB2F00)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GENERATEPLAYERENTITY_OFFSET UNITYSDK_OFFSET(0x8BB5620)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLFRIENDINFO_OFFSET UNITYSDK_OFFSET(0x8BA7930)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLFRIENDPLANET_OFFSET UNITYSDK_OFFSET(0x8BABC40)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLOVERHEADPLANETPOSITIONSANDSIZES_OFFSET UNITYSDK_OFFSET(0x8BAD9C0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLOVERHEADPLANETPOSITIONSSIZESOPACITIESANDIDS_OFFSET UNITYSDK_OFFSET(0x8BB1AD0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETASSETPATHBYTYPEANDID_OFFSET UNITYSDK_OFFSET(0x8BA9D80)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETATTACHMENTIDBYTYPEANDID_OFFSET UNITYSDK_OFFSET(0x8BAF540)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETDISPLAYATTACHMENTIDSBYLEVEL_OFFSET UNITYSDK_OFFSET(0x8BA6C00)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETHILLOCKCONFIG_OFFSET UNITYSDK_OFFSET(0x8BA71D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANETCOPYWITHATTACHMENTBYLEVEL_1_OFFSET UNITYSDK_OFFSET(0x8BAFE40)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANETCOPYWITHATTACHMENTBYLEVEL_OFFSET UNITYSDK_OFFSET(0x8BA5FF0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANET_OFFSET UNITYSDK_OFFSET(0x8BA5CE0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLAYERINFOBYPLANETGUID_OFFSET UNITYSDK_OFFSET(0x8BAC8B0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCIALPLANET_OFFSET UNITYSDK_OFFSET(0x8BB32B0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCIALPLAYERINFO_OFFSET UNITYSDK_OFFSET(0x8BABED0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCKETNAMEBYATTACHMENTID_OFFSET UNITYSDK_OFFSET(0x8BAF2D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSPHERECOLLIDERRADIUSBYGUID_OFFSET UNITYSDK_OFFSET(0x8BA7790)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSTATICPLANETSPHERERADIUS_OFFSET UNITYSDK_OFFSET(0x8BB1450)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETTREECONFIGIDBYGALLERYTYPE_OFFSET UNITYSDK_OFFSET(0x8BAF9B0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GET_PLANETATLSTATEMANAGER_OFFSET UNITYSDK_OFFSET(0x8BA7450)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_HIDEALLPLANETS_OFFSET UNITYSDK_OFFSET(0x8BAC7C0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_HIDEORSHOWSOCIALPLANET_OFFSET UNITYSDK_OFFSET(0x8BB52C0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_INITSTATICPLANETENTITIES_OFFSET UNITYSDK_OFFSET(0x8BADEF0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_LOADSTATICANDMOUNTENTITY_OFFSET UNITYSDK_OFFSET(0x8BA9B50)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_LOADSTATICANDMOUNTMODEL_OFFSET UNITYSDK_OFFSET(0x8BAF370)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONACTIVATE_OFFSET UNITYSDK_OFFSET(0x8BABCF0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0x8BA7B80)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x8BAFA60)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONENTERRUNTIMEEDITMODE_OFFSET UNITYSDK_OFFSET(0x8BB0C20)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONEXITRUNTIMEEDITMODESUCCESS_OFFSET UNITYSDK_OFFSET(0x8BAA640)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONINIT_OFFSET UNITYSDK_OFFSET(0x8BB3530)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLANETENTERORSWITCHFINISHED_OFFSET UNITYSDK_OFFSET(0x8BAD910)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLANETENTERORSWITCHSTARTED_OFFSET UNITYSDK_OFFSET(0x8BB4590)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLAYERCREATECOMPLETE_OFFSET UNITYSDK_OFFSET(0x8BB2AE0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLACEPLAYERONPLANET_OFFSET UNITYSDK_OFFSET(0x8BAC360)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLCLEAR_OFFSET UNITYSDK_OFFSET(0x8BA76D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLGETINITIALSTATE_OFFSET UNITYSDK_OFFSET(0x8BA8640)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLINIT_OFFSET UNITYSDK_OFFSET(0x8BB0630)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLISENTERFINISHED_OFFSET UNITYSDK_OFFSET(0x8BAA580)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLISENTERPLAYING_OFFSET UNITYSDK_OFFSET(0x8BAA040)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSETCURRENTPLANET_OFFSET UNITYSDK_OFFSET(0x8BB2A10)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSETINITIALSTATE_OFFSET UNITYSDK_OFFSET(0x8BABB60)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSTOPIFPLAYING_OFFSET UNITYSDK_OFFSET(0x8BB5D10)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSWITCHOUTCURRENT_OFFSET UNITYSDK_OFFSET(0x8BB39A0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYENTER_OFFSET UNITYSDK_OFFSET(0x8BA7380)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYIDLE_OFFSET UNITYSDK_OFFSET(0x8BB0B50)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYSWITCH_OFFSET UNITYSDK_OFFSET(0x8BB3A60)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_RECYCLE_OFFSET UNITYSDK_OFFSET(0x8BA82A0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REFRESHPLANETS_OFFSET UNITYSDK_OFFSET(0x8BAA7A0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REFRESHSOCIALPLANETS_OFFSET UNITYSDK_OFFSET(0x8BABAC0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_RELEASEPLANETSFOREXTERNALENTITYCLEANUP_OFFSET UNITYSDK_OFFSET(0x8BAA100)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEEVENTLISTENERS_OFFSET UNITYSDK_OFFSET(0x8BA7C20)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEFRIENDPLANET_OFFSET UNITYSDK_OFFSET(0x8BA80B0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEPLANETPLAYERFOLLOW_OFFSET UNITYSDK_OFFSET(0x8BA8D20)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ROTATECOROUTINE_OFFSET UNITYSDK_OFFSET(0x8BB04F0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ROTATEPLANETTOWARDS_OFFSET UNITYSDK_OFFSET(0x8BB00D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETPLANETOPACITYBYGUID_OFFSET UNITYSDK_OFFSET(0x8BAD150)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETDISTANCE_OFFSET UNITYSDK_OFFSET(0x8BB0880)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETPOSSITION_OFFSET UNITYSDK_OFFSET(0x8BB2FE0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0x8BB5F10)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETROTATION_OFFSET UNITYSDK_OFFSET(0x8BB2C40)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETSCALA_OFFSET UNITYSDK_OFFSET(0x8BB2120)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSTATICPLANETROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0x8BA8410)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOULDDISABLEMDB_OFFSET UNITYSDK_OFFSET(0x8BA74F0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOWALLPLANETS_OFFSET UNITYSDK_OFFSET(0x8BB51D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOWPLAYERSIGNATUREBUBBLEBYGUID_OFFSET UNITYSDK_OFFSET(0x8BB06F0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_STARTORUPDATEPLANETPLAYERFOLLOW_OFFSET UNITYSDK_OFFSET(0x8BA8F10)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SYNCALLPLANETPLAYERFOLLOWS_OFFSET UNITYSDK_OFFSET(0x8BAC9D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SYNCPLANETPLAYERFOLLOW_OFFSET UNITYSDK_OFFSET(0x8BA96D0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_UPDATELASTNOTIFICATIONTIME_OFFSET UNITYSDK_OFFSET(0x8BB5580)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x8BB3FB0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x8BAC040)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x8BB5DD0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONACTIVATE_OFFSET UNITYSDK_OFFSET(0x8BAC030)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONDEACTIVATE_OFFSET UNITYSDK_OFFSET(0x8BAFE30)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x8BABCE0)
+#define MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONINIT_OFFSET UNITYSDK_OFFSET(0x8BAC7B0)
+
+namespace miHoYo::HYG::FriendPlanet
+{
+	inline static constexpr unsigned int FriendPlanetManager_TypeDefinitionIndex = 20729;
+
+	class FriendPlanetManager
+	{
+	public:
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_ReusableLucaList()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(FriendPlanetManager_TypeDefinitionIndex)->GetStaticField(0x7390, 2);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet__mdbDisableClothConfigIds()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(FriendPlanetManager_TypeDefinitionIndex)->GetStaticField(0x7398, 2);
+		}
+		static ::E4A9FDA29EA55B2D** StaticGet__planetATLStateManager()
+		{
+			return (::E4A9FDA29EA55B2D**)Il2CppClass::FromTypeDefinitionIndex(FriendPlanetManager_TypeDefinitionIndex)->GetStaticField(0x73A0, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_DefaultLucaList()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(FriendPlanetManager_TypeDefinitionIndex)->GetStaticField(0x73A8, 2);
+		}
+		static ::UnityEngine::Transform** StaticGet_root()
+		{
+			return (::UnityEngine::Transform**)Il2CppClass::FromTypeDefinitionIndex(FriendPlanetManager_TypeDefinitionIndex)->GetStaticField(0x73B0, 2);
+		}
+		// static const ::System::Single NOTIFICATION_CD; // 0x0
+		// static const ::System::Single TICK_INTERVAL; // 0x0
+		// static const ::System::Single PlanetScaleSettleDelay; // 0x0
+		// static const ::System::String* HillockConfigPath; // 0x0
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* _planetPlayerFollows; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* _planetPlacedPlayers; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* allSocialFriendPlanets; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*>* planetGuidToPlayerInfo; // 0x38
+		::System::Collections::Generic::List_1<::System::UInt64>* delayDelList; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* allFriendPlanets; // 0x48
+		::miHoYo::HYG::Entities::HillockResourceConfig* _hillockConfig; // 0x50
+		::System::Collections::Generic::List_1<::System::Object*>* cache; // 0x58
+		::System::Collections::Generic::List_1<::System::UInt64>* _planetPlayerFollowCleanup; // 0x60
+		::System::Boolean isActive; // 0x68
+		::System::Boolean playerCreate; // 0x69
+		::System::Byte _padding0[0x2];
+		::System::Single _lastNotificationTime; // 0x6C
+		::System::Single _tickAccumulator; // 0x70
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::FriendPlanet::FriendPlanetManager_FriendPlanet* GetPlanet()
+		{
+			return ((::miHoYo::HYG::FriendPlanet::FriendPlanetManager_FriendPlanet*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANET_OFFSET))(this);
+		}
+
+		::UnityEngine::GameObject* GetPlanetCopyWithAttachmentByLevel(::miHoYo::HYG::Entities::Entity B49D8C231286541A, ::System::UInt32 B87F71C1D8C0A03E)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANETCOPYWITHATTACHMENTBYLEVEL_OFFSET))(this, B49D8C231286541A, B87F71C1D8C0A03E);
+		}
+
+		::miHoYo::HYG::Entities::HillockResourceConfig* GetHillockConfig()
+		{
+			return ((::miHoYo::HYG::Entities::HillockResourceConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETHILLOCKCONFIG_OFFSET))(this);
+		}
+
+		static ::System::Boolean PlanetATLTryPlayEnter()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYENTER_OFFSET))();
+		}
+
+		static ::System::Boolean ShouldDisableMDB(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* B3024CD6CFE45067)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOULDDISABLEMDB_OFFSET))(B3024CD6CFE45067);
+		}
+
+		static ::System::Void PlanetATLClear()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLCLEAR_OFFSET))();
+		}
+
+		::System::Single GetSphereColliderRadiusByGuid(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSPHERECOLLIDERRADIUSBYGUID_OFFSET))(this, FACD45542242DFC4);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*>* GetAllFriendInfo()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLFRIENDINFO_OFFSET))(this);
+		}
+
+		::System::Void OnDeactivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONDEACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void ClearPlanetPlayerTracking()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CLEARPLANETPLAYERTRACKING_OFFSET))(this);
+		}
+
+		::System::Void RemoveFriendPlanet(::System::UInt64 B1A7E67CF9BCF8EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEFRIENDPLANET_OFFSET))(this, B1A7E67CF9BCF8EA);
+		}
+
+		static ::System::Boolean SetStaticPlanetRotationSpeed(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* B49D8C231286541A, ::System::Single F5649EEA255E5C69)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSTATICPLANETROTATIONSPEED_OFFSET))(B49D8C231286541A, F5649EEA255E5C69);
+		}
+
+		static ::System::Int32 PlanetATLGetInitialState(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Int32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLGETINITIALSTATE_OFFSET))(FACD45542242DFC4);
+		}
+
+		::System::Void Recycle(::miHoYo::HYG::FriendPlanet::FriendPlanetManager_FriendPlanet* BE51E1E0BB60A205)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FriendPlanet::FriendPlanetManager_FriendPlanet*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_RECYCLE_OFFSET))(this, BE51E1E0BB60A205);
+		}
+
+		::System::Void ConvertFollowToAttach(::System::UInt64 B865DB7FDB117BC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CONVERTFOLLOWTOATTACH_OFFSET))(this, B865DB7FDB117BC5);
+		}
+
+		::System::Void StartOrUpdatePlanetPlayerFollow(::miHoYo::HYG::Entities::Entity F084B271696D7121, ::miHoYo::HYG::Entities::Entity B49D8C231286541A, ::System::String* EEA3E2B889B6419D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_STARTORUPDATEPLANETPLAYERFOLLOW_OFFSET))(this, F084B271696D7121, B49D8C231286541A, EEA3E2B889B6419D);
+		}
+
+		static ::System::Void LoadStaticAndMountEntity(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* E5587C8460AA3E61, ::miHoYo::HYG::FriendPlanet::PlanetEntityType F001312809ED3B48, ::System::UInt32 E2055CEB191B3CFA, ::System::String* EEA3E2B889B6419D, ::System::Boolean E9179B326A8522DA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::miHoYo::HYG::FriendPlanet::PlanetEntityType, ::System::UInt32, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_LOADSTATICANDMOUNTENTITY_OFFSET))(E5587C8460AA3E61, F001312809ED3B48, E2055CEB191B3CFA, EEA3E2B889B6419D, E9179B326A8522DA);
+		}
+
+		static ::System::Boolean PlanetATLIsEnterPlaying()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLISENTERPLAYING_OFFSET))();
+		}
+
+		::System::Void ReleasePlanetsForExternalEntityCleanup(::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* E7E23E17E17B9B2D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_RELEASEPLANETSFOREXTERNALENTITYCLEANUP_OFFSET))(this, E7E23E17E17B9B2D);
+		}
+
+		static ::System::Boolean PlanetATLIsEnterFinished()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLISENTERFINISHED_OFFSET))();
+		}
+
+		::System::Void OnExitRuntimeEditModeSuccess(::System::Object* FFBE49A82BA1ACC4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONEXITRUNTIMEEDITMODESUCCESS_OFFSET))(this, FFBE49A82BA1ACC4);
+		}
+
+		static ::System::Void PlanetATLSetInitialState(::System::UInt64 FACD45542242DFC4, ::System::Int32 E4A1E691C4AF0F81)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSETINITIALSTATE_OFFSET))(FACD45542242DFC4, E4A1E691C4AF0F81);
+		}
+
+		::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>* GetAllFriendPlanet()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLFRIENDPLANET_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void OnActivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONACTIVATE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* GetSocialPlayerInfo(::System::UInt32 AADD0D3A1538740E)
+		{
+			return ((::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCIALPLAYERINFO_OFFSET))(this, AADD0D3A1538740E);
+		}
+
+		::System::Void __iFixBaseProxy_OnActivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONACTIVATE_OFFSET))(this);
+		}
+
+		::System::Void PlacePlayerOnPlanet(::miHoYo::HYG::Entities::Entity F084B271696D7121, ::miHoYo::HYG::Entities::Entity B49D8C231286541A, ::System::String* EEA3E2B889B6419D)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLACEPLAYERONPLANET_OFFSET))(this, F084B271696D7121, B49D8C231286541A, EEA3E2B889B6419D);
+		}
+
+		::System::Void __iFixBaseProxy_OnInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONINIT_OFFSET))(this);
+		}
+
+		::System::Void HideAllPlanets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_HIDEALLPLANETS_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* GetPlayerInfoByPlanetGuid(::System::UInt64 B865DB7FDB117BC5)
+		{
+			return ((::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLAYERINFOBYPLANETGUID_OFFSET))(this, B865DB7FDB117BC5);
+		}
+
+		::System::Void SyncAllPlanetPlayerFollows()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SYNCALLPLANETPLAYERFOLLOWS_OFFSET))(this);
+		}
+
+		::System::Void SetPlanetOpacityByGuid(::System::UInt64 B865DB7FDB117BC5, ::System::Single B7F5BE3E4DC01D59)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETPLANETOPACITYBYGUID_OFFSET))(this, B865DB7FDB117BC5, B7F5BE3E4DC01D59);
+		}
+
+		static ::System::String* GetAssetPathByTypeAndId(::miHoYo::HYG::FriendPlanet::PlanetEntityType F001312809ED3B48, ::System::UInt32 F91819856C862CCF, ::System::Boolean E9179B326A8522DA)
+		{
+			return ((::System::String*(*)(::miHoYo::HYG::FriendPlanet::PlanetEntityType, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETASSETPATHBYTYPEANDID_OFFSET))(F001312809ED3B48, F91819856C862CCF, E9179B326A8522DA);
+		}
+
+		::System::Void RemoveEventListeners()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEEVENTLISTENERS_OFFSET))(this);
+		}
+
+		static ::Proto::PlayerSyncData* BuildPlayerSyncData(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* B3024CD6CFE45067)
+		{
+			return ((::Proto::PlayerSyncData*(*)(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_BUILDPLAYERSYNCDATA_OFFSET))(B3024CD6CFE45067);
+		}
+
+		::System::Void OnPlanetEnterOrSwitchFinished(::System::UInt64 B865DB7FDB117BC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLANETENTERORSWITCHFINISHED_OFFSET))(this, B865DB7FDB117BC5);
+		}
+
+		::System::Int32 GetAllOverheadPlanetPositionsAndSizes(::System::Collections::Generic::List_1<::UnityEngine::Vector3>* F56CDCDA08F97A83, ::System::Collections::Generic::List_1<::System::Single>* EFBD0E55AC08842D)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Single>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLOVERHEADPLANETPOSITIONSANDSIZES_OFFSET))(this, F56CDCDA08F97A83, EFBD0E55AC08842D);
+		}
+
+		static ::System::Void InitStaticPlanetEntities(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* E5587C8460AA3E61, ::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* F0DAC72EAFFF6097, ::System::UInt32 B87F71C1D8C0A03E, ::System::Boolean E9179B326A8522DA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_INITSTATICPLANETENTITIES_OFFSET))(E5587C8460AA3E61, F0DAC72EAFFF6097, B87F71C1D8C0A03E, E9179B326A8522DA);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnDeactivate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER___IFIXBASEPROXY_ONDEACTIVATE_OFFSET))(this);
+		}
+
+		::UnityEngine::GameObject* GetPlanetCopyWithAttachmentByLevel_1(::System::UInt32 AADD0D3A1538740E, ::System::UInt32 B87F71C1D8C0A03E)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETPLANETCOPYWITHATTACHMENTBYLEVEL_1_OFFSET))(this, AADD0D3A1538740E, B87F71C1D8C0A03E);
+		}
+
+		static ::System::Void RotatePlanetTowards(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* B49D8C231286541A, ::UnityEngine::Quaternion E36F6EF9D4573811, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::UnityEngine::Quaternion, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ROTATEPLANETTOWARDS_OFFSET))(B49D8C231286541A, E36F6EF9D4573811, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void PlanetATLInit()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLINIT_OFFSET))();
+		}
+
+		::System::Void SyncPlanetPlayerFollow(::miHoYo::HYG::FriendPlanet::FriendPlanetManager_PlanetPlayerFollow EDD78507AAA4D48E)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::FriendPlanet::FriendPlanetManager_PlanetPlayerFollow))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SYNCPLANETPLAYERFOLLOW_OFFSET))(this, EDD78507AAA4D48E);
+		}
+
+		::System::Void ShowPlayerSignatureBubbleByGuid(::System::UInt64 FACD45542242DFC4, ::System::String* EE7BAD7D08F5004D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOWPLAYERSIGNATUREBUBBLEBYGUID_OFFSET))(this, FACD45542242DFC4, EE7BAD7D08F5004D);
+		}
+
+		::System::Void SetSocialPlanetDistance(::System::UInt32 AADD0D3A1538740E, ::UnityEngine::Vector3 A304563C19C0F5A9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETDISTANCE_OFFSET))(this, AADD0D3A1538740E, A304563C19C0F5A9);
+		}
+
+		static ::System::Boolean PlanetATLTryPlayIdle()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYIDLE_OFFSET))();
+		}
+
+		static ::System::UInt32 GetTreeConfigIdByGalleryType(::System::UInt32 B22456B1E774A4AF)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETTREECONFIGIDBYGALLERYTYPE_OFFSET))(B22456B1E774A4AF);
+		}
+
+		::System::Void OnEnterRuntimeEditMode()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONENTERRUNTIMEEDITMODE_OFFSET))(this);
+		}
+
+		::System::Void RefreshSocialPlanets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REFRESHSOCIALPLANETS_OFFSET))(this);
+		}
+
+		static ::System::String* GetSocketNameByAttachmentId(::System::UInt32 EBAE4C21138B3048)
+		{
+			return ((::System::String*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCKETNAMEBYATTACHMENTID_OFFSET))(EBAE4C21138B3048);
+		}
+
+		::System::UInt64 CreatePlayerEntityForPlanet(::System::UInt32 A4B2482ACF53D42D, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* B5BFB082FC4C5405, ::System::Boolean E47DE2AA1EBA0041, ::System::Action_1<::System::Object*>* B3D271288425E9AB)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::Boolean, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CREATEPLAYERENTITYFORPLANET_OFFSET))(this, A4B2482ACF53D42D, B5BFB082FC4C5405, E47DE2AA1EBA0041, B3D271288425E9AB);
+		}
+
+		static ::System::Void DestroyStaticPlanetEntity(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* E5587C8460AA3E61)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_DESTROYSTATICPLANETENTITY_OFFSET))(E5587C8460AA3E61);
+		}
+
+		static ::System::Boolean GetStaticPlanetSphereRadius(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* B49D8C231286541A, ::System::Single& B9748FBECFE8B892, ::System::Single& FD2D8FEDCBDD41FA, ::System::Single& A5F7F2BA847FDE5B, ::System::Single& AD4685B9D31C01D3)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::Single&, ::System::Single&, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSTATICPLANETSPHERERADIUS_OFFSET))(B49D8C231286541A, B9748FBECFE8B892, FD2D8FEDCBDD41FA, A5F7F2BA847FDE5B, AD4685B9D31C01D3);
+		}
+
+		::System::Boolean CanSendNotification()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CANSENDNOTIFICATION_OFFSET))(this);
+		}
+
+		::System::Int32 GetAllOverheadPlanetPositionsSizesOpacitiesAndIds(::System::Collections::Generic::List_1<::UnityEngine::Vector3>* F56CDCDA08F97A83, ::System::Collections::Generic::List_1<::System::Single>* EFBD0E55AC08842D, ::System::Collections::Generic::List_1<::System::Single>* EC511CF9BE88D921, ::System::Collections::Generic::List_1<::System::UInt32>* B202FE64EF50431F)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Single>*, ::System::Collections::Generic::List_1<::System::Single>*, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETALLOVERHEADPLANETPOSITIONSSIZESOPACITIESANDIDS_OFFSET))(this, F56CDCDA08F97A83, EFBD0E55AC08842D, EC511CF9BE88D921, B202FE64EF50431F);
+		}
+
+		::System::Void SetSocialPlanetScala(::System::UInt32 AADD0D3A1538740E, ::UnityEngine::Vector3 A828773CE356DB6F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETSCALA_OFFSET))(this, AADD0D3A1538740E, A828773CE356DB6F);
+		}
+
+		static ::System::UInt32 GetAttachmentIdByTypeAndId(::miHoYo::HYG::FriendPlanet::PlanetEntityType F001312809ED3B48, ::System::UInt32 F91819856C862CCF)
+		{
+			return ((::System::UInt32(*)(::miHoYo::HYG::FriendPlanet::PlanetEntityType, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETATTACHMENTIDBYTYPEANDID_OFFSET))(F001312809ED3B48, F91819856C862CCF);
+		}
+
+		::System::Void RefreshPlanets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REFRESHPLANETS_OFFSET))(this);
+		}
+
+		static ::Proto::PlayerModelData* BuildPlayerModelData(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo* B3024CD6CFE45067)
+		{
+			return ((::Proto::PlayerModelData*(*)(::miHoYo::HYG::FriendPlanet::SocialPlayerSimpleBriefInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_BUILDPLAYERMODELDATA_OFFSET))(B3024CD6CFE45067);
+		}
+
+		static ::System::Void PlanetATLSetCurrentPlanet(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSETCURRENTPLANET_OFFSET))(FACD45542242DFC4);
+		}
+
+		::System::Void OnPlayerCreateComplete(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLAYERCREATECOMPLETE_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Void SetSocialPlanetRotation(::System::UInt32 AADD0D3A1538740E, ::UnityEngine::Quaternion B2FCE2F5AE4B192B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETROTATION_OFFSET))(this, AADD0D3A1538740E, B2FCE2F5AE4B192B);
+		}
+
+		::System::UInt64 GeneratePlayerEntityCallback(::System::UInt32 A4B2482ACF53D42D, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* B5BFB082FC4C5405, ::System::Boolean E47DE2AA1EBA0041, ::System::Action_1<::System::Object*>* B3D271288425E9AB)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::Boolean, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GENERATEPLAYERENTITYCALLBACK_OFFSET))(this, A4B2482ACF53D42D, B5BFB082FC4C5405, E47DE2AA1EBA0041, B3D271288425E9AB);
+		}
+
+		::System::Void SetSocialPlanetPossition(::System::UInt32 AADD0D3A1538740E, ::UnityEngine::Vector3 AF78CCBDE604A425)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETPOSSITION_OFFSET))(this, AADD0D3A1538740E, AF78CCBDE604A425);
+		}
+
+		::UnityEngine::Vector3 CalcPlanetPlayerFixedScale(::miHoYo::HYG::Entities::Entity B49D8C231286541A, ::System::String* EEA3E2B889B6419D)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::miHoYo::HYG::Entities::Entity, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CALCPLANETPLAYERFIXEDSCALE_OFFSET))(this, B49D8C231286541A, EEA3E2B889B6419D);
+		}
+
+		::miHoYo::HYG::Entities::Entity GetSocialPlanet(::System::UInt32 AADD0D3A1538740E)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETSOCIALPLANET_OFFSET))(this, AADD0D3A1538740E);
+		}
+
+		::System::Collections::Generic::List_1<::System::UInt32>* GetDisplayAttachmentIdsByLevel(::System::UInt32 B87F71C1D8C0A03E)
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GETDISPLAYATTACHMENTIDSBYLEVEL_OFFSET))(this, B87F71C1D8C0A03E);
+		}
+
+		::System::Void OnInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONINIT_OFFSET))(this);
+		}
+
+		static ::System::Void PlanetATLSwitchOutCurrent()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSWITCHOUTCURRENT_OFFSET))();
+		}
+
+		static ::System::Boolean PlanetATLTryPlaySwitch()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLTRYPLAYSWITCH_OFFSET))();
+		}
+
+		::UnityEngine::Transform* FindChildByName(::UnityEngine::Transform* EF161BAA3C9EB0E2, ::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_FINDCHILDBYNAME_OFFSET))(this, EF161BAA3C9EB0E2, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_UPDATE_OFFSET))(this);
+		}
+
+		::System::Void OnPlanetEnterOrSwitchStarted(::System::UInt64 B865DB7FDB117BC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ONPLANETENTERORSWITCHSTARTED_OFFSET))(this, B865DB7FDB117BC5);
+		}
+
+		static ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* CreateStaticPlanetEntity(::System::UInt32 B1A7E67CF9BCF8EA, ::System::UInt32 B87F71C1D8C0A03E, ::System::Boolean E9179B326A8522DA, ::System::Nullable_1<::UnityEngine::Vector3> E9B0D312D0999C8E, ::System::Nullable_1<::UnityEngine::Quaternion> B2FCE2F5AE4B192B, ::System::Nullable_1<::UnityEngine::Vector3> BE6B880A8A179B1B)
+		{
+			return ((::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*(*)(::System::UInt32, ::System::UInt32, ::System::Boolean, ::System::Nullable_1<::UnityEngine::Vector3>, ::System::Nullable_1<::UnityEngine::Quaternion>, ::System::Nullable_1<::UnityEngine::Vector3>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_CREATESTATICPLANETENTITY_OFFSET))(B1A7E67CF9BCF8EA, B87F71C1D8C0A03E, E9179B326A8522DA, E9B0D312D0999C8E, B2FCE2F5AE4B192B, BE6B880A8A179B1B);
+		}
+
+		static ::System::Collections::IEnumerator* RotateCoroutine(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Quaternion A8420F0E77E1A274, ::UnityEngine::Quaternion E36F6EF9D4573811, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::System::Collections::IEnumerator*(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Quaternion, ::UnityEngine::Quaternion, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_ROTATECOROUTINE_OFFSET))(EE32B1CCBFAD5A5B, A8420F0E77E1A274, E36F6EF9D4573811, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void LoadStaticAndMountModel(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* E5587C8460AA3E61, ::System::String* F0AEDE923F33A101, ::System::String* EEA3E2B889B6419D)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_LOADSTATICANDMOUNTMODEL_OFFSET))(E5587C8460AA3E61, F0AEDE923F33A101, EEA3E2B889B6419D);
+		}
+
+		static ::E4A9FDA29EA55B2D* get_PlanetATLStateManager()
+		{
+			return ((::E4A9FDA29EA55B2D*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GET_PLANETATLSTATEMANAGER_OFFSET))();
+		}
+
+		::System::Void ShowAllPlanets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SHOWALLPLANETS_OFFSET))(this);
+		}
+
+		::System::Void HideOrShowSocialPlanet(::System::UInt32 AADD0D3A1538740E, ::System::Boolean F640D4A0E765E77E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_HIDEORSHOWSOCIALPLANET_OFFSET))(this, AADD0D3A1538740E, F640D4A0E765E77E);
+		}
+
+		::System::Void UpdateLastNotificationTime()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_UPDATELASTNOTIFICATIONTIME_OFFSET))(this);
+		}
+
+		::System::UInt64 GeneratePlayerEntity(::System::UInt32 A4B2482ACF53D42D, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo* E5587C8460AA3E61, ::System::Boolean E47DE2AA1EBA0041, ::System::Nullable_1<::System::UInt32> FC0B869C12836581)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::FriendPlanet::StaticPlanetEntityInfo*, ::System::Boolean, ::System::Nullable_1<::System::UInt32>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_GENERATEPLAYERENTITY_OFFSET))(this, A4B2482ACF53D42D, E5587C8460AA3E61, E47DE2AA1EBA0041, FC0B869C12836581);
+		}
+
+		static ::System::Void PlanetATLStopIfPlaying()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_PLANETATLSTOPIFPLAYING_OFFSET))();
+		}
+
+		::System::Void RemovePlanetPlayerFollow(::System::UInt64 B865DB7FDB117BC5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_REMOVEPLANETPLAYERFOLLOW_OFFSET))(this, B865DB7FDB117BC5);
+		}
+
+		::System::Void SetSocialPlanetRotationSpeed(::System::UInt32 AADD0D3A1538740E, ::UnityEngine::Vector3 F5649EEA255E5C69)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FRIENDPLANET_FRIENDPLANETMANAGER_SETSOCIALPLANETROTATIONSPEED_OFFSET))(this, AADD0D3A1538740E, F5649EEA255E5C69);
+		}
+	};
+}

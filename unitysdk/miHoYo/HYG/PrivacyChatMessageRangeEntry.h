@@ -1,0 +1,135 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ChatPermissionType.h"
+#include "unitysdk/miHoYo/HYG/BaseSettingEntry.h"
+#include "unitysdk/miHoYo/HYG/PrivacyChatMessageRangeEntry_EChatMessageRange.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_CANSELECTOPTION_OFFSET UNITYSDK_OFFSET(0xD4EC830)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_CLAMPDISPLAYVALUE_OFFSET UNITYSDK_OFFSET(0xD4EBCE0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_GETMAXALLOWEDRANGE_OFFSET UNITYSDK_OFFSET(0xD4EB960)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_GETPARENTALAUTHORIZEDRANGE_OFFSET UNITYSDK_OFFSET(0xD4EBB60)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD4EC6A0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISOPTIONVISIBLE_OFFSET UNITYSDK_OFFSET(0xD4EC360)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISOVERSEASUNDER18_OFFSET UNITYSDK_OFFSET(0xD4EBAC0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISRANGEALLOWED_OFFSET UNITYSDK_OFFSET(0xD4EBF40)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISRANGEVISIBLE_OFFSET UNITYSDK_OFFSET(0xD4EC160)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD4EC5F0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ONAPPLY_OFFSET UNITYSDK_OFFSET(0xD4EC970)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TOPROTO_OFFSET UNITYSDK_OFFSET(0xD4EC530)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TRYTODISPLAYVALUE_OFFSET UNITYSDK_OFFSET(0xD4EC440)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TRYTORANGE_OFFSET UNITYSDK_OFFSET(0xD4EBDD0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xD4EC2D0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_CANSELECTOPTION_OFFSET UNITYSDK_OFFSET(0xD4ECBE0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_CLAMPDISPLAYVALUE_OFFSET UNITYSDK_OFFSET(0xD4EC5E0)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_ISOPTIONVISIBLE_OFFSET UNITYSDK_OFFSET(0xD4EC690)
+#define MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD4EC520)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int PrivacyChatMessageRangeEntry_TypeDefinitionIndex = 18859;
+
+	class PrivacyChatMessageRangeEntry : public ::miHoYo::HYG::BaseSettingEntry
+	{
+	public:
+		// static const ::System::String* BlockedByParentalAuthTipTextId; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY__CTOR_OFFSET))(this);
+		}
+
+		static ::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange GetMaxAllowedRange()
+		{
+			return ((::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_GETMAXALLOWEDRANGE_OFFSET))();
+		}
+
+		::System::Int32 ClampDisplayValue(::System::Int32 EF3D4BBD49EF4684)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_CLAMPDISPLAYVALUE_OFFSET))(this, EF3D4BBD49EF4684);
+		}
+
+		static ::System::Boolean IsRangeVisible(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange A6192ED9E9F362A3)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISRANGEVISIBLE_OFFSET))(A6192ED9E9F362A3);
+		}
+
+		::System::Boolean IsOptionVisible(::System::Int32 EF3D4BBD49EF4684)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISOPTIONVISIBLE_OFFSET))(this, EF3D4BBD49EF4684);
+		}
+
+		static ::System::Boolean TryToDisplayValue(::Proto::ChatPermissionType B77EF9728476584B, ::System::Int32& EF3D4BBD49EF4684)
+		{
+			return ((::System::Boolean(*)(::Proto::ChatPermissionType, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TRYTODISPLAYVALUE_OFFSET))(B77EF9728476584B, EF3D4BBD49EF4684);
+		}
+
+		::System::Void __iFixBaseProxy_OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsRangeAllowed(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange A6192ED9E9F362A3)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISRANGEALLOWED_OFFSET))(A6192ED9E9F362A3);
+		}
+
+		::System::Int32 __iFixBaseProxy_ClampDisplayValue(::System::Int32 BB578268137759BE)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_CLAMPDISPLAYVALUE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_IsOptionVisible(::System::Int32 BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_ISOPTIONVISIBLE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		static ::System::Boolean IsOverseasUnder18()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ISOVERSEASUNDER18_OFFSET))();
+		}
+
+		::System::Boolean CanSelectOption(::System::Int32 EF3D4BBD49EF4684, ::System::String*& A3D572EB5D27C5B9)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_CANSELECTOPTION_OFFSET))(this, EF3D4BBD49EF4684, A3D572EB5D27C5B9);
+		}
+
+		static ::Proto::ChatPermissionType ToProto(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange A6192ED9E9F362A3)
+		{
+			return ((::Proto::ChatPermissionType(*)(::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TOPROTO_OFFSET))(A6192ED9E9F362A3);
+		}
+
+		::System::Void OnApply(::System::Object* B4CF108738ECB5B7, ::System::Boolean E8AB97AF3D37CA79)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_ONAPPLY_OFFSET))(this, B4CF108738ECB5B7, E8AB97AF3D37CA79);
+		}
+
+		static ::System::Boolean TryToRange(::System::Object* EF3D4BBD49EF4684, ::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange& A6192ED9E9F362A3)
+		{
+			return ((::System::Boolean(*)(::System::Object*, ::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_TRYTORANGE_OFFSET))(EF3D4BBD49EF4684, A6192ED9E9F362A3);
+		}
+
+		static ::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange GetParentalAuthorizedRange()
+		{
+			return ((::miHoYo::HYG::PrivacyChatMessageRangeEntry_EChatMessageRange(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY_GETPARENTALAUTHORIZEDRANGE_OFFSET))();
+		}
+
+		::System::Boolean __iFixBaseProxy_CanSelectOption(::System::Int32 BB578268137759BE, ::System::String*& E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYCHATMESSAGERANGEENTRY___IFIXBASEPROXY_CANSELECTOPTION_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+	};
+}

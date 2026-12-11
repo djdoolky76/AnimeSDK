@@ -1,0 +1,118 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+
+namespace Amazon::S3 { class RequestPayer; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD737E70)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD737F30)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD737D70)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD737F50)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD737DB0)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD737E50)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD737E20)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD737E00)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETREQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD737E80)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD737DD0)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD737F40)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD737DC0)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD737DA0)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD737DF0)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD737E40)
+#define AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD737D80)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int GetObjectRetentionRequest_TypeDefinitionIndex = 53453;
+
+	class GetObjectRetentionRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* _bucketName; // 0x40
+		::Amazon::S3::RequestPayer* _requestPayer; // 0x48
+		::System::String* _key; // 0x50
+		::System::String* _versionId; // 0x58
+		::System::String* expectedBucketOwner; // 0x60
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetRequestPayer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_ISSETREQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTRETENTIONREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class FB735E26A69B6367;
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+namespace miHoYo::HYG::DataSharing { template <typename T> class IConfigVar_1; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER_FILLCUSTOMEVENTDATA_OFFSET UNITYSDK_OFFSET(0xBE7E2F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBE7E1D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0xBE7E2D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBE7E2E0)
+
+namespace miHoYo::HYG::Entities::GameplayEvents
+{
+	inline static constexpr unsigned int ReachpliersReleaseEventDataConfigVarWrapper_TypeDefinitionIndex = 10977;
+
+	class ReachpliersReleaseEventDataConfigVarWrapper
+	{
+	public:
+		::miHoYo::HYG::DataSharing::IConfigVar_1<::System::Boolean>* willCatchVar; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void FillCustomEventData(::FB735E26A69B6367* AB86B43DFE29D347, ::miHoYo::HYG::DataSharing::ConfigVarContext* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::FB735E26A69B6367*, ::miHoYo::HYG::DataSharing::ConfigVarContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_REACHPLIERSRELEASEEVENTDATACONFIGVARWRAPPER_FILLCUSTOMEVENTDATA_OFFSET))(this, AB86B43DFE29D347, EFF8DE3240CAF48C);
+		}
+	};
+}

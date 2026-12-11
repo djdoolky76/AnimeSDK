@@ -1,0 +1,127 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/IO/FileAccess.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Runtime::InteropServices { class SafeBuffer; }
+
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1431A1E0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1431A1C0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_ENSURESAFETOREAD_OFFSET UNITYSDK_OFFSET(0x14319FB0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_GET_CAPACITY_OFFSET UNITYSDK_OFFSET(0x1431A1D0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_GET_ISOPEN_OFFSET UNITYSDK_OFFSET(0x1431A190)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x143197B0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READBYTE_OFFSET UNITYSDK_OFFSET(0x14319680)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READDOUBLE_OFFSET UNITYSDK_OFFSET(0x1431A1A0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT16_OFFSET UNITYSDK_OFFSET(0x14319E80)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT32_OFFSET UNITYSDK_OFFSET(0x14319BF0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT64_OFFSET UNITYSDK_OFFSET(0x14319D30)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READSBYTE_OFFSET UNITYSDK_OFFSET(0x14319670)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READSINGLE_OFFSET UNITYSDK_OFFSET(0x14319E60)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT16_OFFSET UNITYSDK_OFFSET(0x1431A180)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT32_OFFSET UNITYSDK_OFFSET(0x14319BE0)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT64_OFFSET UNITYSDK_OFFSET(0x14319D20)
+#define SYSTEM_IO_UNMANAGEDMEMORYACCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1431A170)
+
+namespace System::IO
+{
+	inline static constexpr unsigned int UnmanagedMemoryAccessor_TypeDefinitionIndex = 42963;
+
+	class UnmanagedMemoryAccessor : public ::System::Object
+	{
+	public:
+		::System::Runtime::InteropServices::SafeBuffer* _buffer; // 0x10
+		::System::Int64 _capacity; // 0x18
+		::System::Int64 _offset; // 0x20
+		::System::Boolean _canRead; // 0x28
+		::System::Boolean _canWrite; // 0x29
+		::System::Boolean _isOpen; // 0x2A
+		::System::Byte _padding0[0x1];
+		::System::IO::FileAccess _access; // 0x2C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR__CTOR_OFFSET))(this);
+		}
+
+		::System::SByte ReadSByte(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::SByte(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READSBYTE_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Void Initialize(::System::Runtime::InteropServices::SafeBuffer* BB05D173188559F3, ::System::Int64 A9B543FB0CE9D405, ::System::Int64 FA172B34FBD2D791, ::System::IO::FileAccess A307C9D4A49A80E6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Runtime::InteropServices::SafeBuffer*, ::System::Int64, ::System::Int64, ::System::IO::FileAccess))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_INITIALIZE_OFFSET))(this, BB05D173188559F3, A9B543FB0CE9D405, FA172B34FBD2D791, A307C9D4A49A80E6);
+		}
+
+		::System::UInt32 ReadUInt32(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT32_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::UInt64 ReadUInt64(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::UInt64(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT64_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Single ReadSingle(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READSINGLE_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Int16 ReadInt16(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Int16(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT16_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::UInt16 ReadUInt16(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::UInt16(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READUINT16_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Boolean get_IsOpen()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_GET_ISOPEN_OFFSET))(this);
+		}
+
+		::System::Byte ReadByte(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Byte(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READBYTE_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Int32 ReadInt32(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT32_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Double ReadDouble(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Double(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READDOUBLE_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Int64 ReadInt64(::System::Int64 E9B0D312D0999C8E)
+		{
+			return ((::System::Int64(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_READINT64_OFFSET))(this, E9B0D312D0999C8E);
+		}
+
+		::System::Void Dispose(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_DISPOSE_OFFSET))(this, F11C664A89D48698);
+		}
+
+		::System::Int64 get_Capacity()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_GET_CAPACITY_OFFSET))(this);
+		}
+
+		::System::Void Dispose_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_DISPOSE_1_OFFSET))(this);
+		}
+
+		::System::Void EnsureSafeToRead(::System::Int64 E9B0D312D0999C8E, ::System::Int32 FBADD3CF3FF9D37B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_IO_UNMANAGEDMEMORYACCESSOR_ENSURESAFETOREAD_OFFSET))(this, E9B0D312D0999C8E, FBADD3CF3FF9D37B);
+		}
+	};
+}

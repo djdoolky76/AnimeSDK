@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/VFXHandle.h"
+
+class F548C19A9B17AF35;
+class F548C19A9B17AF35_F61482146F74EA67;
+
+#define F548C19A9B17AF35_EA01B23132659B47_F8E360F2226E9EA3_OFFSET UNITYSDK_OFFSET(0x89A0480)
+#define F548C19A9B17AF35_EA01B23132659B47__CTOR_OFFSET UNITYSDK_OFFSET(0x89A0270)
+
+inline static constexpr unsigned int F548C19A9B17AF35_EA01B23132659B47_TypeDefinitionIndex = 19996;
+
+class F548C19A9B17AF35_EA01B23132659B47 : public ::System::Object
+{
+public:
+	::F548C19A9B17AF35_F61482146F74EA67* A52C94B6B81BB886; // 0x10
+	::F548C19A9B17AF35* BC616BB28EA26010; // 0x18
+	::miHoYo::HYG::GameplayTags::GameplayTag A87B02F653C93A7E; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F548C19A9B17AF35_EA01B23132659B47__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F8E360F2226E9EA3(::miHoYo::HYG::VFXHandle E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::VFXHandle))((::PBYTE)hIl2Cpp + F548C19A9B17AF35_EA01B23132659B47_F8E360F2226E9EA3_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

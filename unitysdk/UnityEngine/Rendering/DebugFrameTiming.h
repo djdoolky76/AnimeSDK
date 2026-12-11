@@ -1,0 +1,209 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Rendering/FrameTimeSample.h"
+#include "unitysdk/UnityEngine/FrameTiming.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine::Rendering { class BottleneckHistory; }
+namespace UnityEngine::Rendering { class FrameTimeSampleHistory; }
+
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_GET_BOTTLENECKHISTORYSIZE_OFFSET UNITYSDK_OFFSET(0x14CF77E0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_GET_SAMPLEHISTORYSIZE_OFFSET UNITYSDK_OFFSET(0x14CF7090)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_REGISTERDEBUGUI_OFFSET UNITYSDK_OFFSET(0x14CF5B40)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_RESET_OFFSET UNITYSDK_OFFSET(0x14CF77F0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_SET_BOTTLENECKHISTORYSIZE_OFFSET UNITYSDK_OFFSET(0x14CF7AD0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_SET_SAMPLEHISTORYSIZE_OFFSET UNITYSDK_OFFSET(0x14CF7120)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING_UPDATEFRAMETIMING_OFFSET UNITYSDK_OFFSET(0x14CF7130)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__CTOR_OFFSET UNITYSDK_OFFSET(0x14CF5900)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_0_OFFSET UNITYSDK_OFFSET(0x14CF70E0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_10_OFFSET UNITYSDK_OFFSET(0x14CF77A0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_11_OFFSET UNITYSDK_OFFSET(0x14CF78D0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_12_OFFSET UNITYSDK_OFFSET(0x14CF6F50)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_13_OFFSET UNITYSDK_OFFSET(0x14CF79D0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_14_OFFSET UNITYSDK_OFFSET(0x14CF6FD0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_15_OFFSET UNITYSDK_OFFSET(0x14CF7910)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_16_OFFSET UNITYSDK_OFFSET(0x14CF76E0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_17_OFFSET UNITYSDK_OFFSET(0x14CF6F90)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_18_OFFSET UNITYSDK_OFFSET(0x14CF7990)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_19_OFFSET UNITYSDK_OFFSET(0x14CF7050)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_1_OFFSET UNITYSDK_OFFSET(0x14CF7720)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_20_OFFSET UNITYSDK_OFFSET(0x14CF7760)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_21_OFFSET UNITYSDK_OFFSET(0x14CF7AE0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_2_OFFSET UNITYSDK_OFFSET(0x14CF7B20)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_3_OFFSET UNITYSDK_OFFSET(0x14CF7A50)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_4_OFFSET UNITYSDK_OFFSET(0x14CF5B00)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_5_OFFSET UNITYSDK_OFFSET(0x14CF7010)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_6_OFFSET UNITYSDK_OFFSET(0x14CF70A0)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_7_OFFSET UNITYSDK_OFFSET(0x14CF7A90)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_8_OFFSET UNITYSDK_OFFSET(0x14CF7950)
+#define UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_9_OFFSET UNITYSDK_OFFSET(0x14CF7A10)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int DebugFrameTiming_TypeDefinitionIndex = 54469;
+
+	class DebugFrameTiming : public ::System::Object
+	{
+	public:
+		// static const ::System::String* k_FpsFormatString; // 0x0
+		// static const ::System::String* k_MsFormatString; // 0x0
+		// static const ::System::Single k_RefreshRate; // 0x0
+		::UnityEngine::Rendering::BottleneckHistory* m_BottleneckHistory; // 0x10
+		::UnityEngine::Rendering::FrameTimeSampleHistory* m_FrameHistory; // 0x18
+		::Il2CppArray<::UnityEngine::FrameTiming>* m_Timing; // 0x20
+		::System::Int32 _sampleHistorySize_k__BackingField; // 0x28
+		::System::Int32 _bottleneckHistorySize_k__BackingField; // 0x2C
+		::UnityEngine::Rendering::FrameTimeSample m_Sample; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__CTOR_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_4()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_4_OFFSET))(this);
+		}
+
+		::System::Void RegisterDebugUI(::System::Collections::Generic::List_1<::System::Object*>* E35136D3F9C59332)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_REGISTERDEBUGUI_OFFSET))(this, E35136D3F9C59332);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_12()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_12_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_17()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_17_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_14()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_14_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_5()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_5_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_19()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_19_OFFSET))(this);
+		}
+
+		::System::Int32 get_sampleHistorySize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_GET_SAMPLEHISTORYSIZE_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_6()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_6_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_0()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_0_OFFSET))(this);
+		}
+
+		::System::Void set_sampleHistorySize(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_SET_SAMPLEHISTORYSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UpdateFrameTiming()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_UPDATEFRAMETIMING_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_16()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_16_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_1()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_1_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_20()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_20_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_10()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_10_OFFSET))(this);
+		}
+
+		::System::Int32 get_bottleneckHistorySize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_GET_BOTTLENECKHISTORYSIZE_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_RESET_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_11()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_11_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_15()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_15_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_8()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_8_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_18()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_18_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_13()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_13_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_9()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_9_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_3()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_3_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_7_OFFSET))(this);
+		}
+
+		::System::Void set_bottleneckHistorySize(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING_SET_BOTTLENECKHISTORYSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_21()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_21_OFFSET))(this);
+		}
+
+		::System::Object* _RegisterDebugUI_b__17_2()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGFRAMETIMING__REGISTERDEBUGUI_B__17_2_OFFSET))(this);
+		}
+	};
+}

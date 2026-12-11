@@ -1,0 +1,135 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/A6021BFF1CC25DAD.h"
+#include "unitysdk/Google/FlatBuffers/Offset_1.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class ByteBuffer; }
+namespace Google::FlatBuffers { class FlatBufferBuilder; }
+namespace Google::FlatBuffers { class IByteBuffer; }
+
+#define A79EEEA42E0606DF_A01708C8104F55B3_OFFSET UNITYSDK_OFFSET(0x73B2E30)
+#define A79EEEA42E0606DF_A58DAF26139961D8_OFFSET UNITYSDK_OFFSET(0x73B3A60)
+#define A79EEEA42E0606DF_B4942F3AC9679F15_OFFSET UNITYSDK_OFFSET(0x73B2C90)
+#define A79EEEA42E0606DF_B6557ED6A05F40D7_OFFSET UNITYSDK_OFFSET(0x73B3820)
+#define A79EEEA42E0606DF_B791D3031855DAAB_OFFSET UNITYSDK_OFFSET(0x73B3990)
+#define A79EEEA42E0606DF_B7A50ACBF1B301C2_1_OFFSET UNITYSDK_OFFSET(0x73B38D0)
+#define A79EEEA42E0606DF_B7A50ACBF1B301C2_OFFSET UNITYSDK_OFFSET(0x73B3390)
+#define A79EEEA42E0606DF_B8504B4B25193BC4_OFFSET UNITYSDK_OFFSET(0x73B2E20)
+#define A79EEEA42E0606DF_BAFA2BDA401804A1_OFFSET UNITYSDK_OFFSET(0x73B3730)
+#define A79EEEA42E0606DF_BCF706ABCD64E626_OFFSET UNITYSDK_OFFSET(0x73B31F0)
+#define A79EEEA42E0606DF_E5EA09F3457AC169_OFFSET UNITYSDK_OFFSET(0x73B3AF0)
+#define A79EEEA42E0606DF_F14C6FF30E987DCC_OFFSET UNITYSDK_OFFSET(0x73B2D50)
+#define A79EEEA42E0606DF_F5D437E3E3135568_OFFSET UNITYSDK_OFFSET(0x73B3A50)
+#define A79EEEA42E0606DF_F9A4285E79DED45C_OFFSET UNITYSDK_OFFSET(0x73B2EF0)
+#define A79EEEA42E0606DF_FDB30427CED596E2_OFFSET UNITYSDK_OFFSET(0x73B2EE0)
+#define A79EEEA42E0606DF_FE24320C182BB58A_OFFSET UNITYSDK_OFFSET(0x73B3130)
+#define A79EEEA42E0606DF_FE922FC0052347E1_OFFSET UNITYSDK_OFFSET(0x73B35A0)
+
+inline static constexpr unsigned int A79EEEA42E0606DF_TypeDefinitionIndex = 37164;
+
+struct alignas(4) A79EEEA42E0606DF
+{
+	::Google::FlatBuffers::Table B5EB7400B0C0D027; // 0x10
+
+	::System::Void B4942F3AC9679F15(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B4942F3AC9679F15_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+	}
+
+	static ::System::Void F14C6FF30E987DCC(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2, ::Google::FlatBuffers::Offset_1<::A6021BFF1CC25DAD> EA6473F658850F4E)
+	{
+		return ((::System::Void(*)(::Google::FlatBuffers::FlatBufferBuilder*, ::Google::FlatBuffers::Offset_1<::A6021BFF1CC25DAD>))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_F14C6FF30E987DCC_OFFSET))(FFBFD5E0390522F2, EA6473F658850F4E);
+	}
+
+	::Google::FlatBuffers::IByteBuffer* B8504B4B25193BC4()
+	{
+		return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B8504B4B25193BC4_OFFSET))(this);
+	}
+
+	/*
+	static ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF> A01708C8104F55B3(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2)
+	{
+		return ((::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF>(*)(::Google::FlatBuffers::FlatBufferBuilder*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_A01708C8104F55B3_OFFSET))(FFBFD5E0390522F2);
+	}
+	*/
+
+	::System::Boolean FDB30427CED596E2()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_FDB30427CED596E2_OFFSET))(this);
+	}
+
+	/*
+	static ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF> F9A4285E79DED45C(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2, ::Google::FlatBuffers::Offset_1<::A6021BFF1CC25DAD> EA6473F658850F4E)
+	{
+		return ((::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF>(*)(::Google::FlatBuffers::FlatBufferBuilder*, ::Google::FlatBuffers::Offset_1<::A6021BFF1CC25DAD>))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_F9A4285E79DED45C_OFFSET))(FFBFD5E0390522F2, EA6473F658850F4E);
+	}
+	*/
+
+	/*
+	static ::System::Void FE24320C182BB58A(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2, ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF> A9B543FB0CE9D405)
+	{
+		return ((::System::Void(*)(::Google::FlatBuffers::FlatBufferBuilder*, ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF>))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_FE24320C182BB58A_OFFSET))(FFBFD5E0390522F2, A9B543FB0CE9D405);
+	}
+	*/
+
+	static ::System::Boolean BCF706ABCD64E626(::Google::FlatBuffers::ByteBuffer* F9C734D0396EE55A)
+	{
+		return ((::System::Boolean(*)(::Google::FlatBuffers::ByteBuffer*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_BCF706ABCD64E626_OFFSET))(F9C734D0396EE55A);
+	}
+
+	/*
+	static ::A79EEEA42E0606DF B7A50ACBF1B301C2(::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A, ::A79EEEA42E0606DF E6305A864FEE47A4)
+	{
+		return ((::A79EEEA42E0606DF(*)(::Google::FlatBuffers::IByteBuffer*, ::A79EEEA42E0606DF))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B7A50ACBF1B301C2_OFFSET))(F9C734D0396EE55A, E6305A864FEE47A4);
+	}
+	*/
+
+	::System::Nullable_1<::A6021BFF1CC25DAD> BAFA2BDA401804A1()
+	{
+		return ((::System::Nullable_1<::A6021BFF1CC25DAD>(*)(::PVOID))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_BAFA2BDA401804A1_OFFSET))(this);
+	}
+
+	static ::System::Void B6557ED6A05F40D7(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2)
+	{
+		return ((::System::Void(*)(::Google::FlatBuffers::FlatBufferBuilder*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B6557ED6A05F40D7_OFFSET))(FFBFD5E0390522F2);
+	}
+
+	/*
+	static ::A79EEEA42E0606DF B7A50ACBF1B301C2_1(::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+	{
+		return ((::A79EEEA42E0606DF(*)(::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B7A50ACBF1B301C2_1_OFFSET))(F9C734D0396EE55A);
+	}
+	*/
+
+	/*
+	::A79EEEA42E0606DF FE922FC0052347E1(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+	{
+		return ((::A79EEEA42E0606DF(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_FE922FC0052347E1_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+	}
+	*/
+
+	/*
+	static ::System::Void B791D3031855DAAB(::Google::FlatBuffers::FlatBufferBuilder* FFBFD5E0390522F2, ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF> A9B543FB0CE9D405)
+	{
+		return ((::System::Void(*)(::Google::FlatBuffers::FlatBufferBuilder*, ::Google::FlatBuffers::Offset_1<::A79EEEA42E0606DF>))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_B791D3031855DAAB_OFFSET))(FFBFD5E0390522F2, A9B543FB0CE9D405);
+	}
+	*/
+
+	::System::Int32 F5D437E3E3135568()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_F5D437E3E3135568_OFFSET))(this);
+	}
+
+	static ::System::Void A58DAF26139961D8()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_A58DAF26139961D8_OFFSET))();
+	}
+
+	::System::Boolean E5EA09F3457AC169()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + A79EEEA42E0606DF_E5EA09F3457AC169_OFFSET))(this);
+	}
+};

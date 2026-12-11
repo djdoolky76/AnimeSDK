@@ -1,0 +1,72 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace miHoYo::HYG::Dyeing { class MaterialConfig; }
+namespace miHoYo::HYG::Dyeing { class RegionConfig; }
+
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0x8B71E70)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_AA17B030DAEB65A8_OFFSET UNITYSDK_OFFSET(0x8B71FB0)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0x8B71E60)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0x8B71FA0)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_B7AC5DE3207CC7DC_OFFSET UNITYSDK_OFFSET(0x8B71F60)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0x8B71F70)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_ECE4E00F4CA9E335_OFFSET UNITYSDK_OFFSET(0x8B72030)
+#define MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686__CTOR_OFFSET UNITYSDK_OFFSET(0x8B719C0)
+
+namespace miHoYo::HYG::Dyeing
+{
+	inline static constexpr unsigned int RegionConfig_A2374565BAF08686_TypeDefinitionIndex = 20600;
+
+	class RegionConfig_A2374565BAF08686 : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::Dyeing::RegionConfig* BC616BB28EA26010; // 0x10
+		::miHoYo::HYG::Dyeing::MaterialConfig* AC3EC705822FB9AD; // 0x18
+		::System::Int32 F7C93E808AACCA27; // 0x20
+		::System::Int32 F3C4B6EF905370F5; // 0x24
+		::System::Int32 E4D79C9F8DCE8F33; // 0x28
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void AB9F6505FD7CB752()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_AB9F6505FD7CB752_OFFSET))(this);
+		}
+
+		::System::Boolean A5513C38E79C17FF()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_A5513C38E79C17FF_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Dyeing::MaterialConfig* B7AC5DE3207CC7DC()
+		{
+			return ((::miHoYo::HYG::Dyeing::MaterialConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_B7AC5DE3207CC7DC_OFFSET))(this);
+		}
+
+		::System::Void BD5CD81D1E33F13B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_BD5CD81D1E33F13B_OFFSET))(this);
+		}
+
+		::System::Object* B7756E220A545CE7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_B7756E220A545CE7_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::miHoYo::HYG::Dyeing::MaterialConfig*>* AA17B030DAEB65A8()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::miHoYo::HYG::Dyeing::MaterialConfig*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_AA17B030DAEB65A8_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* ECE4E00F4CA9E335()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DYEING_REGIONCONFIG_A2374565BAF08686_ECE4E00F4CA9E335_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xA41B940)
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__G_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0xA41B4C0)
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__M_INVOKE_OFFSET UNITYSDK_OFFSET(0xA41B220)
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__S_SET_SCENEID_OFFSET UNITYSDK_OFFSET(0xA41AD80)
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA41AFD0)
+#define XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xA41B720)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int SceneJumpClickActionWrap_TypeDefinitionIndex = 24846;
+
+	class SceneJumpClickActionWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_sceneId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__S_SET_SCENEID_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_Invoke(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__M_INVOKE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_sceneId(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_SCENEJUMPCLICKACTIONWRAP__G_GET_SCENEID_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

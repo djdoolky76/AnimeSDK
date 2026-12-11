@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/EntityQueryDataSource.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG { class QueryConfig; }
+namespace miHoYo::HYG { class QueryContext; }
+namespace miHoYo::HYG { template <typename T> class QueryContext_1; }
+namespace miHoYo::HYG::DataSharing { template <typename T> class IConfigVar_1; }
+
+#define MIHOYO_HYG_CIRCLEENTITYQUERY_CHECKTARGETINRANGE_OFFSET UNITYSDK_OFFSET(0xCBFB950)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY_EDITORDRAWQUERYSOURCE_OFFSET UNITYSDK_OFFSET(0xCBFBAE0)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xCBFBC60)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY_QUERYENTITIES_OFFSET UNITYSDK_OFFSET(0xCBFBD60)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY__CTOR_OFFSET UNITYSDK_OFFSET(0xCBFB8D0)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY___IFIXBASEPROXY_EDITORDRAWQUERYSOURCE_OFFSET UNITYSDK_OFFSET(0xCBFBAB0)
+#define MIHOYO_HYG_CIRCLEENTITYQUERY___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xCBFC450)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CircleEntityQuery_TypeDefinitionIndex = 15673;
+
+	class CircleEntityQuery : public ::miHoYo::HYG::EntityQueryDataSource
+	{
+	public:
+		::System::Collections::Generic::List_1<::System::UInt64>* _reuseGuids; // 0x50
+		::miHoYo::HYG::DataSharing::IConfigVar_1<::System::Single>* radius; // 0x58
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean CheckTargetInRange(::miHoYo::HYG::QueryContext* B3A520062982CAA4, ::miHoYo::HYG::Entities::Entity E3528DD04464D710)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::QueryContext*, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY_CHECKTARGETINRANGE_OFFSET))(this, B3A520062982CAA4, E3528DD04464D710);
+		}
+
+		::System::Void __iFixBaseProxy_EditorDrawQuerySource(::miHoYo::HYG::QueryConfig* BB578268137759BE, ::miHoYo::HYG::QueryContext* E69A57FE9294A46A, ::System::String* F2529F2A3B190D25, ::UnityEngine::Color AB3BFA0B2253C364)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::QueryConfig*, ::miHoYo::HYG::QueryContext*, ::System::String*, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY___IFIXBASEPROXY_EDITORDRAWQUERYSOURCE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25, AB3BFA0B2253C364);
+		}
+
+		::System::Void EditorDrawQuerySource(::miHoYo::HYG::QueryConfig* E948EED67F0F2D4A, ::miHoYo::HYG::QueryContext* B3A520062982CAA4, ::System::String* E72BDBB74FF9E4A2, ::UnityEngine::Color E82EDB15B6C516A7)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::QueryConfig*, ::miHoYo::HYG::QueryContext*, ::System::String*, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY_EDITORDRAWQUERYSOURCE_OFFSET))(this, E948EED67F0F2D4A, B3A520062982CAA4, E72BDBB74FF9E4A2, E82EDB15B6C516A7);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void QueryEntities(::miHoYo::HYG::QueryContext_1<::miHoYo::HYG::Entities::Entity>* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::QueryContext_1<::miHoYo::HYG::Entities::Entity>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY_QUERYENTITIES_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CIRCLEENTITYQUERY___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

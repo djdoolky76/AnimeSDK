@@ -1,0 +1,112 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MiHoYo/SDK/PS/PSDialogBase.h"
+#include "unitysdk/MiHoYo/SDK/PS/PSWelcomeDialog_DisplayStage.h"
+
+namespace System { class Action; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::UI { class Text; }
+
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_AWAKE_OFFSET UNITYSDK_OFFSET(0x14008C20)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_BINDEXISTINGACCOUNT_OFFSET UNITYSDK_OFFSET(0x14008C00)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_CANCELDIALOG_OFFSET UNITYSDK_OFFSET(0x14008B80)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_CONFIRMDIALOG_OFFSET UNITYSDK_OFFSET(0x14008BB0)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_CREATEANDBINDNEWACCOUNT_OFFSET UNITYSDK_OFFSET(0x14008780)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_HIDE_OFFSET UNITYSDK_OFFSET(0x14009480)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14008BF0)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14008A30)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOWBINDMODESELECTION_OFFSET UNITYSDK_OFFSET(0x140085A0)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOWNEWACCOUNTPROMPT_OFFSET UNITYSDK_OFFSET(0x14008790)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOW_OFFSET UNITYSDK_OFFSET(0x14008A60)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG__CTOR_OFFSET UNITYSDK_OFFSET(0x14008BE0)
+
+namespace MiHoYo::SDK::PS
+{
+	inline static constexpr unsigned int PSWelcomeDialog_TypeDefinitionIndex = 44929;
+
+	class PSWelcomeDialog : public ::MiHoYo::SDK::PS::PSDialogBase
+	{
+	public:
+		static ::MiHoYo::SDK::PS::PSWelcomeDialog** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::PS::PSWelcomeDialog**)Il2CppClass::FromTypeDefinitionIndex(PSWelcomeDialog_TypeDefinitionIndex)->GetStaticField(0x24568, 2);
+		}
+		// static const ::System::String* PrefabName; // 0x0
+		// static const ::System::String* TitlePath; // 0x0
+		// static const ::System::String* ContentPath; // 0x0
+		// static const ::System::String* BindExistingAccountBtnPath; // 0x0
+		// static const ::System::String* CreateAndBindNewAccountBtnPath; // 0x0
+		// static const ::System::String* BindButtonTextPath; // 0x0
+		// static const ::System::String* SkipButtonTextPath; // 0x0
+		::UnityEngine::UI::Text* titleText; // 0xB8
+		::UnityEngine::UI::Text* contentText; // 0xC0
+		::UnityEngine::UI::Text* bindExistingAccountButtonText; // 0xC8
+		::UnityEngine::UI::Text* createNewAccountButtonText; // 0xD0
+		::UnityEngine::GameObject* bindExistingAccountBtnObj; // 0xD8
+		::UnityEngine::GameObject* createNewAccountBtnObj; // 0xE0
+		::System::Action* OnBindExisitingAccount; // 0xE8
+		::System::Action* OnCreateAndBindNewAccount; // 0xF0
+		::System::Action* OnCancelBinding; // 0xF8
+		::MiHoYo::SDK::PS::PSWelcomeDialog_DisplayStage displayStage; // 0x100
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ShowBindModeSelection()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOWBINDMODESELECTION_OFFSET))(this);
+		}
+
+		::System::Void CreateAndBindNewAccount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_CREATEANDBINDNEWACCOUNT_OFFSET))(this);
+		}
+
+		::System::Void ShowNewAccountPrompt()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOWNEWACCOUNTPROMPT_OFFSET))(this);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_ONENABLE_OFFSET))(this);
+		}
+
+		static ::System::Void Show()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_SHOW_OFFSET))();
+		}
+
+		::System::Void CancelDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_CANCELDIALOG_OFFSET))(this);
+		}
+
+		::System::Void ConfirmDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_CONFIRMDIALOG_OFFSET))(this);
+		}
+
+		::System::Void OnDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_ONDESTROY_OFFSET))(this);
+		}
+
+		::System::Void BindExistingAccount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_BINDEXISTINGACCOUNT_OFFSET))(this);
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_AWAKE_OFFSET))(this);
+		}
+
+		static ::System::Void Hide()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_PS_PSWELCOMEDIALOG_HIDE_OFFSET))();
+		}
+	};
+}

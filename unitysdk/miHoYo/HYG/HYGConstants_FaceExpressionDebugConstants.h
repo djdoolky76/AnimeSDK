@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_GET_USEFACEEXPRESSIONSNAPSHOTREPORT_OFFSET UNITYSDK_OFFSET(0x72974E0)
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_GET_USEJSONSTATICPARAMS_OFFSET UNITYSDK_OFFSET(0x72974C0)
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x7297500)
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_SET_USEFACEEXPRESSIONSNAPSHOTREPORT_OFFSET UNITYSDK_OFFSET(0x72974F0)
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_SET_USEJSONSTATICPARAMS_OFFSET UNITYSDK_OFFSET(0x72974D0)
+#define MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x72958E0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int HYGConstants_FaceExpressionDebugConstants_TypeDefinitionIndex = 36848;
+
+	class HYGConstants_FaceExpressionDebugConstants : public ::System::Object
+	{
+	public:
+		::System::Boolean _UseFaceExpressionSnapshotReport_k__BackingField; // 0x10
+		::System::Boolean _UseJsonStaticParams_k__BackingField; // 0x11
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_UseJsonStaticParams()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_GET_USEJSONSTATICPARAMS_OFFSET))(this);
+		}
+
+		::System::Void set_UseJsonStaticParams(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_SET_USEJSONSTATICPARAMS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_UseFaceExpressionSnapshotReport()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_GET_USEFACEEXPRESSIONSNAPSHOTREPORT_OFFSET))(this);
+		}
+
+		::System::Void set_UseFaceExpressionSnapshotReport(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_SET_USEFACEEXPRESSIONSNAPSHOTREPORT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_FACEEXPRESSIONDEBUGCONSTANTS_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+	};
+}

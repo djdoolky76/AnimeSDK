@@ -1,0 +1,19 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class A876358536B5FC01;
+class EADD547BFCB0537C;
+
+#define B40BA4C8B676436B_E1F11BEA7C208817_OFFSET UNITYSDK_OFFSET(0xC8A9290)
+
+inline static constexpr unsigned int B40BA4C8B676436B_TypeDefinitionIndex = 14679;
+
+class B40BA4C8B676436B : public ::System::Object
+{
+public:
+	static ::EADD547BFCB0537C* E1F11BEA7C208817(::System::UInt64 B76110882584AC70, ::A876358536B5FC01* B87F71C1D8C0A03E)
+	{
+		return ((::EADD547BFCB0537C*(*)(::System::UInt64, ::A876358536B5FC01*))((::PBYTE)hIl2Cpp + B40BA4C8B676436B_E1F11BEA7C208817_OFFSET))(B76110882584AC70, B87F71C1D8C0A03E);
+	}
+};

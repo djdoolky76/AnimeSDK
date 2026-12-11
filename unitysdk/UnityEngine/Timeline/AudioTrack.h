@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
+#include "unitysdk/UnityEngine/Playables/Playable.h"
+#include "unitysdk/UnityEngine/Playables/PlayableBinding.h"
+#include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
+
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+namespace UnityEngine { class AudioClip; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::Timeline { class AudioMixerProperties; }
+namespace UnityEngine::Timeline { class RuntimeElement; }
+namespace UnityEngine::Timeline { class TimelineClip; }
+namespace UnityEngine::Timeline { template <typename T> class IntervalTree_1; }
+
+#define UNITYENGINE_TIMELINE_AUDIOTRACK_COMPILECLIPS_OFFSET UNITYSDK_OFFSET(0x14FFFF20)
+#define UNITYENGINE_TIMELINE_AUDIOTRACK_CREATECLIP_OFFSET UNITYSDK_OFFSET(0x15000BF0)
+#define UNITYENGINE_TIMELINE_AUDIOTRACK_GET_OUTPUTS_OFFSET UNITYSDK_OFFSET(0x14FFFEA0)
+#define UNITYENGINE_TIMELINE_AUDIOTRACK_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x15000EF0)
+#define UNITYENGINE_TIMELINE_AUDIOTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x15000B80)
+
+namespace UnityEngine::Timeline
+{
+	inline static constexpr unsigned int AudioTrack_TypeDefinitionIndex = 59195;
+
+	class AudioTrack : public ::UnityEngine::Timeline::TrackAsset
+	{
+	public:
+		::UnityEngine::Timeline::AudioMixerProperties* m_TrackProperties; // 0xA0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_AUDIOTRACK__CTOR_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableBinding>* get_outputs()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableBinding>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_AUDIOTRACK_GET_OUTPUTS_OFFSET))(this);
+		}
+
+		::UnityEngine::Playables::Playable CompileClips(::UnityEngine::Playables::PlayableGraph B9480CA17D5C4EE5, ::UnityEngine::GameObject* BE688BEEBC74A929, ::System::Collections::Generic::IList_1<::UnityEngine::Timeline::TimelineClip*>* B5B7DEDE518C4A77, ::UnityEngine::Timeline::IntervalTree_1<::UnityEngine::Timeline::RuntimeElement*>* E2119D4F273CB54E)
+		{
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Collections::Generic::IList_1<::UnityEngine::Timeline::TimelineClip*>*, ::UnityEngine::Timeline::IntervalTree_1<::UnityEngine::Timeline::RuntimeElement*>*))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_AUDIOTRACK_COMPILECLIPS_OFFSET))(this, B9480CA17D5C4EE5, BE688BEEBC74A929, B5B7DEDE518C4A77, E2119D4F273CB54E);
+		}
+
+		::UnityEngine::Timeline::TimelineClip* CreateClip(::UnityEngine::AudioClip* EB780E04E31A524D)
+		{
+			return ((::UnityEngine::Timeline::TimelineClip*(*)(::PVOID, ::UnityEngine::AudioClip*))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_AUDIOTRACK_CREATECLIP_OFFSET))(this, EB780E04E31A524D);
+		}
+
+		::System::Void OnValidate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_TIMELINE_AUDIOTRACK_ONVALIDATE_OFFSET))(this);
+		}
+	};
+}

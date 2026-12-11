@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/CSG/Core/BSPTree_BooleanOperation.h"
+
+namespace miHoYo::HYG::CSG::Core { class BSPTree; }
+
+#define AE0E970E966C9E81_B6A75B091E293E22_OFFSET UNITYSDK_OFFSET(0xD0F4210)
+#define AE0E970E966C9E81_BDA2977C3094C41E_OFFSET UNITYSDK_OFFSET(0xD0F4320)
+#define AE0E970E966C9E81_F9F224921759F652_OFFSET UNITYSDK_OFFSET(0xD0F3FF0)
+#define AE0E970E966C9E81_FABA4F006D9F0FC7_OFFSET UNITYSDK_OFFSET(0xD0F4100)
+
+inline static constexpr unsigned int AE0E970E966C9E81_TypeDefinitionIndex = 17270;
+
+class AE0E970E966C9E81 : public ::System::Object
+{
+public:
+	static ::miHoYo::HYG::CSG::Core::BSPTree* F9F224921759F652(::miHoYo::HYG::CSG::Core::BSPTree* AFCA99D64D1661F2, ::miHoYo::HYG::CSG::Core::BSPTree* F80D0E884F6BF686)
+	{
+		return ((::miHoYo::HYG::CSG::Core::BSPTree*(*)(::miHoYo::HYG::CSG::Core::BSPTree*, ::miHoYo::HYG::CSG::Core::BSPTree*))((::PBYTE)hIl2Cpp + AE0E970E966C9E81_F9F224921759F652_OFFSET))(AFCA99D64D1661F2, F80D0E884F6BF686);
+	}
+
+	static ::miHoYo::HYG::CSG::Core::BSPTree* FABA4F006D9F0FC7(::miHoYo::HYG::CSG::Core::BSPTree* AFCA99D64D1661F2, ::miHoYo::HYG::CSG::Core::BSPTree* F80D0E884F6BF686)
+	{
+		return ((::miHoYo::HYG::CSG::Core::BSPTree*(*)(::miHoYo::HYG::CSG::Core::BSPTree*, ::miHoYo::HYG::CSG::Core::BSPTree*))((::PBYTE)hIl2Cpp + AE0E970E966C9E81_FABA4F006D9F0FC7_OFFSET))(AFCA99D64D1661F2, F80D0E884F6BF686);
+	}
+
+	static ::miHoYo::HYG::CSG::Core::BSPTree* B6A75B091E293E22(::miHoYo::HYG::CSG::Core::BSPTree* AFCA99D64D1661F2, ::miHoYo::HYG::CSG::Core::BSPTree* F80D0E884F6BF686)
+	{
+		return ((::miHoYo::HYG::CSG::Core::BSPTree*(*)(::miHoYo::HYG::CSG::Core::BSPTree*, ::miHoYo::HYG::CSG::Core::BSPTree*))((::PBYTE)hIl2Cpp + AE0E970E966C9E81_B6A75B091E293E22_OFFSET))(AFCA99D64D1661F2, F80D0E884F6BF686);
+	}
+
+	static ::miHoYo::HYG::CSG::Core::BSPTree* BDA2977C3094C41E(::miHoYo::HYG::CSG::Core::BSPTree* AFCA99D64D1661F2, ::miHoYo::HYG::CSG::Core::BSPTree* F80D0E884F6BF686, ::miHoYo::HYG::CSG::Core::BSPTree_BooleanOperation E21B85D032FC2007)
+	{
+		return ((::miHoYo::HYG::CSG::Core::BSPTree*(*)(::miHoYo::HYG::CSG::Core::BSPTree*, ::miHoYo::HYG::CSG::Core::BSPTree*, ::miHoYo::HYG::CSG::Core::BSPTree_BooleanOperation))((::PBYTE)hIl2Cpp + AE0E970E966C9E81_BDA2977C3094C41E_OFFSET))(AFCA99D64D1661F2, F80D0E884F6BF686, E21B85D032FC2007);
+	}
+};

@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_CODE_OFFSET UNITYSDK_OFFSET(0xD5F4270)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_LASTUPDATED_OFFSET UNITYSDK_OFFSET(0xD5F42B0)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0xD5F4290)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_CODE_OFFSET UNITYSDK_OFFSET(0xD5F4280)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_LASTUPDATED_OFFSET UNITYSDK_OFFSET(0xD5F42C0)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_MESSAGE_OFFSET UNITYSDK_OFFSET(0xD5F42A0)
+#define AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xD5F42D0)
+
+namespace Amazon::Runtime
+{
+	inline static constexpr unsigned int URIBasedRefreshingCredentialHelper_SecurityBase_TypeDefinitionIndex = 41288;
+
+	class URIBasedRefreshingCredentialHelper_SecurityBase : public ::System::Object
+	{
+	public:
+		::System::String* _Message_k__BackingField; // 0x10
+		::System::String* _Code_k__BackingField; // 0x18
+		::System::DateTime _LastUpdated_k__BackingField; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_Code()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_CODE_OFFSET))(this);
+		}
+
+		::System::Void set_Code(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_CODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Message()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_MESSAGE_OFFSET))(this);
+		}
+
+		::System::Void set_Message(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_MESSAGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_LastUpdated()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_GET_LASTUPDATED_OFFSET))(this);
+		}
+
+		::System::Void set_LastUpdated(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_URIBASEDREFRESHINGCREDENTIALHELPER_SECURITYBASE_SET_LASTUPDATED_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

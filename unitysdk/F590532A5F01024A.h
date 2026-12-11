@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B3F085F569981C0F.h"
+
+class EADD547BFCB0537C;
+class FDC921EAD7216783;
+namespace Proto { class SceneActivityPlayerShowcaseNotify; }
+namespace miHoYo::HYG::LevelFlow { class CfgFlowBase; }
+namespace miHoYo::HYG::LevelFlow { class CfgRhythmShowCaseSegment; }
+
+#define F590532A5F01024A_A55FA1A4A8540FAD_OFFSET UNITYSDK_OFFSET(0x8741D60)
+#define F590532A5F01024A_AEA9D838095CAED6_OFFSET UNITYSDK_OFFSET(0x87425E0)
+#define F590532A5F01024A_B097708B50668311_OFFSET UNITYSDK_OFFSET(0x8742090)
+#define F590532A5F01024A_B8729C612CE7EC5F_OFFSET UNITYSDK_OFFSET(0x8742310)
+#define F590532A5F01024A_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0x8742320)
+#define F590532A5F01024A_FBAEACEB3806186E_OFFSET UNITYSDK_OFFSET(0x87423E0)
+#define F590532A5F01024A__CTOR_OFFSET UNITYSDK_OFFSET(0x8742290)
+
+inline static constexpr unsigned int F590532A5F01024A_TypeDefinitionIndex = 19175;
+
+class F590532A5F01024A : public ::B3F085F569981C0F
+{
+public:
+	::miHoYo::HYG::LevelFlow::CfgRhythmShowCaseSegment* A3BB5A6138E141F5; // 0x28
+	::FDC921EAD7216783* E97FF4716777EAA3; // 0x30
+
+	::System::Void _ctor(::miHoYo::HYG::LevelFlow::CfgFlowBase* A9FF222B598023D1, ::EADD547BFCB0537C* B809A3C0F078FED2)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::LevelFlow::CfgFlowBase*, ::EADD547BFCB0537C*))((::PBYTE)hIl2Cpp + F590532A5F01024A__CTOR_OFFSET))(this, A9FF222B598023D1, B809A3C0F078FED2);
+	}
+
+	::System::Void A55FA1A4A8540FAD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F590532A5F01024A_A55FA1A4A8540FAD_OFFSET))(this);
+	}
+
+	::System::Void B097708B50668311()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F590532A5F01024A_B097708B50668311_OFFSET))(this);
+	}
+
+	::System::Void B8729C612CE7EC5F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F590532A5F01024A_B8729C612CE7EC5F_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F590532A5F01024A_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void FBAEACEB3806186E()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F590532A5F01024A_FBAEACEB3806186E_OFFSET))(this);
+	}
+
+	::System::Void AEA9D838095CAED6(::Proto::SceneActivityPlayerShowcaseNotify* E05ADB366E3A07DE)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::SceneActivityPlayerShowcaseNotify*))((::PBYTE)hIl2Cpp + F590532A5F01024A_AEA9D838095CAED6_OFFSET))(this, E05ADB366E3A07DE);
+	}
+};

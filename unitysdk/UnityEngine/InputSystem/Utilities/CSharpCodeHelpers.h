@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISEMPTYORPROPERIDENTIFIER_OFFSET UNITYSDK_OFFSET(0x14C3D9E0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISEMPTYORPROPERNAMESPACENAME_OFFSET UNITYSDK_OFFSET(0x14C3DAC0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISPROPERIDENTIFIER_OFFSET UNITYSDK_OFFSET(0x14C3DA00)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_MAKEIDENTIFIER_OFFSET UNITYSDK_OFFSET(0x14C3D7C0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_MAKETYPENAME_OFFSET UNITYSDK_OFFSET(0x14C3D6A0)
+
+namespace UnityEngine::InputSystem::Utilities
+{
+	inline static constexpr unsigned int CSharpCodeHelpers_TypeDefinitionIndex = 51839;
+
+	class CSharpCodeHelpers : public ::System::Object
+	{
+	public:
+		static ::System::String* MakeTypeName(::System::String* E72BDBB74FF9E4A2, ::System::String* B03A2CA4485736E4)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_MAKETYPENAME_OFFSET))(E72BDBB74FF9E4A2, B03A2CA4485736E4);
+		}
+
+		static ::System::Boolean IsEmptyOrProperIdentifier(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISEMPTYORPROPERIDENTIFIER_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsEmptyOrProperNamespaceName(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISEMPTYORPROPERNAMESPACENAME_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsProperIdentifier(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_ISPROPERIDENTIFIER_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::String* MakeIdentifier(::System::String* E72BDBB74FF9E4A2, ::System::String* B03A2CA4485736E4)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_UTILITIES_CSHARPCODEHELPERS_MAKEIDENTIFIER_OFFSET))(E72BDBB74FF9E4A2, B03A2CA4485736E4);
+		}
+	};
+}

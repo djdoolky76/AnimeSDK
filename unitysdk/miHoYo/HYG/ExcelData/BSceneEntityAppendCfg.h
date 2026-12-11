@@ -1,0 +1,200 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_APPENDJSONFILE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C15A50)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_APPENDJSONFILE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7C168A0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EFFECTREGIONLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C15810)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7C16070)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C16580)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONBEGIN_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C162A0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7C16960)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONEND_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C16650)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONEND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7C15950)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7C15DB0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7C15E80)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_APPENDJSONFILE_OFFSET UNITYSDK_OFFSET(0x7C16850)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_CHANGEID_OFFSET UNITYSDK_OFFSET(0x7C15FD0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_EFFECTREGIONLIST_OFFSET UNITYSDK_OFFSET(0x7C15A10)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_GAMEVERSIONBEGIN_OFFSET UNITYSDK_OFFSET(0x7C15B80)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_GAMEVERSIONEND_OFFSET UNITYSDK_OFFSET(0x7C16540)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x7C16130)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7C155B0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7C15940)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x7C15D30)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7C16890)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7C163D0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7C161D0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7C16780)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x7C15BC0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7C155C0)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7C15750)
+#define MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7C16A20)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BSceneEntityAppendCfg_TypeDefinitionIndex = 38272;
+
+	struct alignas(4) BSceneEntityAppendCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___BB_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean effectregionlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EFFECTREGIONLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionend_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONEND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_effectregionlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_EFFECTREGIONLIST_OFFSET))(this);
+		}
+
+		::System::Boolean appendjsonfile_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_APPENDJSONFILE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_gameversionbegin()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_GAMEVERSIONBEGIN_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean effectregionlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_sceneid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_SCENEID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg, ::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_changeid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_CHANGEID_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONBEGIN_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_gameversionend()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_GAMEVERSIONEND_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean gameversionend_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONEND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg, ::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::String* get_appendjsonfile()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET_APPENDJSONFILE_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean appendjsonfile_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_APPENDJSONFILE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean gameversionbegin_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG_GAMEVERSIONBEGIN_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 AC7FC5637EB437F0, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BSceneEntityAppendCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCENEENTITYAPPENDCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, AC7FC5637EB437F0, FA2DC7BEF762974A);
+		}
+		*/
+	};
+}

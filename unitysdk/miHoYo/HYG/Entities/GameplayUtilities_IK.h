@@ -1,0 +1,77 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/LookAtCategory.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVEEYELOOKATTARGETWITHBLEND_OFFSET UNITYSDK_OFFSET(0x9A2AC00)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVEEYELOOKATTARGET_OFFSET UNITYSDK_OFFSET(0x9A2A9E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVELOOKATTARGETWITHBLEND_OFFSET UNITYSDK_OFFSET(0x9A2A3C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVELOOKATTARGET_OFFSET UNITYSDK_OFFSET(0x9A2A1A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPSETEYELOOKATTARGET_OFFSET UNITYSDK_OFFSET(0x9A2A5F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPSETLOOKATTARGET_OFFSET UNITYSDK_OFFSET(0x9A29DB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPTOGGLELOOKAT_OFFSET UNITYSDK_OFFSET(0x9A29760)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEAVATARIKJOB_OFFSET UNITYSDK_OFFSET(0x9A29BB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEAVATARIK_OFFSET UNITYSDK_OFFSET(0x9A29970)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEGROUNDER_OFFSET UNITYSDK_OFFSET(0x9A29510)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_IK_TypeDefinitionIndex = 22219;
+
+	class GameplayUtilities_IK : public ::System::Object
+	{
+	public:
+		static ::System::Void ToggleGrounder(::miHoYo::HYG::Entities::Entity A729875DF9D84702, ::System::Boolean B8C0B7566248079F, ::System::Single BDCDB88773321A98)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEGROUNDER_OFFSET))(A729875DF9D84702, B8C0B7566248079F, BDCDB88773321A98);
+		}
+
+		static ::System::Void BPToggleLookAt(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean B8C0B7566248079F, ::System::Boolean AEC6C5373C323DC0)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPTOGGLELOOKAT_OFFSET))(EE32B1CCBFAD5A5B, B8C0B7566248079F, AEC6C5373C323DC0);
+		}
+
+		static ::System::Void ToggleAvatarIK(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean B8C0B7566248079F)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEAVATARIK_OFFSET))(EE32B1CCBFAD5A5B, B8C0B7566248079F);
+		}
+
+		static ::System::Void ToggleAvatarIKJob(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean B8C0B7566248079F)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_TOGGLEAVATARIKJOB_OFFSET))(EE32B1CCBFAD5A5B, B8C0B7566248079F);
+		}
+
+		static ::System::Boolean BPSetLookAtTarget(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::Entity A729875DF9D84702, ::System::String* EEA3E2B889B6419D, ::miHoYo::HYG::Entities::LookAtCategory AF949F9195C8A1B0, ::System::Single BDCDB88773321A98, ::System::Int32& E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::System::String*, ::miHoYo::HYG::Entities::LookAtCategory, ::System::Single, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPSETLOOKATTARGET_OFFSET))(EE32B1CCBFAD5A5B, A729875DF9D84702, EEA3E2B889B6419D, AF949F9195C8A1B0, BDCDB88773321A98, E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void BPRemoveLookAtTarget(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVELOOKATTARGET_OFFSET))(EE32B1CCBFAD5A5B, E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void BPRemoveLookAtTargetWithBlend(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32 E60C781D5FF2FD9B, ::miHoYo::HYG::Entities::LookAtCategory FAF940810C641170, ::System::Single FDECD2C65432EDC1)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32, ::miHoYo::HYG::Entities::LookAtCategory, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVELOOKATTARGETWITHBLEND_OFFSET))(EE32B1CCBFAD5A5B, E60C781D5FF2FD9B, FAF940810C641170, FDECD2C65432EDC1);
+		}
+
+		static ::System::Boolean BPSetEyeLookAtTarget(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::Entity A729875DF9D84702, ::System::String* EEA3E2B889B6419D, ::miHoYo::HYG::Entities::LookAtCategory AF949F9195C8A1B0, ::System::Single BDCDB88773321A98, ::System::Int32& E60C781D5FF2FD9B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::System::String*, ::miHoYo::HYG::Entities::LookAtCategory, ::System::Single, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPSETEYELOOKATTARGET_OFFSET))(EE32B1CCBFAD5A5B, A729875DF9D84702, EEA3E2B889B6419D, AF949F9195C8A1B0, BDCDB88773321A98, E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void BPRemoveEyeLookAtTarget(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVEEYELOOKATTARGET_OFFSET))(EE32B1CCBFAD5A5B, E60C781D5FF2FD9B);
+		}
+
+		static ::System::Void BPRemoveEyeLookAtTargetWithBlend(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32 E60C781D5FF2FD9B, ::miHoYo::HYG::Entities::LookAtCategory FAF940810C641170, ::System::Single FDECD2C65432EDC1)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32, ::miHoYo::HYG::Entities::LookAtCategory, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_IK_BPREMOVEEYELOOKATTARGETWITHBLEND_OFFSET))(EE32B1CCBFAD5A5B, E60C781D5FF2FD9B, FAF940810C641170, FDECD2C65432EDC1);
+		}
+	};
+}

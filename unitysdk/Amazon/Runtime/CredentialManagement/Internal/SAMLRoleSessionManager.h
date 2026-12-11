@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Amazon::Runtime { class SAMLImmutableCredentials; }
+namespace Amazon::Util::Internal { class SettingsManager; }
+namespace System { class String; }
+
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_CLEAR_OFFSET UNITYSDK_OFFSET(0xD5CADC0)
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_GET_ISAVAILABLE_OFFSET UNITYSDK_OFFSET(0xD58F710)
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_REGISTERROLESESSION_OFFSET UNITYSDK_OFFSET(0xD58F720)
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_TRYGETROLESESSION_OFFSET UNITYSDK_OFFSET(0xD5910C0)
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_UNREGISTERROLESESSION_OFFSET UNITYSDK_OFFSET(0xD5CADA0)
+#define AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0xD590500)
+
+namespace Amazon::Runtime::CredentialManagement::Internal
+{
+	inline static constexpr unsigned int SAMLRoleSessionManager_TypeDefinitionIndex = 41187;
+
+	class SAMLRoleSessionManager : public ::System::Object
+	{
+	public:
+		::Amazon::Util::Internal::SettingsManager* settingsManager; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void RegisterRoleSession(::System::String* A52649F699FAC765, ::Amazon::Runtime::SAMLImmutableCredentials* FA6700F80303945A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::Amazon::Runtime::SAMLImmutableCredentials*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_REGISTERROLESESSION_OFFSET))(this, A52649F699FAC765, FA6700F80303945A);
+		}
+
+		::System::Void UnregisterRoleSession(::System::String* A52649F699FAC765)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_UNREGISTERROLESESSION_OFFSET))(this, A52649F699FAC765);
+		}
+
+		static ::System::Boolean get_IsAvailable()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_GET_ISAVAILABLE_OFFSET))();
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_CLEAR_OFFSET))(this);
+		}
+
+		::System::Boolean TryGetRoleSession(::System::String* A52649F699FAC765, ::Amazon::Runtime::SAMLImmutableCredentials*& FA6700F80303945A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::Amazon::Runtime::SAMLImmutableCredentials*&))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_CREDENTIALMANAGEMENT_INTERNAL_SAMLROLESESSIONMANAGER_TRYGETROLESESSION_OFFSET))(this, A52649F699FAC765, FA6700F80303945A);
+		}
+	};
+}

@@ -1,0 +1,16 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace Proto
+{
+	inline static constexpr unsigned int PhotoUnlikeReq_Types_CmdId_TypeDefinitionIndex = 39438;
+
+	enum class PhotoUnlikeReq_Types_CmdId : ::System::Int32
+	{
+		None = 0,
+		CmdId = 1106,
+		EnetChannelId = 0,
+		EnetIsReliable = 1,
+		IsAllowClient = 1,
+	};
+}

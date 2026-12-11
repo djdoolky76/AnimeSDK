@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/ProtoRef_1.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/ADBBFA1D39F5436F_BD7658C1E655A055.h"
+
+class EDCEBC3BC20808D9;
+namespace Proto { class SelfEnterSceneNotify; }
+
+#define ADBBFA1D39F5436F_A73D502D7AE11EF2_OFFSET UNITYSDK_OFFSET(0x9C09350)
+#define ADBBFA1D39F5436F_BA63EB0910E57B20_OFFSET UNITYSDK_OFFSET(0x9C09490)
+#define ADBBFA1D39F5436F_E9704F0AE7A959E9_OFFSET UNITYSDK_OFFSET(0x9C09360)
+#define ADBBFA1D39F5436F_F0DDCB0ADDC820B0_OFFSET UNITYSDK_OFFSET(0x9C09320)
+#define ADBBFA1D39F5436F__CTOR_1_OFFSET UNITYSDK_OFFSET(0x9C09430)
+#define ADBBFA1D39F5436F__CTOR_OFFSET UNITYSDK_OFFSET(0x9C092A0)
+
+inline static constexpr unsigned int ADBBFA1D39F5436F_TypeDefinitionIndex = 22458;
+
+class ADBBFA1D39F5436F : public ::System::Object
+{
+public:
+	::EDCEBC3BC20808D9* FD2F722BE6F2149A; // 0x10
+	::HYGProtoTool::ProtoRef_1<::Proto::SelfEnterSceneNotify*> A57246478AEC5034; // 0x18
+	::System::Byte _padding0[0x8];
+	::System::Nullable_1<::System::Object*> A710C61F64160F85; // 0x28
+
+	::System::Void _ctor(::ADBBFA1D39F5436F_BD7658C1E655A055 B7D3BDFD7864C6F9, ::EDCEBC3BC20808D9* E86030462199149C)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADBBFA1D39F5436F_BD7658C1E655A055, ::EDCEBC3BC20808D9*))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F__CTOR_OFFSET))(this, B7D3BDFD7864C6F9, E86030462199149C);
+	}
+
+	::System::Void _ctor_1(::Proto::SelfEnterSceneNotify* B6E6303DA50B39AE, ::EDCEBC3BC20808D9* E86030462199149C)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::SelfEnterSceneNotify*, ::EDCEBC3BC20808D9*))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F__CTOR_1_OFFSET))(this, B6E6303DA50B39AE, E86030462199149C);
+	}
+
+	::System::Nullable_1<::System::Object*> F0DDCB0ADDC820B0()
+	{
+		return ((::System::Nullable_1<::System::Object*>(*)(::PVOID))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F_F0DDCB0ADDC820B0_OFFSET))(this);
+	}
+
+	::EDCEBC3BC20808D9* A73D502D7AE11EF2()
+	{
+		return ((::EDCEBC3BC20808D9*(*)(::PVOID))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F_A73D502D7AE11EF2_OFFSET))(this);
+	}
+
+	::System::Void E9704F0AE7A959E9()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F_E9704F0AE7A959E9_OFFSET))(this);
+	}
+
+	::Proto::SelfEnterSceneNotify* BA63EB0910E57B20()
+	{
+		return ((::Proto::SelfEnterSceneNotify*(*)(::PVOID))((::PBYTE)hIl2Cpp + ADBBFA1D39F5436F_BA63EB0910E57B20_OFFSET))(this);
+	}
+};

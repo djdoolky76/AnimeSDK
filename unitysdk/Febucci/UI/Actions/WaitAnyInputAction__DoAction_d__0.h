@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xD998820)
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD998860)
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD9988A0)
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xD998870)
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD998810)
+#define FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0__CTOR_OFFSET UNITYSDK_OFFSET(0xD9987D0)
+
+namespace Febucci::UI::Actions
+{
+	inline static constexpr unsigned int WaitAnyInputAction__DoAction_d__0_TypeDefinitionIndex = 60154;
+
+	class WaitAnyInputAction__DoAction_d__0 : public ::System::Object
+	{
+	public:
+		::System::Object* __2__current; // 0x10
+		::System::Int32 __1__state; // 0x18
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEBUCCI_UI_ACTIONS_WAITANYINPUTACTION__DOACTION_D__0_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,285 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ENDTIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7513C10)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ENDTIME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7515720)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7514770)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x75149F0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x75155D0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ACTIVITYSCHEDULEID_OFFSET UNITYSDK_OFFSET(0x75144E0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x7513D80)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ICON_OFFSET UNITYSDK_OFFSET(0x7514F70)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x7515400)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_LETTERCONFIGID_OFFSET UNITYSDK_OFFSET(0x7515960)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_PATH_OFFSET UNITYSDK_OFFSET(0x7514840)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_PERCENTREWARDGROUPID_OFFSET UNITYSDK_OFFSET(0x7514200)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_POSTER_OFFSET UNITYSDK_OFFSET(0x7515920)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKFREEZETIMESCHEDULEID_OFFSET UNITYSDK_OFFSET(0x7514950)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKFREEZETIME_OFFSET UNITYSDK_OFFSET(0x75142A0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKREWARDGROUPID_OFFSET UNITYSDK_OFFSET(0x7515AC0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_STARTTIME_OFFSET UNITYSDK_OFFSET(0x7513D40)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_TEXTID_THEMEDEC_OFFSET UNITYSDK_OFFSET(0x7514EF0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_TEXTID_THEME_OFFSET UNITYSDK_OFFSET(0x7513B90)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_THEMEDEC_OFFSET UNITYSDK_OFFSET(0x7515B60)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_THEME_OFFSET UNITYSDK_OFFSET(0x7514140)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x7514940)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x7515910)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x75146F0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x75142E0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x7513F40)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7513DC0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7514580)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7514070)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7514E20)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x7514AC0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_PATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x75157E0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_PATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7515A00)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_POSTER_EQUALS_OFFSET UNITYSDK_OFFSET(0x75143B0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_POSTER_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7514880)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_RANKFREEZETIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x75154A0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_RANKFREEZETIME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7514D60)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_STARTTIME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7514C30)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_STARTTIME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x75142F0)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x7515270)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___INIT_OFFSET UNITYSDK_OFFSET(0x7513E80)
+#define MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x7514FB0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BXhsActivityCfg_TypeDefinitionIndex = 37907;
+
+	struct alignas(4) BXhsActivityCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::EEF2130EE90ED77F get_textid_theme()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_TEXTID_THEME_OFFSET))(this);
+		}
+
+		::System::Boolean endtime_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ENDTIME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_starttime()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_STARTTIME_OFFSET))(this);
+		}
+
+		::System::String* get_endtime()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ENDTIME_OFFSET))(this);
+		}
+
+		::System::Boolean icon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean icon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BXhsActivityCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BXhsActivityCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BXhsActivityCfg, ::miHoYo::HYG::ExcelData::BXhsActivityCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_theme()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_THEME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_percentrewardgroupid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_PERCENTREWARDGROUPID_OFFSET))(this);
+		}
+
+		::System::String* get_rankfreezetime()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKFREEZETIME_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean starttime_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_STARTTIME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean poster_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_POSTER_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_activityscheduleid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ACTIVITYSCHEDULEID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BXhsActivityCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BXhsActivityCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BXhsActivityCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BXhsActivityCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::String* get_path()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_PATH_OFFSET))(this);
+		}
+
+		::System::Boolean poster_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_POSTER_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::UInt32 get_rankfreezetimescheduleid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKFREEZETIMESCHEDULEID_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BXhsActivityCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BXhsActivityCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BXhsActivityCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BXhsActivityCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean starttime_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_STARTTIME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean rankfreezetime_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_RANKFREEZETIME_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BXhsActivityCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BXhsActivityCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BXhsActivityCfg, ::miHoYo::HYG::ExcelData::BXhsActivityCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::EEF2130EE90ED77F get_textid_themedec()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_TEXTID_THEMEDEC_OFFSET))(this);
+		}
+
+		::System::String* get_icon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ICON_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BXhsActivityCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BXhsActivityCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean rankfreezetime_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_RANKFREEZETIME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean endtime_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_ENDTIME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean path_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_PATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_poster()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_POSTER_OFFSET))(this);
+		}
+
+		::System::UInt32 get_letterconfigid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_LETTERCONFIGID_OFFSET))(this);
+		}
+
+		::System::Boolean path_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_PATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_rankrewardgroupid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_RANKREWARDGROUPID_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BXhsActivityCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BXhsActivityCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::String* get_themedec()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET_THEMEDEC_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BXHSACTIVITYCFG_GET___INVALID_OFFSET))(this);
+		}
+	};
+}

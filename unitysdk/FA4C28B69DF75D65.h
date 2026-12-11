@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameSceneBehavior.h"
+
+class ABDD4D570D48EC38;
+
+#define FA4C28B69DF75D65_A9AA2602AD8929E1_OFFSET UNITYSDK_OFFSET(0xC882A00)
+#define FA4C28B69DF75D65_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xC882BC0)
+#define FA4C28B69DF75D65_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xC882AC0)
+#define FA4C28B69DF75D65_FB82D8785F92BCFC_OFFSET UNITYSDK_OFFSET(0xC882BD0)
+#define FA4C28B69DF75D65__CTOR_OFFSET UNITYSDK_OFFSET(0xC882AB0)
+
+inline static constexpr unsigned int FA4C28B69DF75D65_TypeDefinitionIndex = 14627;
+
+class FA4C28B69DF75D65 : public ::miHoYo::HYG::GameSceneBehavior
+{
+public:
+	::ABDD4D570D48EC38* E4CCCE6951830050; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FA4C28B69DF75D65__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A9AA2602AD8929E1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FA4C28B69DF75D65_A9AA2602AD8929E1_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FA4C28B69DF75D65_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FA4C28B69DF75D65_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void FB82D8785F92BCFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FA4C28B69DF75D65_FB82D8785F92BCFC_OFFSET))(this);
+	}
+};

@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB10EFA0)
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_CLEARCACHEDATA_OFFSET UNITYSDK_OFFSET(0xB10EDD0)
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_COMPUTESORTKEY_OFFSET UNITYSDK_OFFSET(0xB10EAB0)
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_SORT_OFFSET UNITYSDK_OFFSET(0xB10E7C0)
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB10ED70)
+#define XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB10EFB0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int PacketSortFuncBaseWrap_TypeDefinitionIndex = 6387;
+
+	class PacketSortFuncBaseWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _m_Sort(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_SORT_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_ComputeSortKey(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_COMPUTESORTKEY_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_ClearCacheData(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_PACKETSORTFUNCBASEWRAP__M_CLEARCACHEDATA_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

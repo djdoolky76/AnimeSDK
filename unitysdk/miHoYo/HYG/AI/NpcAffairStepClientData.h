@@ -1,0 +1,438 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/WorldTempCloseVisitReason.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/GameplayAbilities/GameplayAbilityHandle.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class LockDataBase;
+namespace Proto { class AffairData; }
+namespace Proto { class AffairToStepData; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Func_2; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace miHoYo::HYG::AI { class NpcAffairConditionConfig; }
+namespace miHoYo::HYG::AI { class NpcAffairConfig; }
+namespace miHoYo::HYG::AI { class NpcAffairLockData; }
+namespace miHoYo::HYG::AI { class NpcAffairStepConfig; }
+namespace miHoYo::HYG::AI { class NpcAffairSystem; }
+namespace miHoYo::HYG::AI { class SmartConditionData; }
+namespace miHoYo::HYG::DataSharing { class ConfigVarContext; }
+
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ADDCUSTOMLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA666740)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_BUILDEFFECTCONTEXT_OFFSET UNITYSDK_OFFSET(0xA66A890)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CHECKAFFAIRGOALSTEPTO_OFFSET UNITYSDK_OFFSET(0xA666890)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CHECKCONDITIONCOUNT_OFFSET UNITYSDK_OFFSET(0xA6663C0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CLOSEENDTIME_OFFSET UNITYSDK_OFFSET(0xA66EAD0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_FINDSERVERTOSTEP_OFFSET UNITYSDK_OFFSET(0xA667560)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_FORCEFINISHAFFAIRGOALSTEPFORTAKEPHOTO_OFFSET UNITYSDK_OFFSET(0xA66EB90)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETDEBUGMSG_OFFSET UNITYSDK_OFFSET(0xA66CFD0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETEVENTDESC_OFFSET UNITYSDK_OFFSET(0xA66CE20)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETLIMITINDOORCLOSEREASON_OFFSET UNITYSDK_OFFSET(0xA6660E0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0xA66CA20)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETTITLE_OFFSET UNITYSDK_OFFSET(0xA6685A0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_AFFAIRCFG_OFFSET UNITYSDK_OFFSET(0xA6660D0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_AFFAIRID_OFFSET UNITYSDK_OFFSET(0xA6661A0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_DEBUGMSG_OFFSET UNITYSDK_OFFSET(0xA6676A0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ENDTIME_OFFSET UNITYSDK_OFFSET(0xA66EAB0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_MAINLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA66EC50)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_NPCID_OFFSET UNITYSDK_OFFSET(0xA66EB80)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ONCONDITIONFINISHCB_OFFSET UNITYSDK_OFFSET(0xA6676C0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ONTIMEENDACT_OFFSET UNITYSDK_OFFSET(0xA66A820)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_SELFPERFORMANCEID_OFFSET UNITYSDK_OFFSET(0xA6661C0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_SERVERDATA_OFFSET UNITYSDK_OFFSET(0xA66CFB0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPCFG_OFFSET UNITYSDK_OFFSET(0xA66C9F0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPGUID_OFFSET UNITYSDK_OFFSET(0xA66EB70)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPID_OFFSET UNITYSDK_OFFSET(0xA66CA00)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONCONDITIONFINISH_OFFSET UNITYSDK_OFFSET(0xA66D4A0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONENTER_OFFSET UNITYSDK_OFFSET(0xA66D660)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITFORMSTEPCHANGE_OFFSET UNITYSDK_OFFSET(0xA66A420)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITRUNTIMEEDITMODESUCCESSREFRESH_OFFSET UNITYSDK_OFFSET(0xA66D3E0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITRUNTIMEEDITMODESUCCESS_OFFSET UNITYSDK_OFFSET(0xA66E9E0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXIT_OFFSET UNITYSDK_OFFSET(0xA668730)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONLEVELPREPARE_OFFSET UNITYSDK_OFFSET(0xA66D580)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONTIMEEND_OFFSET UNITYSDK_OFFSET(0xA66CAF0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REFRESHALLCONDITIONCHECK_OFFSET UNITYSDK_OFFSET(0xA6661D0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERCONDITIONS_OFFSET UNITYSDK_OFFSET(0xA668030)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERDIRECTPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xA66C420)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA66ACE0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERONECONDITION_OFFSET UNITYSDK_OFFSET(0xA666FF0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REMOVENPCDAILYEVENTSS_OFFSET UNITYSDK_OFFSET(0xA669350)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REREGISTERCONDITIONS_OFFSET UNITYSDK_OFFSET(0xA6681C0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_RESETENDTIME_OFFSET UNITYSDK_OFFSET(0xA667F90)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REVERTCLIENTEFFECTS_OFFSET UNITYSDK_OFFSET(0xA669600)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SENDSTEPREQ_OFFSET UNITYSDK_OFFSET(0xA666980)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SETLASTSTEP_OFFSET UNITYSDK_OFFSET(0xA66C940)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_AFFAIRCFG_OFFSET UNITYSDK_OFFSET(0xA667730)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_MAINLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA66D570)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_NPCID_OFFSET UNITYSDK_OFFSET(0xA66D560)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_SELFPERFORMANCEID_OFFSET UNITYSDK_OFFSET(0xA66A4E0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_SERVERDATA_OFFSET UNITYSDK_OFFSET(0xA66CAE0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_STEPCFG_OFFSET UNITYSDK_OFFSET(0xA66C410)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_STEPGUID_OFFSET UNITYSDK_OFFSET(0xA669960)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYEXECUTENPCDAILYEVENTSS_OFFSET UNITYSDK_OFFSET(0xA66E3B0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYGETLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA669970)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYSTARTAUTOTOSTEPTIMER_OFFSET UNITYSDK_OFFSET(0xA66A4F0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERCONDITIONS_OFFSET UNITYSDK_OFFSET(0xA669110)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERDIRECTPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xA669520)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA667740)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATECURLOCKDATAONENTER_OFFSET UNITYSDK_OFFSET(0xA669A40)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATECURLOCKDATA_OFFSET UNITYSDK_OFFSET(0xA6698A0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATELOCKDATA_OFFSET UNITYSDK_OFFSET(0xA669D60)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATESERVERDATA_OFFSET UNITYSDK_OFFSET(0xA66AB10)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0xA6660C0)
+#define MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xA66BEB0)
+
+namespace miHoYo::HYG::AI
+{
+	inline static constexpr unsigned int NpcAffairStepClientData_TypeDefinitionIndex = 25515;
+
+	class NpcAffairStepClientData : public ::System::Object
+	{
+	public:
+		static ::System::UInt32* StaticGet__staticStepStepGuid()
+		{
+			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(NpcAffairStepClientData_TypeDefinitionIndex)->GetStaticField(0x75C8, 1);
+		}
+		::miHoYo::HYG::AI::NpcAffairStepClientData* _lastStep; // 0x10
+		::miHoYo::HYG::AI::NpcAffairLockData* _MainLockData_k__BackingField; // 0x18
+		::miHoYo::HYG::AI::NpcAffairConfig* _AffairCfg_k__BackingField; // 0x20
+		::miHoYo::HYG::AI::NpcAffairStepConfig* _StepCfg_k__BackingField; // 0x28
+		::Proto::AffairData* _ServerData_k__BackingField; // 0x30
+		::miHoYo::HYG::AI::NpcAffairSystem* _system; // 0x38
+		::System::Action* _onTimeEndAct; // 0x40
+		::System::Func_2<::miHoYo::HYG::AI::NpcAffairConditionConfig*, ::System::Boolean>* _onConditionFinishCb; // 0x48
+		::System::String* _debugMsg; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::AI::SmartConditionData*>* _conditionData; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::AI::NpcAffairLockData*>* _lockData; // 0x60
+		::System::UInt32 _NpcId_k__BackingField; // 0x68
+		::System::Int32 _timer; // 0x6C
+		::System::Boolean _conditionRegistered; // 0x70
+		::System::Boolean _exit; // 0x71
+		::System::Boolean _onEnterSuccess; // 0x72
+		::System::Boolean _editModeExited; // 0x73
+		::miHoYo::HYG::GameplayAbilities::GameplayAbilityHandle _abilityHd; // 0x74
+		::System::UInt32 _StepGuid_k__BackingField; // 0x78
+		::System::Byte _padding0[0x4];
+		::System::UInt64 _virtualEntityGuid; // 0x80
+		::System::UInt64 _directPerformEntityGuid; // 0x88
+		::System::UInt64 _SelfPerformanceId_k__BackingField; // 0x90
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor(::miHoYo::HYG::AI::NpcAffairSystem* B41B263DD5C0F333, ::System::UInt32 B5E838D11F7E6DA5, ::miHoYo::HYG::AI::NpcAffairConfig* F65904E44F8B2989, ::System::UInt32 FD16D3F8355FE649, ::Proto::AffairData* B72F5405BA5CDF15)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairSystem*, ::System::UInt32, ::miHoYo::HYG::AI::NpcAffairConfig*, ::System::UInt32, ::Proto::AffairData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA__CTOR_OFFSET))(this, B41B263DD5C0F333, B5E838D11F7E6DA5, F65904E44F8B2989, FD16D3F8355FE649, B72F5405BA5CDF15);
+		}
+
+		::miHoYo::HYG::AI::NpcAffairConfig* get_AffairCfg()
+		{
+			return ((::miHoYo::HYG::AI::NpcAffairConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_AFFAIRCFG_OFFSET))(this);
+		}
+
+		::Proto::WorldTempCloseVisitReason GetLimitIndoorCloseReason()
+		{
+			return ((::Proto::WorldTempCloseVisitReason(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETLIMITINDOORCLOSEREASON_OFFSET))(this);
+		}
+
+		::System::UInt32 get_AffairId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_AFFAIRID_OFFSET))(this);
+		}
+
+		::System::UInt64 get_SelfPerformanceId()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_SELFPERFORMANCEID_OFFSET))(this);
+		}
+
+		::System::Boolean RefreshAllConditionCheck()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REFRESHALLCONDITIONCHECK_OFFSET))(this);
+		}
+
+		::System::Void AddCustomLockData(::System::UInt32 B5E838D11F7E6DA5, ::LockDataBase* F139C8FEB1A5FF23)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::LockDataBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ADDCUSTOMLOCKDATA_OFFSET))(this, B5E838D11F7E6DA5, F139C8FEB1A5FF23);
+		}
+
+		::System::Boolean CheckAffairGoalStepTo()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CHECKAFFAIRGOALSTEPTO_OFFSET))(this);
+		}
+
+		::System::Void RegisterOneCondition(::miHoYo::HYG::AI::NpcAffairConditionConfig* AD53BEF8FB7257E5)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairConditionConfig*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERONECONDITION_OFFSET))(this, AD53BEF8FB7257E5);
+		}
+
+		::System::Void set_AffairCfg(::miHoYo::HYG::AI::NpcAffairConfig* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairConfig*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_AFFAIRCFG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void UnregisterLockData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERLOCKDATA_OFFSET))(this);
+		}
+
+		::System::Void ResetEndTime()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_RESETENDTIME_OFFSET))(this);
+		}
+
+		::System::Void RegisterConditions()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERCONDITIONS_OFFSET))(this);
+		}
+
+		::System::Void ReRegisterConditions()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REREGISTERCONDITIONS_OFFSET))(this);
+		}
+
+		::System::String* GetTitle(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETTITLE_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::System::Void OnExit(::System::Boolean EF2021FE107AA24E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXIT_OFFSET))(this, EF2021FE107AA24E);
+		}
+
+		::System::Void set_StepGuid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_STEPGUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean TryGetLockData(::System::UInt32 BC386ED7C98E1A32, ::miHoYo::HYG::AI::NpcAffairLockData*& F139C8FEB1A5FF23)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::AI::NpcAffairLockData*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYGETLOCKDATA_OFFSET))(this, BC386ED7C98E1A32, F139C8FEB1A5FF23);
+		}
+
+		::System::Void UpdateCurLockDataOnEnter()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATECURLOCKDATAONENTER_OFFSET))(this);
+		}
+
+		static ::System::Void UpdateLockData(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::AI::NpcAffairLockData*>* B055B63068FEC0A7)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::AI::NpcAffairLockData*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATELOCKDATA_OFFSET))(B055B63068FEC0A7);
+		}
+
+		::System::Void OnExitFormStepChange()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITFORMSTEPCHANGE_OFFSET))(this);
+		}
+
+		::System::Void set_SelfPerformanceId(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_SELFPERFORMANCEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void TryStartAutoToStepTimer()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYSTARTAUTOTOSTEPTIMER_OFFSET))(this);
+		}
+
+		::System::Void RevertClientEffects()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REVERTCLIENTEFFECTS_OFFSET))(this);
+		}
+
+		::System::Void UnregisterConditions()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERCONDITIONS_OFFSET))(this);
+		}
+
+		::System::Void UpdateServerData(::Proto::AffairData* B72F5405BA5CDF15)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AffairData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATESERVERDATA_OFFSET))(this, B72F5405BA5CDF15);
+		}
+
+		::System::Void CheckConditionCount()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CHECKCONDITIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void RemoveNpcDailyEventSS()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REMOVENPCDAILYEVENTSS_OFFSET))(this);
+		}
+
+		::System::Void RegisterLockData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERLOCKDATA_OFFSET))(this);
+		}
+
+		::System::Void set_StepCfg(::miHoYo::HYG::AI::NpcAffairStepConfig* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairStepConfig*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_STEPCFG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void RegisterDirectPerformance()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_REGISTERDIRECTPERFORMANCE_OFFSET))(this);
+		}
+
+		::System::Void SetLastStep(::miHoYo::HYG::AI::NpcAffairStepClientData* EC91E0B436C8536E)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairStepClientData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SETLASTSTEP_OFFSET))(this, EC91E0B436C8536E);
+		}
+
+		::System::Action* get_OnTimeEndAct()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ONTIMEENDACT_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::AI::NpcAffairStepConfig* get_StepCfg()
+		{
+			return ((::miHoYo::HYG::AI::NpcAffairStepConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPCFG_OFFSET))(this);
+		}
+
+		::System::Void UpdateCurLockData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UPDATECURLOCKDATA_OFFSET))(this);
+		}
+
+		::System::UInt32 get_StepId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPID_OFFSET))(this);
+		}
+
+		::System::UInt32 GetPriority(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETPRIORITY_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::System::Void set_ServerData(::Proto::AffairData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AffairData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_SERVERDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnTimeEnd()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONTIMEEND_OFFSET))(this);
+		}
+
+		::System::String* GetEventDesc(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETEVENTDESC_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::Proto::AffairData* get_ServerData()
+		{
+			return ((::Proto::AffairData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_SERVERDATA_OFFSET))(this);
+		}
+
+		::System::Boolean SendStepReq(::System::UInt32 B9301E679A20E426, ::System::Action_1<::System::Int32>* BF13A1A710717AD3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SENDSTEPREQ_OFFSET))(this, B9301E679A20E426, BF13A1A710717AD3);
+		}
+
+		::System::String* GetDebugMsg()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GETDEBUGMSG_OFFSET))(this);
+		}
+
+		::System::Void OnExitRuntimeEditModeSuccessRefresh(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITRUNTIMEEDITMODESUCCESSREFRESH_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean OnConditionFinish(::miHoYo::HYG::AI::NpcAffairConditionConfig* AD53BEF8FB7257E5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairConditionConfig*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONCONDITIONFINISH_OFFSET))(this, AD53BEF8FB7257E5);
+		}
+
+		::System::Void set_NpcId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_NPCID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::DataSharing::ConfigVarContext* BuildEffectContext(::miHoYo::HYG::Entities::Entity B6760022F642D2F6)
+		{
+			return ((::miHoYo::HYG::DataSharing::ConfigVarContext*(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_BUILDEFFECTCONTEXT_OFFSET))(this, B6760022F642D2F6);
+		}
+
+		::System::String* get_DebugMsg()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_DEBUGMSG_OFFSET))(this);
+		}
+
+		::System::Void set_MainLockData(::miHoYo::HYG::AI::NpcAffairLockData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairLockData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_SET_MAINLOCKDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Func_2<::miHoYo::HYG::AI::NpcAffairConditionConfig*, ::System::Boolean>* get_OnConditionFinishCb()
+		{
+			return ((::System::Func_2<::miHoYo::HYG::AI::NpcAffairConditionConfig*, ::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ONCONDITIONFINISHCB_OFFSET))(this);
+		}
+
+		::System::Void OnLevelPrepare()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONLEVELPREPARE_OFFSET))(this);
+		}
+
+		::System::Void OnExitRuntimeEditModeSuccess(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONEXITRUNTIMEEDITMODESUCCESS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Void UnregisterDirectPerformance()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_UNREGISTERDIRECTPERFORMANCE_OFFSET))(this);
+		}
+
+		::Proto::AffairToStepData* FindServerToStep(::System::UInt32 B9301E679A20E426)
+		{
+			return ((::Proto::AffairToStepData*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_FINDSERVERTOSTEP_OFFSET))(this, B9301E679A20E426);
+		}
+
+		::System::UInt64 get_EndTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_ENDTIME_OFFSET))(this);
+		}
+
+		::System::Void TryExecuteNpcDailyEventSS()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_TRYEXECUTENPCDAILYEVENTSS_OFFSET))(this);
+		}
+
+		::System::Void CloseEndTime()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_CLOSEENDTIME_OFFSET))(this);
+		}
+
+		::System::Void OnEnter(::System::Boolean E556EA6E11EC6804, ::System::Boolean B0B393E6C37530B7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_ONENTER_OFFSET))(this, E556EA6E11EC6804, B0B393E6C37530B7);
+		}
+
+		::System::UInt32 get_StepGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_STEPGUID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_NpcId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::Void ForceFinishAffairGoalStepForTakePhoto()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_FORCEFINISHAFFAIRGOALSTEPFORTAKEPHOTO_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::AI::NpcAffairLockData* get_MainLockData()
+		{
+			return ((::miHoYo::HYG::AI::NpcAffairLockData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_NPCAFFAIRSTEPCLIENTDATA_GET_MAINLOCKDATA_OFFSET))(this);
+		}
+	};
+}

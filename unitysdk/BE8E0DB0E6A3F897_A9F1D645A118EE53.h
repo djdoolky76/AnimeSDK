@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BE8E0DB0E6A3F897_A40495D03CE9E191.h"
+#include "unitysdk/BE8E0DB0E6A3F897_B0048FD3B0FFCF4D.h"
+#include "unitysdk/System/ValueType.h"
+
+inline static constexpr unsigned int BE8E0DB0E6A3F897_A9F1D645A118EE53_TypeDefinitionIndex = 11541;
+
+struct alignas(4) BE8E0DB0E6A3F897_A9F1D645A118EE53
+{
+	::BE8E0DB0E6A3F897_A40495D03CE9E191 B64E4CFA4276BE40; // 0x10
+	::BE8E0DB0E6A3F897_B0048FD3B0FFCF4D A9205E5DE7E060AE; // 0x40
+};

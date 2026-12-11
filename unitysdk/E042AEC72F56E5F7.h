@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Tile/RingDistanceMode.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2Int.h"
+
+class A8EA0DAF70E906A5;
+
+#define E042AEC72F56E5F7_A9BA22FCFC463F3E_OFFSET UNITYSDK_OFFSET(0xD15AB70)
+#define E042AEC72F56E5F7__CTOR_OFFSET UNITYSDK_OFFSET(0xD15AB50)
+
+inline static constexpr unsigned int E042AEC72F56E5F7_TypeDefinitionIndex = 17448;
+
+class E042AEC72F56E5F7 : public ::System::Object
+{
+public:
+	::A8EA0DAF70E906A5* F87A4EE15E9281B2; // 0x10
+	::A8EA0DAF70E906A5* BAC3CEBEB42DA8BF; // 0x18
+	::miHoYo::HYG::Tile::RingDistanceMode BD0DAA7BF8E413AC; // 0x20
+	::System::Int32 EE219736689C73AE; // 0x24
+
+	::System::Void _ctor(::A8EA0DAF70E906A5* BAC3CEBEB42DA8BF, ::A8EA0DAF70E906A5* F87A4EE15E9281B2, ::System::Int32 EE219736689C73AE, ::miHoYo::HYG::Tile::RingDistanceMode BD0DAA7BF8E413AC)
+	{
+		return ((::System::Void(*)(::PVOID, ::A8EA0DAF70E906A5*, ::A8EA0DAF70E906A5*, ::System::Int32, ::miHoYo::HYG::Tile::RingDistanceMode))((::PBYTE)hIl2Cpp + E042AEC72F56E5F7__CTOR_OFFSET))(this, BAC3CEBEB42DA8BF, F87A4EE15E9281B2, EE219736689C73AE, BD0DAA7BF8E413AC);
+	}
+
+	::A8EA0DAF70E906A5* A9BA22FCFC463F3E(::miHoYo::HYG::Tile::TVector2Int F86370236E72A77F, ::miHoYo::HYG::Tile::TVector2Int E842646594B19535)
+	{
+		return ((::A8EA0DAF70E906A5*(*)(::PVOID, ::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + E042AEC72F56E5F7_A9BA22FCFC463F3E_OFFSET))(this, F86370236E72A77F, E842646594B19535);
+	}
+};

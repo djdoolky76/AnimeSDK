@@ -1,0 +1,90 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace UnityEngine { class GameObject; }
+namespace miHoYo::HYG { class DOActionClipConfigBase; }
+
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_ENTERHOLDCTRL_OFFSET UNITYSDK_OFFSET(0x873F460)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x873F690)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_EXITHOLDCTRL_OFFSET UNITYSDK_OFFSET(0x873F270)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_LINK_OFFSET UNITYSDK_OFFSET(0x873F390)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x873F870)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_UNLINK_OFFSET UNITYSDK_OFFSET(0x873F5E0)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP__CTOR_1_OFFSET UNITYSDK_OFFSET(0x873F780)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x873F5A0)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_EVALUATE_OFFSET UNITYSDK_OFFSET(0x873F790)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_LINK_OFFSET UNITYSDK_OFFSET(0x873F770)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x873F7A0)
+#define MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_UNLINK_OFFSET UNITYSDK_OFFSET(0x873F380)
+
+namespace miHoYo::HYG::DOAnimation
+{
+	inline static constexpr unsigned int DOHoldCtrlClip_TypeDefinitionIndex = 19167;
+
+	class DOHoldCtrlClip
+	{
+	public:
+		::UnityEngine::GameObject* _lookTarget; // 0x30
+		::System::Boolean _hasEntered; // 0x38
+
+		::System::Void _ctor(::miHoYo::HYG::DOActionClipConfigBase* F060E33C3417F783)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DOActionClipConfigBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP__CTOR_OFFSET))(this, F060E33C3417F783);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void ExitHoldCtrl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_EXITHOLDCTRL_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void Link()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_LINK_OFFSET))(this);
+		}
+
+		::System::Void Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_EVALUATE_OFFSET))(this);
+		}
+
+		::System::Void EnterHoldCtrl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_ENTERHOLDCTRL_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Link()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_LINK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_EVALUATE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOHOLDCTRLCLIP_ONRECYCLE_OFFSET))(this);
+		}
+	};
+}

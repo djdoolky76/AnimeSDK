@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { template <typename T> class Predicate_1; }
+namespace UnityEngine::Rendering { class VolumeComponent; }
+
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14CBDB70)
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14CBDB90)
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C__ONENABLE_B__3_0_OFFSET UNITYSDK_OFFSET(0x14CBDBA0)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int VolumeProfile___c_TypeDefinitionIndex = 54369;
+
+	class VolumeProfile___c : public ::System::Object
+	{
+	public:
+		static ::System::Predicate_1<::UnityEngine::Rendering::VolumeComponent*>** StaticGet___9__3_0()
+		{
+			return (::System::Predicate_1<::UnityEngine::Rendering::VolumeComponent*>**)Il2CppClass::FromTypeDefinitionIndex(VolumeProfile___c_TypeDefinitionIndex)->GetStaticField(0x286C8, 2);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(VolumeProfile___c_TypeDefinitionIndex)->GetStaticField(0x286D0, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_VOLUMEPROFILE___C__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_VOLUMEPROFILE___C__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean _OnEnable_b__3_0(::UnityEngine::Rendering::VolumeComponent* EFF1A49B2A0B062F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Rendering::VolumeComponent*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_VOLUMEPROFILE___C__ONENABLE_B__3_0_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+	};
+}

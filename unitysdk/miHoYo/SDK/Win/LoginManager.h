@@ -1,0 +1,792 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MiHoYo/SDK/Alert_AlertResult.h"
+#include "unitysdk/MiHoYo/SDK/DialogType.h"
+#include "unitysdk/MiHoYo/SDK/LOGIN_TYPE.h"
+#include "unitysdk/MiHoYo/SDK/LoginPattern.h"
+#include "unitysdk/MiHoYo/SDK/ReportType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MiHoYo/SDK/UniWebViewMessage.h"
+
+namespace MiHoYo::SDK { class AccountModel; }
+namespace MiHoYo::SDK { class JSONNode; }
+namespace MiHoYo::SDK { class NetworkResponseModel; }
+namespace MiHoYo::SDK { class NetworkResponseModelEx; }
+namespace MiHoYo::SDK { class Web; }
+namespace MiHoYo::SDK { template <typename T> class CallbackModel_1; }
+namespace MiHoYo::SDK::Base::ABTestPlatform::Const { class ABTestRequestParam; }
+namespace MiHoYo::SDK::Win { class ThirdpartyOAuthClient; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace UnityEngine { class Coroutine; }
+
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ACCOUNTPLATSTEAMLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD5590)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_CHECKANDAPPENDTHEMETOURL_OFFSET UNITYSDK_OFFSET(0x13DCDAA0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_CREATEFAILCALLBACK_OFFSET UNITYSDK_OFFSET(0x13DCE5B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_FACEBOOKWEB_ONPOPUPBROWSERCREATE_OFFSET UNITYSDK_OFFSET(0x13DD2BB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_FORGETPASSWORD_OFFSET UNITYSDK_OFFSET(0x13DD9070)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_GETACCOUNTPLATFORGETPASSWORDPAGEURL_OFFSET UNITYSDK_OFFSET(0x13DDC870)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_GETACCOUNTPLATREGISTERURL_OFFSET UNITYSDK_OFFSET(0x13DCD2A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_GETRENDERMETHODABMODEL_OFFSET UNITYSDK_OFFSET(0x13DCC190)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLISTCONFIRMVIEW_OFFSET UNITYSDK_OFFSET(0x13DD72A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLISTPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DD0900)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD39B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_HIDEPHONELOGIN_OFFSET UNITYSDK_OFFSET(0x13DD0420)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_HIDEQRLOGINDIALOG_OFFSET UNITYSDK_OFFSET(0x13DCEEF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ISSHOWGUEST_OFFSET UNITYSDK_OFFSET(0x13DD8D90)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_LOGINCLOSE_OFFSET UNITYSDK_OFFSET(0x13DDBF20)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_LOGIN_OFFSET UNITYSDK_OFFSET(0x13DD4630)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUTWITHCONFIRM_OFFSET UNITYSDK_OFFSET(0x13DD0240)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUTWITHOUTCONFIRM_OFFSET UNITYSDK_OFFSET(0x13DD2250)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUT_OFFSET UNITYSDK_OFFSET(0x13DCFE90)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_MAKETHEMEQUERYFILED_OFFSET UNITYSDK_OFFSET(0x13DD3D80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONAPPLEAUTHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x13DD9BE0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONBACKACCOUNTLIST_OFFSET UNITYSDK_OFFSET(0x13DD6B70)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONBINDTAPTAP_OFFSET UNITYSDK_OFFSET(0x13DDF810)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONCHECKACCOUNT_1_OFFSET UNITYSDK_OFFSET(0x13DCE690)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONCHECKACCOUNT_OFFSET UNITYSDK_OFFSET(0x13DDA410)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGETACCOUNTLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD55F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGETPHONELOGIN_OFFSET UNITYSDK_OFFSET(0x13DD9530)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGETQRCODE_OFFSET UNITYSDK_OFFSET(0x13DD3DF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGETUNIWEBVIEWMESSAGE_OFFSET UNITYSDK_OFFSET(0x13DCC6F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGETVERIFYCODE_OFFSET UNITYSDK_OFFSET(0x13DD9D20)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGOOGLEAUTHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x13DCEA70)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONGUESTLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD3C80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGINCLOSE_OFFSET UNITYSDK_OFFSET(0x13DD81E0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGINSUCCESS_OFFSET UNITYSDK_OFFSET(0x13DCBCD0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD7D80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGOUT_OFFSET UNITYSDK_OFFSET(0x13DD2640)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONPHONELOGIN_OFFSET UNITYSDK_OFFSET(0x13DD8890)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONQUERYQRCODE_OFFSET UNITYSDK_OFFSET(0x13DDCB60)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONREGISTERCOMPLETE_OFFSET UNITYSDK_OFFSET(0x13DD6C30)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONSTEAMLOGIN_OFFSET UNITYSDK_OFFSET(0x13DCDD40)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_ONTAPTAPLOGIN_OFFSET UNITYSDK_OFFSET(0x13DDB690)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_PARSEACCOUNTLOGININFO_OFFSET UNITYSDK_OFFSET(0x13DD5A60)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_QRLOGINBACK_OFFSET UNITYSDK_OFFSET(0x13DCEEB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REFRESHACCOUNTINFO_OFFSET UNITYSDK_OFFSET(0x13DDF280)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REGISTERACCOUNT_OFFSET UNITYSDK_OFFSET(0x13DCD700)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYAPPLE_OFFSET UNITYSDK_OFFSET(0x13DD7A10)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYAUTHTICKET_OFFSET UNITYSDK_OFFSET(0x13DD98B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYFACEBOOK_OFFSET UNITYSDK_OFFSET(0x13DCCEE0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYGOOGLE_OFFSET UNITYSDK_OFFSET(0x13DCEBB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTAPTAP_OFFSET UNITYSDK_OFFSET(0x13DD73B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTOKEN_OFFSET UNITYSDK_OFFSET(0x13DD0A00)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTWITTER_OFFSET UNITYSDK_OFFSET(0x13DCD0C0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTQRCODEFORLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD83C0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTQUERYQRCODE_OFFSET UNITYSDK_OFFSET(0x13DD42E0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTVERIFYMESSAGE_OFFSET UNITYSDK_OFFSET(0x13DD19F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTWEBVIEWRENDERMETHODABTESTCONFIG_OFFSET UNITYSDK_OFFSET(0x13DDE840)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SETAGEGATEFAILCALLBACK_OFFSET UNITYSDK_OFFSET(0x13DD6A80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SETUPQRCODECOROUTINE_OFFSET UNITYSDK_OFFSET(0x13DDE590)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTCONFIRMPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DDEFF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTCONFIRM_OFFSET UNITYSDK_OFFSET(0x13DDF8B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DD2FB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTVIEW_OFFSET UNITYSDK_OFFSET(0x13DD2BF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLOGINPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DD5FB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLOGINVIEW_OFFSET UNITYSDK_OFFSET(0x13DCF450)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWGUESTDIALOG_OFFSET UNITYSDK_OFFSET(0x13DCD610)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINSTATEINVALID_OFFSET UNITYSDK_OFFSET(0x13D6ADA0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINSUCCESS_OFFSET UNITYSDK_OFFSET(0x13DD8AD0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINVIEW_OFFSET UNITYSDK_OFFSET(0x13DD18D0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWNETWORKERROR_OFFSET UNITYSDK_OFFSET(0x13DCC070)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWPHONEMESSAGEPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DD1AF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWPHONEMESSAGEVIEW_OFFSET UNITYSDK_OFFSET(0x13DCF050)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOADING_OFFSET UNITYSDK_OFFSET(0x13DCED90)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOGINPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13DD6D80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOGINVIEW_OFFSET UNITYSDK_OFFSET(0x13DD78A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODEOVERDUE_OFFSET UNITYSDK_OFFSET(0x13DD8C40)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODE_OFFSET UNITYSDK_OFFSET(0x13DD4150)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWSCANSUCCESS_OFFSET UNITYSDK_OFFSET(0x13DDC110)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SHOWTAPTAPLOGINVIEW_OFFSET UNITYSDK_OFFSET(0x13DD1520)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_STEAMLOGIN_OFFSET UNITYSDK_OFFSET(0x13DD7760)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_STOPQRCODECOROUTINE_OFFSET UNITYSDK_OFFSET(0x13DD7F80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_SWITCHROLE_OFFSET UNITYSDK_OFFSET(0x13DDBF30)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_THIRDPARTYLOGINFAIL_OFFSET UNITYSDK_OFFSET(0x13DD4560)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_THIRDPARTYPARSEACCOUNTINFO_OFFSET UNITYSDK_OFFSET(0x13DD0F20)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_TRUNCATETHIRDPARTYNAME_OFFSET UNITYSDK_OFFSET(0x13DD86A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER_UPDATEGETCAPTCHAELEMENTTEXT_OFFSET UNITYSDK_OFFSET(0x13DD9490)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13DD16B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x13DD1720)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__ONGUESTLOGIN_B__95_0_OFFSET UNITYSDK_OFFSET(0x13DCBA00)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__ONQUERYQRCODE_B__50_0_OFFSET UNITYSDK_OFFSET(0x13DD8D60)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_0_OFFSET UNITYSDK_OFFSET(0x13DDF6D0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_1_OFFSET UNITYSDK_OFFSET(0x13DD5F20)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_2_OFFSET UNITYSDK_OFFSET(0x13DD0570)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_0_OFFSET UNITYSDK_OFFSET(0x13DD8A50)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_1_OFFSET UNITYSDK_OFFSET(0x13DDE720)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_2_OFFSET UNITYSDK_OFFSET(0x13DD1750)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_5_OFFSET UNITYSDK_OFFSET(0x13DDBD00)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_6_OFFSET UNITYSDK_OFFSET(0x13DD8070)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_0_OFFSET UNITYSDK_OFFSET(0x13DDB680)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_10_OFFSET UNITYSDK_OFFSET(0x13DDF9D0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_13_OFFSET UNITYSDK_OFFSET(0x13DD8470)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_14_OFFSET UNITYSDK_OFFSET(0x13DDC100)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_15_OFFSET UNITYSDK_OFFSET(0x13DD3990)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_1_OFFSET UNITYSDK_OFFSET(0x13DD9060)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_2_OFFSET UNITYSDK_OFFSET(0x13DD8710)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_3_OFFSET UNITYSDK_OFFSET(0x13DCBEF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_4_OFFSET UNITYSDK_OFFSET(0x13DD8480)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_5_OFFSET UNITYSDK_OFFSET(0x13DDEC90)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_6_OFFSET UNITYSDK_OFFSET(0x13DDFA00)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_7_OFFSET UNITYSDK_OFFSET(0x13DDF9F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_8_OFFSET UNITYSDK_OFFSET(0x13DDA3F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_9_OFFSET UNITYSDK_OFFSET(0x13DDBF00)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWGUESTDIALOG_B__94_0_OFFSET UNITYSDK_OFFSET(0x13DD73A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_0_OFFSET UNITYSDK_OFFSET(0x13DD9BC0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_1_OFFSET UNITYSDK_OFFSET(0x13DDBEE0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_2_OFFSET UNITYSDK_OFFSET(0x13DD3770)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_3_OFFSET UNITYSDK_OFFSET(0x13DDA1F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_6_OFFSET UNITYSDK_OFFSET(0x13DCD580)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_7_OFFSET UNITYSDK_OFFSET(0x13DD8AB0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_8_OFFSET UNITYSDK_OFFSET(0x13DD1480)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_9_OFFSET UNITYSDK_OFFSET(0x13DDC230)
+#define MIHOYO_SDK_WIN_LOGINMANAGER__STEAMLOGIN_B__55_0_OFFSET UNITYSDK_OFFSET(0x13DD4380)
+
+namespace MiHoYo::SDK::Win
+{
+	inline static constexpr unsigned int LoginManager_TypeDefinitionIndex = 43790;
+
+	class LoginManager : public ::System::Object
+	{
+	public:
+		static ::MiHoYo::SDK::Win::LoginManager** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::Win::LoginManager**)Il2CppClass::FromTypeDefinitionIndex(LoginManager_TypeDefinitionIndex)->GetStaticField(0x23B10, 2);
+		}
+		// static const ::System::String* THIRD_PARTY_GOOGLE; // 0x0
+		// static const ::System::String* THIRD_PARTY_FACEBOOK; // 0x0
+		// static const ::System::String* THIRD_PARTY_APPLE; // 0x0
+		// static const ::System::String* THIRD_PARTY_TWITTER; // 0x0
+		// static const ::System::String* THIRD_PARTY_DISCORD; // 0x0
+		// static const ::System::String* LOGIN_EMAIL; // 0x0
+		// static const ::System::String* LOGIN_USERNAME; // 0x0
+		// static const ::System::String* SCAN_BIZ; // 0x0
+		// static const ::System::String* THEME_PARAM; // 0x0
+		::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>* loginCallback; // 0x10
+		::System::String* phoneAction; // 0x18
+		::System::String* accessToken; // 0x20
+		::MiHoYo::SDK::AccountModel* userData; // 0x28
+		::MiHoYo::SDK::Web* twitterWeb; // 0x30
+		::UnityEngine::Coroutine* queryQRCodeCoroutine; // 0x38
+		::System::Action_1<::System::String*>* m_callbackPluginUIGetCaptcha; // 0x40
+		::System::String* ticket; // 0x48
+		::MiHoYo::SDK::Web* facebookWeb; // 0x50
+		::MiHoYo::SDK::Win::ThirdpartyOAuthClient* thirdpartyOAuthClient; // 0x58
+		::System::Boolean isLoginRequest; // 0x60
+		::System::Boolean m_bIsAgreeAccountLoginProtocol; // 0x61
+		::System::Boolean m_bIsAgreePhoneLoginProtocol; // 0x62
+		::System::Byte _padding0[0x1];
+		::MiHoYo::SDK::ReportType loginMethod; // 0x64
+		::System::Int32 tokenType; // 0x68
+		::System::Boolean qrCodeScanFlag; // 0x6C
+		::System::Boolean isQRCodeLogin; // 0x6D
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _OnGuestLogin_b__95_0(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__ONGUESTLOGIN_B__95_0_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_3()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_3_OFFSET))(this);
+		}
+
+		::System::Void ShowNetworkError()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWNETWORKERROR_OFFSET))(this);
+		}
+
+		::MiHoYo::SDK::Base::ABTestPlatform::Const::ABTestRequestParam* GetRenderMethodAbModel()
+		{
+			return ((::MiHoYo::SDK::Base::ABTestPlatform::Const::ABTestRequestParam*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_GETRENDERMETHODABMODEL_OFFSET))(this);
+		}
+
+		::System::Void OnGetUniWebViewMessage(::MiHoYo::SDK::Web* BEAB263367AE2082, ::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGETUNIWEBVIEWMESSAGE_OFFSET))(this, BEAB263367AE2082, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::String* GetAccountPlatRegisterUrl()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_GETACCOUNTPLATREGISTERURL_OFFSET))(this);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_6(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_6_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void RegisterAccount(::System::Action_2<::System::String*, ::System::Boolean>* ABDDB514E8922A32)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_2<::System::String*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REGISTERACCOUNT_OFFSET))(this, ABDDB514E8922A32);
+		}
+
+		::System::Void OnSteamLogin(::System::String* EE796DED5AB247FA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONSTEAMLOGIN_OFFSET))(this, EE796DED5AB247FA);
+		}
+
+		::System::Void OnGoogleAuthComplete(::System::String* B147425216D93239, ::System::String* A744E0C5DA056F44)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGOOGLEAUTHCOMPLETE_OFFSET))(this, B147425216D93239, A744E0C5DA056F44);
+		}
+
+		::System::Void ShowQRCodeLoading()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOADING_OFFSET))(this);
+		}
+
+		::System::Void QRLoginBack(::MiHoYo::SDK::DialogType F001312809ED3B48)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::DialogType))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_QRLOGINBACK_OFFSET))(this, F001312809ED3B48);
+		}
+
+		::System::Void Logout(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUT_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void HidePhoneLogin()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_HIDEPHONELOGIN_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountListPluginUI_b__65_2(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_2_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void ThirdpartyParseAccountInfo(::MiHoYo::SDK::ReportType FD9E1EC66B633857, ::MiHoYo::SDK::LOGIN_TYPE A335DCA7BB5BA5C4, ::System::String* A4C19CAA06F8B520, ::MiHoYo::SDK::NetworkResponseModelEx* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::ReportType, ::MiHoYo::SDK::LOGIN_TYPE, ::System::String*, ::MiHoYo::SDK::NetworkResponseModelEx*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_THIRDPARTYPARSEACCOUNTINFO_OFFSET))(this, FD9E1EC66B633857, A335DCA7BB5BA5C4, A4C19CAA06F8B520, A936280392CF0003);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_8(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_8_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountListView_b__67_2(::MiHoYo::SDK::AccountModel* B31C0E1B0C48181F)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_2_OFFSET))(this, B31C0E1B0C48181F);
+		}
+
+		::System::Void RequestVerifyMessage(::System::String* FE0ED1CE8E953BA3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTVERIFYMESSAGE_OFFSET))(this, FE0ED1CE8E953BA3);
+		}
+
+		::System::Void ShowPhoneMessageView(::MiHoYo::SDK::AccountModel* A73E239376206370)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWPHONEMESSAGEVIEW_OFFSET))(this, A73E239376206370);
+		}
+
+		::System::Void LogoutWithoutConfirm(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUTWITHOUTCONFIRM_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void FacebookWeb_OnPopupBrowserCreate(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::Web* F7D1410C9C580D29)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::Web*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_FACEBOOKWEB_ONPOPUPBROWSERCREATE_OFFSET))(this, BAB21A90D9E70EC9, F7D1410C9C580D29);
+		}
+
+		::System::Void ShowAccountListView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTVIEW_OFFSET))(this);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_2(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_2_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_15()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_15_OFFSET))(this);
+		}
+
+		::System::Void OnGuestLogin()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGUESTLOGIN_OFFSET))(this);
+		}
+
+		::System::String* MakeThemeQueryFiled()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_MAKETHEMEQUERYFILED_OFFSET))(this);
+		}
+
+		::System::Void OnGetQRCode(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGETQRCODE_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void _SteamLogin_b__55_0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__STEAMLOGIN_B__55_0_OFFSET))(this);
+		}
+
+		::System::Void ThirdpartyLoginFail(::MiHoYo::SDK::ReportType F001312809ED3B48, ::MiHoYo::SDK::NetworkResponseModelEx* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::ReportType, ::MiHoYo::SDK::NetworkResponseModelEx*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_THIRDPARTYLOGINFAIL_OFFSET))(this, F001312809ED3B48, A936280392CF0003);
+		}
+
+		::System::Void AccountPlatSteamLogin(::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ACCOUNTPLATSTEAMLOGIN_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void OnGetAccountLogin(::MiHoYo::SDK::NetworkResponseModelEx* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModelEx*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGETACCOUNTLOGIN_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void _ShowAccountListPluginUI_b__65_1(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_1_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void RequestLoginByFacebook(::System::String* A4C19CAA06F8B520, ::System::String* B2A22CE0C36A1926)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYFACEBOOK_OFFSET))(this, A4C19CAA06F8B520, B2A22CE0C36A1926);
+		}
+
+		::System::Void OnBackAccountList()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONBACKACCOUNTLIST_OFFSET))(this);
+		}
+
+		::System::Void ShowGuestDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWGUESTDIALOG_OFFSET))(this);
+		}
+
+		::System::Void OnRegisterComplete(::System::String* F6F009BF715090B3, ::System::String* AE4DB40A1A88B7F9, ::System::Action_2<::System::String*, ::System::Boolean>* ABDDB514E8922A32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* EFF93E91C1DEFC11)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Action_2<::System::String*, ::System::Boolean>*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONREGISTERCOMPLETE_OFFSET))(this, F6F009BF715090B3, AE4DB40A1A88B7F9, ABDDB514E8922A32, EFF93E91C1DEFC11);
+		}
+
+		::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>* CreateFailCallback(::System::String* E4F2DCCA5EBA2BCF)
+		{
+			return ((::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_CREATEFAILCALLBACK_OFFSET))(this, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void SetAgeGateFailCallback(::System::Action* ABDDB514E8922A32)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SETAGEGATEFAILCALLBACK_OFFSET))(this, ABDDB514E8922A32);
+		}
+
+		::System::Boolean ShowQRCodeLoginPluginUI(::MiHoYo::SDK::DialogType F001312809ED3B48)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MiHoYo::SDK::DialogType))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOGINPLUGINUI_OFFSET))(this, F001312809ED3B48);
+		}
+
+		::System::Void ShowLoginView(::MiHoYo::SDK::DialogType FB7E5EC2F636AFE1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::DialogType))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINVIEW_OFFSET))(this, FB7E5EC2F636AFE1);
+		}
+
+		::System::Void ShowLoginStateInvalid(::System::String* E4F2DCCA5EBA2BCF, ::MiHoYo::SDK::ReportType F001312809ED3B48, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::MiHoYo::SDK::ReportType, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINSTATEINVALID_OFFSET))(this, E4F2DCCA5EBA2BCF, F001312809ED3B48, B3D271288425E9AB);
+		}
+
+		::System::Void HideAccountListConfirmView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLISTCONFIRMVIEW_OFFSET))(this);
+		}
+
+		::System::Void HideAccountListPluginUI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLISTPLUGINUI_OFFSET))(this);
+		}
+
+		::System::Void _ShowGuestDialog_b__94_0(::MiHoYo::SDK::Alert_AlertResult EA4F97DD668BF1E6)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Alert_AlertResult))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWGUESTDIALOG_B__94_0_OFFSET))(this, EA4F97DD668BF1E6);
+		}
+
+		::System::Void RequestLoginByTapTap(::System::String* B783AD875512642D, ::System::String* E4FCCF40942BEC50, ::System::String* B2A22CE0C36A1926, ::System::Boolean F490A9DC7CA1BE95, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*, ::System::Boolean, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTAPTAP_OFFSET))(this, B783AD875512642D, E4FCCF40942BEC50, B2A22CE0C36A1926, F490A9DC7CA1BE95, B3D271288425E9AB);
+		}
+
+		::System::Void Login(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_LOGIN_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void ParseAccountLoginInfo(::MiHoYo::SDK::NetworkResponseModelEx* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModelEx*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_PARSEACCOUNTLOGININFO_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void OnLogin(::System::String* B31C0E1B0C48181F, ::System::String* F954D1D97EE2940D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGIN_OFFSET))(this, B31C0E1B0C48181F, F954D1D97EE2940D);
+		}
+
+		::System::Void StopQrCodeCoroutine()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_STOPQRCODECOROUTINE_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountListView_b__67_6()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_6_OFFSET))(this);
+		}
+
+		::System::Void OnLoginClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGINCLOSE_OFFSET))(this);
+		}
+
+		::System::Void ShowQRCodeLoginView(::MiHoYo::SDK::DialogType F001312809ED3B48)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::DialogType))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODELOGINVIEW_OFFSET))(this, F001312809ED3B48);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_13()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_13_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_4()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_4_OFFSET))(this);
+		}
+
+		::System::String* TruncateThirdPartyName(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_TRUNCATETHIRDPARTYNAME_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_2()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_2_OFFSET))(this);
+		}
+
+		::System::Void RequestQueryQRCode()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTQUERYQRCODE_OFFSET))(this);
+		}
+
+		::System::Void OnPhoneLogin(::System::String* F8D7FB4B0F2568F0, ::System::String* A315CCB7B9A70099)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONPHONELOGIN_OFFSET))(this, F8D7FB4B0F2568F0, A315CCB7B9A70099);
+		}
+
+		::System::Void _ShowAccountListView_b__67_0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_0_OFFSET))(this);
+		}
+
+		::System::Void SteamLogin(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_STEAMLOGIN_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_7(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_7_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Boolean ShowAccountLoginPluginUI(::MiHoYo::SDK::AccountModel* A73E239376206370, ::System::Boolean B6ADE424E24CCF83)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MiHoYo::SDK::AccountModel*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLOGINPLUGINUI_OFFSET))(this, A73E239376206370, B6ADE424E24CCF83);
+		}
+
+		::System::Void ShowLoginSuccess()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWLOGINSUCCESS_OFFSET))(this);
+		}
+
+		::System::Void ShowQRCodeOverdue()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODEOVERDUE_OFFSET))(this);
+		}
+
+		::System::Void _OnQueryQRCode_b__50_0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__ONQUERYQRCODE_B__50_0_OFFSET))(this);
+		}
+
+		::System::Boolean IsShowGuest()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ISSHOWGUEST_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_1_OFFSET))(this);
+		}
+
+		::System::Void UpdateGetCaptchaElementText()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_UPDATEGETCAPTCHAELEMENTTEXT_OFFSET))(this);
+		}
+
+		::System::Void ShowTapTapLoginView(::MiHoYo::SDK::DialogType FB7E5EC2F636AFE1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::DialogType))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWTAPTAPLOGINVIEW_OFFSET))(this, FB7E5EC2F636AFE1);
+		}
+
+		::System::Void OnGetPhoneLogin(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGETPHONELOGIN_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void HideQRLoginDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_HIDEQRLOGINDIALOG_OFFSET))(this);
+		}
+
+		::System::Void RequestLoginByAuthTicket(::System::String* F6F009BF715090B3, ::System::String* AE47EA8643FCBFF1, ::System::String* A335DCA7BB5BA5C4, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>* B3D271288425E9AB, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* EFF93E91C1DEFC11)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYAUTHTICKET_OFFSET))(this, F6F009BF715090B3, AE47EA8643FCBFF1, A335DCA7BB5BA5C4, B3D271288425E9AB, EFF93E91C1DEFC11);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_0(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_0_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void LogoutWithConfirm(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_LOGOUTWITHCONFIRM_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void HideAccountLogin()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_HIDEACCOUNTLOGIN_OFFSET))(this);
+		}
+
+		::System::Void OnAppleAuthComplete(::System::String* B147425216D93239, ::System::String* A744E0C5DA056F44)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONAPPLEAUTHCOMPLETE_OFFSET))(this, B147425216D93239, A744E0C5DA056F44);
+		}
+
+		::System::Void OnGetVerifyCode(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONGETVERIFYCODE_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_3(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_3_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_8()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_8_OFFSET))(this);
+		}
+
+		::System::Void ShowQRCode(::System::String* A7C0A102D44C2048)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWQRCODE_OFFSET))(this, A7C0A102D44C2048);
+		}
+
+		::System::Void ShowAccountLoginView(::MiHoYo::SDK::AccountModel* A73E239376206370)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLOGINVIEW_OFFSET))(this, A73E239376206370);
+		}
+
+		::System::Boolean ShowAccountListPluginUI()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTPLUGINUI_OFFSET))(this);
+		}
+
+		::System::Void OnCheckAccount(::MiHoYo::SDK::JSONNode* A73E239376206370, ::MiHoYo::SDK::LoginPattern F6142D0129E5F19C, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::LoginPattern, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONCHECKACCOUNT_OFFSET))(this, A73E239376206370, F6142D0129E5F19C, A49D34EC4D431153);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_0_OFFSET))(this);
+		}
+
+		::System::Void OnTapTapLogin(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONTAPTAPLOGIN_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void _ShowAccountListView_b__67_5(::MiHoYo::SDK::AccountModel* B31C0E1B0C48181F)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_5_OFFSET))(this, B31C0E1B0C48181F);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_1(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_1_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void RequestLoginByApple(::System::String* A744E0C5DA056F44, ::System::String* B2A22CE0C36A1926)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYAPPLE_OFFSET))(this, A744E0C5DA056F44, B2A22CE0C36A1926);
+		}
+
+		::System::Void RequestLoginByToken(::MiHoYo::SDK::AccountModel* B31C0E1B0C48181F)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTOKEN_OFFSET))(this, B31C0E1B0C48181F);
+		}
+
+		::System::String* CheckAndAppendThemeToUrl(::System::String* A7C0A102D44C2048)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_CHECKANDAPPENDTHEMETOURL_OFFSET))(this, A7C0A102D44C2048);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_9()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_9_OFFSET))(this);
+		}
+
+		::System::Boolean ShowPhoneMessagePluginUI(::MiHoYo::SDK::AccountModel* A73E239376206370)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWPHONEMESSAGEPLUGINUI_OFFSET))(this, A73E239376206370);
+		}
+
+		::System::Void OnCheckAccount_1(::MiHoYo::SDK::JSONNode* AB86B43DFE29D347, ::MiHoYo::SDK::LoginPattern F6142D0129E5F19C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::LoginPattern))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONCHECKACCOUNT_1_OFFSET))(this, AB86B43DFE29D347, F6142D0129E5F19C);
+		}
+
+		::System::Void LoginClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_LOGINCLOSE_OFFSET))(this);
+		}
+
+		::System::Void OnLogout(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGOUT_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_14()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_14_OFFSET))(this);
+		}
+
+		::System::Void ShowScanSuccess()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWSCANSUCCESS_OFFSET))(this);
+		}
+
+		::System::Void _ShowPhoneMessagePluginUI_b__33_9(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWPHONEMESSAGEPLUGINUI_B__33_9_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void ForgetPassword(::System::Action_1<::System::String*>* ABDDB514E8922A32)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_FORGETPASSWORD_OFFSET))(this, ABDDB514E8922A32);
+		}
+
+		::System::Void OnQueryQRCode(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONQUERYQRCODE_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void OnLoginSuccess(::System::Int32 A315CCB7B9A70099, ::System::String* E4F2DCCA5EBA2BCF, ::MiHoYo::SDK::AccountModel* B31C0E1B0C48181F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONLOGINSUCCESS_OFFSET))(this, A315CCB7B9A70099, E4F2DCCA5EBA2BCF, B31C0E1B0C48181F);
+		}
+
+		::System::Void _ShowAccountListView_b__67_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTVIEW_B__67_1_OFFSET))(this);
+		}
+
+		::System::Void SetupQrCodeCoroutine()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SETUPQRCODECOROUTINE_OFFSET))(this);
+		}
+
+		::System::Void SwitchRole(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SWITCHROLE_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void RequestLoginByTwitter(::System::String* A4C19CAA06F8B520, ::System::String* B2A22CE0C36A1926)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYTWITTER_OFFSET))(this, A4C19CAA06F8B520, B2A22CE0C36A1926);
+		}
+
+		::System::Void RequestWebViewRenderMethodAbTestConfig()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTWEBVIEWRENDERMETHODABTESTCONFIG_OFFSET))(this);
+		}
+
+		::System::String* GetAccountPlatForgetPasswordPageUrl()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_GETACCOUNTPLATFORGETPASSWORDPAGEURL_OFFSET))(this);
+		}
+
+		::System::Void RequestLoginByGoogle(::System::String* A744E0C5DA056F44, ::System::String* B2A22CE0C36A1926)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTLOGINBYGOOGLE_OFFSET))(this, A744E0C5DA056F44, B2A22CE0C36A1926);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_5()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_5_OFFSET))(this);
+		}
+
+		::System::Boolean ShowAccountListConfirmPluginUI(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTCONFIRMPLUGINUI_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void RefreshAccountInfo(::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REFRESHACCOUNTINFO_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountListPluginUI_b__65_0(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLISTPLUGINUI_B__65_0_OFFSET))(this, B1E4C0E19A6E5555, B3D271288425E9AB);
+		}
+
+		::System::Void OnBindTapTap(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003, ::MiHoYo::SDK::AccountModel* B31C0E1B0C48181F)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_ONBINDTAPTAP_OFFSET))(this, A936280392CF0003, B31C0E1B0C48181F);
+		}
+
+		::System::Void ShowAccountListConfirm(::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::System::String*>*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_SHOWACCOUNTLISTCONFIRM_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_10()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_10_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_7()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_7_OFFSET))(this);
+		}
+
+		::System::Void RequestQRCodeForLogin()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER_REQUESTQRCODEFORLOGIN_OFFSET))(this);
+		}
+
+		::System::Void _ShowAccountLoginView_b__63_6()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER__SHOWACCOUNTLOGINVIEW_B__63_6_OFFSET))(this);
+		}
+	};
+}

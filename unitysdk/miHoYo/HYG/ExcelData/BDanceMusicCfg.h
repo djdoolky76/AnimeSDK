@@ -1,0 +1,333 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_ENDMUSIC_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CC110)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_ENDMUSIC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CC010)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CB4C0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMEMUSIC_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CB5D0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMEMUSIC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CBE90)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMETIMEJSON_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CB740)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMETIMEJSON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CAE40)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x71CC710)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x71CC8E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETSUBKEY_OFFSET UNITYSDK_OFFSET(0x71C9F20)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_ENDMUSIC_OFFSET UNITYSDK_OFFSET(0x71CC0D0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMEBPM_OFFSET UNITYSDK_OFFSET(0x71CAF00)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMEMUSIC_OFFSET UNITYSDK_OFFSET(0x71CCA30)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMETIMEJSON_OFFSET UNITYSDK_OFFSET(0x71CB590)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMETIME_OFFSET UNITYSDK_OFFSET(0x71CB0E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x71CA690)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_LEVELDESC_OFFSET UNITYSDK_OFFSET(0x71CA120)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x71CA070)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_NAME_OFFSET UNITYSDK_OFFSET(0x71CA9A0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICEBPM_OFFSET UNITYSDK_OFFSET(0x71CACE0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICEMUSIC_OFFSET UNITYSDK_OFFSET(0x71CAE00)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICETIMEJSON_OFFSET UNITYSDK_OFFSET(0x71CAC90)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICETIME_OFFSET UNITYSDK_OFFSET(0x71CAA60)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PREVIEWMUSIC_OFFSET UNITYSDK_OFFSET(0x71CC7E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TEXTID_LEVELDESC_OFFSET UNITYSDK_OFFSET(0x71CA1E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TEXTID_NAME_OFFSET UNITYSDK_OFFSET(0x71CA860)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_THEME_OFFSET UNITYSDK_OFFSET(0x71CB700)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TOTALPOINTS_OFFSET UNITYSDK_OFFSET(0x71CB420)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TOTALSCORE_OFFSET UNITYSDK_OFFSET(0x71CC670)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x71CA110)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x71CACD0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x71CAD80)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x71CAFA0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x71CC240)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x71CB180)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x71CB870)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x71CABC0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICEMUSIC_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CB2F0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICEMUSIC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CAB00)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICETIMEJSON_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CAFB0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICETIMEJSON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CC820)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PREVIEWMUSIC_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CB9E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PREVIEWMUSIC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CC5B0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_THEME_EQUALS_OFFSET UNITYSDK_OFFSET(0x71CA730)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_THEME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71CBF50)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x71CA500)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___INIT_OFFSET UNITYSDK_OFFSET(0x71CA8E0)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x71CBB10)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___LOWER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x71CC310)
+#define MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___UPPER_BOUND_BY_KEY_OFFSET UNITYSDK_OFFSET(0x71CA260)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BDanceMusicCfg_TypeDefinitionIndex = 36402;
+
+	struct alignas(4) BDanceMusicCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 GetSubKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETSUBKEY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::String* get_leveldesc()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_LEVELDESC_OFFSET))(this);
+		}
+
+		static ::System::Int32 __upper_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___UPPER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+
+		::System::Boolean theme_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_THEME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::EEF2130EE90ED77F get_textid_name()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TEXTID_NAME_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::String* get_name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_NAME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_practicetime()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICETIME_OFFSET))(this);
+		}
+
+		::System::Boolean practicemusic_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICEMUSIC_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BDanceMusicCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BDanceMusicCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BDanceMusicCfg, ::miHoYo::HYG::ExcelData::BDanceMusicCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_practicetimejson()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICETIMEJSON_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_practicebpm()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICEBPM_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BDanceMusicCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BDanceMusicCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::String* get_practicemusic()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PRACTICEMUSIC_OFFSET))(this);
+		}
+
+		::System::Boolean gametimejson_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMETIMEJSON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_gamebpm()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMEBPM_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean practicetimejson_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICETIMEJSON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_gametime()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMETIME_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BDanceMusicCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BDanceMusicCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BDanceMusicCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BDanceMusicCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean practicemusic_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICEMUSIC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_totalpoints()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TOTALPOINTS_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::String* get_gametimejson()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMETIMEJSON_OFFSET))(this);
+		}
+
+		::System::Boolean gamemusic_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMEMUSIC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_level()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_LEVEL_OFFSET))(this);
+		}
+
+		::System::String* get_theme()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_THEME_OFFSET))(this);
+		}
+
+		::System::Boolean gametimejson_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMETIMEJSON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BDanceMusicCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BDanceMusicCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BDanceMusicCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BDanceMusicCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean previewmusic_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PREVIEWMUSIC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BDanceMusicCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::System::UInt32 B87F71C1D8C0A03E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BDanceMusicCfg(*)(::System::Int32, ::System::UInt32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, B87F71C1D8C0A03E, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean gamemusic_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GAMEMUSIC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean theme_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_THEME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean endmusic_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_ENDMUSIC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_endmusic()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_ENDMUSIC_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_leveldesc()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TEXTID_LEVELDESC_OFFSET))(this);
+		}
+
+		::System::Boolean endmusic_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_ENDMUSIC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BDanceMusicCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BDanceMusicCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BDanceMusicCfg, ::miHoYo::HYG::ExcelData::BDanceMusicCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		static ::System::Int32 __lower_bound_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::System::Int32(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG___LOWER_BOUND_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+
+		::System::Boolean previewmusic_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PREVIEWMUSIC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_totalscore()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_TOTALSCORE_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::String* get_previewmusic()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_PREVIEWMUSIC_OFFSET))(this);
+		}
+
+		::System::Boolean practicetimejson_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_PRACTICETIMEJSON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_gamemusic()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BDANCEMUSICCFG_GET_GAMEMUSIC_OFFSET))(this);
+		}
+	};
+}

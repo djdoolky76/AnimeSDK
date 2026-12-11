@@ -1,0 +1,296 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_DESC_EQUALS_OFFSET UNITYSDK_OFFSET(0x7184C00)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_DESC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7185860)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x7185430)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7184F80)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x7185D10)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_COBUILDBOXCONFIGID_OFFSET UNITYSDK_OFFSET(0x7185050)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_COBUILDBOXTIEPOINT_OFFSET UNITYSDK_OFFSET(0x7184410)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_CONSTRUCTIONBOARDCONFIGID_OFFSET UNITYSDK_OFFSET(0x71852F0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DAILYRANDOMGIFTFURNITURECANDIDATENUM_OFFSET UNITYSDK_OFFSET(0x7184370)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DAILYRANDOMGIFTFURNITURENUM_OFFSET UNITYSDK_OFFSET(0x71861E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DESC_OFFSET UNITYSDK_OFFSET(0x71857E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ENTITYCONFIGID_OFFSET UNITYSDK_OFFSET(0x7184D30)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_GLOBALID_OFFSET UNITYSDK_OFFSET(0x7185670)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ICON_OFFSET UNITYSDK_OFFSET(0x7184F00)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x7184140)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_INNERPREFABPATH_OFFSET UNITYSDK_OFFSET(0x7184F40)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ISCHECKIN_OFFSET UNITYSDK_OFFSET(0x7185E60)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NAME_OFFSET UNITYSDK_OFFSET(0x7186280)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEWHOUSEBOUQUETCONFIGID_OFFSET UNITYSDK_OFFSET(0x7185390)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEWHOUSEBOUQUETTIEPOINT_OFFSET UNITYSDK_OFFSET(0x71855D0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEXTLEVELUPGRADEDAYS_OFFSET UNITYSDK_OFFSET(0x7185920)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEXTOUTTERPIC_OFFSET UNITYSDK_OFFSET(0x7185820)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x7185A80)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x7184550)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_UPGRADEINDEX_OFFSET UNITYSDK_OFFSET(0x71844B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x71857D0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x71852E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x7184B70)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x7184BF0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_ICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x7185BE0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_ICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7185B20)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_INNERPREFABPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x71851B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_INNERPREFABPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71850F0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NAME_EQUALS_OFFSET UNITYSDK_OFFSET(0x7184A40)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NAME_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x71859C0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NEXTOUTTERPIC_EQUALS_OFFSET UNITYSDK_OFFSET(0x7184DD0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NEXTOUTTERPIC_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x7185710)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7185F00)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x7185500)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x7186070)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x71842A0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x71848B0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___INIT_OFFSET UNITYSDK_OFFSET(0x71841E0)
+#define MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x71845F0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BNpcHouseCfg_TypeDefinitionIndex = 36227;
+
+	struct alignas(4) BNpcHouseCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BNpcHouseCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcHouseCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcHouseCfg, ::miHoYo::HYG::ExcelData::BNpcHouseCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_dailyrandomgiftfurniturecandidatenum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DAILYRANDOMGIFTFURNITURECANDIDATENUM_OFFSET))(this);
+		}
+
+		::System::UInt32 get_cobuildboxtiepoint()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_COBUILDBOXTIEPOINT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_upgradeindex()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_UPGRADEINDEX_OFFSET))(this);
+		}
+
+		::System::UInt32 get_sceneid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_SCENEID_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BNpcHouseCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcHouseCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean name_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NAME_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean desc_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_DESC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_entityconfigid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ENTITYCONFIGID_OFFSET))(this);
+		}
+
+		::System::Boolean nextoutterpic_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NEXTOUTTERPIC_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_icon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ICON_OFFSET))(this);
+		}
+
+		::System::String* get_innerprefabpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_INNERPREFABPATH_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_cobuildboxconfigid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_COBUILDBOXCONFIGID_OFFSET))(this);
+		}
+
+		::System::Boolean innerprefabpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_INNERPREFABPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BNpcHouseCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BNpcHouseCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean innerprefabpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_INNERPREFABPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_constructionboardconfigid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_CONSTRUCTIONBOARDCONFIGID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_newhousebouquetconfigid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEWHOUSEBOUQUETCONFIGID_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BNpcHouseCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BNpcHouseCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcHouseCfg, ::miHoYo::HYG::ExcelData::BNpcHouseCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_newhousebouquettiepoint()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEWHOUSEBOUQUETTIEPOINT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_globalid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_GLOBALID_OFFSET))(this);
+		}
+
+		::System::Boolean nextoutterpic_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NEXTOUTTERPIC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::String* get_desc()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DESC_OFFSET))(this);
+		}
+
+		::System::String* get_nextoutterpic()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEXTOUTTERPIC_OFFSET))(this);
+		}
+
+		::System::Boolean desc_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_DESC_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_nextlevelupgradedays()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NEXTLEVELUPGRADEDAYS_OFFSET))(this);
+		}
+
+		::System::Boolean name_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_NAME_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_npcid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::Boolean icon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_ICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean icon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_ICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ischeckin()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_ISCHECKIN_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BNpcHouseCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcHouseCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcHouseCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcHouseCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BNpcHouseCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcHouseCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BNpcHouseCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BNpcHouseCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_dailyrandomgiftfurniturenum()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_DAILYRANDOMGIFTFURNITURENUM_OFFSET))(this);
+		}
+
+		::System::String* get_name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BNPCHOUSECFG_GET_NAME_OFFSET))(this);
+		}
+	};
+}

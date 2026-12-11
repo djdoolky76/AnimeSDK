@@ -1,0 +1,88 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_ACCESSKEYID_OFFSET UNITYSDK_OFFSET(0xD650DC0)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_EXPIRATION_OFFSET UNITYSDK_OFFSET(0xD650DA0)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_SECRETACCESSKEY_OFFSET UNITYSDK_OFFSET(0xD650DD0)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_SESSIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD650DF0)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_VERSION_OFFSET UNITYSDK_OFFSET(0xD650D80)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_ACCESSKEYID_OFFSET UNITYSDK_OFFSET(0xD650E00)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_EXPIRATION_OFFSET UNITYSDK_OFFSET(0xD650E20)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_SECRETACCESSKEY_OFFSET UNITYSDK_OFFSET(0xD650E10)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_SESSIONTOKEN_OFFSET UNITYSDK_OFFSET(0xD650DE0)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_VERSION_OFFSET UNITYSDK_OFFSET(0xD650D90)
+#define AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1__CTOR_OFFSET UNITYSDK_OFFSET(0xD650DB0)
+
+namespace Amazon::Runtime::Internal
+{
+	inline static constexpr unsigned int ProcessCredentialVersion1_TypeDefinitionIndex = 41557;
+
+	class ProcessCredentialVersion1 : public ::System::Object
+	{
+	public:
+		::System::String* _AccessKeyId_k__BackingField; // 0x10
+		::System::String* _SessionToken_k__BackingField; // 0x18
+		::System::String* _SecretAccessKey_k__BackingField; // 0x20
+		::System::DateTime _Expiration_k__BackingField; // 0x28
+		::System::Int32 _Version_k__BackingField; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 get_Version()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_VERSION_OFFSET))(this);
+		}
+
+		::System::Void set_Version(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_VERSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_Expiration()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_EXPIRATION_OFFSET))(this);
+		}
+
+		::System::String* get_AccessKeyId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_ACCESSKEYID_OFFSET))(this);
+		}
+
+		::System::String* get_SecretAccessKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_SECRETACCESSKEY_OFFSET))(this);
+		}
+
+		::System::Void set_SessionToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_SESSIONTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_SessionToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_GET_SESSIONTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_AccessKeyId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_ACCESSKEYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SecretAccessKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_SECRETACCESSKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Expiration(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_PROCESSCREDENTIALVERSION1_SET_EXPIRATION_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

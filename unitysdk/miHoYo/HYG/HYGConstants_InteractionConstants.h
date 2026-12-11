@@ -1,0 +1,93 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_DISSCOREMULTI_OFFSET UNITYSDK_OFFSET(0x7296070)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_FURNITUREREPORTSTATEBATCH_OFFSET UNITYSDK_OFFSET(0x72960D0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_PLACEMAXANGLE_OFFSET UNITYSDK_OFFSET(0x7296090)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_SITDOWNDEFAULTDIS_OFFSET UNITYSDK_OFFSET(0x72960B0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_USENEWREQUEST_OFFSET UNITYSDK_OFFSET(0x7296050)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x72960F0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_DISSCOREMULTI_OFFSET UNITYSDK_OFFSET(0x7296080)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_FURNITUREREPORTSTATEBATCH_OFFSET UNITYSDK_OFFSET(0x72960E0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_PLACEMAXANGLE_OFFSET UNITYSDK_OFFSET(0x72960A0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_SITDOWNDEFAULTDIS_OFFSET UNITYSDK_OFFSET(0x72960C0)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_USENEWREQUEST_OFFSET UNITYSDK_OFFSET(0x7296060)
+#define MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x7295410)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int HYGConstants_InteractionConstants_TypeDefinitionIndex = 36842;
+
+	class HYGConstants_InteractionConstants : public ::System::Object
+	{
+	public:
+		::System::Single _DisScoreMulti_k__BackingField; // 0x10
+		::System::Boolean _UseNewRequest_k__BackingField; // 0x14
+		::System::Boolean _FurnitureReportStateBatch_k__BackingField; // 0x15
+		::System::Byte _padding0[0x2];
+		::System::Single _PlaceMaxAngle_k__BackingField; // 0x18
+		::System::Single _SitDownDefaultDis_k__BackingField; // 0x1C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_UseNewRequest()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_USENEWREQUEST_OFFSET))(this);
+		}
+
+		::System::Void set_UseNewRequest(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_USENEWREQUEST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_DisScoreMulti()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_DISSCOREMULTI_OFFSET))(this);
+		}
+
+		::System::Void set_DisScoreMulti(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_DISSCOREMULTI_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_PlaceMaxAngle()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_PLACEMAXANGLE_OFFSET))(this);
+		}
+
+		::System::Void set_PlaceMaxAngle(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_PLACEMAXANGLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_SitDownDefaultDis()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_SITDOWNDEFAULTDIS_OFFSET))(this);
+		}
+
+		::System::Void set_SitDownDefaultDis(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_SITDOWNDEFAULTDIS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_FurnitureReportStateBatch()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_GET_FURNITUREREPORTSTATEBATCH_OFFSET))(this);
+		}
+
+		::System::Void set_FurnitureReportStateBatch(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_SET_FURNITUREREPORTSTATEBATCH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCONSTANTS_INTERACTIONCONSTANTS_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+	};
+}

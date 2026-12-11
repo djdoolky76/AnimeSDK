@@ -1,0 +1,87 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/KiteState.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ALLOWFLYKITE_OFFSET UNITYSDK_OFFSET(0x9A2CB10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ENDFLY_1_OFFSET UNITYSDK_OFFSET(0x9A2CF90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ENDFLY_OFFSET UNITYSDK_OFFSET(0x9A2CEC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYFAILED_1_OFFSET UNITYSDK_OFFSET(0x9A2D1C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYFAILED_OFFSET UNITYSDK_OFFSET(0x9A2D0F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYKITE_1_OFFSET UNITYSDK_OFFSET(0x9A2C6D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYKITE_OFFSET UNITYSDK_OFFSET(0x9A2C600)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_GETGLOBALWINDDIR_OFFSET UNITYSDK_OFFSET(0x9A2CC10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_GETKITESTATE_OFFSET UNITYSDK_OFFSET(0x9A2CD80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_RAISEKITE_1_OFFSET UNITYSDK_OFFSET(0x9A2CA30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_RAISEKITE_OFFSET UNITYSDK_OFFSET(0x9A2C860)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_SETKITESTATE_OFFSET UNITYSDK_OFFSET(0x9A2CCB0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Kite_TypeDefinitionIndex = 22222;
+
+	class GameplayUtilities_Kite : public ::System::Object
+	{
+	public:
+		static ::System::Void FlyKite(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYKITE_OFFSET))(FFD02C3754DD2B09);
+		}
+
+		static ::System::Void FlyKite_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYKITE_1_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void RaiseKite(::System::UInt64 FFD02C3754DD2B09, ::System::Single E73BCB5740857E1A)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_RAISEKITE_OFFSET))(FFD02C3754DD2B09, E73BCB5740857E1A);
+		}
+
+		static ::System::Void RaiseKite_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Single E73BCB5740857E1A)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_RAISEKITE_1_OFFSET))(EE32B1CCBFAD5A5B, E73BCB5740857E1A);
+		}
+
+		static ::System::Boolean AllowFlyKite()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ALLOWFLYKITE_OFFSET))();
+		}
+
+		static ::System::Single GetGlobalWindDir()
+		{
+			return ((::System::Single(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_GETGLOBALWINDDIR_OFFSET))();
+		}
+
+		static ::System::Void SetKiteState(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::KiteState E4A1E691C4AF0F81)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::KiteState))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_SETKITESTATE_OFFSET))(EE32B1CCBFAD5A5B, E4A1E691C4AF0F81);
+		}
+
+		static ::System::Void GetKiteState(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32& E4A1E691C4AF0F81)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_GETKITESTATE_OFFSET))(EE32B1CCBFAD5A5B, E4A1E691C4AF0F81);
+		}
+
+		static ::System::Void EndFly(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ENDFLY_OFFSET))(FFD02C3754DD2B09);
+		}
+
+		static ::System::Void EndFly_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_ENDFLY_1_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void FlyFailed(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYFAILED_OFFSET))(FFD02C3754DD2B09);
+		}
+
+		static ::System::Void FlyFailed_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_KITE_FLYFAILED_1_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+	};
+}

@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_GET_FIXEDTOSTRING_OFFSET UNITYSDK_OFFSET(0x9EA0670)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x9EA0660)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9EA0580)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID__CTOR_OFFSET UNITYSDK_OFFSET(0x9EA0690)
+#define MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9EA06A0)
+
+namespace miHoYo::HYG::DataSharing
+{
+	inline static constexpr unsigned int ConfigVarFixedWSwitchGroupGuid_TypeDefinitionIndex = 23250;
+
+	class ConfigVarFixedWSwitchGroupGuid
+	{
+	public:
+		::System::UInt32 _groupGuid; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID__CTOR_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::UInt32 get_Value()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_GET_VALUE_OFFSET))(this);
+		}
+
+		::System::String* get_FixedToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID_GET_FIXEDTOSTRING_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DATASHARING_CONFIGVARFIXEDWSWITCHGROUPGUID___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

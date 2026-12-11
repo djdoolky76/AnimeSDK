@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/A4EAEB09F0E8A7EC.h"
+
+#define B84C953500235EF1_BB07B4CAE06BD5DE_OFFSET UNITYSDK_OFFSET(0xAFA2000)
+#define B84C953500235EF1_F4151546E71CE08E_OFFSET UNITYSDK_OFFSET(0xAFA1A20)
+
+inline static constexpr unsigned int B84C953500235EF1_TypeDefinitionIndex = 5700;
+
+class B84C953500235EF1 : public ::System::Object
+{
+public:
+	// static const ::System::Single EA4870C4AC89B0E8; // 0x0
+	// static const ::System::Single B4F2540636C3DF9F; // 0x0
+
+	static ::System::Boolean F4151546E71CE08E(::A4EAEB09F0E8A7EC& A8BA3DF72DCA74F3, ::Il2CppArray<::A4EAEB09F0E8A7EC>* FDE5616BEB5416EE, ::System::Int32 A587427740762A2F, ::System::Single B6A85E9BC3A9EC25, ::System::Single E601E52DF82CDF44, ::System::Single EF58862681C9B2C5, ::System::Single AD5FA3667DC34D65, ::System::Boolean BEC57836B4E76248)
+	{
+		return ((::System::Boolean(*)(::A4EAEB09F0E8A7EC&, ::Il2CppArray<::A4EAEB09F0E8A7EC>*, ::System::Int32, ::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + B84C953500235EF1_F4151546E71CE08E_OFFSET))(A8BA3DF72DCA74F3, FDE5616BEB5416EE, A587427740762A2F, B6A85E9BC3A9EC25, E601E52DF82CDF44, EF58862681C9B2C5, AD5FA3667DC34D65, BEC57836B4E76248);
+	}
+
+	static ::System::Boolean BB07B4CAE06BD5DE(::A4EAEB09F0E8A7EC& BE0B2D81074A31AD)
+	{
+		return ((::System::Boolean(*)(::A4EAEB09F0E8A7EC&))((::PBYTE)hIl2Cpp + B84C953500235EF1_BB07B4CAE06BD5DE_OFFSET))(BE0B2D81074A31AD);
+	}
+};

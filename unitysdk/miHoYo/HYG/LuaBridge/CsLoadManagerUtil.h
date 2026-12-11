@@ -1,0 +1,312 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/AB6187DF04364891.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector2Int.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/DataWrapper/EntityDataWrapper.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2.h"
+#include "unitysdk/miHoYo/HYG/Tile/TVector2Int.h"
+#include "unitysdk/miHoYo/HYG/LoadValueData.h"
+
+class B2B4FB3D2CA579FD;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
+namespace System::Collections::Generic { template <typename T> class ICollection_1; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+namespace UnityEngine { class Transform; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ADDLOAD_OFFSET UNITYSDK_OFFSET(0xBA62C90)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKBATCHPLACEMENTVALID_OFFSET UNITYSDK_OFFSET(0xBA61CF0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_1_OFFSET UNITYSDK_OFFSET(0xBA62360)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_2_OFFSET UNITYSDK_OFFSET(0xBA625A0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_OFFSET UNITYSDK_OFFSET(0xBA61680)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CLEARALL_OFFSET UNITYSDK_OFFSET(0xBA62280)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CLEARBLOCKVISUALIZERPOOL_OFFSET UNITYSDK_OFFSET(0xBA61230)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ENTITYCELLTOLOADBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA61120)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_1_OFFSET UNITYSDK_OFFSET(0xBA62720)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_2_OFFSET UNITYSDK_OFFSET(0xBA62BA0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_3_OFFSET UNITYSDK_OFFSET(0xBA63340)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA61440)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETENTITYLOADVALUEMAP_OFFSET UNITYSDK_OFFSET(0xBA62A60)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETENTITYLOADVALUE_OFFSET UNITYSDK_OFFSET(0xBA62DE0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUEBYBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA62190)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_1_OFFSET UNITYSDK_OFFSET(0xBA624B0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_2_OFFSET UNITYSDK_OFFSET(0xBA63030)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_3_OFFSET UNITYSDK_OFFSET(0xBA63680)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_OFFSET UNITYSDK_OFFSET(0xBA62080)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADCOLOR_OFFSET UNITYSDK_OFFSET(0xBA62830)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUEBYBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA62F40)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_1_OFFSET UNITYSDK_OFFSET(0xBA61B10)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_2_OFFSET UNITYSDK_OFFSET(0xBA61C00)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_3_OFFSET UNITYSDK_OFFSET(0xBA62960)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_OFFSET UNITYSDK_OFFSET(0xBA618C0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_BLOCKSPLITSIZE_OFFSET UNITYSDK_OFFSET(0xBA62A50)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_EMPTYLOADCOLOR_OFFSET UNITYSDK_OFFSET(0xBA635B0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_FULLLOADCOLOR_OFFSET UNITYSDK_OFFSET(0xBA635F0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_INVALIDBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA61310)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_LOADVALUELIMIT_OFFSET UNITYSDK_OFFSET(0xBA63430)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_LOADVALUEMAP_OFFSET UNITYSDK_OFFSET(0xBA61E40)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_SHOWINGCENTERBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA62EF0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_SHOWINGLOADBLOCKS_OFFSET UNITYSDK_OFFSET(0xBA610D0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_VISUALIZERSROOT_OFFSET UNITYSDK_OFFSET(0xBA63630)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_HIDEALLBLOCKS_OFFSET UNITYSDK_OFFSET(0xBA61E90)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_INITFROMGAMESCENEPREPARATION_OFFSET UNITYSDK_OFFSET(0xBA63120)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xBA63470)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_LOADBLOCKINDEXTOENTITYCELL_OFFSET UNITYSDK_OFFSET(0xBA61800)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_LOADBLOCKINDEXTOTILEINDEX_OFFSET UNITYSDK_OFFSET(0xBA63200)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_REFRESHBLOCKVISUALIZER_OFFSET UNITYSDK_OFFSET(0xBA61340)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_REMOVELOAD_OFFSET UNITYSDK_OFFSET(0xBA61530)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_EMPTYLOADCOLOR_OFFSET UNITYSDK_OFFSET(0xBA617C0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_FULLLOADCOLOR_OFFSET UNITYSDK_OFFSET(0xBA61E00)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_INVALIDBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA62930)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_TILEINDEXTOLOADBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0xBA619D0)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_TILEPOSITIONTOLOADBLOCKPOSITION_OFFSET UNITYSDK_OFFSET(0xBA61F70)
+#define MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xBA63770)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsLoadManagerUtil_TypeDefinitionIndex = 9735;
+
+	class CsLoadManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Collections::Generic::IReadOnlyDictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B2B4FB3D2CA579FD*>* get_ShowingLoadBlocks()
+		{
+			return ((::System::Collections::Generic::IReadOnlyDictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::B2B4FB3D2CA579FD*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_SHOWINGLOADBLOCKS_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int EntityCellToLoadBlockIndex(::UnityEngine::Vector2Int B080566BB70D9E6E)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ENTITYCELLTOLOADBLOCKINDEX_OFFSET))(B080566BB70D9E6E);
+		}
+
+		static ::System::Void ClearBlockVisualizerPool()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CLEARBLOCKVISUALIZERPOOL_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int get_InvalidBlockIndex()
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_INVALIDBLOCKINDEX_OFFSET))();
+		}
+
+		static ::System::Void RefreshBlockVisualizer(::UnityEngine::Vector2 B080566BB70D9E6E, ::System::Boolean B48561A939EC3D81)
+		{
+			return ((::System::Void(*)(::UnityEngine::Vector2, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_REFRESHBLOCKVISUALIZER_OFFSET))(B080566BB70D9E6E, B48561A939EC3D81);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int GetBlockIndex(::UnityEngine::Vector2 A1B7FB4337C73E07)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Void RemoveLoad(::AB6187DF04364891 AB86B43DFE29D347, ::System::Single F8F66153C3DD5A32, ::System::Boolean B5EBDFE9F3086446)
+		{
+			return ((::System::Void(*)(::AB6187DF04364891, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_REMOVELOAD_OFFSET))(AB86B43DFE29D347, F8F66153C3DD5A32, B5EBDFE9F3086446);
+		}
+
+		static ::System::Boolean CheckPlacementValid(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper F6F32CF7A4B970B5)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_OFFSET))(F6F32CF7A4B970B5);
+		}
+
+		static ::System::Void set_EmptyLoadColor(::UnityEngine::Color E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_EMPTYLOADCOLOR_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::UnityEngine::Vector2Int LoadBlockIndexToEntityCell(::miHoYo::HYG::Tile::TVector2Int F38CEBF9E63719B8)
+		{
+			return ((::UnityEngine::Vector2Int(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_LOADBLOCKINDEXTOENTITYCELL_OFFSET))(F38CEBF9E63719B8);
+		}
+
+		static ::System::Single GetLoadValue(::UnityEngine::Vector3 A1B6624EDD6BB55A)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_OFFSET))(A1B6624EDD6BB55A);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int TileIndexToLoadBlockIndex(::miHoYo::HYG::Tile::TVector2Int B63470F42D29D652)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_TILEINDEXTOLOADBLOCKINDEX_OFFSET))(B63470F42D29D652);
+		}
+
+		static ::System::Single GetLoadValue_1(::UnityEngine::Vector2Int A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_1_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Single GetLoadValue_2(::UnityEngine::Vector2 A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_2_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Boolean CheckBatchPlacementValid(::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper>* E473E13463EAB478, ::System::Collections::Generic::IList_1<::System::Boolean>* ACD52047D083C828)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::IReadOnlyList_1<::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper>*, ::System::Collections::Generic::IList_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKBATCHPLACEMENTVALID_OFFSET))(E473E13463EAB478, ACD52047D083C828);
+		}
+
+		static ::System::Void set_FullLoadColor(::UnityEngine::Color E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_FULLLOADCOLOR_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::LoadValueData>* get_LoadValueMap()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::miHoYo::HYG::LoadValueData>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_LOADVALUEMAP_OFFSET))();
+		}
+
+		static ::System::Void HideAllBlocks()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_HIDEALLBLOCKS_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2 TilePositionToLoadBlockPosition(::miHoYo::HYG::Tile::TVector2 B0F17FE101E6BC07)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2(*)(::miHoYo::HYG::Tile::TVector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_TILEPOSITIONTOLOADBLOCKPOSITION_OFFSET))(B0F17FE101E6BC07);
+		}
+
+		static ::System::Single GetFinalLoadValue(::UnityEngine::Vector3 A1B6624EDD6BB55A)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_OFFSET))(A1B6624EDD6BB55A);
+		}
+
+		static ::System::Single GetFinalLoadValueByBlockIndex(::miHoYo::HYG::Tile::TVector2Int F38CEBF9E63719B8)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUEBYBLOCKINDEX_OFFSET))(F38CEBF9E63719B8);
+		}
+
+		static ::System::Void ClearAll()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CLEARALL_OFFSET))();
+		}
+
+		static ::System::Boolean CheckPlacementValid_1(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper F6F32CF7A4B970B5, ::System::Collections::Generic::ICollection_1<::UnityEngine::Vector2Int>* A68E05EFB6A15498)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper, ::System::Collections::Generic::ICollection_1<::UnityEngine::Vector2Int>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_1_OFFSET))(F6F32CF7A4B970B5, A68E05EFB6A15498);
+		}
+
+		static ::System::Single GetFinalLoadValue_1(::miHoYo::HYG::Tile::TVector2Int A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_1_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Boolean CheckPlacementValid_2(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper F6F32CF7A4B970B5, ::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper E62C1B34D842FE46)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper, ::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_CHECKPLACEMENTVALID_2_OFFSET))(F6F32CF7A4B970B5, E62C1B34D842FE46);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int GetBlockIndex_1(::UnityEngine::Vector3 A1B6624EDD6BB55A)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_1_OFFSET))(A1B6624EDD6BB55A);
+		}
+
+		static ::UnityEngine::Color GetLoadColor(::miHoYo::HYG::Tile::TVector2Int B38FB496EDA2C9D7)
+		{
+			return ((::UnityEngine::Color(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADCOLOR_OFFSET))(B38FB496EDA2C9D7);
+		}
+
+		static ::System::Void set_InvalidBlockIndex(::miHoYo::HYG::Tile::TVector2Int E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_SET_INVALIDBLOCKINDEX_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Single GetLoadValue_3(::miHoYo::HYG::Tile::TVector2Int A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUE_3_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::UInt32 get_BlockSplitSize()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_BLOCKSPLITSIZE_OFFSET))();
+		}
+
+		static ::System::Void GetEntityLoadValueMap(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper F6F32CF7A4B970B5, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::System::Single>* AE1744973140DC68)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::DataWrapper::EntityDataWrapper, ::System::Collections::Generic::Dictionary_2<::miHoYo::HYG::Tile::TVector2Int, ::System::Single>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETENTITYLOADVALUEMAP_OFFSET))(F6F32CF7A4B970B5, AE1744973140DC68);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int GetBlockIndex_2(::miHoYo::HYG::Tile::TVector2Int A1B7FB4337C73E07)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_2_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Void AddLoad(::AB6187DF04364891 AB86B43DFE29D347, ::System::Single F8F66153C3DD5A32, ::System::Boolean B5EBDFE9F3086446)
+		{
+			return ((::System::Void(*)(::AB6187DF04364891, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ADDLOAD_OFFSET))(AB86B43DFE29D347, F8F66153C3DD5A32, B5EBDFE9F3086446);
+		}
+
+		static ::System::Single GetEntityLoadValue(::System::UInt64 FFD02C3754DD2B09, ::System::UInt32 A798D77589A1327C, ::System::UInt32 E6278FC1851FE25D)
+		{
+			return ((::System::Single(*)(::System::UInt64, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETENTITYLOADVALUE_OFFSET))(FFD02C3754DD2B09, A798D77589A1327C, E6278FC1851FE25D);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int get_ShowingCenterBlockIndex()
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_SHOWINGCENTERBLOCKINDEX_OFFSET))();
+		}
+
+		static ::System::Single GetLoadValueByBlockIndex(::miHoYo::HYG::Tile::TVector2Int F38CEBF9E63719B8)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETLOADVALUEBYBLOCKINDEX_OFFSET))(F38CEBF9E63719B8);
+		}
+
+		static ::System::Single GetFinalLoadValue_2(::UnityEngine::Vector2Int A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_2_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Void InitFromGameScenePreparation()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_INITFROMGAMESCENEPREPARATION_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int LoadBlockIndexToTileIndex(::miHoYo::HYG::Tile::TVector2Int F38CEBF9E63719B8)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::miHoYo::HYG::Tile::TVector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_LOADBLOCKINDEXTOTILEINDEX_OFFSET))(F38CEBF9E63719B8);
+		}
+
+		static ::miHoYo::HYG::Tile::TVector2Int GetBlockIndex_3(::UnityEngine::Vector2Int A1B7FB4337C73E07)
+		{
+			return ((::miHoYo::HYG::Tile::TVector2Int(*)(::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETBLOCKINDEX_3_OFFSET))(A1B7FB4337C73E07);
+		}
+
+		static ::System::Int32 get_LoadValueLimit()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_LOADVALUELIMIT_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::UnityEngine::Color get_EmptyLoadColor()
+		{
+			return ((::UnityEngine::Color(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_EMPTYLOADCOLOR_OFFSET))();
+		}
+
+		static ::UnityEngine::Color get_FullLoadColor()
+		{
+			return ((::UnityEngine::Color(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_FULLLOADCOLOR_OFFSET))();
+		}
+
+		static ::UnityEngine::Transform* get_VisualizersRoot()
+		{
+			return ((::UnityEngine::Transform*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GET_VISUALIZERSROOT_OFFSET))();
+		}
+
+		static ::System::Single GetFinalLoadValue_3(::UnityEngine::Vector2 A1B7FB4337C73E07)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLOADMANAGERUTIL_GETFINALLOADVALUE_3_OFFSET))(A1B7FB4337C73E07);
+		}
+	};
+}

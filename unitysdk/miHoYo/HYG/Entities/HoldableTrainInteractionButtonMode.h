@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/TrainInteractionButtonMode.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class F08FF315EBD6E62D;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::Entities { class TrainGameCfg; }
+namespace miHoYo::HYG::Entities { class TrainInteractionButtonRuleEntry; }
+
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_CHECK_OFFSET UNITYSDK_OFFSET(0xC84C9B0)
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_DO_OFFSET UNITYSDK_OFFSET(0xC84CD10)
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xC84D0F0)
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE__CTOR_OFFSET UNITYSDK_OFFSET(0xC84D200)
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE___IFIXBASEPROXY_DO_OFFSET UNITYSDK_OFFSET(0xC84D1F0)
+#define MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xC84D290)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int HoldableTrainInteractionButtonMode_TypeDefinitionIndex = 14532;
+
+	class HoldableTrainInteractionButtonMode : public ::miHoYo::HYG::Entities::TrainInteractionButtonMode
+	{
+	public:
+		::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::TrainInteractionButtonRuleEntry*>* rules; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Check(::F08FF315EBD6E62D*& F0F6F3F0541E783C, ::miHoYo::HYG::Entities::TrainGameCfg*& A9FF222B598023D1, ::System::UInt64& AFF9B9251FE12265, ::System::UInt32 EB5BF9D1C0114CF6, ::System::UInt64& E436AE464A35D3CF, ::System::UInt32 BEC4D033466A8B23, ::System::UInt64& A4BB8A870CDE862F, ::System::Boolean B2C4E7D018C1036D)
+		{
+			return ((::System::Void(*)(::PVOID, ::F08FF315EBD6E62D*&, ::miHoYo::HYG::Entities::TrainGameCfg*&, ::System::UInt64&, ::System::UInt32, ::System::UInt64&, ::System::UInt32, ::System::UInt64&, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_CHECK_OFFSET))(this, F0F6F3F0541E783C, A9FF222B598023D1, AFF9B9251FE12265, EB5BF9D1C0114CF6, E436AE464A35D3CF, BEC4D033466A8B23, A4BB8A870CDE862F, B2C4E7D018C1036D);
+		}
+
+		::System::Void Do(::F08FF315EBD6E62D*& F0F6F3F0541E783C, ::miHoYo::HYG::Entities::TrainGameCfg*& A9FF222B598023D1, ::System::UInt64& AFF9B9251FE12265, ::System::UInt32& EB5BF9D1C0114CF6, ::System::UInt64& A4BB8A870CDE862F, ::System::Boolean& B2C4E7D018C1036D)
+		{
+			return ((::System::Void(*)(::PVOID, ::F08FF315EBD6E62D*&, ::miHoYo::HYG::Entities::TrainGameCfg*&, ::System::UInt64&, ::System::UInt32&, ::System::UInt64&, ::System::Boolean&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_DO_OFFSET))(this, F0F6F3F0541E783C, A9FF222B598023D1, AFF9B9251FE12265, EB5BF9D1C0114CF6, A4BB8A870CDE862F, B2C4E7D018C1036D);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void __iFixBaseProxy_Do(::F08FF315EBD6E62D*& BB578268137759BE, ::miHoYo::HYG::Entities::TrainGameCfg*& E69A57FE9294A46A, ::System::UInt64& F2529F2A3B190D25, ::System::UInt32& AB3BFA0B2253C364, ::System::UInt64& FEAE490A0226FEFD, ::System::Boolean& EDEA1BF655691072)
+		{
+			return ((::System::Void(*)(::PVOID, ::F08FF315EBD6E62D*&, ::miHoYo::HYG::Entities::TrainGameCfg*&, ::System::UInt64&, ::System::UInt32&, ::System::UInt64&, ::System::Boolean&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE___IFIXBASEPROXY_DO_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25, AB3BFA0B2253C364, FEAE490A0226FEFD, EDEA1BF655691072);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_HOLDABLETRAININTERACTIONBUTTONMODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+	};
+}

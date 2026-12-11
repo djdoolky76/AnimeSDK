@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace miHoYo::HYG::Entities { class EntityInterfaceComponent; }
+
+#define BA0B74E2F1F3B68E_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0xCB12090)
+#define BA0B74E2F1F3B68E_A9C7219136D17D22_OFFSET UNITYSDK_OFFSET(0xCB12200)
+#define BA0B74E2F1F3B68E_B6D2684ADD1E9994_OFFSET UNITYSDK_OFFSET(0xCB12060)
+#define BA0B74E2F1F3B68E_BAEA7504BA9E4F9B_OFFSET UNITYSDK_OFFSET(0xCB12080)
+#define BA0B74E2F1F3B68E_F9ACA1827C373AC2_OFFSET UNITYSDK_OFFSET(0xCB12070)
+#define BA0B74E2F1F3B68E__CTOR_OFFSET UNITYSDK_OFFSET(0xCB12050)
+
+inline static constexpr unsigned int BA0B74E2F1F3B68E_TypeDefinitionIndex = 15397;
+
+struct alignas(4) BA0B74E2F1F3B68E
+{
+	::System::UInt32 A4707B43E0B1EAEB; // 0x10
+	::System::Int32 F3CF55BEF90CFF0E; // 0x14
+
+	::System::Void _ctor(::System::UInt32 E435C00CCFADDA43)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E__CTOR_OFFSET))(this, E435C00CCFADDA43);
+	}
+
+	::System::Void B6D2684ADD1E9994(::System::Int32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E_B6D2684ADD1E9994_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void F9ACA1827C373AC2(::System::UInt32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E_F9ACA1827C373AC2_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Int32 BAEA7504BA9E4F9B()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E_BAEA7504BA9E4F9B_OFFSET))(this);
+	}
+
+	::System::Boolean A7534EF53CEEEB06(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E_A7534EF53CEEEB06_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::UInt32 A9C7219136D17D22()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + BA0B74E2F1F3B68E_A9C7219136D17D22_OFFSET))(this);
+	}
+};

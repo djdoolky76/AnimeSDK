@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A369991666AFE701.h"
+
+namespace System { class String; }
+namespace miHoYo::HYG::Download { class DownloadRevisionInfo; }
+
+#define FEF3DCEFD4C41369_A510FE8D15EC7CE0_OFFSET UNITYSDK_OFFSET(0xC8B71E0)
+#define FEF3DCEFD4C41369_AEE748B916B0B0FD_OFFSET UNITYSDK_OFFSET(0xC8B7620)
+#define FEF3DCEFD4C41369_B579EB070AC0B277_OFFSET UNITYSDK_OFFSET(0xC8B78B0)
+#define FEF3DCEFD4C41369_BBC41E90814A73DC_OFFSET UNITYSDK_OFFSET(0xC8B7780)
+#define FEF3DCEFD4C41369_E251F0609F0E4B50_OFFSET UNITYSDK_OFFSET(0xC8B7320)
+#define FEF3DCEFD4C41369_EB4BEE942EB683D3_OFFSET UNITYSDK_OFFSET(0xC8B7770)
+#define FEF3DCEFD4C41369_EC4B22FB13EEF1A2_OFFSET UNITYSDK_OFFSET(0xC8B6F80)
+#define FEF3DCEFD4C41369_EC80B6A592A1C7F4_OFFSET UNITYSDK_OFFSET(0xC8B74D0)
+#define FEF3DCEFD4C41369_F404BD3E0494ED37_OFFSET UNITYSDK_OFFSET(0xC8B7100)
+#define FEF3DCEFD4C41369_F8DB037E86343216_OFFSET UNITYSDK_OFFSET(0xC8B6D30)
+#define FEF3DCEFD4C41369__CTOR_OFFSET UNITYSDK_OFFSET(0xC8B7890)
+
+inline static constexpr unsigned int FEF3DCEFD4C41369_TypeDefinitionIndex = 14696;
+
+class FEF3DCEFD4C41369 : public ::A369991666AFE701
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F8DB037E86343216()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_F8DB037E86343216_OFFSET))(this);
+	}
+
+	::System::String* EC4B22FB13EEF1A2()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_EC4B22FB13EEF1A2_OFFSET))(this);
+	}
+
+	::System::Void F404BD3E0494ED37(::miHoYo::HYG::Download::DownloadRevisionInfo* B3024CD6CFE45067)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Download::DownloadRevisionInfo*))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_F404BD3E0494ED37_OFFSET))(this, B3024CD6CFE45067);
+	}
+
+	::System::String* A510FE8D15EC7CE0()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_A510FE8D15EC7CE0_OFFSET))(this);
+	}
+
+	::System::String* E251F0609F0E4B50()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_E251F0609F0E4B50_OFFSET))(this);
+	}
+
+	::System::String* EC80B6A592A1C7F4()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_EC80B6A592A1C7F4_OFFSET))(this);
+	}
+
+	::System::String* AEE748B916B0B0FD()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_AEE748B916B0B0FD_OFFSET))(this);
+	}
+
+	::System::Void EB4BEE942EB683D3(::miHoYo::HYG::Download::DownloadRevisionInfo* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Download::DownloadRevisionInfo*))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_EB4BEE942EB683D3_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::String* BBC41E90814A73DC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_BBC41E90814A73DC_OFFSET))(this);
+	}
+
+	::System::String* B579EB070AC0B277()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FEF3DCEFD4C41369_B579EB070AC0B277_OFFSET))(this);
+	}
+};

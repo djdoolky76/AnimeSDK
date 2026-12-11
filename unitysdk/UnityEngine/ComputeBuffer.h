@@ -1,0 +1,164 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/ComputeBufferMode.h"
+#include "unitysdk/UnityEngine/ComputeBufferType.h"
+
+namespace System { class Array; }
+namespace System { class String; }
+
+#define UNITYENGINE_COMPUTEBUFFER_COPYCOUNT_OFFSET UNITYSDK_OFFSET(0x150A2EA0)
+#define UNITYENGINE_COMPUTEBUFFER_DESTROYBUFFER_OFFSET UNITYSDK_OFFSET(0x150A2A10)
+#define UNITYENGINE_COMPUTEBUFFER_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x150A31A0)
+#define UNITYENGINE_COMPUTEBUFFER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x150A29C0)
+#define UNITYENGINE_COMPUTEBUFFER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x150A2ED0)
+#define UNITYENGINE_COMPUTEBUFFER_GETDATA_1_OFFSET UNITYSDK_OFFSET(0x150A2F60)
+#define UNITYENGINE_COMPUTEBUFFER_GETDATA_OFFSET UNITYSDK_OFFSET(0x150A2A30)
+#define UNITYENGINE_COMPUTEBUFFER_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x150A2E90)
+#define UNITYENGINE_COMPUTEBUFFER_GET_STRIDE_OFFSET UNITYSDK_OFFSET(0x150A2EC0)
+#define UNITYENGINE_COMPUTEBUFFER_INITBUFFER_OFFSET UNITYSDK_OFFSET(0x150A2E80)
+#define UNITYENGINE_COMPUTEBUFFER_INTERNALGETDATA_OFFSET UNITYSDK_OFFSET(0x150A2D00)
+#define UNITYENGINE_COMPUTEBUFFER_INTERNALSETDATA_OFFSET UNITYSDK_OFFSET(0x150A2A20)
+#define UNITYENGINE_COMPUTEBUFFER_INTERNALSETNATIVEDATA_OFFSET UNITYSDK_OFFSET(0x150A2EB0)
+#define UNITYENGINE_COMPUTEBUFFER_ISVALIDBUFFER_OFFSET UNITYSDK_OFFSET(0x150A3160)
+#define UNITYENGINE_COMPUTEBUFFER_ISVALID_OFFSET UNITYSDK_OFFSET(0x150A33F0)
+#define UNITYENGINE_COMPUTEBUFFER_RELEASE_OFFSET UNITYSDK_OFFSET(0x150A3170)
+#define UNITYENGINE_COMPUTEBUFFER_SETCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x150A2990)
+#define UNITYENGINE_COMPUTEBUFFER_SETDATA_2_OFFSET UNITYSDK_OFFSET(0x150A31F0)
+#define UNITYENGINE_COMPUTEBUFFER_SETDATA_3_OFFSET UNITYSDK_OFFSET(0x150A3410)
+#define UNITYENGINE_COMPUTEBUFFER_SETNAME_OFFSET UNITYSDK_OFFSET(0x150A29B0)
+#define UNITYENGINE_COMPUTEBUFFER_SET_NAME_OFFSET UNITYSDK_OFFSET(0x150A29A0)
+#define UNITYENGINE_COMPUTEBUFFER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x150A31D0)
+#define UNITYENGINE_COMPUTEBUFFER__CTOR_2_OFFSET UNITYSDK_OFFSET(0x150A33D0)
+#define UNITYENGINE_COMPUTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0x150A2D10)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int ComputeBuffer_TypeDefinitionIndex = 52913;
+
+	class ComputeBuffer : public ::System::Object
+	{
+	public:
+		::System::IntPtr m_Ptr; // 0x10
+
+		::System::Void _ctor(::System::Int32 A8641AFB2F850245, ::System::Int32 B6B4E1B47EED2F9D, ::UnityEngine::ComputeBufferType F001312809ED3B48, ::UnityEngine::ComputeBufferMode E39314039570C0C4, ::System::Int32 AA971E704D846A84)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::ComputeBufferType, ::UnityEngine::ComputeBufferMode, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER__CTOR_OFFSET))(this, A8641AFB2F850245, B6B4E1B47EED2F9D, F001312809ED3B48, E39314039570C0C4, AA971E704D846A84);
+		}
+
+		::System::Void _ctor_1(::System::Int32 A8641AFB2F850245, ::System::Int32 B6B4E1B47EED2F9D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER__CTOR_1_OFFSET))(this, A8641AFB2F850245, B6B4E1B47EED2F9D);
+		}
+
+		::System::Void _ctor_2(::System::Int32 A8641AFB2F850245, ::System::Int32 B6B4E1B47EED2F9D, ::UnityEngine::ComputeBufferType F001312809ED3B48)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::UnityEngine::ComputeBufferType))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER__CTOR_2_OFFSET))(this, A8641AFB2F850245, B6B4E1B47EED2F9D, F001312809ED3B48);
+		}
+
+		::System::Void SetCounterValue(::System::UInt32 AB5FD409833A321D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_SETCOUNTERVALUE_OFFSET))(this, AB5FD409833A321D);
+		}
+
+		::System::Void set_name(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_SET_NAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetName(::System::String* E72BDBB74FF9E4A2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_SETNAME_OFFSET))(this, E72BDBB74FF9E4A2);
+		}
+
+		::System::Void Dispose(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_DISPOSE_OFFSET))(this, F11C664A89D48698);
+		}
+
+		::System::Void InternalSetData(::System::Array* AB86B43DFE29D347, ::System::Int32 EF02F2DC9CE6B867, ::System::Int32 A33B1FF33B4DBCAC, ::System::Int32 A8641AFB2F850245, ::System::Int32 BE17878422F9F464)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_INTERNALSETDATA_OFFSET))(this, AB86B43DFE29D347, EF02F2DC9CE6B867, A33B1FF33B4DBCAC, A8641AFB2F850245, BE17878422F9F464);
+		}
+
+		::System::Void GetData(::System::Array* AB86B43DFE29D347, ::System::Int32 EF02F2DC9CE6B867, ::System::Int32 A33B1FF33B4DBCAC, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_GETDATA_OFFSET))(this, AB86B43DFE29D347, EF02F2DC9CE6B867, A33B1FF33B4DBCAC, A8641AFB2F850245);
+		}
+
+		::System::Int32 get_count()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_GET_COUNT_OFFSET))(this);
+		}
+
+		static ::System::Void CopyCount(::UnityEngine::ComputeBuffer* FB7E3A88246FD4A5, ::UnityEngine::ComputeBuffer* A096B8638B8E9B9C, ::System::Int32 F633D1E4C33FCE05)
+		{
+			return ((::System::Void(*)(::UnityEngine::ComputeBuffer*, ::UnityEngine::ComputeBuffer*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_COPYCOUNT_OFFSET))(FB7E3A88246FD4A5, A096B8638B8E9B9C, F633D1E4C33FCE05);
+		}
+
+		::System::Void InternalSetNativeData(::System::IntPtr AB86B43DFE29D347, ::System::Int32 F266C087DC82B231, ::System::Int32 A33B1FF33B4DBCAC, ::System::Int32 A8641AFB2F850245, ::System::Int32 BE17878422F9F464)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_INTERNALSETNATIVEDATA_OFFSET))(this, AB86B43DFE29D347, F266C087DC82B231, A33B1FF33B4DBCAC, A8641AFB2F850245, BE17878422F9F464);
+		}
+
+		::System::Int32 get_stride()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_GET_STRIDE_OFFSET))(this);
+		}
+
+		::System::Void Finalize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_FINALIZE_OFFSET))(this);
+		}
+
+		::System::Void GetData_1(::System::Array* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_GETDATA_1_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		static ::System::Boolean IsValidBuffer(::UnityEngine::ComputeBuffer* E660328B60F6370A)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::ComputeBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_ISVALIDBUFFER_OFFSET))(E660328B60F6370A);
+		}
+
+		::System::Void Release()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_RELEASE_OFFSET))(this);
+		}
+
+		static ::System::IntPtr InitBuffer(::System::Int32 A8641AFB2F850245, ::System::Int32 B6B4E1B47EED2F9D, ::UnityEngine::ComputeBufferType F001312809ED3B48, ::UnityEngine::ComputeBufferMode E39314039570C0C4)
+		{
+			return ((::System::IntPtr(*)(::System::Int32, ::System::Int32, ::UnityEngine::ComputeBufferType, ::UnityEngine::ComputeBufferMode))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_INITBUFFER_OFFSET))(A8641AFB2F850245, B6B4E1B47EED2F9D, F001312809ED3B48, E39314039570C0C4);
+		}
+
+		::System::Void InternalGetData(::System::Array* AB86B43DFE29D347, ::System::Int32 EF02F2DC9CE6B867, ::System::Int32 A33B1FF33B4DBCAC, ::System::Int32 A8641AFB2F850245, ::System::Int32 BE17878422F9F464)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_INTERNALGETDATA_OFFSET))(this, AB86B43DFE29D347, EF02F2DC9CE6B867, A33B1FF33B4DBCAC, A8641AFB2F850245, BE17878422F9F464);
+		}
+
+		::System::Void SetData_2(::System::Array* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_SETDATA_2_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		static ::System::Void DestroyBuffer(::UnityEngine::ComputeBuffer* E660328B60F6370A)
+		{
+			return ((::System::Void(*)(::UnityEngine::ComputeBuffer*))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_DESTROYBUFFER_OFFSET))(E660328B60F6370A);
+		}
+
+		::System::Boolean IsValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_ISVALID_OFFSET))(this);
+		}
+
+		::System::Void SetData_3(::System::Array* AB86B43DFE29D347, ::System::Int32 EF02F2DC9CE6B867, ::System::Int32 A33B1FF33B4DBCAC, ::System::Int32 A8641AFB2F850245)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Array*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_SETDATA_3_OFFSET))(this, AB86B43DFE29D347, EF02F2DC9CE6B867, A33B1FF33B4DBCAC, A8641AFB2F850245);
+		}
+
+		::System::Void Dispose_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_COMPUTEBUFFER_DISPOSE_1_OFFSET))(this);
+		}
+	};
+}

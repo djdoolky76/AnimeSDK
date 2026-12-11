@@ -1,0 +1,179 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace miHoYo::HYG { class CodexPlantData; }
+
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_CODEXITEMID_OFFSET UNITYSDK_OFFSET(0xC56D8A0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_DISPLAYDATA_OFFSET UNITYSDK_OFFSET(0xC56D8E0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xC56D890)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISDEFAULT_OFFSET UNITYSDK_OFFSET(0xC56D7A0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISNEW_OFFSET UNITYSDK_OFFSET(0xC56D880)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISORIGINAL_OFFSET UNITYSDK_OFFSET(0xC56D7D0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xC56D800)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_NAME_OFFSET UNITYSDK_OFFSET(0xC56D830)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_OPTIONID_OFFSET UNITYSDK_OFFSET(0xC56D840)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_PREVIEWCONFIGID_OFFSET UNITYSDK_OFFSET(0xC56D870)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_SEASONKEY_OFFSET UNITYSDK_OFFSET(0xC56D760)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_UNLOCKTIME_OFFSET UNITYSDK_OFFSET(0xC56D850)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_CODEXITEMID_OFFSET UNITYSDK_OFFSET(0xC56D7C0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_DISPLAYDATA_OFFSET UNITYSDK_OFFSET(0xC56D780)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xC56D810)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISDEFAULT_OFFSET UNITYSDK_OFFSET(0xC56D860)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISNEW_OFFSET UNITYSDK_OFFSET(0xC56D7E0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISORIGINAL_OFFSET UNITYSDK_OFFSET(0xC56D7B0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xC56D8B0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_NAME_OFFSET UNITYSDK_OFFSET(0xC56D790)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_OPTIONID_OFFSET UNITYSDK_OFFSET(0xC56D8D0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_PREVIEWCONFIGID_OFFSET UNITYSDK_OFFSET(0xC56D770)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_SEASONKEY_OFFSET UNITYSDK_OFFSET(0xC56D820)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_UNLOCKTIME_OFFSET UNITYSDK_OFFSET(0xC56D8C0)
+#define MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xC56D7F0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CodexPlantPreviewOptionData_TypeDefinitionIndex = 13210;
+
+	class CodexPlantPreviewOptionData : public ::System::Object
+	{
+	public:
+		::System::String* _SeasonKey_k__BackingField; // 0x10
+		::System::String* _Name_k__BackingField; // 0x18
+		::miHoYo::HYG::CodexPlantData* _DisplayData_k__BackingField; // 0x20
+		::System::String* _IconPath_k__BackingField; // 0x28
+		::System::Int64 _UnlockTime_k__BackingField; // 0x30
+		::System::UInt32 _PreviewConfigId_k__BackingField; // 0x38
+		::System::Boolean _IsOriginal_k__BackingField; // 0x3C
+		::System::Boolean _IsDefault_k__BackingField; // 0x3D
+		::System::Boolean _IsUnlocked_k__BackingField; // 0x3E
+		::System::Boolean _IsNew_k__BackingField; // 0x3F
+		::System::UInt32 _OptionId_k__BackingField; // 0x40
+		::System::UInt32 _CodexItemId_k__BackingField; // 0x44
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_SeasonKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_SEASONKEY_OFFSET))(this);
+		}
+
+		::System::Void set_PreviewConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_PREVIEWCONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DisplayData(::miHoYo::HYG::CodexPlantData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::CodexPlantData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_DISPLAYDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Name(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_NAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsDefault()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISDEFAULT_OFFSET))(this);
+		}
+
+		::System::Void set_IsOriginal(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISORIGINAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CodexItemId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_CODEXITEMID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsOriginal()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISORIGINAL_OFFSET))(this);
+		}
+
+		::System::Void set_IsNew(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISNEW_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsUnlocked()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISUNLOCKED_OFFSET))(this);
+		}
+
+		::System::Void set_IconPath(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ICONPATH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SeasonKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_SEASONKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_NAME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_OptionId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_OPTIONID_OFFSET))(this);
+		}
+
+		::System::Int64 get_UnlockTime()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_UNLOCKTIME_OFFSET))(this);
+		}
+
+		::System::Void set_IsDefault(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISDEFAULT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_PreviewConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_PREVIEWCONFIGID_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNew()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ISNEW_OFFSET))(this);
+		}
+
+		::System::String* get_IconPath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_ICONPATH_OFFSET))(this);
+		}
+
+		::System::UInt32 get_CodexItemId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_CODEXITEMID_OFFSET))(this);
+		}
+
+		::System::Void set_IsUnlocked(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_ISUNLOCKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UnlockTime(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_UNLOCKTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_OptionId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_SET_OPTIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::CodexPlantData* get_DisplayData()
+		{
+			return ((::miHoYo::HYG::CodexPlantData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CODEXPLANTPREVIEWOPTIONDATA_GET_DISPLAYDATA_OFFSET))(this);
+		}
+	};
+}

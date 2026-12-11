@@ -1,0 +1,150 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/Scripting/TaskNode.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/System/Span_1.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+class AC21C7896C12C352;
+class AD16E2C4C76F13DE;
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::GameplayTasks { class GameplayTask; }
+namespace miHoYo::HYG::Scripting { class OutDataVector2Port; }
+namespace miHoYo::HYG::Scripting { class OutExecPort; }
+namespace miHoYo::HYG::Scripting { template <typename T> class InDataPortWithField_1; }
+
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_ACTIVATETASK_OFFSET UNITYSDK_OFFSET(0xA2B5740)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_CLONE_OFFSET UNITYSDK_OFFSET(0xA2B5890)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xA2B5B30)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xA2B6480)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xA2B5990)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTS_OFFSET UNITYSDK_OFFSET(0xA2B5620)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GET_TASK_OFFSET UNITYSDK_OFFSET(0xA2B5610)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA2B5D50)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xA2B60D0)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_TASKEVENTHANDLER_ONCLICK_OFFSET UNITYSDK_OFFSET(0xA2B6000)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_TASKEVENTHANDLER_ONTRIGGERED_OFFSET UNITYSDK_OFFSET(0xA2B5F20)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xA2B5CE0)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_CLONE_OFFSET UNITYSDK_OFFSET(0xA2B60C0)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xA2B5CD0)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xA2B5D30)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xA2B5F10)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET UNITYSDK_OFFSET(0xA2B5EF0)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA2B6470)
+#define MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xA2B5D40)
+
+namespace miHoYo::HYG::GameplayTasks
+{
+	inline static constexpr unsigned int CoffeeRpDrinkBtnTaskNode_TypeDefinitionIndex = 24454;
+
+	class CoffeeRpDrinkBtnTaskNode : public ::miHoYo::HYG::Scripting::TaskNode
+	{
+	public:
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::Single>* disForward; // 0x40
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* btnName; // 0x48
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::miHoYo::HYG::GameplayTags::GameplayTag>* inputTag; // 0x50
+		::miHoYo::HYG::Scripting::OutExecPort* OnClick; // 0x58
+		::miHoYo::HYG::Scripting::OutDataVector2Port* OnTriggered_1; // 0x60
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::Single>* disSq; // 0x68
+		::AD16E2C4C76F13DE* _task; // 0x70
+		::miHoYo::HYG::Scripting::OutExecPort* OnTriggered; // 0x78
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE__CTOR_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::GameplayTasks::GameplayTask* get_Task()
+		{
+			return ((::miHoYo::HYG::GameplayTasks::GameplayTask*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GET_TASK_OFFSET))(this);
+		}
+
+		::System::Void GetPorts(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* AD9081CEA015AF42)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTS_OFFSET))(this, AD9081CEA015AF42);
+		}
+
+		::System::Void ActivateTask()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_ACTIVATETASK_OFFSET))(this);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_CLONE_OFFSET))(this);
+		}
+
+		::System::Int32 GetPorts_1(::System::Span_1<::System::UInt32> BA51FE6B5520EDA9, ::System::Int32 BD97C0C885FFF891)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTS_1_OFFSET))(this, BA51FE6B5520EDA9, BD97C0C885FFF891);
+		}
+
+		::System::Void CopyPorts(::System::Object* ECE6D5F0B189DD1A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_COPYPORTS_OFFSET))(this, ECE6D5F0B189DD1A);
+		}
+
+		::System::Void __iFixBaseProxy_CopyPorts(::System::Object* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPorts(::System::Span_1<::System::UInt32> BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_GetPorts_1(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void TaskEventHandler_OnTriggered(::UnityEngine::Vector2 EED4C66D122FBE02)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_TASKEVENTHANDLER_ONTRIGGERED_OFFSET))(this, EED4C66D122FBE02);
+		}
+
+		::System::Void TaskEventHandler_OnClick()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_TASKEVENTHANDLER_ONCLICK_OFFSET))(this);
+		}
+
+		::System::Object* __iFixBaseProxy_Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Int32 GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTASKS_COFFEERPDRINKBTNTASKNODE_GETPORTCOUNT_OFFSET))(this);
+		}
+	};
+}

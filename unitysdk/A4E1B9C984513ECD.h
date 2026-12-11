@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+namespace System { class String; }
+
+#define A4E1B9C984513ECD_B571AD41ECF86D4F_OFFSET UNITYSDK_OFFSET(0xC189E30)
+#define A4E1B9C984513ECD_BA4EE9E434BA9330_OFFSET UNITYSDK_OFFSET(0xC189E20)
+#define A4E1B9C984513ECD_BB983AB6AAC0CCD0_OFFSET UNITYSDK_OFFSET(0xC189EB0)
+#define A4E1B9C984513ECD_F237BE662F469AF4_OFFSET UNITYSDK_OFFSET(0xC189EA0)
+#define A4E1B9C984513ECD_F57DF22B824796EB_OFFSET UNITYSDK_OFFSET(0xC189E40)
+#define A4E1B9C984513ECD_FD49744936EFFA87_OFFSET UNITYSDK_OFFSET(0xC189EC0)
+#define A4E1B9C984513ECD__CTOR_OFFSET UNITYSDK_OFFSET(0xC189E50)
+
+inline static constexpr unsigned int A4E1B9C984513ECD_TypeDefinitionIndex = 11801;
+
+class A4E1B9C984513ECD : public ::System::Attribute
+{
+public:
+	::System::String* A943A1D008E2FCE5; // 0x10
+	::System::String* E8B3A7BE353CB175; // 0x18
+	::System::Boolean B09E1DA5AC7977A1; // 0x20
+
+	::System::Void _ctor(::System::String* E72BDBB74FF9E4A2)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD__CTOR_OFFSET))(this, E72BDBB74FF9E4A2);
+	}
+
+	::System::String* BA4EE9E434BA9330()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_BA4EE9E434BA9330_OFFSET))(this);
+	}
+
+	::System::String* B571AD41ECF86D4F()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_B571AD41ECF86D4F_OFFSET))(this);
+	}
+
+	::System::Void F57DF22B824796EB(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_F57DF22B824796EB_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void F237BE662F469AF4(::System::String* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_F237BE662F469AF4_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void BB983AB6AAC0CCD0(::System::String* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_BB983AB6AAC0CCD0_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean FD49744936EFFA87()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + A4E1B9C984513ECD_FD49744936EFFA87_OFFSET))(this);
+	}
+};

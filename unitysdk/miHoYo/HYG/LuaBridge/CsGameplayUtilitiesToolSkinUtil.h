@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_EQUIPTOOLWITHPERFORM_1_OFFSET UNITYSDK_OFFSET(0x9F2CE80)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_EQUIPTOOLWITHPERFORM_OFFSET UNITYSDK_OFFSET(0x9F2CB80)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_SWITCHTOOLSKINWITHPERFORM_1_OFFSET UNITYSDK_OFFSET(0x9F2CD50)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_SWITCHTOOLSKINWITHPERFORM_OFFSET UNITYSDK_OFFSET(0x9F2CC60)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x9F2CD40)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsGameplayUtilitiesToolSkinUtil_TypeDefinitionIndex = 23422;
+
+	class CsGameplayUtilitiesToolSkinUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void EquipToolWithPerform(::System::UInt32 B6EBF9D31E5958E5)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_EQUIPTOOLWITHPERFORM_OFFSET))(B6EBF9D31E5958E5);
+		}
+
+		static ::System::Void SwitchToolSkinWithPerform(::System::UInt32 B6EBF9D31E5958E5, ::System::UInt32 A27929825C656938)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_SWITCHTOOLSKINWITHPERFORM_OFFSET))(B6EBF9D31E5958E5, A27929825C656938);
+		}
+
+		static ::System::Void SwitchToolSkinWithPerform_1(::miHoYo::HYG::Entities::Entity AD383174ABECCEC0, ::System::UInt32 B6EBF9D31E5958E5, ::System::UInt32 A27929825C656938, ::System::Action_1<::System::Int32>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::UInt32, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_SWITCHTOOLSKINWITHPERFORM_1_OFFSET))(AD383174ABECCEC0, B6EBF9D31E5958E5, A27929825C656938, B3D271288425E9AB);
+		}
+
+		static ::System::Void EquipToolWithPerform_1(::miHoYo::HYG::Entities::Entity AD383174ABECCEC0, ::System::UInt32 B6EBF9D31E5958E5, ::System::Action_1<::System::Int32>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESTOOLSKINUTIL_EQUIPTOOLWITHPERFORM_1_OFFSET))(AD383174ABECCEC0, B6EBF9D31E5958E5, B3D271288425E9AB);
+		}
+	};
+}

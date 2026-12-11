@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BFE9D5362DD88131;
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace miHoYo::HYG::EntityBlueprint { class EntityBlueprint; }
+
+#define BFE9D5362DD88131_A350028C6314AB9F_A257C0F759C37E87_OFFSET UNITYSDK_OFFSET(0xD16F4D0)
+#define BFE9D5362DD88131_A350028C6314AB9F_A2880E6E330900CA_OFFSET UNITYSDK_OFFSET(0xD16F530)
+#define BFE9D5362DD88131_A350028C6314AB9F_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xD16F320)
+#define BFE9D5362DD88131_A350028C6314AB9F_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xD16F300)
+#define BFE9D5362DD88131_A350028C6314AB9F_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xD16F520)
+#define BFE9D5362DD88131_A350028C6314AB9F_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xD16F4F0)
+#define BFE9D5362DD88131_A350028C6314AB9F_BF36E40A34B90AF7_OFFSET UNITYSDK_OFFSET(0xD16F4E0)
+#define BFE9D5362DD88131_A350028C6314AB9F_ECE4E00F4CA9E335_OFFSET UNITYSDK_OFFSET(0xD16F5B0)
+#define BFE9D5362DD88131_A350028C6314AB9F__CTOR_OFFSET UNITYSDK_OFFSET(0xD16EE00)
+
+inline static constexpr unsigned int BFE9D5362DD88131_A350028C6314AB9F_TypeDefinitionIndex = 17470;
+
+class BFE9D5362DD88131_A350028C6314AB9F : public ::System::Object
+{
+public:
+	::System::Object* F9595AFD8D8A0C3B; // 0x10
+	::System::Byte _padding0[0x10];
+	::miHoYo::HYG::EntityBlueprint::EntityBlueprint* AC3EC705822FB9AD; // 0x28
+	::BFE9D5362DD88131* BC616BB28EA26010; // 0x30
+	::System::Int32 E4D79C9F8DCE8F33; // 0x38
+	::System::Int32 F3C4B6EF905370F5; // 0x3C
+
+	::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+	}
+
+	::System::Void AB9F6505FD7CB752()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_AB9F6505FD7CB752_OFFSET))(this);
+	}
+
+	::System::Boolean A5513C38E79C17FF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_A5513C38E79C17FF_OFFSET))(this);
+	}
+
+	::System::Void A257C0F759C37E87()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_A257C0F759C37E87_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::EntityBlueprint::EntityBlueprint* BF36E40A34B90AF7()
+	{
+		return ((::miHoYo::HYG::EntityBlueprint::EntityBlueprint*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_BF36E40A34B90AF7_OFFSET))(this);
+	}
+
+	::System::Void BD5CD81D1E33F13B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_BD5CD81D1E33F13B_OFFSET))(this);
+	}
+
+	::System::Object* B7756E220A545CE7()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_B7756E220A545CE7_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::miHoYo::HYG::EntityBlueprint::EntityBlueprint*>* A2880E6E330900CA()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::miHoYo::HYG::EntityBlueprint::EntityBlueprint*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_A2880E6E330900CA_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* ECE4E00F4CA9E335()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFE9D5362DD88131_A350028C6314AB9F_ECE4E00F4CA9E335_OFFSET))(this);
+	}
+};

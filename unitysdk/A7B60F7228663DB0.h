@@ -1,0 +1,87 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/B89BE579FD6C6E6D.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/miHoYo/HYG/VFXHandle.h"
+
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace miHoYo::HYG::Entities { class EntityInterfaceComponent; }
+
+#define A7B60F7228663DB0_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0xA387390)
+#define A7B60F7228663DB0_A8778FA750687CC5_OFFSET UNITYSDK_OFFSET(0xA3877E0)
+#define A7B60F7228663DB0_ACCAE41B2845E42C_OFFSET UNITYSDK_OFFSET(0xA3877C0)
+#define A7B60F7228663DB0_B30D441D2FA13493_OFFSET UNITYSDK_OFFSET(0xA387700)
+#define A7B60F7228663DB0_B43421D8DCCDE9FF_OFFSET UNITYSDK_OFFSET(0xA387660)
+#define A7B60F7228663DB0_E32B97FA52EEFAF9_OFFSET UNITYSDK_OFFSET(0xA3876A0)
+#define A7B60F7228663DB0_E3BE4588209D40E4_OFFSET UNITYSDK_OFFSET(0xA3877F0)
+#define A7B60F7228663DB0_E6549D5AB11C6D83_OFFSET UNITYSDK_OFFSET(0xA3876B0)
+#define A7B60F7228663DB0_F956748FF52CAB5B_OFFSET UNITYSDK_OFFSET(0xA387710)
+#define A7B60F7228663DB0_FE316DB298B53021_OFFSET UNITYSDK_OFFSET(0xA387670)
+#define A7B60F7228663DB0__CTOR_OFFSET UNITYSDK_OFFSET(0xA3876C0)
+
+inline static constexpr unsigned int A7B60F7228663DB0_TypeDefinitionIndex = 24687;
+
+struct alignas(8) A7B60F7228663DB0
+{
+	::System::Boolean A629F9BE76C5222A; // 0x10
+	::System::Byte _padding0[0x7];
+	::System::String* E46CE9E2B1A0F07B; // 0x18
+	::B89BE579FD6C6E6D EA793BD32A6A3ADD; // 0x20
+	::System::Action_1<::miHoYo::HYG::VFXHandle>* EA832E9681333110; // 0x58
+
+	::System::Void _ctor(::System::Boolean A78FBA03F3C5B074, ::System::String* F0AEDE923F33A101, ::B89BE579FD6C6E6D BA08BE248A313259, ::System::Action_1<::miHoYo::HYG::VFXHandle>* A64455A165712CD9)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::String*, ::B89BE579FD6C6E6D, ::System::Action_1<::miHoYo::HYG::VFXHandle>*))((::PBYTE)hIl2Cpp + A7B60F7228663DB0__CTOR_OFFSET))(this, A78FBA03F3C5B074, F0AEDE923F33A101, BA08BE248A313259, A64455A165712CD9);
+	}
+
+	::System::Boolean A7534EF53CEEEB06(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B, ::miHoYo::HYG::VFXHandle& EA4F97DD668BF1E6)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*, ::miHoYo::HYG::VFXHandle&))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_A7534EF53CEEEB06_OFFSET))(this, EE32B1CCBFAD5A5B, EA4F97DD668BF1E6);
+	}
+
+	::System::Action_1<::miHoYo::HYG::VFXHandle>* B43421D8DCCDE9FF()
+	{
+		return ((::System::Action_1<::miHoYo::HYG::VFXHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_B43421D8DCCDE9FF_OFFSET))(this);
+	}
+
+	::B89BE579FD6C6E6D FE316DB298B53021()
+	{
+		return ((::B89BE579FD6C6E6D(*)(::PVOID))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_FE316DB298B53021_OFFSET))(this);
+	}
+
+	::System::Void E32B97FA52EEFAF9(::System::String* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_E32B97FA52EEFAF9_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void E6549D5AB11C6D83(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_E6549D5AB11C6D83_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::String* B30D441D2FA13493()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_B30D441D2FA13493_OFFSET))(this);
+	}
+
+	::System::Boolean F956748FF52CAB5B(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_F956748FF52CAB5B_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+
+	::System::Void ACCAE41B2845E42C(::B89BE579FD6C6E6D E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::B89BE579FD6C6E6D))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_ACCAE41B2845E42C_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A8778FA750687CC5(::System::Action_1<::miHoYo::HYG::VFXHandle>* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action_1<::miHoYo::HYG::VFXHandle>*))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_A8778FA750687CC5_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean E3BE4588209D40E4()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + A7B60F7228663DB0_E3BE4588209D40E4_OFFSET))(this);
+	}
+};

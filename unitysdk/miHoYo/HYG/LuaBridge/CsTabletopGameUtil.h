@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/TutuCardPlayActionKind.h"
+#include "unitysdk/Proto/TutuCardSuit.h"
+#include "unitysdk/Proto/TutuCardUiActionType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/TabletopGameType.h"
+
+namespace System { template <typename T> class Action_1; }
+namespace miHoYo::HYG::Entities { class TuTuTabletopGameplayData; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETDRAWCARDANIMDURATION_OFFSET UNITYSDK_OFFSET(0x8801380)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETHANDCARDCOUNT_OFFSET UNITYSDK_OFFSET(0x8800DF0)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETLOCALHANDCARDCOUNT_OFFSET UNITYSDK_OFFSET(0x8800FF0)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETSUGGESTEDPLAYCARDID_OFFSET UNITYSDK_OFFSET(0x8800EA0)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETTABLETOPGAMESCENEDATA_OFFSET UNITYSDK_OFFSET(0x8801150)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDCHOOSECOLOR_OFFSET UNITYSDK_OFFSET(0x8800D30)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDPLAYACTION_OFFSET UNITYSDK_OFFSET(0x8801200)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDREADYFORNEXTGAME_OFFSET UNITYSDK_OFFSET(0x8800F40)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDUIACTION_OFFSET UNITYSDK_OFFSET(0x88012D0)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_TRYSENDSTARTMATCH_OFFSET UNITYSDK_OFFSET(0x88010A0)
+#define MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x8800DE0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsTabletopGameUtil_TypeDefinitionIndex = 19271;
+
+	class CsTabletopGameUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void SendChooseColor(::System::UInt64 A84261C19D1FB119, ::Proto::TutuCardSuit F4A7FF0AA5F5D64D)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::Proto::TutuCardSuit))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDCHOOSECOLOR_OFFSET))(A84261C19D1FB119, F4A7FF0AA5F5D64D);
+		}
+
+		static ::System::Int32 GetHandCardCount(::miHoYo::HYG::Entities::TabletopGameType A8E697767B371991, ::System::UInt64 A84261C19D1FB119, ::System::UInt32 AADD0D3A1538740E)
+		{
+			return ((::System::Int32(*)(::miHoYo::HYG::Entities::TabletopGameType, ::System::UInt64, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETHANDCARDCOUNT_OFFSET))(A8E697767B371991, A84261C19D1FB119, AADD0D3A1538740E);
+		}
+
+		static ::System::UInt32 GetSuggestedPlayCardId(::System::UInt64 A84261C19D1FB119)
+		{
+			return ((::System::UInt32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETSUGGESTEDPLAYCARDID_OFFSET))(A84261C19D1FB119);
+		}
+
+		static ::System::Void SendReadyForNextGame(::System::UInt64 A84261C19D1FB119, ::System::Boolean B2153DE2759D83B9)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDREADYFORNEXTGAME_OFFSET))(A84261C19D1FB119, B2153DE2759D83B9);
+		}
+
+		static ::System::Int32 GetLocalHandCardCount(::System::UInt64 A84261C19D1FB119, ::System::UInt32 AADD0D3A1538740E)
+		{
+			return ((::System::Int32(*)(::System::UInt64, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETLOCALHANDCARDCOUNT_OFFSET))(A84261C19D1FB119, AADD0D3A1538740E);
+		}
+
+		static ::System::Void TrySendStartMatch(::System::UInt64 A84261C19D1FB119, ::System::Action_1<::System::Boolean>* AC076349D84DE1D2)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_TRYSENDSTARTMATCH_OFFSET))(A84261C19D1FB119, AC076349D84DE1D2);
+		}
+
+		static ::miHoYo::HYG::Entities::TuTuTabletopGameplayData* GetTabletopGameSceneData(::miHoYo::HYG::Entities::TabletopGameType A8E697767B371991, ::System::UInt64 A84261C19D1FB119)
+		{
+			return ((::miHoYo::HYG::Entities::TuTuTabletopGameplayData*(*)(::miHoYo::HYG::Entities::TabletopGameType, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETTABLETOPGAMESCENEDATA_OFFSET))(A8E697767B371991, A84261C19D1FB119);
+		}
+
+		static ::System::Void SendPlayAction(::System::UInt64 A84261C19D1FB119, ::System::UInt32 ECF7EB220CB79792, ::Proto::TutuCardPlayActionKind F9FDD76AB0E3832A, ::System::Boolean AEF7B64AC76ADD9B)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::Proto::TutuCardPlayActionKind, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDPLAYACTION_OFFSET))(A84261C19D1FB119, ECF7EB220CB79792, F9FDD76AB0E3832A, AEF7B64AC76ADD9B);
+		}
+
+		static ::System::Void SendUiAction(::System::UInt64 A84261C19D1FB119, ::Proto::TutuCardUiActionType A24F3A7C619C1F51)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::Proto::TutuCardUiActionType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_SENDUIACTION_OFFSET))(A84261C19D1FB119, A24F3A7C619C1F51);
+		}
+
+		static ::System::Single GetDrawCardAnimDuration(::System::UInt64 A84261C19D1FB119)
+		{
+			return ((::System::Single(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTABLETOPGAMEUTIL_GETDRAWCARDANIMDURATION_OFFSET))(A84261C19D1FB119);
+		}
+	};
+}

@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_GET_PARTICIPANTNAME_OFFSET UNITYSDK_OFFSET(0xD1D03B0)
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD1D03D0)
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_MIHOYO_HYG_FGRAPH_ILABELEDPORT_GETLABEL_OFFSET UNITYSDK_OFFSET(0xD1D04E0)
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_SET_PARTICIPANTNAME_OFFSET UNITYSDK_OFFSET(0xD1D04D0)
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT__CTOR_OFFSET UNITYSDK_OFFSET(0xD1D03C0)
+#define MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD1D03A0)
+
+namespace miHoYo::HYG::AI
+{
+	inline static constexpr unsigned int InDataWorldIncidentParticipantPort_TypeDefinitionIndex = 17562;
+
+	class InDataWorldIncidentParticipantPort
+	{
+	public:
+		::System::String* _participantName; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::String* get_ParticipantName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_GET_PARTICIPANTNAME_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void set_ParticipantName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_SET_PARTICIPANTNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* miHoYo_HYG_FGraph_ILabeledPort_GetLabel()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_AI_INDATAWORLDINCIDENTPARTICIPANTPORT_MIHOYO_HYG_FGRAPH_ILABELEDPORT_GETLABEL_OFFSET))(this);
+		}
+	};
+}

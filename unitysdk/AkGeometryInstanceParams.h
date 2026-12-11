@@ -1,0 +1,118 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class AkWorldTransform;
+
+#define AKGEOMETRYINSTANCEPARAMS_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x6135E80)
+#define AKGEOMETRYINSTANCEPARAMS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x6135AA0)
+#define AKGEOMETRYINSTANCEPARAMS_FINALIZE_OFFSET UNITYSDK_OFFSET(0x6135B60)
+#define AKGEOMETRYINSTANCEPARAMS_GETCPTR_OFFSET UNITYSDK_OFFSET(0x6135CD0)
+#define AKGEOMETRYINSTANCEPARAMS_GET_BYPASSPORTALSUBTRACTION_OFFSET UNITYSDK_OFFSET(0x6135CE0)
+#define AKGEOMETRYINSTANCEPARAMS_GET_ISSOLID_OFFSET UNITYSDK_OFFSET(0x6135BD0)
+#define AKGEOMETRYINSTANCEPARAMS_GET_POSITIONANDORIENTATION_OFFSET UNITYSDK_OFFSET(0x61361F0)
+#define AKGEOMETRYINSTANCEPARAMS_GET_SCALE_OFFSET UNITYSDK_OFFSET(0x6135AE0)
+#define AKGEOMETRYINSTANCEPARAMS_GET_USEFORREFLECTIONANDDIFFRACTION_OFFSET UNITYSDK_OFFSET(0x6135E00)
+#define AKGEOMETRYINSTANCEPARAMS_SETCPTR_OFFSET UNITYSDK_OFFSET(0x6135A60)
+#define AKGEOMETRYINSTANCEPARAMS_SET_BYPASSPORTALSUBTRACTION_OFFSET UNITYSDK_OFFSET(0x6135C50)
+#define AKGEOMETRYINSTANCEPARAMS_SET_ISSOLID_OFFSET UNITYSDK_OFFSET(0x6136050)
+#define AKGEOMETRYINSTANCEPARAMS_SET_POSITIONANDORIENTATION_OFFSET UNITYSDK_OFFSET(0x61360D0)
+#define AKGEOMETRYINSTANCEPARAMS_SET_SCALE_OFFSET UNITYSDK_OFFSET(0x6135D60)
+#define AKGEOMETRYINSTANCEPARAMS_SET_USEFORREFLECTIONANDDIFFRACTION_OFFSET UNITYSDK_OFFSET(0x6135FD0)
+#define AKGEOMETRYINSTANCEPARAMS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x6136170)
+#define AKGEOMETRYINSTANCEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x6135AD0)
+
+inline static constexpr unsigned int AkGeometryInstanceParams_TypeDefinitionIndex = 55851;
+
+class AkGeometryInstanceParams : public ::System::Object
+{
+public:
+	::System::IntPtr swigCPtr; // 0x10
+	::System::Boolean swigCMemOwn; // 0x18
+
+	::System::Void _ctor(::System::IntPtr F338652CF3F6C758, ::System::Boolean BEB4C4BE4F0045D6)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS__CTOR_OFFSET))(this, F338652CF3F6C758, BEB4C4BE4F0045D6);
+	}
+
+	::System::Void _ctor_1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS__CTOR_1_OFFSET))(this);
+	}
+
+	::System::Void setCPtr(::System::IntPtr F338652CF3F6C758)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SETCPTR_OFFSET))(this, F338652CF3F6C758);
+	}
+
+	::UnityEngine::Vector3 get_Scale()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GET_SCALE_OFFSET))(this);
+	}
+
+	::System::Void Finalize()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_FINALIZE_OFFSET))(this);
+	}
+
+	::System::Boolean get_IsSolid()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GET_ISSOLID_OFFSET))(this);
+	}
+
+	::System::Void set_BypassPortalSubtraction(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SET_BYPASSPORTALSUBTRACTION_OFFSET))(this, E195662459BB85EA);
+	}
+
+	static ::System::IntPtr getCPtr(::AkGeometryInstanceParams* E6305A864FEE47A4)
+	{
+		return ((::System::IntPtr(*)(::AkGeometryInstanceParams*))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GETCPTR_OFFSET))(E6305A864FEE47A4);
+	}
+
+	::System::Boolean get_BypassPortalSubtraction()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GET_BYPASSPORTALSUBTRACTION_OFFSET))(this);
+	}
+
+	::System::Void set_Scale(::UnityEngine::Vector3 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SET_SCALE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_UseForReflectionAndDiffraction()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GET_USEFORREFLECTIONANDDIFFRACTION_OFFSET))(this);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Void Dispose_1(::System::Boolean F11C664A89D48698)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_DISPOSE_1_OFFSET))(this, F11C664A89D48698);
+	}
+
+	::System::Void set_UseForReflectionAndDiffraction(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SET_USEFORREFLECTIONANDDIFFRACTION_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_IsSolid(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SET_ISSOLID_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_PositionAndOrientation(::AkWorldTransform* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkWorldTransform*))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_SET_POSITIONANDORIENTATION_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::AkWorldTransform* get_PositionAndOrientation()
+	{
+		return ((::AkWorldTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + AKGEOMETRYINSTANCEPARAMS_GET_POSITIONANDORIENTATION_OFFSET))(this);
+	}
+};

@@ -1,0 +1,637 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/ProtoRef_1.h"
+#include "unitysdk/Proto/NpcLivingState.h"
+#include "unitysdk/Proto/WorldOccupyType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Entities/IdentityType.h"
+#include "unitysdk/miHoYo/HYG/Entities/NPCInitState.h"
+#include "unitysdk/miHoYo/HYG/Entities/NPCLogicData_PosMethod.h"
+#include "unitysdk/miHoYo/HYG/Entities/NpcLockState.h"
+#include "unitysdk/miHoYo/HYG/Entities/NpcMoveReqReason.h"
+#include "unitysdk/miHoYo/HYG/NetworkObjectAuthorityType.h"
+#include "unitysdk/BBD3CC88A32FEA1F.h"
+
+namespace Proto { class NpcAvailabilityInfo; }
+namespace Proto { class NpcEntityData; }
+namespace Proto { class NpcOwnerlessData; }
+namespace System { class Action; }
+namespace System { class Type; }
+namespace miHoYo::HYG { class PositionInfo; }
+namespace miHoYo::HYG::Entities { class DetachedNpcState; }
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ALLOCNEXTCLIENTSEQ_OFFSET UNITYSDK_OFFSET(0xB526660)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANEDIT_OFFSET UNITYSDK_OFFSET(0xB521A90)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANREQUESTLOCKSTATE_OFFSET UNITYSDK_OFFSET(0xB529A70)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANSYNCTOSERVER_OFFSET UNITYSDK_OFFSET(0xB52AC50)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHANGEGOALID_OFFSET UNITYSDK_OFFSET(0xB526890)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHANGEWORLDID_OFFSET UNITYSDK_OFFSET(0xB521570)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKISAVAILABLE_OFFSET UNITYSDK_OFFSET(0xB529FB0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKISOBTAINED_OFFSET UNITYSDK_OFFSET(0xB525180)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYENCOUNTER_OFFSET UNITYSDK_OFFSET(0xB52A090)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYTASK_OFFSET UNITYSDK_OFFSET(0xB528E50)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYVISITORSYSTEM_OFFSET UNITYSDK_OFFSET(0xB5223A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATE_OFFSET UNITYSDK_OFFSET(0xB522D30)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ENTERDETACHED_OFFSET UNITYSDK_OFFSET(0xB523DD0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETENTERSCENETIMESTAMP_OFFSET UNITYSDK_OFFSET(0xB529CB0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETGOALID_OFFSET UNITYSDK_OFFSET(0xB521F40)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETINITSATE_OFFSET UNITYSDK_OFFSET(0xB5249A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETINTTYPEVALUE_OFFSET UNITYSDK_OFFSET(0xB52ACF0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCLIVINGSTATE_OFFSET UNITYSDK_OFFSET(0xB523B70)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCWORLDPOS_OFFSET UNITYSDK_OFFSET(0xB529090)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCWORLDROT_OFFSET UNITYSDK_OFFSET(0xB5294B0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERLESSSPAWNPOS_OFFSET UNITYSDK_OFFSET(0xB526C90)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERLESSSPAWNROT_OFFSET UNITYSDK_OFFSET(0xB524B70)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDGOAL_OFFSET UNITYSDK_OFFSET(0xB52B0C0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDPOSITION_OFFSET UNITYSDK_OFFSET(0xB5283D0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDSCENE_OFFSET UNITYSDK_OFFSET(0xB52A2B0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETPOSITIONINFO_OFFSET UNITYSDK_OFFSET(0xB525340)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETSCENEINSTANCEID_OFFSET UNITYSDK_OFFSET(0xB521930)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETTRANSPORTMAKEID_OFFSET UNITYSDK_OFFSET(0xB529B60)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETWORLDID_OFFSET UNITYSDK_OFFSET(0xB5217D0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORING_OFFSET UNITYSDK_OFFSET(0xB528310)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYGROUPID_OFFSET UNITYSDK_OFFSET(0xB52A280)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYTYPE_OFFSET UNITYSDK_OFFSET(0xB523CD0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYUID_OFFSET UNITYSDK_OFFSET(0xB524E40)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AVAILABILITYINFO_OFFSET UNITYSDK_OFFSET(0xB5252C0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CLIENTLOCKEDUID_OFFSET UNITYSDK_OFFSET(0xB529450)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB5253E0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CURLOCKSTATE_OFFSET UNITYSDK_OFFSET(0xB528A60)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_DETACHED_OFFSET UNITYSDK_OFFSET(0xB529060)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_EDITINGREFERENCE_OFFSET UNITYSDK_OFFSET(0xB529460)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ENTITYINTERFACETYPE_OFFSET UNITYSDK_OFFSET(0xB52A2A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ENTITY_OFFSET UNITYSDK_OFFSET(0xB522B90)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_GUID_OFFSET UNITYSDK_OFFSET(0xB52B0B0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_HASAUTHORITY_OFFSET UNITYSDK_OFFSET(0xB522120)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_IDENTITYTYPE_OFFSET UNITYSDK_OFFSET(0xB529F90)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISAVAILABLE_OFFSET UNITYSDK_OFFSET(0xB522E10)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISCLIENTAUTHORITYLOCKED_OFFSET UNITYSDK_OFFSET(0xB527250)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISDETACHED_OFFSET UNITYSDK_OFFSET(0xB521560)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISHIDDEN_OFFSET UNITYSDK_OFFSET(0xB529F00)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISINVITED_OFFSET UNITYSDK_OFFSET(0xB527190)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISNOOWNERNPC_OFFSET UNITYSDK_OFFSET(0xB5237A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISNOTSYNCNPC_OFFSET UNITYSDK_OFFSET(0xB527110)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISOBTAINED_OFFSET UNITYSDK_OFFSET(0xB524730)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISRESIDENTNPC_OFFSET UNITYSDK_OFFSET(0xB522110)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISSPECIALNPC_OFFSET UNITYSDK_OFFSET(0xB523790)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_LOCKTARGETTYPEBITS_OFFSET UNITYSDK_OFFSET(0xB528300)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_NPCENTITYDATA_OFFSET UNITYSDK_OFFSET(0xB522090)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_NPCLIVINGSTATE_OFFSET UNITYSDK_OFFSET(0xB5237B0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_OWNERLESSDATA_OFFSET UNITYSDK_OFFSET(0xB524D30)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_PROVIDECONFIGID_OFFSET UNITYSDK_OFFSET(0xB525490)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_SERVERLOCKEDUID_OFFSET UNITYSDK_OFFSET(0xB5273D0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_SETPOSMETHOD_OFFSET UNITYSDK_OFFSET(0xB529F80)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_UID_OFFSET UNITYSDK_OFFSET(0xB5282F0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_VARIANTMODELID_OFFSET UNITYSDK_OFFSET(0xB5283C0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_WORLDOCCUPYTYPE_OFFSET UNITYSDK_OFFSET(0xB522530)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_HASOWNERLESSSPAWNLOCATION_OFFSET UNITYSDK_OFFSET(0xB526B40)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_INITTEMPDATAFROMREALDATA_OFFSET UNITYSDK_OFFSET(0xB524060)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_INVALIDATEWORLDOCCUPYCACHE_OFFSET UNITYSDK_OFFSET(0xB5253F0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ISCLIENTSEQMATCHED_OFFSET UNITYSDK_OFFSET(0xB5298A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_RELEASEPROTOFIELDS_OFFSET UNITYSDK_OFFSET(0xB5213E0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTSETPOSITIONANDROTATION_OFFSET UNITYSDK_OFFSET(0xB525BA0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTSETSCENEID_OFFSET UNITYSDK_OFFSET(0xB521B80)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTUPDATENPCCLIENTENTITYDATA_OFFSET UNITYSDK_OFFSET(0xB526100)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_RESOLVENPCENTITY_OFFSET UNITYSDK_OFFSET(0xB524740)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETCANSYNCTOSERVER_OFFSET UNITYSDK_OFFSET(0xB523FB0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETINITSATE_OFFSET UNITYSDK_OFFSET(0xB526E20)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETINTTYPEVALUE_OFFSET UNITYSDK_OFFSET(0xB5273F0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDPOSANDROT_OFFSET UNITYSDK_OFFSET(0xB527990)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDPOS_OFFSET UNITYSDK_OFFSET(0xB5254A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDROT_OFFSET UNITYSDK_OFFSET(0xB52A5D0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETTRANSPORTMAKEID_OFFSET UNITYSDK_OFFSET(0xB5277C0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETULONGTYPEVALUE_OFFSET UNITYSDK_OFFSET(0xB528A80)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_AUTHORITYGROUPID_OFFSET UNITYSDK_OFFSET(0xB521550)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_AVAILABILITYINFO_OFFSET UNITYSDK_OFFSET(0xB524DD0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB529FA0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_GUID_OFFSET UNITYSDK_OFFSET(0xB5294A0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_ISHIDDEN_OFFSET UNITYSDK_OFFSET(0xB52A270)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_NPCENTITYDATA_OFFSET UNITYSDK_OFFSET(0xB529F10)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_OWNERLESSDATA_OFFSET UNITYSDK_OFFSET(0xB527120)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_SETPOSMETHOD_OFFSET UNITYSDK_OFFSET(0xB5273E0)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_UID_OFFSET UNITYSDK_OFFSET(0xB529070)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_VARIANTMODELID_OFFSET UNITYSDK_OFFSET(0xB529080)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SHOULDCLIENTBLOCKREMOTETASKPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xB52A440)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_TRYGETOWNERLESSSPAWNLOCATION_OFFSET UNITYSDK_OFFSET(0xB526A10)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA_TRYLOGPOSTUREPOSITIONDRIFT_OFFSET UNITYSDK_OFFSET(0xB522660)
+#define MIHOYO_HYG_ENTITIES_NPCLOGICDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xB5221D0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int NPCLogicData_TypeDefinitionIndex = 7803;
+
+	class NPCLogicData : public ::System::Object
+	{
+	public:
+		// static const ::System::UInt64 EnterSceneTimeStampKey = 0x3CCF; // 0x0
+		::HYGProtoTool::ProtoRef_1<::Proto::NpcAvailabilityInfo*> _availabilityInfoRef; // 0x10
+		::System::Byte _padding0[0x8];
+		::miHoYo::HYG::Entities::DetachedNpcState* _detached; // 0x20
+		::HYGProtoTool::ProtoRef_1<::Proto::NpcOwnerlessData*> _ownerlessDataRef; // 0x28
+		::System::Byte _padding1[0x8];
+		::HYGProtoTool::ProtoRef_1<::Proto::NpcEntityData*> _npcEntityDataRef; // 0x38
+		::System::Byte _padding2[0x8];
+		::miHoYo::HYG::PositionInfo* _posinfo; // 0x48
+		::System::UInt64 _tempSceneInstanceId; // 0x50
+		::System::UInt64 _tempTransportId; // 0x58
+		::UnityEngine::Vector3 _pos; // 0x60
+		::System::UInt32 _uid; // 0x6C
+		::System::UInt64 _tempGoalId; // 0x70
+		::UnityEngine::Quaternion _rot; // 0x78
+		::System::UInt32 _VariantModelId_k__BackingField; // 0x88
+		::System::UInt32 _configid; // 0x8C
+		::miHoYo::HYG::Entities::Entity _entity; // 0x90
+		::System::UInt32 _tempWorldId; // 0xA0
+		::System::Byte _padding3[0x4];
+		::System::UInt64 _guid; // 0xA8
+		::System::UInt64 LastTaskEndTime; // 0xB0
+		::Proto::WorldOccupyType _cachedWorldOccupyType; // 0xB8
+		::System::Int32 _tempInitState; // 0xBC
+		::System::Boolean _IsHidden_k__BackingField; // 0xC0
+		::System::Boolean _worldOccupyTypeCached; // 0xC1
+		::System::Boolean _IsNotSyncNpc_k__BackingField; // 0xC2
+		::System::Boolean _canSyncToServer; // 0xC3
+		::miHoYo::HYG::Entities::NPCLogicData_PosMethod _setPosMethod; // 0xC4
+		::System::UInt32 _authorityGroupId; // 0xC8
+		::miHoYo::HYG::Entities::IdentityType _IdentityType_k__BackingField; // 0xCC
+
+		::System::Void _ctor(::System::UInt64 FACD45542242DFC4, ::System::UInt32 AADD0D3A1538740E, ::System::UInt32 FB926EDAA032B04A, ::Proto::NpcAvailabilityInfo* E4603B18F2D23F0F, ::Proto::NpcEntityData* A0FB0AE88A82458C, ::System::Boolean EE795C4E10D53A6B, ::Proto::NpcOwnerlessData* B7C1CAB6C2FBB2E6)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt32, ::System::UInt32, ::Proto::NpcAvailabilityInfo*, ::Proto::NpcEntityData*, ::System::Boolean, ::Proto::NpcOwnerlessData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA__CTOR_OFFSET))(this, FACD45542242DFC4, AADD0D3A1538740E, FB926EDAA032B04A, E4603B18F2D23F0F, A0FB0AE88A82458C, EE795C4E10D53A6B, B7C1CAB6C2FBB2E6);
+		}
+
+		::System::Void ReleaseProtoFields()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_RELEASEPROTOFIELDS_OFFSET))(this);
+		}
+
+		::System::Void set_AuthorityGroupId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_AUTHORITYGROUPID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsDetached()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISDETACHED_OFFSET))(this);
+		}
+
+		::System::Void ChangeWorldID(::System::UInt32 F70736B941C046DB, ::System::UInt64 F949F4906C841228, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHANGEWORLDID_OFFSET))(this, F70736B941C046DB, F949F4906C841228, ABF0A19B81CAB3C5);
+		}
+
+		::System::UInt64 GetGoalId()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETGOALID_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsResidentNPC()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISRESIDENTNPC_OFFSET))(this);
+		}
+
+		::System::Boolean CanEdit()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANEDIT_OFFSET))(this);
+		}
+
+		::System::Boolean CheckShouldCreateByVisitorSystem()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYVISITORSYSTEM_OFFSET))(this);
+		}
+
+		::System::Void TryLogPosturePositionDrift(::UnityEngine::Vector3 AF78CCBDE604A425, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_TRYLOGPOSTUREPOSITIONDRIFT_OFFSET))(this, AF78CCBDE604A425, ABF0A19B81CAB3C5);
+		}
+
+		::System::Boolean CheckShouldCreate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATE_OFFSET))(this);
+		}
+
+		::Proto::NpcLivingState get_NpcLivingState()
+		{
+			return ((::Proto::NpcLivingState(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_NPCLIVINGSTATE_OFFSET))(this);
+		}
+
+		::Proto::NpcEntityData* get_NpcEntityData()
+		{
+			return ((::Proto::NpcEntityData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_NPCENTITYDATA_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::NetworkObjectAuthorityType get_AuthorityType()
+		{
+			return ((::miHoYo::HYG::NetworkObjectAuthorityType(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYTYPE_OFFSET))(this);
+		}
+
+		::System::Void EnterDetached()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ENTERDETACHED_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::Entity ResolveNpcEntity()
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_RESOLVENPCENTITY_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::NPCInitState GetInitSate()
+		{
+			return ((::miHoYo::HYG::Entities::NPCInitState(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETINITSATE_OFFSET))(this);
+		}
+
+		::UnityEngine::Quaternion GetOwnerlessSpawnRot()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERLESSSPAWNROT_OFFSET))(this);
+		}
+
+		::System::Void set_AvailabilityInfo(::Proto::NpcAvailabilityInfo* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcAvailabilityInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_AVAILABILITYINFO_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_AuthorityUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYUID_OFFSET))(this);
+		}
+
+		::System::Boolean CheckIsObtained()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKISOBTAINED_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::PositionInfo* GetPositionInfo()
+		{
+			return ((::miHoYo::HYG::PositionInfo*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETPOSITIONINFO_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CONFIGID_OFFSET))(this);
+		}
+
+		::System::Void InvalidateWorldOccupyCache()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_INVALIDATEWORLDOCCUPYCACHE_OFFSET))(this);
+		}
+
+		::System::Boolean get_ProvideConfigId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_PROVIDECONFIGID_OFFSET))(this);
+		}
+
+		::System::Void SetNpcWorldPos(::UnityEngine::Vector3 AF78CCBDE604A425, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDPOS_OFFSET))(this, AF78CCBDE604A425, ABF0A19B81CAB3C5);
+		}
+
+		::System::UInt32 GetWorldID()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETWORLDID_OFFSET))(this);
+		}
+
+		::System::Void RequestUpdateNpcClientEntityData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTUPDATENPCCLIENTENTITYDATA_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasAuthority()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_HASAUTHORITY_OFFSET))(this);
+		}
+
+		::System::Void RequestSetPositionAndRotation(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTSETPOSITIONANDROTATION_OFFSET))(this, AF78CCBDE604A425, F4C7D247EFCF8BA4, ABF0A19B81CAB3C5);
+		}
+
+		::System::Void ChangeGoalId(::System::UInt64 FDDC459787F94261)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHANGEGOALID_OFFSET))(this, FDDC459787F94261);
+		}
+
+		::System::Boolean TryGetOwnerlessSpawnLocation(::UnityEngine::Vector3& E9B0D312D0999C8E, ::UnityEngine::Quaternion& B2FCE2F5AE4B192B)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3&, ::UnityEngine::Quaternion&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_TRYGETOWNERLESSSPAWNLOCATION_OFFSET))(this, E9B0D312D0999C8E, B2FCE2F5AE4B192B);
+		}
+
+		::System::Void SetInitSate(::miHoYo::HYG::Entities::NPCInitState E4A1E691C4AF0F81)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::NPCInitState))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETINITSATE_OFFSET))(this, E4A1E691C4AF0F81);
+		}
+
+		::System::Boolean get_IsNotSyncNpc()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISNOTSYNCNPC_OFFSET))(this);
+		}
+
+		::System::Void set_OwnerlessData(::Proto::NpcOwnerlessData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcOwnerlessData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_OWNERLESSDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsInvited()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISINVITED_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsClientAuthorityLocked()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISCLIENTAUTHORITYLOCKED_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ServerLockedUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_SERVERLOCKEDUID_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsObtained()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISOBTAINED_OFFSET))(this);
+		}
+
+		::System::Void set_SetPosMethod(::miHoYo::HYG::Entities::NPCLogicData_PosMethod E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::NPCLogicData_PosMethod))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_SETPOSMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetIntTypeValue(::System::UInt64 A4976DFCF4542F84, ::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETINTTYPEVALUE_OFFSET))(this, A4976DFCF4542F84, E195662459BB85EA);
+		}
+
+		::System::Void SetTransportMakeId(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETTRANSPORTMAKEID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetNpcWorldPosAndRot(::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDPOSANDROT_OFFSET))(this, AF78CCBDE604A425, F4C7D247EFCF8BA4, ABF0A19B81CAB3C5);
+		}
+
+		::System::UInt32 get_UID()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_UID_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsSpecialNPC()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISSPECIALNPC_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LockTargetTypeBits()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_LOCKTARGETTYPEBITS_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::EntityAuthoring* get_Authoring()
+		{
+			return ((::miHoYo::HYG::Entities::EntityAuthoring*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORING_OFFSET))(this);
+		}
+
+		::System::UInt32 get_VariantModelId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_VARIANTMODELID_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 GetOwnerRecommendedPosition()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDPOSITION_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::NpcLockState get_CurLockState()
+		{
+			return ((::miHoYo::HYG::Entities::NpcLockState(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CURLOCKSTATE_OFFSET))(this);
+		}
+
+		::System::Void SetUlongTypeValue(::System::UInt64 A4976DFCF4542F84, ::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETULONGTYPEVALUE_OFFSET))(this, A4976DFCF4542F84, E195662459BB85EA);
+		}
+
+		::System::Boolean CheckShouldCreateByTask()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYTASK_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::DetachedNpcState* get_Detached()
+		{
+			return ((::miHoYo::HYG::Entities::DetachedNpcState*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_DETACHED_OFFSET))(this);
+		}
+
+		::System::Void set_UID(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_UID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VariantModelId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_VARIANTMODELID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 GetNpcWorldPos()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCWORLDPOS_OFFSET))(this);
+		}
+
+		::Proto::WorldOccupyType get_WorldOccupyType()
+		{
+			return ((::Proto::WorldOccupyType(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_WORLDOCCUPYTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ClientLockedUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_CLIENTLOCKEDUID_OFFSET))(this);
+		}
+
+		::BBD3CC88A32FEA1F get_EditingReference()
+		{
+			return ((::BBD3CC88A32FEA1F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_EDITINGREFERENCE_OFFSET))(this);
+		}
+
+		::Proto::NpcAvailabilityInfo* get_AvailabilityInfo()
+		{
+			return ((::Proto::NpcAvailabilityInfo*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AVAILABILITYINFO_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNoOwnerNPC()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISNOOWNERNPC_OFFSET))(this);
+		}
+
+		::System::Void set_Guid(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_GUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Quaternion GetNpcWorldRot()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCWORLDROT_OFFSET))(this);
+		}
+
+		::System::Boolean IsClientSeqMatched(::System::UInt32 F60F1C74D84CFDD6)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ISCLIENTSEQMATCHED_OFFSET))(this, F60F1C74D84CFDD6);
+		}
+
+		::System::Boolean CanRequestLockState(::miHoYo::HYG::Entities::NpcLockState E4A1E691C4AF0F81)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::NpcLockState))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANREQUESTLOCKSTATE_OFFSET))(this, E4A1E691C4AF0F81);
+		}
+
+		::System::UInt32 AllocNextClientSeq()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_ALLOCNEXTCLIENTSEQ_OFFSET))(this);
+		}
+
+		::System::UInt64 GetTransportMakeId()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETTRANSPORTMAKEID_OFFSET))(this);
+		}
+
+		::System::UInt64 GetEnterSceneTimeStamp()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETENTERSCENETIMESTAMP_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsHidden()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISHIDDEN_OFFSET))(this);
+		}
+
+		::System::Void set_NpcEntityData(::Proto::NpcEntityData* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::NpcEntityData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_NPCENTITYDATA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::Entities::NPCLogicData_PosMethod get_SetPosMethod()
+		{
+			return ((::miHoYo::HYG::Entities::NPCLogicData_PosMethod(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_SETPOSMETHOD_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::Entity get_Entity()
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ENTITY_OFFSET))(this);
+		}
+
+		::Proto::NpcOwnerlessData* get_OwnerlessData()
+		{
+			return ((::Proto::NpcOwnerlessData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_OWNERLESSDATA_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Entities::IdentityType get_IdentityType()
+		{
+			return ((::miHoYo::HYG::Entities::IdentityType(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_IDENTITYTYPE_OFFSET))(this);
+		}
+
+		::System::Void set_ConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_CONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt64 GetSceneInstanceID()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETSCENEINSTANCEID_OFFSET))(this);
+		}
+
+		::System::Void InitTempDataFromRealData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_INITTEMPDATAFROMREALDATA_OFFSET))(this);
+		}
+
+		::System::Boolean CheckIsAvailable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKISAVAILABLE_OFFSET))(this);
+		}
+
+		::System::Void set_IsHidden(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SET_ISHIDDEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_AuthorityGroupId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_AUTHORITYGROUPID_OFFSET))(this);
+		}
+
+		::System::Boolean CheckShouldCreateByEncounter()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CHECKSHOULDCREATEBYENCOUNTER_OFFSET))(this);
+		}
+
+		::System::Void RequestSetSceneId(::System::UInt32 B7B1DD6A2D7BC6EC, ::System::UInt64 F949F4906C841228, ::miHoYo::HYG::Entities::NpcMoveReqReason B7E6E843A80DEE84, ::System::Action* E72EDA4EF58A5DCB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt64, ::miHoYo::HYG::Entities::NpcMoveReqReason, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_REQUESTSETSCENEID_OFFSET))(this, B7B1DD6A2D7BC6EC, F949F4906C841228, B7E6E843A80DEE84, E72EDA4EF58A5DCB);
+		}
+
+		::System::Type* get_EntityInterfaceType()
+		{
+			return ((::System::Type*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ENTITYINTERFACETYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetOwnerRecommendedScene()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDSCENE_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsAvailable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_ISAVAILABLE_OFFSET))(this);
+		}
+
+		::System::Void SetCanSyncToServer(::System::Boolean BD376B44B1454F54)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETCANSYNCTOSERVER_OFFSET))(this, BD376B44B1454F54);
+		}
+
+		::System::Boolean ShouldClientBlockRemoteTaskPerformance()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SHOULDCLIENTBLOCKREMOTETASKPERFORMANCE_OFFSET))(this);
+		}
+
+		::System::Void SetNpcWorldRot(::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::miHoYo::HYG::Entities::NpcMoveReqReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion, ::miHoYo::HYG::Entities::NpcMoveReqReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_SETNPCWORLDROT_OFFSET))(this, F4C7D247EFCF8BA4, ABF0A19B81CAB3C5);
+		}
+
+		::System::Boolean CanSyncToServer()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_CANSYNCTOSERVER_OFFSET))(this);
+		}
+
+		::Proto::NpcLivingState GetNpcLivingState()
+		{
+			return ((::Proto::NpcLivingState(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETNPCLIVINGSTATE_OFFSET))(this);
+		}
+
+		::System::Int32 GetIntTypeValue(::System::UInt64 A4976DFCF4542F84)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETINTTYPEVALUE_OFFSET))(this, A4976DFCF4542F84);
+		}
+
+		::System::UInt64 get_Guid()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GET_GUID_OFFSET))(this);
+		}
+
+		::System::UInt64 GetOwnerRecommendedGoal()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERRECOMMENDEDGOAL_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 GetOwnerlessSpawnPos()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_GETOWNERLESSSPAWNPOS_OFFSET))(this);
+		}
+
+		::System::Boolean HasOwnerlessSpawnLocation()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_NPCLOGICDATA_HASOWNERLESSSPAWNLOCATION_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,16 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace Proto
+{
+	inline static constexpr unsigned int HandleEquipItemAddUseInfoNotify_Types_CmdId_TypeDefinitionIndex = 29963;
+
+	enum class HandleEquipItemAddUseInfoNotify_Types_CmdId : ::System::Int32
+	{
+		None = 0,
+		CmdId = 497,
+		EnetChannelId = 0,
+		EnetIsReliable = 0,
+		IsAllowClient = 0,
+	};
+}

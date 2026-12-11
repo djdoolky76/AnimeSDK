@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BBB076EF064BF502;
+
+#define MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB556500)
+#define MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_ONINIT_OFFSET UNITYSDK_OFFSET(0xB5565A0)
+#define MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_ONRESET_OFFSET UNITYSDK_OFFSET(0xB556650)
+#define MIHOYO_HYG_ENTITIES_PHCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xB556640)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int PHConditionBase_TypeDefinitionIndex = 7903;
+
+	class PHConditionBase : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_PHCONDITIONBASE__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean Evaluate(::BBB076EF064BF502* EFF8DE3240CAF48C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::BBB076EF064BF502*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_EVALUATE_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+
+		::System::Void OnInit(::BBB076EF064BF502* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::BBB076EF064BF502*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_ONINIT_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+
+		::System::Void OnReset(::BBB076EF064BF502* EFF8DE3240CAF48C)
+		{
+			return ((::System::Void(*)(::PVOID, ::BBB076EF064BF502*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_PHCONDITIONBASE_ONRESET_OFFSET))(this, EFF8DE3240CAF48C);
+		}
+	};
+}

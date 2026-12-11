@@ -1,0 +1,150 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/ColorGamut.h"
+
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETACTIVE_OFFSET UNITYSDK_OFFSET(0x15043240)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETAVAILABLE_OFFSET UNITYSDK_OFFSET(0x150430C0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETDISPLAYCOLORGAMUT_OFFSET UNITYSDK_OFFSET(0x15043040)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETMAXFULLFRAMETONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x15043000)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETMAXTONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x150431E0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETMINTONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x150432D0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GETPAPERWHITENITS_OFFSET UNITYSDK_OFFSET(0x15043080)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x150432E0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_AVAILABLE_OFFSET UNITYSDK_OFFSET(0x15043090)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_DISPLAYCOLORGAMUT_OFFSET UNITYSDK_OFFSET(0x15043010)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_MAIN_OFFSET UNITYSDK_OFFSET(0x15042FD0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_MAXFULLFRAMETONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x15043180)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_MAXTONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x150431B0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_MINTONEMAPLUMINANCE_OFFSET UNITYSDK_OFFSET(0x150432A0)
+#define UNITYENGINE_HDROUTPUTSETTINGS_GET_PAPERWHITENITS_OFFSET UNITYSDK_OFFSET(0x15043050)
+#define UNITYENGINE_HDROUTPUTSETTINGS_REQUESTHDRMODECHANGEINTERNAL_OFFSET UNITYSDK_OFFSET(0x15043290)
+#define UNITYENGINE_HDROUTPUTSETTINGS_REQUESTHDRMODECHANGE_OFFSET UNITYSDK_OFFSET(0x15043250)
+#define UNITYENGINE_HDROUTPUTSETTINGS_SETAUTOMATICHDRTONEMAPPING_OFFSET UNITYSDK_OFFSET(0x15043230)
+#define UNITYENGINE_HDROUTPUTSETTINGS_SET_AUTOMATICHDRTONEMAPPING_OFFSET UNITYSDK_OFFSET(0x150431F0)
+#define UNITYENGINE_HDROUTPUTSETTINGS__CCTOR_OFFSET UNITYSDK_OFFSET(0x150430D0)
+#define UNITYENGINE_HDROUTPUTSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x15043170)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int HDROutputSettings_TypeDefinitionIndex = 52189;
+
+	class HDROutputSettings : public ::System::Object
+	{
+	public:
+		static ::UnityEngine::HDROutputSettings** StaticGet__mainDisplay()
+		{
+			return (::UnityEngine::HDROutputSettings**)Il2CppClass::FromTypeDefinitionIndex(HDROutputSettings_TypeDefinitionIndex)->GetStaticField(0x2A3C0, 2);
+		}
+		static ::Il2CppArray<::UnityEngine::HDROutputSettings*>** StaticGet_displays()
+		{
+			return (::Il2CppArray<::UnityEngine::HDROutputSettings*>**)Il2CppClass::FromTypeDefinitionIndex(HDROutputSettings_TypeDefinitionIndex)->GetStaticField(0x2A3C8, 2);
+		}
+		::System::Int32 m_DisplayIndex; // 0x10
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS__CTOR_OFFSET))(this);
+		}
+
+		static ::UnityEngine::HDROutputSettings* get_main()
+		{
+			return ((::UnityEngine::HDROutputSettings*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_MAIN_OFFSET))();
+		}
+
+		static ::System::Int32 GetMaxFullFrameToneMapLuminance(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETMAXFULLFRAMETONEMAPLUMINANCE_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		::UnityEngine::ColorGamut get_displayColorGamut()
+		{
+			return ((::UnityEngine::ColorGamut(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_DISPLAYCOLORGAMUT_OFFSET))(this);
+		}
+
+		::System::Single get_paperWhiteNits()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_PAPERWHITENITS_OFFSET))(this);
+		}
+
+		::System::Boolean get_available()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_AVAILABLE_OFFSET))(this);
+		}
+
+		::System::Int32 get_maxFullFrameToneMapLuminance()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_MAXFULLFRAMETONEMAPLUMINANCE_OFFSET))(this);
+		}
+
+		static ::System::Boolean GetAvailable(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETAVAILABLE_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		static ::System::Single GetPaperWhiteNits(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Single(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETPAPERWHITENITS_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		::System::Int32 get_maxToneMapLuminance()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_MAXTONEMAPLUMINANCE_OFFSET))(this);
+		}
+
+		::System::Void set_automaticHDRTonemapping(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_SET_AUTOMATICHDRTONEMAPPING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Boolean GetActive(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETACTIVE_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		::System::Void RequestHDRModeChange(::System::Boolean A22745965382A559)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_REQUESTHDRMODECHANGE_OFFSET))(this, A22745965382A559);
+		}
+
+		::System::Int32 get_minToneMapLuminance()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_MINTONEMAPLUMINANCE_OFFSET))(this);
+		}
+
+		static ::System::Void RequestHDRModeChangeInternal(::System::Int32 E4DEDBA8A3B6D4CF, ::System::Boolean A22745965382A559)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_REQUESTHDRMODECHANGEINTERNAL_OFFSET))(E4DEDBA8A3B6D4CF, A22745965382A559);
+		}
+
+		static ::UnityEngine::ColorGamut GetDisplayColorGamut(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::UnityEngine::ColorGamut(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETDISPLAYCOLORGAMUT_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		static ::System::Int32 GetMaxToneMapLuminance(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETMAXTONEMAPLUMINANCE_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		static ::System::Void SetAutomaticHDRTonemapping(::System::Int32 E4DEDBA8A3B6D4CF, ::System::Boolean E3C791B885F8EBE3)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_SETAUTOMATICHDRTONEMAPPING_OFFSET))(E4DEDBA8A3B6D4CF, E3C791B885F8EBE3);
+		}
+
+		static ::System::Int32 GetMinToneMapLuminance(::System::Int32 E4DEDBA8A3B6D4CF)
+		{
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GETMINTONEMAPLUMINANCE_OFFSET))(E4DEDBA8A3B6D4CF);
+		}
+
+		::System::Boolean get_active()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_HDROUTPUTSETTINGS_GET_ACTIVE_OFFSET))(this);
+		}
+	};
+}

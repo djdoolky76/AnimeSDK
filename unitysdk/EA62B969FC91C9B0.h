@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+#define EA62B969FC91C9B0_A7FD89DEBDDC44F9_OFFSET UNITYSDK_OFFSET(0xADD7DC0)
+#define EA62B969FC91C9B0_AF26F0AC75F4C288_OFFSET UNITYSDK_OFFSET(0xADD7BB0)
+#define EA62B969FC91C9B0_BBF5BD2CFFD00A06_OFFSET UNITYSDK_OFFSET(0xADD7A80)
+#define EA62B969FC91C9B0_E7EA0E72367E48F8_OFFSET UNITYSDK_OFFSET(0xADD7CC0)
+#define EA62B969FC91C9B0_EA172C964A1B2672_OFFSET UNITYSDK_OFFSET(0xADD7800)
+#define EA62B969FC91C9B0_EEDA503CF29CF8EC_OFFSET UNITYSDK_OFFSET(0xADD7900)
+#define EA62B969FC91C9B0_F23825D2E5F87796_OFFSET UNITYSDK_OFFSET(0xADD7FA0)
+
+inline static constexpr unsigned int EA62B969FC91C9B0_TypeDefinitionIndex = 5267;
+
+class EA62B969FC91C9B0 : public ::System::Object
+{
+public:
+	static ::System::UInt64 EA172C964A1B2672()
+	{
+		return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_EA172C964A1B2672_OFFSET))();
+	}
+
+	static ::System::Void EEDA503CF29CF8EC(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_EEDA503CF29CF8EC_OFFSET))(EE32B1CCBFAD5A5B);
+	}
+
+	static ::System::Boolean BBF5BD2CFFD00A06()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_BBF5BD2CFFD00A06_OFFSET))();
+	}
+
+	static ::System::Void AF26F0AC75F4C288(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 FA16A60531B2FF62)
+	{
+		return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32))((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_AF26F0AC75F4C288_OFFSET))(EE32B1CCBFAD5A5B, FA16A60531B2FF62);
+	}
+
+	static ::System::Void E7EA0E72367E48F8(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 FA16A60531B2FF62)
+	{
+		return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32))((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_E7EA0E72367E48F8_OFFSET))(EE32B1CCBFAD5A5B, FA16A60531B2FF62);
+	}
+
+	static ::System::Boolean A7FD89DEBDDC44F9(::miHoYo::HYG::Entities::Entity& EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_A7FD89DEBDDC44F9_OFFSET))(EE32B1CCBFAD5A5B);
+	}
+
+	static ::System::Boolean F23825D2E5F87796(::System::UInt32 FA16A60531B2FF62, ::miHoYo::HYG::Entities::Entity& EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::System::UInt32, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + EA62B969FC91C9B0_F23825D2E5F87796_OFFSET))(FA16A60531B2FF62, EE32B1CCBFAD5A5B);
+	}
+};

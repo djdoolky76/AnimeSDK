@@ -1,0 +1,145 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Unity/Collections/NativeArray_1.h"
+
+namespace System { class String; }
+namespace System::Text { class Encoding; }
+
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_COMPLETECONTENT_OFFSET UNITYSDK_OFFSET(0x15344780)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_CREATENATIVEARRAYFORNATIVEDATA_OFFSET UNITYSDK_OFFSET(0x153447C0)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_DISPOSENATIVEARRAY_OFFSET UNITYSDK_OFFSET(0x153446F0)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x15344700)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x15344C80)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETCONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x15344CF0)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETDATA_OFFSET UNITYSDK_OFFSET(0x15344D40)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETNATIVEDATA_OFFSET UNITYSDK_OFFSET(0x15344D30)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETPROGRESS_OFFSET UNITYSDK_OFFSET(0x15344D20)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETTEXTENCODER_OFFSET UNITYSDK_OFFSET(0x15344880)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETTEXT_OFFSET UNITYSDK_OFFSET(0x15344810)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GET_DATA_OFFSET UNITYSDK_OFFSET(0x15344760)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GET_TEXT_OFFSET UNITYSDK_OFFSET(0x153447F0)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETBYTEARRAY_1_OFFSET UNITYSDK_OFFSET(0x153447B0)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x15344D90)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETNATIVEARRAY_OFFSET UNITYSDK_OFFSET(0x15344640)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVECONTENTLENGTHHEADER_OFFSET UNITYSDK_OFFSET(0x15344790)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVECONTENTLENGTH_OFFSET UNITYSDK_OFFSET(0x15344D10)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVEDATA_OFFSET UNITYSDK_OFFSET(0x15344C70)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RELEASE_OFFSET UNITYSDK_OFFSET(0x15344D00)
+#define UNITYENGINE_NETWORKING_DOWNLOADHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x15343710)
+
+namespace UnityEngine::Networking
+{
+	inline static constexpr unsigned int DownloadHandler_TypeDefinitionIndex = 61027;
+
+	class DownloadHandler : public ::System::Object
+	{
+	public:
+		::System::IntPtr m_Ptr; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER__CTOR_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* get_data()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GET_DATA_OFFSET))(this);
+		}
+
+		::System::Void CompleteContent()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_COMPLETECONTENT_OFFSET))(this);
+		}
+
+		::System::Void ReceiveContentLengthHeader(::System::UInt64 EAEC54E56CAC6B66)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVECONTENTLENGTHHEADER_OFFSET))(this, EAEC54E56CAC6B66);
+		}
+
+		static ::Unity::Collections::NativeArray_1<::System::Byte> InternalGetNativeArray(::UnityEngine::Networking::DownloadHandler* F97791DBCF871B4C, ::Unity::Collections::NativeArray_1<::System::Byte>& F39408285CED2BEE)
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Byte>(*)(::UnityEngine::Networking::DownloadHandler*, ::Unity::Collections::NativeArray_1<::System::Byte>&))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETNATIVEARRAY_OFFSET))(F97791DBCF871B4C, F39408285CED2BEE);
+		}
+
+		::System::String* get_text()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GET_TEXT_OFFSET))(this);
+		}
+
+		static ::System::Void CreateNativeArrayForNativeData(::Unity::Collections::NativeArray_1<::System::Byte>& AB86B43DFE29D347, ::PVOID E3FEC88589E9A39C, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::Unity::Collections::NativeArray_1<::System::Byte>&, ::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_CREATENATIVEARRAYFORNATIVEDATA_OFFSET))(AB86B43DFE29D347, E3FEC88589E9A39C, A766843D968F3F74);
+		}
+
+		::System::String* GetText()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETTEXT_OFFSET))(this);
+		}
+
+		::System::Boolean ReceiveData(::Il2CppArray<::System::Byte>* AB86B43DFE29D347, ::System::Int32 F043886920DFB0F2)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVEDATA_OFFSET))(this, AB86B43DFE29D347, F043886920DFB0F2);
+		}
+
+		::System::Void Finalize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_FINALIZE_OFFSET))(this);
+		}
+
+		::System::String* GetContentType()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETCONTENTTYPE_OFFSET))(this);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void ReceiveContentLength(::System::Int32 EAEC54E56CAC6B66)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RECEIVECONTENTLENGTH_OFFSET))(this, EAEC54E56CAC6B66);
+		}
+
+		::System::Void Release()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_RELEASE_OFFSET))(this);
+		}
+
+		::System::Text::Encoding* GetTextEncoder()
+		{
+			return ((::System::Text::Encoding*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETTEXTENCODER_OFFSET))(this);
+		}
+
+		::System::Single GetProgress()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETPROGRESS_OFFSET))(this);
+		}
+
+		::Unity::Collections::NativeArray_1<::System::Byte> GetNativeData()
+		{
+			return ((::Unity::Collections::NativeArray_1<::System::Byte>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETNATIVEDATA_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* GetData()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_GETDATA_OFFSET))(this);
+		}
+
+		static ::Il2CppArray<::System::Byte>* InternalGetByteArray(::UnityEngine::Networking::DownloadHandler* F97791DBCF871B4C)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::UnityEngine::Networking::DownloadHandler*))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETBYTEARRAY_OFFSET))(F97791DBCF871B4C);
+		}
+
+		static ::PVOID InternalGetByteArray_1(::UnityEngine::Networking::DownloadHandler* F97791DBCF871B4C, ::System::Int32& A766843D968F3F74)
+		{
+			return ((::PVOID(*)(::UnityEngine::Networking::DownloadHandler*, ::System::Int32&))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_INTERNALGETBYTEARRAY_1_OFFSET))(F97791DBCF871B4C, A766843D968F3F74);
+		}
+
+		static ::System::Void DisposeNativeArray(::Unity::Collections::NativeArray_1<::System::Byte>& AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::Unity::Collections::NativeArray_1<::System::Byte>&))((::PBYTE)hIl2Cpp + UNITYENGINE_NETWORKING_DOWNLOADHANDLER_DISPOSENATIVEARRAY_OFFSET))(AB86B43DFE29D347);
+		}
+	};
+}

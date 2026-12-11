@@ -1,0 +1,98 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6AD690)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6AD620)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD6AD670)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD6AD6F0)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6AD6B0)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD693F10)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD6AD650)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD693F30)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD6AD6D0)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD6AD680)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD6AD6A0)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD6AD6E0)
+#define AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD6AD630)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int DeleteObjectTaggingRequest_TypeDefinitionIndex = 53059;
+
+	class DeleteObjectTaggingRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::System::String* key; // 0x40
+		::System::String* expectedBucketOwner; // 0x48
+		::System::String* bucketName; // 0x50
+		::System::String* versionId; // 0x58
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_DELETEOBJECTTAGGINGREQUEST_GET_VERSIONID_OFFSET))(this);
+		}
+	};
+}

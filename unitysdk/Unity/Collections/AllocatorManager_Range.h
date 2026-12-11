@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/Unity/Collections/AllocatorManager_AllocatorHandle.h"
+
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_RANGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B41BB0)
+
+namespace Unity::Collections
+{
+	inline static constexpr unsigned int AllocatorManager_Range_TypeDefinitionIndex = 59509;
+
+	struct alignas(4) AllocatorManager_Range
+	{
+		::System::IntPtr Pointer; // 0x10
+		::System::Int32 Items; // 0x18
+		::Unity::Collections::AllocatorManager_AllocatorHandle Allocator; // 0x1C
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITY_COLLECTIONS_ALLOCATORMANAGER_RANGE_DISPOSE_OFFSET))(this);
+		}
+	};
+}

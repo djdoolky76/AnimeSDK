@@ -1,0 +1,133 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Rendering/BuiltinShaderDefine.h"
+#include "unitysdk/UnityEngine/Rendering/GraphicsTier.h"
+#include "unitysdk/UnityEngine/Object.h"
+
+namespace System { class String; }
+namespace UnityEngine { class ScriptableObject; }
+namespace UnityEngine::Rendering { class RenderPipelineAsset; }
+
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GETSETTINGSFORRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x15081540)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_CURRENTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x150814F0)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_DEFAULTRENDERINGLAYERMASK_OFFSET UNITYSDK_OFFSET(0x15081610)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_DEFAULTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x150815B0)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_INTERNAL_CURRENTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x15081530)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_INTERNAL_DEFAULTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x150815F0)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_LIGHTSUSELINEARINTENSITY_OFFSET UNITYSDK_OFFSET(0x15081600)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_RENDERPIPELINEASSET_OFFSET UNITYSDK_OFFSET(0x15081640)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_USESCRIPTABLERENDERPIPELINEBATCHING_OFFSET UNITYSDK_OFFSET(0x15081680)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_HASSHADERDEFINE_OFFSET UNITYSDK_OFFSET(0x150816A0)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_REGISTERRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x15081590)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_DEFAULTRENDERINGLAYERMASK_OFFSET UNITYSDK_OFFSET(0x15081580)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_DEFAULTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x15081560)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_INTERNAL_DEFAULTRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x15081570)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_LIGHTSUSECOLORTEMPERATURE_OFFSET UNITYSDK_OFFSET(0x15081550)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_LIGHTSUSELINEARINTENSITY_OFFSET UNITYSDK_OFFSET(0x15081620)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_RENDERPIPELINEASSET_OFFSET UNITYSDK_OFFSET(0x15081630)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_USESCRIPTABLERENDERPIPELINEBATCHING_OFFSET UNITYSDK_OFFSET(0x15081690)
+#define UNITYENGINE_RENDERING_GRAPHICSSETTINGS_UNREGISTERRENDERPIPELINE_OFFSET UNITYSDK_OFFSET(0x150815A0)
+
+namespace UnityEngine::Rendering
+{
+	inline static constexpr unsigned int GraphicsSettings_TypeDefinitionIndex = 52619;
+
+	class GraphicsSettings : public ::UnityEngine::Object
+	{
+	public:
+		static ::UnityEngine::Rendering::RenderPipelineAsset* get_currentRenderPipeline()
+		{
+			return ((::UnityEngine::Rendering::RenderPipelineAsset*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_CURRENTRENDERPIPELINE_OFFSET))();
+		}
+
+		static ::UnityEngine::Object* GetSettingsForRenderPipeline(::System::String* EB0DFE925F788514)
+		{
+			return ((::UnityEngine::Object*(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GETSETTINGSFORRENDERPIPELINE_OFFSET))(EB0DFE925F788514);
+		}
+
+		static ::System::Void set_lightsUseColorTemperature(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_LIGHTSUSECOLORTEMPERATURE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_defaultRenderPipeline(::UnityEngine::Rendering::RenderPipelineAsset* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Rendering::RenderPipelineAsset*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_DEFAULTRENDERPIPELINE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_defaultRenderingLayerMask(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_DEFAULTRENDERINGLAYERMASK_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void RegisterRenderPipeline(::System::String* EB0DFE925F788514, ::UnityEngine::Object* A2EE92131F221271)
+		{
+			return ((::System::Void(*)(::System::String*, ::UnityEngine::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_REGISTERRENDERPIPELINE_OFFSET))(EB0DFE925F788514, A2EE92131F221271);
+		}
+
+		static ::System::Void UnregisterRenderPipeline(::System::String* EB0DFE925F788514)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_UNREGISTERRENDERPIPELINE_OFFSET))(EB0DFE925F788514);
+		}
+
+		static ::UnityEngine::Rendering::RenderPipelineAsset* get_defaultRenderPipeline()
+		{
+			return ((::UnityEngine::Rendering::RenderPipelineAsset*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_DEFAULTRENDERPIPELINE_OFFSET))();
+		}
+
+		static ::System::Boolean get_lightsUseLinearIntensity()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_LIGHTSUSELINEARINTENSITY_OFFSET))();
+		}
+
+		static ::System::UInt32 get_defaultRenderingLayerMask()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_DEFAULTRENDERINGLAYERMASK_OFFSET))();
+		}
+
+		static ::System::Void set_lightsUseLinearIntensity(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_LIGHTSUSELINEARINTENSITY_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_INTERNAL_defaultRenderPipeline(::UnityEngine::ScriptableObject* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::ScriptableObject*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_INTERNAL_DEFAULTRENDERPIPELINE_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_renderPipelineAsset(::UnityEngine::Rendering::RenderPipelineAsset* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Rendering::RenderPipelineAsset*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_RENDERPIPELINEASSET_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::UnityEngine::Rendering::RenderPipelineAsset* get_renderPipelineAsset()
+		{
+			return ((::UnityEngine::Rendering::RenderPipelineAsset*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_RENDERPIPELINEASSET_OFFSET))();
+		}
+
+		static ::System::Boolean get_useScriptableRenderPipelineBatching()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_USESCRIPTABLERENDERPIPELINEBATCHING_OFFSET))();
+		}
+
+		static ::System::Void set_useScriptableRenderPipelineBatching(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_SET_USESCRIPTABLERENDERPIPELINEBATCHING_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::UnityEngine::ScriptableObject* get_INTERNAL_currentRenderPipeline()
+		{
+			return ((::UnityEngine::ScriptableObject*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_INTERNAL_CURRENTRENDERPIPELINE_OFFSET))();
+		}
+
+		static ::UnityEngine::ScriptableObject* get_INTERNAL_defaultRenderPipeline()
+		{
+			return ((::UnityEngine::ScriptableObject*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_GET_INTERNAL_DEFAULTRENDERPIPELINE_OFFSET))();
+		}
+
+		static ::System::Boolean HasShaderDefine(::UnityEngine::Rendering::GraphicsTier EA19F7EF1FB162EC, ::UnityEngine::Rendering::BuiltinShaderDefine F96046AACFB60A1E)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Rendering::GraphicsTier, ::UnityEngine::Rendering::BuiltinShaderDefine))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_GRAPHICSSETTINGS_HASSHADERDEFINE_OFFSET))(EA19F7EF1FB162EC, F96046AACFB60A1E);
+		}
+	};
+}

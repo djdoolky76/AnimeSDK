@@ -1,0 +1,101 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceResponse.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3::Model { class InventoryConfiguration; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_INVENTORYCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD783110)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD7830E0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_NEXTTOKEN_OFFSET UNITYSDK_OFFSET(0xD783150)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_TOKEN_OFFSET UNITYSDK_OFFSET(0xD782EB0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETINVENTORYCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD782EF0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD7830F0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETNEXTTOKEN_OFFSET UNITYSDK_OFFSET(0xD783120)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETTOKEN_OFFSET UNITYSDK_OFFSET(0xD782EC0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_INVENTORYCONFIGURATIONLIST_OFFSET UNITYSDK_OFFSET(0xD782F90)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_ISTRUNCATED_OFFSET UNITYSDK_OFFSET(0xD783140)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_NEXTTOKEN_OFFSET UNITYSDK_OFFSET(0xD782EE0)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_TOKEN_OFFSET UNITYSDK_OFFSET(0xD783100)
+#define AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0xD782FA0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int ListBucketInventoryConfigurationsResponse_TypeDefinitionIndex = 53671;
+
+	class ListBucketInventoryConfigurationsResponse : public ::Amazon::Runtime::AmazonWebServiceResponse
+	{
+	public:
+		::System::String* token; // 0x28
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::InventoryConfiguration*>* inventoryConfigurationList; // 0x30
+		::System::String* nextToken; // 0x38
+		::System::Nullable_1<::System::Boolean> isTruncated; // 0x40
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_Token()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_TOKEN_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetToken()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_NextToken(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_NEXTTOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetInventoryConfigurationList()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETINVENTORYCONFIGURATIONLIST_OFFSET))(this);
+		}
+
+		::System::Void set_InventoryConfigurationList(::System::Collections::Generic::List_1<::Amazon::S3::Model::InventoryConfiguration*>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Amazon::S3::Model::InventoryConfiguration*>*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_INVENTORYCONFIGURATIONLIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_ISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetIsTruncated()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETISTRUNCATED_OFFSET))(this);
+		}
+
+		::System::Void set_Token(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_TOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Collections::Generic::List_1<::Amazon::S3::Model::InventoryConfiguration*>* get_InventoryConfigurationList()
+		{
+			return ((::System::Collections::Generic::List_1<::Amazon::S3::Model::InventoryConfiguration*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_INVENTORYCONFIGURATIONLIST_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetNextToken()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_ISSETNEXTTOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_IsTruncated(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_SET_ISTRUNCATED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_NextToken()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_LISTBUCKETINVENTORYCONFIGURATIONSRESPONSE_GET_NEXTTOKEN_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,126 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/EnvironmentSystemManager_BaseLerpRunner.h"
+
+namespace System { class String; }
+namespace UnityEngine::Rendering { class VolumeComponent; }
+namespace UnityEngine::Rendering { class VolumeProfile; }
+namespace miHoYo::HYG { class EnvironmentVolumeProfile; }
+
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_APPLYPOSTPROCESSCOMPONENT_OFFSET UNITYSDK_OFFSET(0xA3DB780)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_DESTROY_OFFSET UNITYSDK_OFFSET(0xA3DACC0)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETLOCKTIME_OFFSET UNITYSDK_OFFSET(0xA3DA9E0)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETPROCESS_OFFSET UNITYSDK_OFFSET(0xA3DAEC0)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETPROFILEPATH_OFFSET UNITYSDK_OFFSET(0xA3DA940)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_INITRUNTIMEPROFILE_OFFSET UNITYSDK_OFFSET(0xA3DAB20)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_MARKASENDED_OFFSET UNITYSDK_OFFSET(0xA3DB6C0)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_RUN_OFFSET UNITYSDK_OFFSET(0xA3DB150)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_SETPROCESS_OFFSET UNITYSDK_OFFSET(0xA3DB010)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_STAYEND_OFFSET UNITYSDK_OFFSET(0xA3DAA80)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0xA3D9890)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_DESTROY_OFFSET UNITYSDK_OFFSET(0xA3DB910)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_GETPROCESS_OFFSET UNITYSDK_OFFSET(0xA3DB9B0)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_RUN_OFFSET UNITYSDK_OFFSET(0xA3DBB00)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_SETPROCESS_OFFSET UNITYSDK_OFFSET(0xA3DBA50)
+#define MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_STAYEND_OFFSET UNITYSDK_OFFSET(0xA3DB870)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int EnvironmentSystemManager_PostLerpRunner_TypeDefinitionIndex = 24774;
+
+	class EnvironmentSystemManager_PostLerpRunner : public ::miHoYo::HYG::EnvironmentSystemManager_BaseLerpRunner
+	{
+	public:
+		::UnityEngine::Rendering::VolumeProfile* _runtimeVolumeProfile; // 0x18
+		::miHoYo::HYG::EnvironmentVolumeProfile* _volumeProfile; // 0x20
+		::System::String* _volumeProfilePath; // 0x28
+		::System::Boolean _stayEnd; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::UInt32 _volumeProfileLoadHandle; // 0x34
+		::System::Single _targetLockTime; // 0x38
+		::System::Single _lerpDuration; // 0x3C
+		::System::Single _targetWeight; // 0x40
+		::System::Single _lerpSpeed; // 0x44
+		::System::Single _lerpTime; // 0x48
+
+		::System::Void _ctor(::System::String* A14F8E1F5C3E5E5F, ::System::Single E3DBB29FCE1A580C, ::System::Single E7B14D9DA8AC7723, ::System::Single BEF01FAD2CC8DE49, ::System::Boolean AEA938558723C428)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single, ::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER__CTOR_OFFSET))(this, A14F8E1F5C3E5E5F, E3DBB29FCE1A580C, E7B14D9DA8AC7723, BEF01FAD2CC8DE49, AEA938558723C428);
+		}
+
+		::System::String* GetProfilePath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETPROFILEPATH_OFFSET))(this);
+		}
+
+		::System::Single GetLockTime()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETLOCKTIME_OFFSET))(this);
+		}
+
+		::System::Boolean StayEnd()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_STAYEND_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_DESTROY_OFFSET))(this);
+		}
+
+		::System::Single GetProcess()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_GETPROCESS_OFFSET))(this);
+		}
+
+		::System::Void SetProcess(::System::Single F7811985070E30CC)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_SETPROCESS_OFFSET))(this, F7811985070E30CC);
+		}
+
+		::System::Void Run()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_RUN_OFFSET))(this);
+		}
+
+		::System::Void MarkAsEnded()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_MARKASENDED_OFFSET))(this);
+		}
+
+		::System::Void InitRuntimeProfile()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_INITRUNTIMEPROFILE_OFFSET))(this);
+		}
+
+		::System::Void ApplyPostProcessComponent(::UnityEngine::Rendering::VolumeComponent* FCA4972C018441DF)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::VolumeComponent*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER_APPLYPOSTPROCESSCOMPONENT_OFFSET))(this, FCA4972C018441DF);
+		}
+
+		::System::Boolean __iFixBaseProxy_StayEnd()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_STAYEND_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_DESTROY_OFFSET))(this);
+		}
+
+		::System::Single __iFixBaseProxy_GetProcess()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_GETPROCESS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_SetProcess(::System::Single BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_SETPROCESS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_Run()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENVIRONMENTSYSTEMMANAGER_POSTLERPRUNNER___IFIXBASEPROXY_RUN_OFFSET))(this);
+		}
+	};
+}

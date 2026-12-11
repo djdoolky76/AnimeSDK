@@ -1,0 +1,98 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconControllerBase.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconHandle.h"
+
+class F402AB78FD3E08C1;
+namespace miHoYo::HYG { class MapIconConfig; }
+namespace miHoYo::HYG::Entities { class SeasonStoryTeleportEntry; }
+namespace miHoYo::HYG::Map::Icon { class MapIconRendererBase; }
+namespace miHoYo::HYG::Map::Icon { class TeleportMapIconRenderer; }
+
+#define B26CB6021DB4EFD8_A5F419119566C0A2_OFFSET UNITYSDK_OFFSET(0x8A59FD0)
+#define B26CB6021DB4EFD8_A608EDF85ADFFB26_OFFSET UNITYSDK_OFFSET(0x8A59BA0)
+#define B26CB6021DB4EFD8_AAA6F25A08E6965E_OFFSET UNITYSDK_OFFSET(0x8A59BD0)
+#define B26CB6021DB4EFD8_AD90928A91D2215C_OFFSET UNITYSDK_OFFSET(0x8A59D80)
+#define B26CB6021DB4EFD8_B3F5649F905807A0_OFFSET UNITYSDK_OFFSET(0x8A59960)
+#define B26CB6021DB4EFD8_BB9EF5A0364409CB_OFFSET UNITYSDK_OFFSET(0x8A59BB0)
+#define B26CB6021DB4EFD8_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0x8A59BE0)
+#define B26CB6021DB4EFD8_E1E4E99ACB651082_OFFSET UNITYSDK_OFFSET(0x8A59E20)
+#define B26CB6021DB4EFD8_E554460E65037434_OFFSET UNITYSDK_OFFSET(0x8A59BC0)
+#define B26CB6021DB4EFD8_F1743DDD6DDB231D_OFFSET UNITYSDK_OFFSET(0x8A59B90)
+#define B26CB6021DB4EFD8_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0x8A59EE0)
+#define B26CB6021DB4EFD8_F7F8C05BA7C5A704_OFFSET UNITYSDK_OFFSET(0x8A59970)
+#define B26CB6021DB4EFD8__CTOR_OFFSET UNITYSDK_OFFSET(0x8A59CD0)
+
+inline static constexpr unsigned int B26CB6021DB4EFD8_TypeDefinitionIndex = 20285;
+
+class B26CB6021DB4EFD8 : public ::miHoYo::HYG::Map::Icon::MapIconControllerBase
+{
+public:
+	::F402AB78FD3E08C1* F0A1E4BE9DBC1F8A; // 0x30
+	::miHoYo::HYG::Map::Icon::TeleportMapIconRenderer* F26691687C13D378; // 0x38
+
+	::System::Void _ctor(::miHoYo::HYG::Map::Icon::MapIconHandle E60C781D5FF2FD9B, ::miHoYo::HYG::MapIconConfig* F060E33C3417F783, ::F402AB78FD3E08C1* EACB144FB69A1BB1, ::miHoYo::HYG::Entities::SeasonStoryTeleportEntry* FE998B7B674EBD5C)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Map::Icon::MapIconHandle, ::miHoYo::HYG::MapIconConfig*, ::F402AB78FD3E08C1*, ::miHoYo::HYG::Entities::SeasonStoryTeleportEntry*))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8__CTOR_OFFSET))(this, E60C781D5FF2FD9B, F060E33C3417F783, EACB144FB69A1BB1, FE998B7B674EBD5C);
+	}
+
+	::System::Void B3F5649F905807A0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_B3F5649F905807A0_OFFSET))(this);
+	}
+
+	::System::Void F7F8C05BA7C5A704()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_F7F8C05BA7C5A704_OFFSET))(this);
+	}
+
+	::System::Boolean F1743DDD6DDB231D()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_F1743DDD6DDB231D_OFFSET))(this);
+	}
+
+	::System::Boolean A608EDF85ADFFB26()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_A608EDF85ADFFB26_OFFSET))(this);
+	}
+
+	::System::Void BB9EF5A0364409CB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_BB9EF5A0364409CB_OFFSET))(this);
+	}
+
+	::System::Void E554460E65037434()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_E554460E65037434_OFFSET))(this);
+	}
+
+	::System::Void AAA6F25A08E6965E()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_AAA6F25A08E6965E_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Map::Icon::MapIconRendererBase* AD90928A91D2215C()
+	{
+		return ((::miHoYo::HYG::Map::Icon::MapIconRendererBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_AD90928A91D2215C_OFFSET))(this);
+	}
+
+	::System::Void E1E4E99ACB651082()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_E1E4E99ACB651082_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void A5F419119566C0A2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B26CB6021DB4EFD8_A5F419119566C0A2_OFFSET))(this);
+	}
+};

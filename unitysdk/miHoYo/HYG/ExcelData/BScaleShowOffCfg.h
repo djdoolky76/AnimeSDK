@@ -1,0 +1,236 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONATLTAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x806B7F0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONATLTAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x806A620)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONLOOPATLTAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x806B680)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONLOOPATLTAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x806B410)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EFFECTREGIONLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x806BDE0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x806AB60)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICATLTAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x806AEA0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICATLTAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x806C090)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICLOOPATLTAG_EQUALS_OFFSET UNITYSDK_OFFSET(0x806AFD0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICLOOPATLTAG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x806B350)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x806A9F0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x806BF10)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x806A760)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_COMMONATLTAG_OFFSET UNITYSDK_OFFSET(0x806B4D0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_COMMONLOOPATLTAG_OFFSET UNITYSDK_OFFSET(0x806B9D0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EFFECTREGIONLIST_OFFSET UNITYSDK_OFFSET(0x806ACF0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EPICATLTAG_OFFSET UNITYSDK_OFFSET(0x806B7B0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EPICLOOPATLTAG_OFFSET UNITYSDK_OFFSET(0x806BAE0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_GAMEVERSIONBEGIN_OFFSET UNITYSDK_OFFSET(0x806B920)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_GAMEVERSIONEND_OFFSET UNITYSDK_OFFSET(0x806BFF0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x806A8B0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_RANGEMAXVALUE_OFFSET UNITYSDK_OFFSET(0x806AAC0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_RANGEMINVALUE_OFFSET UNITYSDK_OFFSET(0x806A950)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x806B9C0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x806BFE0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x806A6E0)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x806A610)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x806BA10)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x806AD30)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x806B510)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x806AC20)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x806B100)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___INIT_OFFSET UNITYSDK_OFFSET(0x806B290)
+#define MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x806BB20)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BScaleShowOffCfg_TypeDefinitionIndex = 40529;
+
+	struct alignas(4) BScaleShowOffCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Boolean commonatltag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONATLTAG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Single get_rangeminvalue()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_RANGEMINVALUE_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Single get_rangemaxvalue()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_RANGEMAXVALUE_OFFSET))(this);
+		}
+
+		::System::Boolean effectregionlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EFFECTREGIONLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BScaleShowOffCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BScaleShowOffCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BScaleShowOffCfg, ::miHoYo::HYG::ExcelData::BScaleShowOffCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_effectregionlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EFFECTREGIONLIST_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BScaleShowOffCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BScaleShowOffCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BScaleShowOffCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BScaleShowOffCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean epicatltag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICATLTAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean epicloopatltag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICLOOPATLTAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BScaleShowOffCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BScaleShowOffCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean epicloopatltag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICLOOPATLTAG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean commonloopatltag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONLOOPATLTAG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_commonatltag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_COMMONATLTAG_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BScaleShowOffCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BScaleShowOffCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BScaleShowOffCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BScaleShowOffCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean commonloopatltag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONLOOPATLTAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_epicatltag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EPICATLTAG_OFFSET))(this);
+		}
+
+		::System::Boolean commonatltag_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_COMMONATLTAG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Single get_gameversionbegin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_GAMEVERSIONBEGIN_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::String* get_commonloopatltag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_COMMONLOOPATLTAG_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BScaleShowOffCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BScaleShowOffCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BScaleShowOffCfg, ::miHoYo::HYG::ExcelData::BScaleShowOffCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_epicloopatltag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_EPICLOOPATLTAG_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BScaleShowOffCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BScaleShowOffCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Boolean effectregionlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EFFECTREGIONLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Single get_gameversionend()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_GET_GAMEVERSIONEND_OFFSET))(this);
+		}
+
+		::System::Boolean epicatltag_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSCALESHOWOFFCFG_EPICATLTAG_IS_EMPTY_OFFSET))(this);
+		}
+	};
+}

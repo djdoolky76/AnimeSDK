@@ -1,0 +1,168 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/TrackType.h"
+#include "unitysdk/Proto/TrackingDataSourceType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/TrackFailureReason.h"
+#include "unitysdk/UnityEngine/AI/NavMeshQueryFilter.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine::AI { class NavMeshPath; }
+namespace miHoYo::HYG { class BlurryTrackingInfo; }
+namespace miHoYo::HYG { class TrackingData; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ADDCOUNTDOWN_OFFSET UNITYSDK_OFFSET(0xABA97E0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ADDTRACKDATA_OFFSET UNITYSDK_OFFSET(0xABAA330)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_FORCESETCURTRACKINGTYPE_OFFSET UNITYSDK_OFFSET(0xABA9F80)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETALLBLURRYTRACKINGINFO_OFFSET UNITYSDK_OFFSET(0xABAADC0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETMANAGERCURTRACKTYPE_OFFSET UNITYSDK_OFFSET(0xABA9E50)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETTRACKENTITYGUIDS_OFFSET UNITYSDK_OFFSET(0xABA9570)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETTRACKPATHS_OFFSET UNITYSDK_OFFSET(0xABAA710)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_CURTRACKFAILUREREASON_OFFSET UNITYSDK_OFFSET(0xABA9DC0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_ISSHOWTRACKFAILUREREASONTIPS_OFFSET UNITYSDK_OFFSET(0xABAAD20)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_QUERYFILTER_OFFSET UNITYSDK_OFFSET(0xABAAB20)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_INITTRACKFAILUREREASON_OFFSET UNITYSDK_OFFSET(0xABAA480)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISBLURRYTRACKING_OFFSET UNITYSDK_OFFSET(0xABA9C80)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISINBLURRYTRACKINGBYGUID_OFFSET UNITYSDK_OFFSET(0xABA9A00)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISINBLURRYTRACKING_OFFSET UNITYSDK_OFFSET(0xABAA200)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xABA9440)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REFRESHTRACKTARGETBYTRACKTYPE_OFFSET UNITYSDK_OFFSET(0xABA96A0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REMOVECOUNTDOWN_OFFSET UNITYSDK_OFFSET(0xABAA5B0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REMOVETRACKDATA_OFFSET UNITYSDK_OFFSET(0xABAA0C0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_RESETCURTRACKINGTYPE_OFFSET UNITYSDK_OFFSET(0xABAA890)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_RESETCURTRACKING_OFFSET UNITYSDK_OFFSET(0xABAA9F0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_SETISSHOWTRACKFAILUREREASONTIPS_OFFSET UNITYSDK_OFFSET(0xABAABE0)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_SET_QUERYFILTER_OFFSET UNITYSDK_OFFSET(0xABA9940)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_TRYGETTRACKENTITYCONFIGID_OFFSET UNITYSDK_OFFSET(0xABA9B40)
+#define MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xABAADB0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsTrackingManagerUtil_TypeDefinitionIndex = 4408;
+
+	class CsTrackingManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Int32>* GetTrackEntityGuids()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::Int32>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETTRACKENTITYGUIDS_OFFSET))();
+		}
+
+		static ::System::Void RefreshTrackTargetByTrackType(::Proto::TrackType ADAF0002402433B1)
+		{
+			return ((::System::Void(*)(::Proto::TrackType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REFRESHTRACKTARGETBYTRACKTYPE_OFFSET))(ADAF0002402433B1);
+		}
+
+		static ::System::Void AddCountdown(::Proto::TrackType ADAF0002402433B1, ::Proto::TrackingDataSourceType E98ECB21E1E98506, ::System::UInt64 AEC32F366E95B7E7, ::System::UInt64 EFC03765AF4976EE)
+		{
+			return ((::System::Void(*)(::Proto::TrackType, ::Proto::TrackingDataSourceType, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ADDCOUNTDOWN_OFFSET))(ADAF0002402433B1, E98ECB21E1E98506, AEC32F366E95B7E7, EFC03765AF4976EE);
+		}
+
+		static ::System::Void set_queryFilter(::UnityEngine::AI::NavMeshQueryFilter E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::AI::NavMeshQueryFilter))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_SET_QUERYFILTER_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Boolean IsInBlurryTrackingByGuid(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISINBLURRYTRACKINGBYGUID_OFFSET))(FACD45542242DFC4);
+		}
+
+		static ::System::Boolean TryGetTrackEntityConfigId(::System::Collections::Generic::List_1<::System::UInt32>*& BE674BBF697B79A6)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::System::UInt32>*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_TRYGETTRACKENTITYCONFIGID_OFFSET))(BE674BBF697B79A6);
+		}
+
+		static ::System::Boolean IsBlurryTracking(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Boolean(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISBLURRYTRACKING_OFFSET))(FACD45542242DFC4);
+		}
+
+		static ::miHoYo::HYG::TrackFailureReason get_CurTrackFailureReason()
+		{
+			return ((::miHoYo::HYG::TrackFailureReason(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_CURTRACKFAILUREREASON_OFFSET))();
+		}
+
+		static ::System::Int32 GetManagerCurTrackType()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETMANAGERCURTRACKTYPE_OFFSET))();
+		}
+
+		static ::System::Void ForceSetCurTrackingType(::Proto::TrackType ADAF0002402433B1)
+		{
+			return ((::System::Void(*)(::Proto::TrackType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_FORCESETCURTRACKINGTYPE_OFFSET))(ADAF0002402433B1);
+		}
+
+		static ::System::Void RemoveTrackData(::Proto::TrackType ADAF0002402433B1)
+		{
+			return ((::System::Void(*)(::Proto::TrackType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REMOVETRACKDATA_OFFSET))(ADAF0002402433B1);
+		}
+
+		static ::System::Boolean IsInBlurryTracking()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ISINBLURRYTRACKING_OFFSET))();
+		}
+
+		static ::System::Void AddTrackData(::Proto::TrackType ADAF0002402433B1, ::miHoYo::HYG::TrackingData* A45995C592A65A24)
+		{
+			return ((::System::Void(*)(::Proto::TrackType, ::miHoYo::HYG::TrackingData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_ADDTRACKDATA_OFFSET))(ADAF0002402433B1, A45995C592A65A24);
+		}
+
+		static ::System::Void InitTrackFailureReason()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_INITTRACKFAILUREREASON_OFFSET))();
+		}
+
+		static ::System::Void RemoveCountdown(::Proto::TrackType ADAF0002402433B1, ::Proto::TrackingDataSourceType E98ECB21E1E98506, ::System::UInt64 AEC32F366E95B7E7)
+		{
+			return ((::System::Void(*)(::Proto::TrackType, ::Proto::TrackingDataSourceType, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_REMOVECOUNTDOWN_OFFSET))(ADAF0002402433B1, E98ECB21E1E98506, AEC32F366E95B7E7);
+		}
+
+		static ::System::Boolean GetTrackPaths(::UnityEngine::Vector3 B317EBBE7F1D679C, ::System::UInt64 FACD45542242DFC4, ::UnityEngine::AI::NavMeshPath*& F3750C4E81B54C2E)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::System::UInt64, ::UnityEngine::AI::NavMeshPath*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETTRACKPATHS_OFFSET))(B317EBBE7F1D679C, FACD45542242DFC4, F3750C4E81B54C2E);
+		}
+
+		static ::System::Void ResetCurTrackingType(::Proto::TrackType ADAF0002402433B1, ::Proto::TrackingDataSourceType E98ECB21E1E98506, ::System::UInt32 AAA7BE7EF638AD2E)
+		{
+			return ((::System::Void(*)(::Proto::TrackType, ::Proto::TrackingDataSourceType, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_RESETCURTRACKINGTYPE_OFFSET))(ADAF0002402433B1, E98ECB21E1E98506, AAA7BE7EF638AD2E);
+		}
+
+		static ::System::Void ResetCurTracking()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_RESETCURTRACKING_OFFSET))();
+		}
+
+		static ::UnityEngine::AI::NavMeshQueryFilter get_queryFilter()
+		{
+			return ((::UnityEngine::AI::NavMeshQueryFilter(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_QUERYFILTER_OFFSET))();
+		}
+
+		static ::System::Void SetIsShowTrackFailureReasonTips(::System::Boolean EF5E6C3AD85BE9F0)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_SETISSHOWTRACKFAILUREREASONTIPS_OFFSET))(EF5E6C3AD85BE9F0);
+		}
+
+		static ::System::Boolean get_IsShowTrackFailureReasonTips()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GET_ISSHOWTRACKFAILUREREASONTIPS_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::BlurryTrackingInfo*>* GetAllBlurryTrackingInfo()
+		{
+			return ((::System::Collections::Generic::Dictionary_2<::System::UInt64, ::miHoYo::HYG::BlurryTrackingInfo*>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSTRACKINGMANAGERUTIL_GETALLBLURRYTRACKINGINFO_OFFSET))();
+		}
+	};
+}

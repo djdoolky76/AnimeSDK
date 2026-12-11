@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A71F94451647CB36.h"
+
+#define E42ECB22481DC746_A78171BBC8174765_OFFSET UNITYSDK_OFFSET(0xBBB81C0)
+#define E42ECB22481DC746_E88CDCBF0F823F80_OFFSET UNITYSDK_OFFSET(0xBBB82F0)
+#define E42ECB22481DC746_EB645F26EEEAEF42_OFFSET UNITYSDK_OFFSET(0xBBB8110)
+#define E42ECB22481DC746_EFE8B4C711E06C51_OFFSET UNITYSDK_OFFSET(0xBBB81B0)
+#define E42ECB22481DC746__CTOR_OFFSET UNITYSDK_OFFSET(0xBBB8260)
+
+inline static constexpr unsigned int E42ECB22481DC746_TypeDefinitionIndex = 10214;
+
+class E42ECB22481DC746 : public ::A71F94451647CB36
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E42ECB22481DC746__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean EB645F26EEEAEF42()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E42ECB22481DC746_EB645F26EEEAEF42_OFFSET))(this);
+	}
+
+	::System::Boolean EFE8B4C711E06C51()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E42ECB22481DC746_EFE8B4C711E06C51_OFFSET))(this);
+	}
+
+	::System::Boolean A78171BBC8174765()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E42ECB22481DC746_A78171BBC8174765_OFFSET))(this);
+	}
+
+	::System::Boolean E88CDCBF0F823F80()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E42ECB22481DC746_E88CDCBF0F823F80_OFFSET))(this);
+	}
+};

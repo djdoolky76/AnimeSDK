@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/TrainVfxConditionConfig.h"
+#include "unitysdk/miHoYo/HYG/Entities/TrainVfxTriggerType.h"
+#include "unitysdk/E5F8A6D8DF8687F6.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class F08FF315EBD6E62D;
+
+#define MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB5E9250)
+#define MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB5E9150)
+#define MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xB5E9130)
+#define MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION___IFIXBASEPROXY_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB5E9110)
+#define MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xB5E9140)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int TrainTriggerVfxCondition_TypeDefinitionIndex = 8140;
+
+	class TrainTriggerVfxCondition : public ::miHoYo::HYG::Entities::TrainVfxConditionConfig
+	{
+	public:
+		::miHoYo::HYG::Entities::TrainVfxTriggerType triggerType; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_Evaluate(::F08FF315EBD6E62D* BB578268137759BE, ::E5F8A6D8DF8687F6 E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::F08FF315EBD6E62D*, ::E5F8A6D8DF8687F6))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION___IFIXBASEPROXY_EVALUATE_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean Evaluate(::F08FF315EBD6E62D* F0F6F3F0541E783C, ::E5F8A6D8DF8687F6 EFF8DE3240CAF48C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::F08FF315EBD6E62D*, ::E5F8A6D8DF8687F6))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_TRAINTRIGGERVFXCONDITION_EVALUATE_OFFSET))(this, F0F6F3F0541E783C, EFF8DE3240CAF48C);
+		}
+	};
+}

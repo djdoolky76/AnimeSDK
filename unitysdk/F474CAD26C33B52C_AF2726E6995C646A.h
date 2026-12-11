@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLEndInfo.h"
+
+class F474CAD26C33B52C;
+
+#define F474CAD26C33B52C_AF2726E6995C646A_F6DE772F098C3B53_OFFSET UNITYSDK_OFFSET(0xA4489B0)
+#define F474CAD26C33B52C_AF2726E6995C646A__CTOR_OFFSET UNITYSDK_OFFSET(0xA442550)
+
+inline static constexpr unsigned int F474CAD26C33B52C_AF2726E6995C646A_TypeDefinitionIndex = 24890;
+
+class F474CAD26C33B52C_AF2726E6995C646A : public ::System::Object
+{
+public:
+	::F474CAD26C33B52C* BC616BB28EA26010; // 0x10
+	::System::UInt32 AADD0D3A1538740E; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F474CAD26C33B52C_AF2726E6995C646A__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F6DE772F098C3B53(::miHoYo::HYG::ATL::ATLEndInfo B3024CD6CFE45067)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::ATL::ATLEndInfo))((::PBYTE)hIl2Cpp + F474CAD26C33B52C_AF2726E6995C646A_F6DE772F098C3B53_OFFSET))(this, B3024CD6CFE45067);
+	}
+};

@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/EntityInterfaceComponent.h"
+
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_DOCOMPONENTSSETUP_OFFSET UNITYSDK_OFFSET(0xB03C370)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_GET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB03C140)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_GET_SUPPORTSCONFIGID_OFFSET UNITYSDK_OFFSET(0xB03C130)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_INITSTATICGAMEPLAYTAGS_OFFSET UNITYSDK_OFFSET(0xB03C160)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_SET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xB03C450)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0xB03C440)
+#define MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT___IFIXBASEPROXY_DOCOMPONENTSSETUP_OFFSET UNITYSDK_OFFSET(0xB03C120)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int CommonEntityInterfaceComponent_TypeDefinitionIndex = 5983;
+
+	class CommonEntityInterfaceComponent : public ::miHoYo::HYG::Entities::EntityInterfaceComponent
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_DoComponentsSetup(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT___IFIXBASEPROXY_DOCOMPONENTSSETUP_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean get_SupportsConfigId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_GET_SUPPORTSCONFIGID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_GET_CONFIGID_OFFSET))(this);
+		}
+
+		::System::Void InitStaticGameplayTags()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_INITSTATICGAMEPLAYTAGS_OFFSET))(this);
+		}
+
+		::System::Void DoComponentsSetup(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_DOCOMPONENTSSETUP_OFFSET))(this, BA09019C228BCFC9);
+		}
+
+		::System::Void set_ConfigId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_COMMONENTITYINTERFACECOMPONENT_SET_CONFIGID_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

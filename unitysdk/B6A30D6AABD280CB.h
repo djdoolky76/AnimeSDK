@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/E1707F8DE9157401.h"
+
+namespace miHoYo::HYG::Performance { class CfgBranch; }
+
+#define B6A30D6AABD280CB_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0x88E3DA0)
+#define B6A30D6AABD280CB_B7F01CD2DA07EA8C_OFFSET UNITYSDK_OFFSET(0x88E3DD0)
+#define B6A30D6AABD280CB_B7F84C153811110C_OFFSET UNITYSDK_OFFSET(0x88E4110)
+#define B6A30D6AABD280CB_BE0943A7ADF7AAAF_OFFSET UNITYSDK_OFFSET(0x88E4100)
+#define B6A30D6AABD280CB_E7664751FBD1B55C_OFFSET UNITYSDK_OFFSET(0x88E4060)
+#define B6A30D6AABD280CB_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0x88E4120)
+#define B6A30D6AABD280CB__CTOR_OFFSET UNITYSDK_OFFSET(0x88E3DB0)
+
+inline static constexpr unsigned int B6A30D6AABD280CB_TypeDefinitionIndex = 19650;
+
+class B6A30D6AABD280CB : public ::E1707F8DE9157401
+{
+public:
+	::miHoYo::HYG::Performance::CfgBranch* A3BB5A6138E141F5; // 0x40
+	::System::Boolean B060AEFAD08F24A2; // 0x48
+
+	::System::Void _ctor(::miHoYo::HYG::Performance::CfgBranch* A9FF222B598023D1)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Performance::CfgBranch*))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB__CTOR_OFFSET))(this, A9FF222B598023D1);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void B7F01CD2DA07EA8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_B7F01CD2DA07EA8C_OFFSET))(this);
+	}
+
+	::System::Void E7664751FBD1B55C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_E7664751FBD1B55C_OFFSET))(this);
+	}
+
+	::System::Void BE0943A7ADF7AAAF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_BE0943A7ADF7AAAF_OFFSET))(this);
+	}
+
+	::System::Void B7F84C153811110C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_B7F84C153811110C_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B6A30D6AABD280CB_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+};

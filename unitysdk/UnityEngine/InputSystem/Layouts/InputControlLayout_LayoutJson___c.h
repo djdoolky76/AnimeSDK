@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/InternedString.h"
+
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Func_2; }
+
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14B571F0)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14B57230)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__FROMLAYOUT_B__15_0_OFFSET UNITYSDK_OFFSET(0x14B57260)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__FROMLAYOUT_B__15_1_OFFSET UNITYSDK_OFFSET(0x14B57270)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__TOLAYOUT_B__14_0_OFFSET UNITYSDK_OFFSET(0x14B57240)
+
+namespace UnityEngine::InputSystem::Layouts
+{
+	inline static constexpr unsigned int InputControlLayout_LayoutJson___c_TypeDefinitionIndex = 51361;
+
+	class InputControlLayout_LayoutJson___c : public ::System::Object
+	{
+	public:
+		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::InternedString, ::System::String*>** StaticGet___9__15_0()
+		{
+			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::InternedString, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_LayoutJson___c_TypeDefinitionIndex)->GetStaticField(0x27A30, 2);
+		}
+		static ::System::Func_2<::System::String*, ::UnityEngine::InputSystem::Utilities::InternedString>** StaticGet___9__14_0()
+		{
+			return (::System::Func_2<::System::String*, ::UnityEngine::InputSystem::Utilities::InternedString>**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_LayoutJson___c_TypeDefinitionIndex)->GetStaticField(0x27A38, 2);
+		}
+		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::InternedString, ::System::String*>** StaticGet___9__15_1()
+		{
+			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::InternedString, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_LayoutJson___c_TypeDefinitionIndex)->GetStaticField(0x27A40, 2);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_LayoutJson___c_TypeDefinitionIndex)->GetStaticField(0x27A48, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::InternedString _ToLayout_b__14_0(::System::String* EFF1A49B2A0B062F)
+		{
+			return ((::UnityEngine::InputSystem::Utilities::InternedString(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__TOLAYOUT_B__14_0_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+
+		::System::String* _FromLayout_b__15_0(::UnityEngine::InputSystem::Utilities::InternedString EFF1A49B2A0B062F)
+		{
+			return ((::System::String*(*)(::PVOID, ::UnityEngine::InputSystem::Utilities::InternedString))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__FROMLAYOUT_B__15_0_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+
+		::System::String* _FromLayout_b__15_1(::UnityEngine::InputSystem::Utilities::InternedString EFF1A49B2A0B062F)
+		{
+			return ((::System::String*(*)(::PVOID, ::UnityEngine::InputSystem::Utilities::InternedString))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_LAYOUTJSON___C__FROMLAYOUT_B__15_1_OFFSET))(this, EFF1A49B2A0B062F);
+		}
+	};
+}

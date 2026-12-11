@@ -1,0 +1,321 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x64EDDE0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x64EDF80)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_CLEAR_OFFSET UNITYSDK_OFFSET(0x64EE7D0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_CLONE_OFFSET UNITYSDK_OFFSET(0x64EE610)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x64ED080)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x64ECF70)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_EQUALS_OFFSET UNITYSDK_OFFSET(0x64EDE00)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x64ED250)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALDIFFICULTY_OFFSET UNITYSDK_OFFSET(0x64EDD90)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALGOODCNT_OFFSET UNITYSDK_OFFSET(0x64EDF60)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALHIGHESTCOMBO_OFFSET UNITYSDK_OFFSET(0x64EDDF0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALMISSCNT_OFFSET UNITYSDK_OFFSET(0x64EDDD0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALMUSICID_OFFSET UNITYSDK_OFFSET(0x64ECC40)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALPERFECTCNT_OFFSET UNITYSDK_OFFSET(0x64ED1E0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_MISMATCHMASK_OFFSET UNITYSDK_OFFSET(0x64EDF50)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x64ED1A0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERDIFFICULTY_OFFSET UNITYSDK_OFFSET(0x64ED200)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERGOODCNT_OFFSET UNITYSDK_OFFSET(0x64EDF70)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERHIGHESTCOMBO_OFFSET UNITYSDK_OFFSET(0x64ECC30)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERMISSCNT_OFFSET UNITYSDK_OFFSET(0x64EE990)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERMUSICID_OFFSET UNITYSDK_OFFSET(0x64EE7C0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERPERFECTCNT_OFFSET UNITYSDK_OFFSET(0x64EE960)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x64EE8D0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x64EDE10)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_ONCLONE_OFFSET UNITYSDK_OFFSET(0x64ECE10)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x64ED130)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x64ECC60)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x64ED360)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x64ED210)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALDIFFICULTY_OFFSET UNITYSDK_OFFSET(0x64EE970)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALGOODCNT_OFFSET UNITYSDK_OFFSET(0x64EE880)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALHIGHESTCOMBO_OFFSET UNITYSDK_OFFSET(0x64ED070)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALMISSCNT_OFFSET UNITYSDK_OFFSET(0x64EE870)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALMUSICID_OFFSET UNITYSDK_OFFSET(0x64EE8C0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALPERFECTCNT_OFFSET UNITYSDK_OFFSET(0x64EDDB0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_MISMATCHMASK_OFFSET UNITYSDK_OFFSET(0x64ECC50)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERDIFFICULTY_OFFSET UNITYSDK_OFFSET(0x64EDDA0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERGOODCNT_OFFSET UNITYSDK_OFFSET(0x64EDDC0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERHIGHESTCOMBO_OFFSET UNITYSDK_OFFSET(0x64EE7B0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERMISSCNT_OFFSET UNITYSDK_OFFSET(0x64EDF40)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERMUSICID_OFFSET UNITYSDK_OFFSET(0x64EE980)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERPERFECTCNT_OFFSET UNITYSDK_OFFSET(0x64ED1F0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x64EE890)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE_WRITETO_OFFSET UNITYSDK_OFFSET(0x64EE780)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE__CCTOR_OFFSET UNITYSDK_OFFSET(0x64EE9A0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x64EE6F0)
+#define PROTO_ACLOGBODYSCENEACTIVITYDANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x64ED180)
+
+namespace Proto
+{
+	inline static constexpr unsigned int AcLogBodySceneActivityDance_TypeDefinitionIndex = 29940;
+
+	class AcLogBodySceneActivityDance : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(AcLogBodySceneActivityDance_TypeDefinitionIndex)->GetStaticField(0x14DB0, 2);
+		}
+		::System::UInt32 mismatchMask_; // 0x20
+		::System::UInt32 serverPerfectCnt_; // 0x24
+		::System::UInt32 serverMissCnt_; // 0x28
+		::System::UInt32 localDifficulty_; // 0x2C
+		::System::UInt32 localPerfectCnt_; // 0x30
+		::System::UInt32 serverMusicId_; // 0x34
+		::System::UInt32 serverHighestCombo_; // 0x38
+		::System::UInt32 localMusicId_; // 0x3C
+		::System::UInt32 serverDifficulty_; // 0x40
+		::System::UInt32 serverGoodCnt_; // 0x44
+		::System::UInt32 localGoodCnt_; // 0x48
+		::System::UInt32 localMissCnt_; // 0x4C
+		::System::UInt32 localHighestCombo_; // 0x50
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::Proto::AcLogBodySceneActivityDance* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AcLogBodySceneActivityDance*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE__CCTOR_OFFSET))();
+		}
+
+		::System::UInt32 get_ServerHighestCombo()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERHIGHESTCOMBO_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LocalMusicId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALMUSICID_OFFSET))(this);
+		}
+
+		::System::Void set_MismatchMask(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_MISMATCHMASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void OnClone(::Proto::AcLogBodySceneActivityDance*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AcLogBodySceneActivityDance*&))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void set_LocalHighestCombo(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALHIGHESTCOMBO_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Proto::AcLogBodySceneActivityDance* CreateInstance()
+		{
+			return ((::Proto::AcLogBodySceneActivityDance*(*)())((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_PARSER_OFFSET))();
+		}
+
+		::System::UInt32 get_LocalPerfectCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALPERFECTCNT_OFFSET))(this);
+		}
+
+		::System::Void set_ServerPerfectCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERPERFECTCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_ServerDifficulty()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERDIFFICULTY_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_LocalDifficulty()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALDIFFICULTY_OFFSET))(this);
+		}
+
+		::System::Void set_ServerDifficulty(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERDIFFICULTY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::AcLogBodySceneActivityDance*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::AcLogBodySceneActivityDance*&))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void set_LocalPerfectCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALPERFECTCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerGoodCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERGOODCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::UInt32 get_LocalMissCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALMISSCNT_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_LocalHighestCombo()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALHIGHESTCOMBO_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::Proto::AcLogBodySceneActivityDance* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::AcLogBodySceneActivityDance*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_ServerMissCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERMISSCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_MismatchMask()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_MISMATCHMASK_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LocalGoodCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_LOCALGOODCNT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ServerGoodCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERGOODCNT_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::Proto::AcLogBodySceneActivityDance* Clone()
+		{
+			return ((::Proto::AcLogBodySceneActivityDance*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_CLONE_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_ServerHighestCombo(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERHIGHESTCOMBO_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_ServerMusicId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERMUSICID_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::Proto::AcLogBodySceneActivityDance* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AcLogBodySceneActivityDance*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_LocalMissCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALMISSCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LocalGoodCnt(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALGOODCNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void set_LocalMusicId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALMUSICID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::Proto::AcLogBodySceneActivityDance* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::AcLogBodySceneActivityDance*))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::UInt32 get_ServerPerfectCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERPERFECTCNT_OFFSET))(this);
+		}
+
+		::System::Void set_LocalDifficulty(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_LOCALDIFFICULTY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerMusicId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_SET_SERVERMUSICID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_ServerMissCnt()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_ACLOGBODYSCENEACTIVITYDANCE_GET_SERVERMISSCNT_OFFSET))(this);
+		}
+	};
+}

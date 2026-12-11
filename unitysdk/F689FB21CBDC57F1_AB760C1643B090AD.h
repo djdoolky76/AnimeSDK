@@ -1,0 +1,71 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace UnityEngine { class Transform; }
+namespace miHoYo::HYG::PrefabToPNGTool { class PrefabItem; }
+namespace miHoYo::HYG::PrefabToPNGTool { class PrefabToPngMgr; }
+
+#define F689FB21CBDC57F1_AB760C1643B090AD_A1352898AB7D5269_OFFSET UNITYSDK_OFFSET(0x8B624F0)
+#define F689FB21CBDC57F1_AB760C1643B090AD_A1EED78AEB429D76_OFFSET UNITYSDK_OFFSET(0x8B62420)
+#define F689FB21CBDC57F1_AB760C1643B090AD_B9F6E3012ACCB3ED_OFFSET UNITYSDK_OFFSET(0x8B62590)
+#define F689FB21CBDC57F1_AB760C1643B090AD_E7A8F88E2F212EC0_OFFSET UNITYSDK_OFFSET(0x8B620E0)
+#define F689FB21CBDC57F1_AB760C1643B090AD_EA68BFF159E574FC_OFFSET UNITYSDK_OFFSET(0x8B62040)
+#define F689FB21CBDC57F1_AB760C1643B090AD_EE38C293A4335D9B_OFFSET UNITYSDK_OFFSET(0x8B62850)
+#define F689FB21CBDC57F1_AB760C1643B090AD_F217BDA1199E238E_OFFSET UNITYSDK_OFFSET(0x8B62230)
+#define F689FB21CBDC57F1_AB760C1643B090AD__CTOR_OFFSET UNITYSDK_OFFSET(0x8B61FC0)
+
+inline static constexpr unsigned int F689FB21CBDC57F1_AB760C1643B090AD_TypeDefinitionIndex = 20567;
+
+class F689FB21CBDC57F1_AB760C1643B090AD : public ::System::Object
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::miHoYo::HYG::PrefabToPNGTool::PrefabItem*>* EF107749432EA0E7; // 0x10
+	::miHoYo::HYG::PrefabToPNGTool::PrefabToPngMgr* E451DA3CA0B9E86F; // 0x18
+	::miHoYo::HYG::PrefabToPNGTool::PrefabItem* BA02DC9727E4197B; // 0x20
+	::System::UInt32 A6E9D4A38A0076E3; // 0x28
+	::System::Boolean F5C1C1E3E985803A; // 0x2C
+
+	::System::Void _ctor(::miHoYo::HYG::PrefabToPNGTool::PrefabToPngMgr* E8A2DC0017D913C8)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::PrefabToPNGTool::PrefabToPngMgr*))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD__CTOR_OFFSET))(this, E8A2DC0017D913C8);
+	}
+
+	::System::Void EA68BFF159E574FC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_EA68BFF159E574FC_OFFSET))(this);
+	}
+
+	::UnityEngine::Transform* E7A8F88E2F212EC0()
+	{
+		return ((::UnityEngine::Transform*(*)(::PVOID))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_E7A8F88E2F212EC0_OFFSET))(this);
+	}
+
+	::System::Void F217BDA1199E238E(::miHoYo::HYG::PrefabToPNGTool::PrefabItem* BFADF3D8BE4A3DE6)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::PrefabToPNGTool::PrefabItem*))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_F217BDA1199E238E_OFFSET))(this, BFADF3D8BE4A3DE6);
+	}
+
+	::System::Void A1352898AB7D5269(::System::String* B379E3D204682416)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_A1352898AB7D5269_OFFSET))(this, B379E3D204682416);
+	}
+
+	::System::Void B9F6E3012ACCB3ED(::System::Boolean A1C40090928E984D)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_B9F6E3012ACCB3ED_OFFSET))(this, A1C40090928E984D);
+	}
+
+	::miHoYo::HYG::Entities::Entity A1EED78AEB429D76(::System::UInt32 A798D77589A1327C)
+	{
+		return ((::miHoYo::HYG::Entities::Entity(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_A1EED78AEB429D76_OFFSET))(this, A798D77589A1327C);
+	}
+
+	::System::Void EE38C293A4335D9B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F689FB21CBDC57F1_AB760C1643B090AD_EE38C293A4335D9B_OFFSET))(this);
+	}
+};

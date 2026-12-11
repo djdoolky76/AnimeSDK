@@ -1,0 +1,145 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Action; }
+namespace System { class String; }
+namespace System::Diagnostics { class StackTrace; }
+namespace XLua { class LuaTable; }
+namespace miHoYo { class LuaFunctionRegister; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_CLEARUIONRELOGIN_OFFSET UNITYSDK_OFFSET(0xC876B30)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DISPOSELUAENV_OFFSET UNITYSDK_OFFSET(0xC876790)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DOLUASTR_OFFSET UNITYSDK_OFFSET(0xC875DC0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DOLUA_OFFSET UNITYSDK_OFFSET(0xC876030)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GETLUASTACKTRACE_OFFSET UNITYSDK_OFFSET(0xC8762A0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GETMSGBUS_OFFSET UNITYSDK_OFFSET(0xC876170)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GET_LUACLEAROVER_OFFSET UNITYSDK_OFFSET(0xC876700)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GET_LUAFUNCTIONREGISTER_OFFSET UNITYSDK_OFFSET(0xC8763D0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_INPUTDISPATCH_OFFSET UNITYSDK_OFFSET(0xC875A20)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_ISLUASTACKTRACE_OFFSET UNITYSDK_OFFSET(0xC875980)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xC875C90)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_LUAFILELOADER_OFFSET UNITYSDK_OFFSET(0xC875B50)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_NEWTABLE_OFFSET UNITYSDK_OFFSET(0xC8765D0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_OPENLOGOVIEWBYMOCK_OFFSET UNITYSDK_OFFSET(0xC875F00)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_OPENLOGOVIEW_OFFSET UNITYSDK_OFFSET(0xC876DD0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGEISSHOWING_1_OFFSET UNITYSDK_OFFSET(0xC876C70)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGEISSHOWING_OFFSET UNITYSDK_OFFSET(0xC876460)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGESTATEISSHOW_OFFSET UNITYSDK_OFFSET(0xC8768C0)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_REINITUI_OFFSET UNITYSDK_OFFSET(0xC876A00)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_REINIT_OFFSET UNITYSDK_OFFSET(0xC876F00)
+#define MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xC8765C0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsLuaManagerUtil_TypeDefinitionIndex = 14600;
+
+	class CsLuaManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsLuaStackTrace(::System::Diagnostics::StackTrace* BA2C430D59C9106B)
+		{
+			return ((::System::Boolean(*)(::System::Diagnostics::StackTrace*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_ISLUASTACKTRACE_OFFSET))(BA2C430D59C9106B);
+		}
+
+		static ::System::Void InputDispatch()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_INPUTDISPATCH_OFFSET))();
+		}
+
+		static ::Il2CppArray<::System::Byte>* LuaFileLoader(::System::String*& E72BDBB74FF9E4A2)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_LUAFILELOADER_OFFSET))(E72BDBB74FF9E4A2);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::Il2CppArray<::System::Object*>* DoLuaStr(::System::String* FBCCEC768C1F91E7)
+		{
+			return ((::Il2CppArray<::System::Object*>*(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DOLUASTR_OFFSET))(FBCCEC768C1F91E7);
+		}
+
+		static ::System::Void OpenLogoViewByMock()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_OPENLOGOVIEWBYMOCK_OFFSET))();
+		}
+
+		static ::System::Void DoLua(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DOLUA_OFFSET))(F3750C4E81B54C2E);
+		}
+
+		static ::XLua::LuaTable* GetMsgBus()
+		{
+			return ((::XLua::LuaTable*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GETMSGBUS_OFFSET))();
+		}
+
+		static ::System::String* GetLuaStackTrace()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GETLUASTACKTRACE_OFFSET))();
+		}
+
+		static ::miHoYo::LuaFunctionRegister* get_LuaFunctionRegister()
+		{
+			return ((::miHoYo::LuaFunctionRegister*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GET_LUAFUNCTIONREGISTER_OFFSET))();
+		}
+
+		static ::System::Boolean PageIsShowing(::System::Int32 E9D3D0E97EBA6B5F, ::System::Int32 F8636BC1ECBE1D2D, ::System::Boolean BAA2A348CFEC2210)
+		{
+			return ((::System::Boolean(*)(::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGEISSHOWING_OFFSET))(E9D3D0E97EBA6B5F, F8636BC1ECBE1D2D, BAA2A348CFEC2210);
+		}
+
+		static ::XLua::LuaTable* NewTable()
+		{
+			return ((::XLua::LuaTable*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_NEWTABLE_OFFSET))();
+		}
+
+		static ::System::Boolean get_LuaClearOver()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_GET_LUACLEAROVER_OFFSET))();
+		}
+
+		static ::System::Void DisposeLuaEnv()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_DISPOSELUAENV_OFFSET))();
+		}
+
+		static ::System::Boolean PageStateIsShow(::System::Int32 E9D3D0E97EBA6B5F)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGESTATEISSHOW_OFFSET))(E9D3D0E97EBA6B5F);
+		}
+
+		static ::System::Void ReinitUI()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_REINITUI_OFFSET))();
+		}
+
+		static ::System::Void ClearUIOnReLogin(::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_CLEARUIONRELOGIN_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Boolean PageIsShowing_1(::System::String* AEBB51D65F9A00FF, ::System::String* BDA6F4DEDCFDB3A4, ::System::Boolean BAA2A348CFEC2210)
+		{
+			return ((::System::Boolean(*)(::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_PAGEISSHOWING_1_OFFSET))(AEBB51D65F9A00FF, BDA6F4DEDCFDB3A4, BAA2A348CFEC2210);
+		}
+
+		static ::System::Void OpenLogoView()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_OPENLOGOVIEW_OFFSET))();
+		}
+
+		static ::System::Void Reinit()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSLUAMANAGERUTIL_REINIT_OFFSET))();
+		}
+	};
+}

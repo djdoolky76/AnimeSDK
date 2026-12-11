@@ -1,0 +1,98 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_ISMAXSET_OFFSET UNITYSDK_OFFSET(0xD569400)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_ISMINSET_OFFSET UNITYSDK_OFFSET(0xD5693C0)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_MAX_OFFSET UNITYSDK_OFFSET(0xD569460)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_MIN_OFFSET UNITYSDK_OFFSET(0xD5693A0)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_REQUIRED_OFFSET UNITYSDK_OFFSET(0xD5693D0)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_SENSITIVE_OFFSET UNITYSDK_OFFSET(0xD569480)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_ISMAXSET_OFFSET UNITYSDK_OFFSET(0xD569450)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_ISMINSET_OFFSET UNITYSDK_OFFSET(0xD5693F0)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_MAX_OFFSET UNITYSDK_OFFSET(0xD569440)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_MIN_OFFSET UNITYSDK_OFFSET(0xD569410)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_REQUIRED_OFFSET UNITYSDK_OFFSET(0xD5693E0)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_SENSITIVE_OFFSET UNITYSDK_OFFSET(0xD569420)
+#define AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0xD569430)
+
+namespace Amazon::Runtime::Internal
+{
+	inline static constexpr unsigned int AWSPropertyAttribute_TypeDefinitionIndex = 40877;
+
+	class AWSPropertyAttribute : public ::System::Attribute
+	{
+	public:
+		::System::Int64 min; // 0x10
+		::System::Int64 max; // 0x18
+		::System::Boolean _IsMinSet_k__BackingField; // 0x20
+		::System::Boolean _Sensitive_k__BackingField; // 0x21
+		::System::Boolean _IsMaxSet_k__BackingField; // 0x22
+		::System::Boolean _Required_k__BackingField; // 0x23
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE__CTOR_OFFSET))(this);
+		}
+
+		::System::Int64 get_Min()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_MIN_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsMinSet()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_ISMINSET_OFFSET))(this);
+		}
+
+		::System::Boolean get_Required()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_REQUIRED_OFFSET))(this);
+		}
+
+		::System::Void set_Required(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_REQUIRED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsMinSet(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_ISMINSET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsMaxSet()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_ISMAXSET_OFFSET))(this);
+		}
+
+		::System::Void set_Min(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_MIN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Sensitive(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_SENSITIVE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Max(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_MAX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsMaxSet(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_SET_ISMAXSET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_Max()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_MAX_OFFSET))(this);
+		}
+
+		::System::Boolean get_Sensitive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_RUNTIME_INTERNAL_AWSPROPERTYATTRIBUTE_GET_SENSITIVE_OFFSET))(this);
+		}
+	};
+}

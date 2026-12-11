@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class E9E360F0F34B606F;
+namespace miHoYo::HYG::Audio { class EventAsset; }
+
+#define E9E360F0F34B606F_A3191CB506B8ADBC_A2ADE470E6B8A158_OFFSET UNITYSDK_OFFSET(0xA60D490)
+#define E9E360F0F34B606F_A3191CB506B8ADBC_ACF96240B18F6230_OFFSET UNITYSDK_OFFSET(0xA60D310)
+#define E9E360F0F34B606F_A3191CB506B8ADBC__CTOR_OFFSET UNITYSDK_OFFSET(0xA60D210)
+
+inline static constexpr unsigned int E9E360F0F34B606F_A3191CB506B8ADBC_TypeDefinitionIndex = 2776;
+
+class E9E360F0F34B606F_A3191CB506B8ADBC : public ::System::Object
+{
+public:
+	::E9E360F0F34B606F* BC616BB28EA26010; // 0x10
+	::System::UInt32 AD78B7B722314821; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E9E360F0F34B606F_A3191CB506B8ADBC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ACF96240B18F6230(::miHoYo::HYG::Audio::EventAsset* F01894C7D94557FD)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Audio::EventAsset*))((::PBYTE)hIl2Cpp + E9E360F0F34B606F_A3191CB506B8ADBC_ACF96240B18F6230_OFFSET))(this, F01894C7D94557FD);
+	}
+
+	::System::Void A2ADE470E6B8A158()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E9E360F0F34B606F_A3191CB506B8ADBC_A2ADE470E6B8A158_OFFSET))(this);
+	}
+};

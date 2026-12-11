@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace System::Net { class IPEndPoint; }
+
+#define FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_GET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x8548980)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_GET_TOKEN_OFFSET UNITYSDK_OFFSET(0x85489A0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_SET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x8548990)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_SET_TOKEN_OFFSET UNITYSDK_OFFSET(0x85489B0)
+#define FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET__CTOR_OFFSET UNITYSDK_OFFSET(0x8548970)
+
+namespace FlyingWormConsole3::LiteNetLib
+{
+	inline static constexpr unsigned int NatPunchModule_NatIntroduceRequestPacket_TypeDefinitionIndex = 47104;
+
+	class NatPunchModule_NatIntroduceRequestPacket : public ::System::Object
+	{
+	public:
+		::System::Net::IPEndPoint* _Internal_k__BackingField; // 0x10
+		::System::String* _Token_k__BackingField; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET__CTOR_OFFSET))(this);
+		}
+
+		::System::Net::IPEndPoint* get_Internal()
+		{
+			return ((::System::Net::IPEndPoint*(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_GET_INTERNAL_OFFSET))(this);
+		}
+
+		::System::Void set_Internal(::System::Net::IPEndPoint* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Net::IPEndPoint*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_SET_INTERNAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Token()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_GET_TOKEN_OFFSET))(this);
+		}
+
+		::System::Void set_Token(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FLYINGWORMCONSOLE3_LITENETLIB_NATPUNCHMODULE_NATINTRODUCEREQUESTPACKET_SET_TOKEN_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

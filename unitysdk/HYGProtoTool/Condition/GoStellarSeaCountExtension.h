@@ -1,0 +1,184 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xA901160)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xA901AC0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CLEAR_OFFSET UNITYSDK_OFFSET(0xA900F50)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CLONE_OFFSET UNITYSDK_OFFSET(0xA900CD0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA9014B0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xA9012C0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_EQUALS_OFFSET UNITYSDK_OFFSET(0xA901EC0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xA901680)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_NEEDGOFROMDIFFERENTGALAXY_OFFSET UNITYSDK_OFFSET(0xA901740)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xA901920)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_SPACEAREAID_OFFSET UNITYSDK_OFFSET(0xA900F40)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xA901A00)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xA901750)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xA900DE0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xA901090)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xA900BB0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xA901CA0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xA901950)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_SET_NEEDGOFROMDIFFERENTGALAXY_OFFSET UNITYSDK_OFFSET(0xA901210)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_SET_SPACEAREAID_OFFSET UNITYSDK_OFFSET(0xA901EB0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA901BF0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_WRITETO_OFFSET UNITYSDK_OFFSET(0xA901ED0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CCTOR_OFFSET UNITYSDK_OFFSET(0xA901220)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xA900ED0)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0xA900F20)
+#define HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA901150)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int GoStellarSeaCountExtension_TypeDefinitionIndex = 3564;
+
+	class GoStellarSeaCountExtension : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(GoStellarSeaCountExtension_TypeDefinitionIndex)->GetStaticField(0xAC48, 2);
+		}
+		::System::UInt32 spaceAreaId_; // 0x20
+		::System::Boolean needGoFromDifferentGalaxy_; // 0x24
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::GoStellarSeaCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION__CCTOR_OFFSET))();
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::Condition::GoStellarSeaCountExtension* Clone()
+		{
+			return ((::HYGProtoTool::Condition::GoStellarSeaCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CLONE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_SpaceAreaId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_SPACEAREAID_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::GoStellarSeaCountExtension*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::GoStellarSeaCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_NeedGoFromDifferentGalaxy(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_SET_NEEDGOFROMDIFFERENTGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::GoStellarSeaCountExtension*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		static ::HYGProtoTool::Condition::GoStellarSeaCountExtension* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::GoStellarSeaCountExtension*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Boolean get_NeedGoFromDifferentGalaxy()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_NEEDGOFROMDIFFERENTGALAXY_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_GET_PARSER_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::Condition::GoStellarSeaCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_SpaceAreaId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_SET_SPACEAREAID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::GoStellarSeaCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::GoStellarSeaCountExtension* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_GOSTELLARSEACOUNTEXTENSION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+	};
+}

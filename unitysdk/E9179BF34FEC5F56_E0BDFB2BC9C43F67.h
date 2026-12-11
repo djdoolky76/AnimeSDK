@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class B60C823B7A4319B4;
+class E9179BF34FEC5F56_E7288DE9166721F5;
+namespace UnityEngine { class GameObject; }
+
+#define E9179BF34FEC5F56_E0BDFB2BC9C43F67_EFC554CCD1C43881_OFFSET UNITYSDK_OFFSET(0x8D987B0)
+#define E9179BF34FEC5F56_E0BDFB2BC9C43F67__CTOR_OFFSET UNITYSDK_OFFSET(0x8D97350)
+
+inline static constexpr unsigned int E9179BF34FEC5F56_E0BDFB2BC9C43F67_TypeDefinitionIndex = 21252;
+
+class E9179BF34FEC5F56_E0BDFB2BC9C43F67 : public ::System::Object
+{
+public:
+	::E9179BF34FEC5F56_E7288DE9166721F5* E9A0623BF57EBCD1; // 0x10
+	::B60C823B7A4319B4* B92E6CDC1BBEE947; // 0x18
+	::System::UInt32 FC9F89415F14572F; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E9179BF34FEC5F56_E0BDFB2BC9C43F67__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EFC554CCD1C43881(::System::Boolean B43ACA30C7AD4716, ::UnityEngine::GameObject* E6305A864FEE47A4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + E9179BF34FEC5F56_E0BDFB2BC9C43F67_EFC554CCD1C43881_OFFSET))(this, B43ACA30C7AD4716, E6305A864FEE47A4);
+	}
+};

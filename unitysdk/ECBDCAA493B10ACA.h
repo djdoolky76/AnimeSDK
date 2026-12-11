@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class BEEFB1ECF7585749;
+
+#define ECBDCAA493B10ACA_ADED86E8121898D5_OFFSET UNITYSDK_OFFSET(0xB8E5F70)
+#define ECBDCAA493B10ACA__CTOR_OFFSET UNITYSDK_OFFSET(0xB8E5F60)
+
+inline static constexpr unsigned int ECBDCAA493B10ACA_TypeDefinitionIndex = 9352;
+
+struct alignas(8) ECBDCAA493B10ACA
+{
+	::BEEFB1ECF7585749* F86471E6FD9023AB; // 0x10
+	::System::UInt64 E685A5BA2552D80C; // 0x18
+	::System::Int32 A517722200F4DAB4; // 0x20
+
+	::System::Void _ctor(::BEEFB1ECF7585749*& BFADF3D8BE4A3DE6, ::System::UInt64 A44B896FEB8EAF37, ::System::Int32 ECBB38FD90D66ED5)
+	{
+		return ((::System::Void(*)(::PVOID, ::BEEFB1ECF7585749*&, ::System::UInt64, ::System::Int32))((::PBYTE)hIl2Cpp + ECBDCAA493B10ACA__CTOR_OFFSET))(this, BFADF3D8BE4A3DE6, A44B896FEB8EAF37, ECBB38FD90D66ED5);
+	}
+
+	::System::Boolean ADED86E8121898D5()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + ECBDCAA493B10ACA_ADED86E8121898D5_OFFSET))(this);
+	}
+};

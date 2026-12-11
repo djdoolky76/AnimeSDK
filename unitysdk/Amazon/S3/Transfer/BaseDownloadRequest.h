@@ -1,0 +1,216 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/System/Object.h"
+
+namespace Amazon::S3 { class ChecksumMode; }
+namespace Amazon::S3 { class RequestPayer; }
+namespace Amazon::S3 { class ServerSideEncryptionCustomerMethod; }
+namespace System { class String; }
+
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD762620)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_CHECKSUMMODE_OFFSET UNITYSDK_OFFSET(0xD762600)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD762630)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_MODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD71FDC0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_MODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD762380)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD7623A0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD7625F0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD762640)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD762370)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_UNMODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD71FDE0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_UNMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD762570)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD762530)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD7625D0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETKEY_OFFSET UNITYSDK_OFFSET(0xD7625A0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETMODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD71FDB0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETUNMODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD71FDD0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD762650)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD762550)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_CHECKSUMMODE_OFFSET UNITYSDK_OFFSET(0xD7625C0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD762520)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_MODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD762670)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_MODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD762450)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_REQUESTPAYER_OFFSET UNITYSDK_OFFSET(0xD762390)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET UNITYSDK_OFFSET(0xD762540)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET UNITYSDK_OFFSET(0xD762580)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET UNITYSDK_OFFSET(0xD762590)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_UNMODIFIEDSINCEDATEUTC_OFFSET UNITYSDK_OFFSET(0xD7624F0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_UNMODIFIEDSINCEDATE_OFFSET UNITYSDK_OFFSET(0xD7623B0)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD762560)
+#define AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD762610)
+
+namespace Amazon::S3::Transfer
+{
+	inline static constexpr unsigned int BaseDownloadRequest_TypeDefinitionIndex = 53562;
+
+	class BaseDownloadRequest : public ::System::Object
+	{
+	public:
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* serverSideCustomerEncryption; // 0x10
+		::Amazon::S3::RequestPayer* requestPayer; // 0x18
+		::System::String* bucketName; // 0x20
+		::System::String* serverSideEncryptionCustomerProvidedKeyMD5; // 0x28
+		::System::String* key; // 0x30
+		::System::String* serverSideEncryptionCustomerProvidedKey; // 0x38
+		::Amazon::S3::ChecksumMode* checksumMode; // 0x40
+		::System::String* versionId; // 0x48
+		::System::Nullable_1<::System::DateTime> unmodifiedSinceDate; // 0x50
+		::System::Byte _padding0[0x8];
+		::System::Nullable_1<::System::DateTime> unmodifiedSinceDateUtc; // 0x60
+		::System::Byte _padding1[0x8];
+		::System::Nullable_1<::System::DateTime> modifiedSinceDate; // 0x70
+		::System::Byte _padding2[0x8];
+		::System::Nullable_1<::System::DateTime> modifiedSinceDateUtc; // 0x80
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKey()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this);
+		}
+
+		::System::DateTime get_ModifiedSinceDate()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_MODIFIEDSINCEDATE_OFFSET))(this);
+		}
+
+		::System::Void set_RequestPayer(::Amazon::S3::RequestPayer* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestPayer*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_REQUESTPAYER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::RequestPayer* get_RequestPayer()
+		{
+			return ((::Amazon::S3::RequestPayer*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_REQUESTPAYER_OFFSET))(this);
+		}
+
+		::System::Void set_UnmodifiedSinceDate(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_UNMODIFIEDSINCEDATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ModifiedSinceDate(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_MODIFIEDSINCEDATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetUnmodifiedSinceDateUtc()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETUNMODIFIEDSINCEDATEUTC_OFFSET))(this);
+		}
+
+		::System::Void set_UnmodifiedSinceDateUtc(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_UNMODIFIEDSINCEDATEUTC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetModifiedSinceDateUtc()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETMODIFIEDSINCEDATEUTC_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerMethod(::Amazon::S3::ServerSideEncryptionCustomerMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionCustomerMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_UnmodifiedSinceDate()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_UNMODIFIEDSINCEDATE_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKeyMD5(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionCustomerProvidedKey(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetKey()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETKEY_OFFSET))(this);
+		}
+
+		::System::Void set_ChecksumMode(::Amazon::S3::ChecksumMode* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumMode*))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_CHECKSUMMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionCustomerMethod* get_ServerSideEncryptionCustomerMethod()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionCustomerMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERMETHOD_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumMode* get_ChecksumMode()
+		{
+			return ((::Amazon::S3::ChecksumMode*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_CHECKSUMMODE_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_KEY_OFFSET))(this);
+		}
+
+		::System::DateTime get_UnmodifiedSinceDateUtc()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_UNMODIFIEDSINCEDATEUTC_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionCustomerProvidedKeyMD5()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_SERVERSIDEENCRYPTIONCUSTOMERPROVIDEDKEYMD5_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_ModifiedSinceDateUtc(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_SET_MODIFIEDSINCEDATEUTC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::DateTime get_ModifiedSinceDateUtc()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_TRANSFER_BASEDOWNLOADREQUEST_GET_MODIFIEDSINCEDATEUTC_OFFSET))(this);
+		}
+	};
+}

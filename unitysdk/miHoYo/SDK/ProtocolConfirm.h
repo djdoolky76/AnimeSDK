@@ -1,0 +1,96 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MiHoYo/SDK/UIElement.h"
+
+namespace MiHoYo::SDK { class ILinkImageText; }
+namespace MiHoYo::SDK { class UIManager; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::UI { class Button; }
+
+#define MIHOYO_SDK_PROTOCOLCONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x13DC60D0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKACCEPTBUTTON_OFFSET UNITYSDK_OFFSET(0x13DC60B0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKREFUSEBUTTON_OFFSET UNITYSDK_OFFSET(0x13DC5E30)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x13DC5E50)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x13DC5E10)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x13DC5ED0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_UPDATETEXT_OFFSET UNITYSDK_OFFSET(0x13DC5950)
+#define MIHOYO_SDK_PROTOCOLCONFIRM__CTOR_OFFSET UNITYSDK_OFFSET(0x13DC5940)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int ProtocolConfirm_TypeDefinitionIndex = 43721;
+
+	class ProtocolConfirm : public ::MiHoYo::SDK::UIElement
+	{
+	public:
+		static ::MiHoYo::SDK::ProtocolConfirm** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::ProtocolConfirm**)Il2CppClass::FromTypeDefinitionIndex(ProtocolConfirm_TypeDefinitionIndex)->GetStaticField(0x47E0, 2);
+		}
+		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
+		{
+			return (::MiHoYo::SDK::UIManager**)Il2CppClass::FromTypeDefinitionIndex(ProtocolConfirm_TypeDefinitionIndex)->GetStaticField(0x47E8, 2);
+		}
+		// static const ::System::String* PrefabName; // 0x0
+		// static const ::System::String* UserAgreementBtnPath; // 0x0
+		// static const ::System::String* PrivacyBtnPath; // 0x0
+		// static const ::System::String* DescTextPath; // 0x0
+		// static const ::System::String* RefuseBtnPath; // 0x0
+		// static const ::System::String* AcceptBtnPath; // 0x0
+		// static const ::System::String* RefuseBtnTextPath; // 0x0
+		// static const ::System::String* AcceptBtnTextPath; // 0x0
+		// static const ::System::String* LINK_ID_USERAGREEMENT; // 0x0
+		// static const ::System::String* LINK_ID_PRIVACY; // 0x0
+		::UnityEngine::UI::Button* refuseButton; // 0x60
+		::UnityEngine::UI::Button* acceptButton; // 0x68
+		::UnityEngine::GameObject* descTextObject; // 0x70
+		::MiHoYo::SDK::ILinkImageText* descText; // 0x78
+		::System::Action* OnAccept; // 0x80
+		::System::Action* OnRefuse; // 0x88
+		::System::Action_1<::System::String*>* OnHrefButtonClicked; // 0x90
+		::System::String* noticeContent; // 0x98
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM__CTOR_OFFSET))(this);
+		}
+
+		::System::Void UpdateText()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_UPDATETEXT_OFFSET))(this);
+		}
+
+		::System::Void OnHrefClick(::System::String* F54D96B1577E5858)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_ONHREFCLICK_OFFSET))(this, F54D96B1577E5858);
+		}
+
+		::System::Void ClickRefuseButton()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_CLICKREFUSEBUTTON_OFFSET))(this);
+		}
+
+		static ::System::Void Hide()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_HIDE_OFFSET))();
+		}
+
+		static ::System::Void Show(::System::String* A2982361934E90D7)
+		{
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_SHOW_OFFSET))(A2982361934E90D7);
+		}
+
+		::System::Void ClickAcceptButton()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_CLICKACCEPTBUTTON_OFFSET))(this);
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PROTOCOLCONFIRM_AWAKE_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,112 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/S3/Encryption/CryptoStorageMode.h"
+#include "unitysdk/System/Object.h"
+
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ENCRYPTEDENVELOPEKEY_OFFSET UNITYSDK_OFFSET(0xD6C9590)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ENVELOPEKEY_OFFSET UNITYSDK_OFFSET(0xD6C95A0)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_FIRSTIV_OFFSET UNITYSDK_OFFSET(0xD6C9540)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ISFINALPART_OFFSET UNITYSDK_OFFSET(0xD6C9560)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_NEXTIV_OFFSET UNITYSDK_OFFSET(0xD6C94E0)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD6C9520)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_STORAGEMODE_OFFSET UNITYSDK_OFFSET(0xD6C9500)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ENCRYPTEDENVELOPEKEY_OFFSET UNITYSDK_OFFSET(0xD6C9570)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ENVELOPEKEY_OFFSET UNITYSDK_OFFSET(0xD6C9510)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_FIRSTIV_OFFSET UNITYSDK_OFFSET(0xD6C9530)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ISFINALPART_OFFSET UNITYSDK_OFFSET(0xD6C9550)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_NEXTIV_OFFSET UNITYSDK_OFFSET(0xD6C95B0)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_PARTNUMBER_OFFSET UNITYSDK_OFFSET(0xD6C94F0)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_STORAGEMODE_OFFSET UNITYSDK_OFFSET(0xD6C9580)
+#define AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xD68DF60)
+
+namespace Amazon::S3::Encryption
+{
+	inline static constexpr unsigned int UploadPartEncryptionContext_TypeDefinitionIndex = 53199;
+
+	class UploadPartEncryptionContext : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Byte>* _NextIV_k__BackingField; // 0x10
+		::Il2CppArray<::System::Byte>* _EncryptedEnvelopeKey_k__BackingField; // 0x18
+		::Il2CppArray<::System::Byte>* _EnvelopeKey_k__BackingField; // 0x20
+		::Il2CppArray<::System::Byte>* _FirstIV_k__BackingField; // 0x28
+		::Amazon::S3::Encryption::CryptoStorageMode _StorageMode_k__BackingField; // 0x30
+		::System::Int32 _PartNumber_k__BackingField; // 0x34
+		::System::Boolean _IsFinalPart_k__BackingField; // 0x38
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT__CTOR_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* get_NextIV()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_NEXTIV_OFFSET))(this);
+		}
+
+		::System::Void set_PartNumber(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_PARTNUMBER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::Encryption::CryptoStorageMode get_StorageMode()
+		{
+			return ((::Amazon::S3::Encryption::CryptoStorageMode(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_STORAGEMODE_OFFSET))(this);
+		}
+
+		::System::Void set_EnvelopeKey(::Il2CppArray<::System::Byte>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ENVELOPEKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 get_PartNumber()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_PARTNUMBER_OFFSET))(this);
+		}
+
+		::System::Void set_FirstIV(::Il2CppArray<::System::Byte>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_FIRSTIV_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Il2CppArray<::System::Byte>* get_FirstIV()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_FIRSTIV_OFFSET))(this);
+		}
+
+		::System::Void set_IsFinalPart(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ISFINALPART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsFinalPart()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ISFINALPART_OFFSET))(this);
+		}
+
+		::System::Void set_EncryptedEnvelopeKey(::Il2CppArray<::System::Byte>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_ENCRYPTEDENVELOPEKEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StorageMode(::Amazon::S3::Encryption::CryptoStorageMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Encryption::CryptoStorageMode))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_STORAGEMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Il2CppArray<::System::Byte>* get_EncryptedEnvelopeKey()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ENCRYPTEDENVELOPEKEY_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* get_EnvelopeKey()
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_GET_ENVELOPEKEY_OFFSET))(this);
+		}
+
+		::System::Void set_NextIV(::Il2CppArray<::System::Byte>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + AMAZON_S3_ENCRYPTION_UPLOADPARTENCRYPTIONCONTEXT_SET_NEXTIV_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

@@ -1,0 +1,132 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/BaseSettingEntry.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/UnityEngine/Resolution.h"
+
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_APPLYFULLSCREEN_OFFSET UNITYSDK_OFFSET(0xA115410)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_COMPARERESOLUTION_OFFSET UNITYSDK_OFFSET(0xA116680)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_GETRESOLUTIONKEEPSCALE_OFFSET UNITYSDK_OFFSET(0xA115070)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA1162C0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWDISPLAYDATA_OFFSET UNITYSDK_OFFSET(0xA115680)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWDISPLAY_OFFSET UNITYSDK_OFFSET(0xA116740)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWRESOLUTIONS_OFFSET UNITYSDK_OFFSET(0xA115F70)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INIT_OFFSET UNITYSDK_OFFSET(0xA1155E0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INTERAPPLY_OFFSET UNITYSDK_OFFSET(0xA1158B0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ISSCREENPOTRAIT_OFFSET UNITYSDK_OFFSET(0xA115EC0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xA116CE0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONAPPLY_OFFSET UNITYSDK_OFFSET(0xA116DE0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONWINDOWSDISPLAYCHANGED_OFFSET UNITYSDK_OFFSET(0xA116450)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_SETWINDOWRESOLUTION_OFFSET UNITYSDK_OFFSET(0xA115AF0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY_SHRINKSCALE_OFFSET UNITYSDK_OFFSET(0xA115190)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xA115E30)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xA1162B0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xA116CC0)
+#define MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_ONAPPLY_OFFSET UNITYSDK_OFFSET(0xA116CD0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int WindowResolutionEntry_TypeDefinitionIndex = 23892;
+
+	class WindowResolutionEntry : public ::miHoYo::HYG::BaseSettingEntry
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void GetResolutionKeepScale(::System::Int32 EE3067B884AD64F5, ::System::Int32 FA46CC2898C8DDCA, ::System::Int32& FE177A96C91AFFB6, ::System::Int32& A998C82B23D4FA31)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_GETRESOLUTIONKEEPSCALE_OFFSET))(EE3067B884AD64F5, FA46CC2898C8DDCA, FE177A96C91AFFB6, A998C82B23D4FA31);
+		}
+
+		::System::Void ApplyFullScreen()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_APPLYFULLSCREEN_OFFSET))(this);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INIT_OFFSET))(this);
+		}
+
+		::System::Void InterApply(::System::Int32 B30A5DFE3D8C2B3B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INTERAPPLY_OFFSET))(this, B30A5DFE3D8C2B3B);
+		}
+
+		::System::Boolean IsScreenPotrait()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ISSCREENPOTRAIT_OFFSET))(this);
+		}
+
+		static ::System::Void ShrinkScale(::System::Int32 A70E9055A7E2A376, ::System::Int32 FD94BD4634950D96, ::System::Int32& A3E33A54D93E6797, ::System::Int32& FD358CE667466C93)
+		{
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Int32&, ::System::Int32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_SHRINKSCALE_OFFSET))(A70E9055A7E2A376, FD94BD4634950D96, A3E33A54D93E6797, FD358CE667466C93);
+		}
+
+		::System::Void InitWindowDisplayData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWDISPLAYDATA_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Void SetWindowResolution(::System::Int32 A3E33A54D93E6797, ::System::Int32 FD358CE667466C93, ::System::Boolean B7C25E70540EE50E, ::System::Boolean EACABEB921B1A4BB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_SETWINDOWRESOLUTION_OFFSET))(this, A3E33A54D93E6797, FD358CE667466C93, B7C25E70540EE50E, EACABEB921B1A4BB);
+		}
+
+		::System::Void OnWindowsDisplayChanged(::System::Boolean F6F786672CA8237F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONWINDOWSDISPLAYCHANGED_OFFSET))(this, F6F786672CA8237F);
+		}
+
+		::System::Int32 CompareResolution(::UnityEngine::Resolution BC72B9FCF0BBE806, ::UnityEngine::Resolution B2E5A95561DFA778)
+		{
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Resolution, ::UnityEngine::Resolution))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_COMPARERESOLUTION_OFFSET))(this, BC72B9FCF0BBE806, B2E5A95561DFA778);
+		}
+
+		static ::System::Void InitWindowDisplay()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWDISPLAY_OFFSET))();
+		}
+
+		::System::Void __iFixBaseProxy_OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::UnityEngine::Resolution>* InitWindowResolutions()
+		{
+			return ((::System::Collections::Generic::List_1<::UnityEngine::Resolution>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_INITWINDOWRESOLUTIONS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnApply(::System::Object* BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY___IFIXBASEPROXY_ONAPPLY_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Void OnApply(::System::Object* B4CF108738ECB5B7, ::System::Boolean E8AB97AF3D37CA79)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WINDOWRESOLUTIONENTRY_ONAPPLY_OFFSET))(this, B4CF108738ECB5B7, E8AB97AF3D37CA79);
+		}
+	};
+}

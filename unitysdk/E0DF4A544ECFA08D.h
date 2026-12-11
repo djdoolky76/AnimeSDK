@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define E0DF4A544ECFA08D_AA74040A4CCF14C2_OFFSET UNITYSDK_OFFSET(0x9E14570)
+#define E0DF4A544ECFA08D_AD7DF867DB1F1797_OFFSET UNITYSDK_OFFSET(0x9E143F0)
+#define E0DF4A544ECFA08D_AE1830886873829E_OFFSET UNITYSDK_OFFSET(0x9E14630)
+#define E0DF4A544ECFA08D_B7C3BF64D7CFD3DE_OFFSET UNITYSDK_OFFSET(0x9E14320)
+#define E0DF4A544ECFA08D_FB2A3A12C3FDB604_OFFSET UNITYSDK_OFFSET(0x9E14740)
+#define E0DF4A544ECFA08D_FBE969EABADE6513_OFFSET UNITYSDK_OFFSET(0x9E144B0)
+
+inline static constexpr unsigned int E0DF4A544ECFA08D_TypeDefinitionIndex = 23047;
+
+class E0DF4A544ECFA08D : public ::System::Object
+{
+public:
+	static ::System::Void B7C3BF64D7CFD3DE(::System::String* F3750C4E81B54C2E, ::System::Boolean F58C664FF64EDEAC)
+	{
+		return ((::System::Void(*)(::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_B7C3BF64D7CFD3DE_OFFSET))(F3750C4E81B54C2E, F58C664FF64EDEAC);
+	}
+
+	static ::System::Boolean AD7DF867DB1F1797(::System::String* BCC3C84A636A1A4E)
+	{
+		return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_AD7DF867DB1F1797_OFFSET))(BCC3C84A636A1A4E);
+	}
+
+	static ::System::Void FBE969EABADE6513(::System::String* F3750C4E81B54C2E)
+	{
+		return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_FBE969EABADE6513_OFFSET))(F3750C4E81B54C2E);
+	}
+
+	static ::System::String* AA74040A4CCF14C2(::System::String* BCC3C84A636A1A4E)
+	{
+		return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_AA74040A4CCF14C2_OFFSET))(BCC3C84A636A1A4E);
+	}
+
+	static ::System::Boolean AE1830886873829E(::System::String* BCC3C84A636A1A4E, ::System::String*& EF5FC2F51B223A28)
+	{
+		return ((::System::Boolean(*)(::System::String*, ::System::String*&))((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_AE1830886873829E_OFFSET))(BCC3C84A636A1A4E, EF5FC2F51B223A28);
+	}
+
+	static ::System::Boolean FB2A3A12C3FDB604()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + E0DF4A544ECFA08D_FB2A3A12C3FDB604_OFFSET))();
+	}
+};

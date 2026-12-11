@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BC02C37557372821_JellyAnimAction.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace miHoYo::HYG::Entities { class EntityInterfaceComponent; }
+
+#define BC02C37557372821_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0xD229410)
+#define BC02C37557372821_EA8E131FF8AEA649_OFFSET UNITYSDK_OFFSET(0xD2293E0)
+#define BC02C37557372821_ED83949E6729D4E4_OFFSET UNITYSDK_OFFSET(0xD2293F0)
+#define BC02C37557372821_FA1B3A4BD127C683_OFFSET UNITYSDK_OFFSET(0xD229400)
+#define BC02C37557372821_FC5051DEA540A0E2_OFFSET UNITYSDK_OFFSET(0xD2293C0)
+#define BC02C37557372821__CTOR_OFFSET UNITYSDK_OFFSET(0xD2293D0)
+
+inline static constexpr unsigned int BC02C37557372821_TypeDefinitionIndex = 17693;
+
+struct alignas(4) BC02C37557372821
+{
+	::BC02C37557372821_JellyAnimAction E886BDEE8FC4F7DF; // 0x10
+	::System::Single BE0A174215EF6B34; // 0x14
+
+	::System::Void _ctor(::BC02C37557372821_JellyAnimAction B68FE63E3C4511BA, ::System::Single E593720934ACDA9A)
+	{
+		return ((::System::Void(*)(::PVOID, ::BC02C37557372821_JellyAnimAction, ::System::Single))((::PBYTE)hIl2Cpp + BC02C37557372821__CTOR_OFFSET))(this, B68FE63E3C4511BA, E593720934ACDA9A);
+	}
+
+	::System::Single FC5051DEA540A0E2()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + BC02C37557372821_FC5051DEA540A0E2_OFFSET))(this);
+	}
+
+	::System::Void EA8E131FF8AEA649(::BC02C37557372821_JellyAnimAction E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::BC02C37557372821_JellyAnimAction))((::PBYTE)hIl2Cpp + BC02C37557372821_EA8E131FF8AEA649_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void ED83949E6729D4E4(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + BC02C37557372821_ED83949E6729D4E4_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::BC02C37557372821_JellyAnimAction FA1B3A4BD127C683()
+	{
+		return ((::BC02C37557372821_JellyAnimAction(*)(::PVOID))((::PBYTE)hIl2Cpp + BC02C37557372821_FA1B3A4BD127C683_OFFSET))(this);
+	}
+
+	::System::Boolean A7534EF53CEEEB06(::miHoYo::HYG::Entities::EntityInterfaceComponent* EE32B1CCBFAD5A5B)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EntityInterfaceComponent*))((::PBYTE)hIl2Cpp + BC02C37557372821_A7534EF53CEEEB06_OFFSET))(this, EE32B1CCBFAD5A5B);
+	}
+};

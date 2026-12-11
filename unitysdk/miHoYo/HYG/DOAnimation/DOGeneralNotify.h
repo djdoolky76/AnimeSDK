@@ -1,0 +1,70 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG { class DOActionClipConfigBase; }
+
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_GET_RUNTIMENETWORKID_OFFSET UNITYSDK_OFFSET(0xD32AE60)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_NOTIFY_OFFSET UNITYSDK_OFFSET(0xD32AE80)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xD32B4D0)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_RESTOREONAUTHORITYCHANGE_OFFSET UNITYSDK_OFFSET(0xD32B650)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_SET_RUNTIMENETWORKID_OFFSET UNITYSDK_OFFSET(0xD32B640)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY__CTOR_1_OFFSET UNITYSDK_OFFSET(0xD32B490)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY__CTOR_OFFSET UNITYSDK_OFFSET(0xD32AE70)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY___IFIXBASEPROXY_NOTIFY_OFFSET UNITYSDK_OFFSET(0xD32B630)
+#define MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY___IFIXBASEPROXY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xD32B580)
+
+namespace miHoYo::HYG::DOAnimation
+{
+	inline static constexpr unsigned int DOGeneralNotify_TypeDefinitionIndex = 18098;
+
+	class DOGeneralNotify
+	{
+	public:
+		::System::UInt32 _runtimeNetworkID_k__BackingField; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::miHoYo::HYG::DOActionClipConfigBase* F060E33C3417F783)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DOActionClipConfigBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY__CTOR_1_OFFSET))(this, F060E33C3417F783);
+		}
+
+		::System::UInt32 get_runtimeNetworkID()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_GET_RUNTIMENETWORKID_OFFSET))(this);
+		}
+
+		::System::Void Notify()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_NOTIFY_OFFSET))(this);
+		}
+
+		::System::Void OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY___IFIXBASEPROXY_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Notify()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY___IFIXBASEPROXY_NOTIFY_OFFSET))(this);
+		}
+
+		::System::Void set_runtimeNetworkID(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_SET_RUNTIMENETWORKID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void RestoreOnAuthorityChange()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOGENERALNOTIFY_RESTOREONAUTHORITYCHANGE_OFFSET))(this);
+		}
+	};
+}

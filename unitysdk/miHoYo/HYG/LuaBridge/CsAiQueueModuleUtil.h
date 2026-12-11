@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/AiNpcOverloadState.h"
+#include "unitysdk/Proto/AiQueueGameplayType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/ACC26B6EA498B8E6_A7B3F4B095EF4D19.h"
+
+namespace Proto { class SceneAiQueueCompData; }
+namespace System { template <typename T> class Action_1; }
+namespace miHoYo::HYG { class EventCenter_CSCallLuaDataClass; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_GETMYENTRYSNAPSHOT_OFFSET UNITYSDK_OFFSET(0xA57E8D0)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_GETOVERLOADSTATE_OFFSET UNITYSDK_OFFSET(0xA57E4F0)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISAPPRAISALSINGLESTARTPROMPTED_OFFSET UNITYSDK_OFFSET(0xA57EA10)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISINAPPRAISALMATCHPOOL_OFFSET UNITYSDK_OFFSET(0xA57E160)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xA57E290)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_LOADSNAPSHOT_OFFSET UNITYSDK_OFFSET(0xA57EB40)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_MARKAPPRAISALSINGLESTARTPROMPTED_OFFSET UNITYSDK_OFFSET(0xA57E3C0)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_REQUESTCANCEL_OFFSET UNITYSDK_OFFSET(0xA57DEE0)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_REQUESTCONFIRM_OFFSET UNITYSDK_OFFSET(0xA57E020)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_RESOLVEMATCHCONFLICTSBEFORELEAVE_OFFSET UNITYSDK_OFFSET(0xA57E790)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_TRYGETMYENTRY_OFFSET UNITYSDK_OFFSET(0xA57E630)
+#define MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xA57E780)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsAiQueueModuleUtil_TypeDefinitionIndex = 25381;
+
+	class CsAiQueueModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void RequestCancel(::Proto::AiQueueGameplayType F001312809ED3B48)
+		{
+			return ((::System::Void(*)(::Proto::AiQueueGameplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_REQUESTCANCEL_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Void RequestConfirm(::Proto::AiQueueGameplayType F001312809ED3B48)
+		{
+			return ((::System::Void(*)(::Proto::AiQueueGameplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_REQUESTCONFIRM_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsInAppraisalMatchPool()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISINAPPRAISALMATCHPOOL_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Void MarkAppraisalSingleStartPrompted()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_MARKAPPRAISALSINGLESTARTPROMPTED_OFFSET))();
+		}
+
+		static ::Proto::AiNpcOverloadState GetOverloadState(::Proto::AiQueueGameplayType F001312809ED3B48)
+		{
+			return ((::Proto::AiNpcOverloadState(*)(::Proto::AiQueueGameplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_GETOVERLOADSTATE_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean TryGetMyEntry(::Proto::AiQueueGameplayType F001312809ED3B48, ::ACC26B6EA498B8E6_A7B3F4B095EF4D19& A01AB0D7C9C0C53B)
+		{
+			return ((::System::Boolean(*)(::Proto::AiQueueGameplayType, ::ACC26B6EA498B8E6_A7B3F4B095EF4D19&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_TRYGETMYENTRY_OFFSET))(F001312809ED3B48, A01AB0D7C9C0C53B);
+		}
+
+		static ::System::Void ResolveMatchConflictsBeforeLeave(::System::Action_1<::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_RESOLVEMATCHCONFLICTSBEFORELEAVE_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::miHoYo::HYG::EventCenter_CSCallLuaDataClass* GetMyEntrySnapshot(::Proto::AiQueueGameplayType F001312809ED3B48)
+		{
+			return ((::miHoYo::HYG::EventCenter_CSCallLuaDataClass*(*)(::Proto::AiQueueGameplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_GETMYENTRYSNAPSHOT_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::System::Boolean IsAppraisalSingleStartPrompted()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_ISAPPRAISALSINGLESTARTPROMPTED_OFFSET))();
+		}
+
+		static ::System::Void LoadSnapshot(::Proto::SceneAiQueueCompData* AB86B43DFE29D347)
+		{
+			return ((::System::Void(*)(::Proto::SceneAiQueueCompData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSAIQUEUEMODULEUTIL_LOADSNAPSHOT_OFFSET))(AB86B43DFE29D347);
+		}
+	};
+}

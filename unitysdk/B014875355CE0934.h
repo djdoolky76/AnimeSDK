@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class B014875355CE0934_A1CE79AEEB7DCBAD;
+
+#define B014875355CE0934_E923C00BB56CC05E_OFFSET UNITYSDK_OFFSET(0x13CB4DE0)
+#define B014875355CE0934_F784304D2FAF348F_OFFSET UNITYSDK_OFFSET(0x13CB4DD0)
+
+inline static constexpr unsigned int B014875355CE0934_TypeDefinitionIndex = 61335;
+
+class B014875355CE0934 : public ::System::Object
+{
+public:
+	static ::B014875355CE0934_A1CE79AEEB7DCBAD** StaticGet_BAA34373EDE9B6CB()
+	{
+		return (::B014875355CE0934_A1CE79AEEB7DCBAD**)Il2CppClass::FromTypeDefinitionIndex(B014875355CE0934_TypeDefinitionIndex)->GetStaticField(0x19460, 2);
+	}
+
+	static ::System::Boolean F784304D2FAF348F()
+	{
+		return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + B014875355CE0934_F784304D2FAF348F_OFFSET))();
+	}
+
+	static ::System::Void E923C00BB56CC05E(::B014875355CE0934_A1CE79AEEB7DCBAD* F9AA4E015AE56A7B)
+	{
+		return ((::System::Void(*)(::B014875355CE0934_A1CE79AEEB7DCBAD*))((::PBYTE)hIl2Cpp + B014875355CE0934_E923C00BB56CC05E_OFFSET))(F9AA4E015AE56A7B);
+	}
+};

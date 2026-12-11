@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A39EA1B6C9447182.h"
+#include "unitysdk/A64878635F058D72.h"
+
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define F0559474A340A443_AA70EBC528DBBFD6_OFFSET UNITYSDK_OFFSET(0xD13C760)
+#define F0559474A340A443_E18365E843C3D29B_OFFSET UNITYSDK_OFFSET(0xD13C790)
+#define F0559474A340A443_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xD13C6B0)
+#define F0559474A340A443_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xD13C780)
+#define F0559474A340A443__CTOR_OFFSET UNITYSDK_OFFSET(0xD13C8C0)
+
+inline static constexpr unsigned int F0559474A340A443_TypeDefinitionIndex = 17402;
+
+class F0559474A340A443 : public ::A39EA1B6C9447182
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F0559474A340A443__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + F0559474A340A443_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void AA70EBC528DBBFD6(::System::UInt32 BB578268137759BE, ::miHoYo::HYG::Entities::EntityAuthoring* E69A57FE9294A46A, ::A64878635F058D72 F2529F2A3B190D25)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::Entities::EntityAuthoring*, ::A64878635F058D72))((::PBYTE)hIl2Cpp + F0559474A340A443_AA70EBC528DBBFD6_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A, F2529F2A3B190D25);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + F0559474A340A443_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void E18365E843C3D29B(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9, ::A64878635F058D72 EA952454D4C6CBDE)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::Entities::EntityAuthoring*, ::A64878635F058D72))((::PBYTE)hIl2Cpp + F0559474A340A443_E18365E843C3D29B_OFFSET))(this, A798D77589A1327C, BA09019C228BCFC9, EA952454D4C6CBDE);
+	}
+};

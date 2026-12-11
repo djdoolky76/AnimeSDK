@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace Proto
+{
+	inline static constexpr unsigned int EnterSceneReason_TypeDefinitionIndex = 37584;
+
+	enum class EnterSceneReason : ::System::Int32
+	{
+		None = 0,
+		ClientEnterMap = 1,
+		ClientGotoMainIsland = 2,
+		ClientGotoMetropolis = 3,
+		ClientGotoSeasonScene = 4,
+		ClientGotoHouse = 5,
+		ClientGotoSceneByPerform = 6,
+		ClientChangeInstance = 7,
+		ClientReenterCurScene = 8,
+		ClientGotoSceneByGm = 9,
+		ClientGotoSceneAbort = 10,
+		ClientTransportPoint = 100,
+		ClientPortal = 101,
+		ClientVisit = 200,
+		ClientVisitLeave = 201,
+		ClientHoldingSign = 202,
+		ClientBestieTeleport = 203,
+		ClientVisitCode = 204,
+		ClientStellarSeaEnterStar = 300,
+		ClientStellarSeaQuit = 301,
+		ClientStellarSeaLeaveStar = 302,
+		ClientStellarSeaStart = 303,
+		ClientStellarSeaGate = 304,
+		ClientInstanceReplay = 310,
+		ClientStarRegionOption = 311,
+		ClientWaypointRevive = 312,
+		ClientCoffeeEnter = 400,
+		ClientDummyEnter = 410,
+		ClientDummyLeave = 411,
+		ClientEscapeStuck = 420,
+		ClientEnd = 9999,
+		ServerLogin = 10000,
+		ServerGm = 10001,
+		ServerMuip = 10002,
+		ServerKickVisitor = 10010,
+		ServerCoffeeQueue = 10020,
+		ServerCoffeeKick = 10021,
+		ServerCinematicEffect = 10030,
+		ServerReenterCurScene = 10040,
+		ServerBuildingOperation = 10041,
+		ServerSceneReplaceResource = 10042,
+		ServerCalendarSeasonChange = 10043,
+		ServerSeasonClose = 10050,
+		ServerPublicSceneGovernance = 10051,
+		ServerWorldDestroy = 10052,
+		ServerSceneRemove = 10053,
+		ServerFakeSceneChange = 10054,
+		ServerClientVersionMismatch = 10055,
+		ServerCancelMulti = 10056,
+		ServerThemeSeasonClose = 10057,
+		ServerEncounterEnd = 10060,
+	};
+}

@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_CANTALK_OFFSET UNITYSDK_OFFSET(0xB24A190)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_ENTITYCANTALK_OFFSET UNITYSDK_OFFSET(0xB24A050)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_GET_INTERACTIVEGIFTTAGS_OFFSET UNITYSDK_OFFSET(0xB24A630)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_GET_INTERACTIVEGIFTTARGETGUID_OFFSET UNITYSDK_OFFSET(0xB24A420)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xB249F20)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SETINTERACTIVEGIFTTAGSBYREACTIONID_OFFSET UNITYSDK_OFFSET(0xB24A2E0)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SET_INTERACTIVEGIFTTAGS_OFFSET UNITYSDK_OFFSET(0xB24A570)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SET_INTERACTIVEGIFTTARGETGUID_OFFSET UNITYSDK_OFFSET(0xB24A4B0)
+#define MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xB249F10)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsReactionModuleUtil_TypeDefinitionIndex = 6802;
+
+	class CsReactionModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Int32 EntityCanTalk(::System::UInt64 F137B632F302E4E7)
+		{
+			return ((::System::Int32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_ENTITYCANTALK_OFFSET))(F137B632F302E4E7);
+		}
+
+		static ::System::Boolean CanTalk(::System::UInt64 F137B632F302E4E7, ::System::UInt64 AFB3B1D821D9B9BC)
+		{
+			return ((::System::Boolean(*)(::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_CANTALK_OFFSET))(F137B632F302E4E7, AFB3B1D821D9B9BC);
+		}
+
+		static ::System::Void SetInteractiveGiftTagsByReactionId(::System::UInt32 A41C7E108E494640)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SETINTERACTIVEGIFTTAGSBYREACTIONID_OFFSET))(A41C7E108E494640);
+		}
+
+		static ::System::UInt64 get_InteractiveGiftTargetGuid()
+		{
+			return ((::System::UInt64(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_GET_INTERACTIVEGIFTTARGETGUID_OFFSET))();
+		}
+
+		static ::System::Void set_InteractiveGiftTargetGuid(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SET_INTERACTIVEGIFTTARGETGUID_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void set_InteractiveGiftTags(::System::Collections::Generic::List_1<::System::UInt32>* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_SET_INTERACTIVEGIFTTAGS_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* get_InteractiveGiftTags()
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSREACTIONMODULEUTIL_GET_INTERACTIVEGIFTTAGS_OFFSET))();
+		}
+	};
+}

@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Scripting/ActionNode.h"
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0x8E4FE20)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE_SETOUTPUTS_OFFSET UNITYSDK_OFFSET(0x8E4FD80)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x8E4FD70)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int MultiplayerReactionResponderConfirmReadyNode_TypeDefinitionIndex = 21520;
+
+	class MultiplayerReactionResponderConfirmReadyNode : public ::miHoYo::HYG::Scripting::ActionNode
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void SetOutputs()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE_SETOUTPUTS_OFFSET))(this);
+		}
+
+		::System::Void ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_MULTIPLAYERREACTIONRESPONDERCONFIRMREADYNODE_EXECUTEIMPL_OFFSET))(this);
+		}
+	};
+}

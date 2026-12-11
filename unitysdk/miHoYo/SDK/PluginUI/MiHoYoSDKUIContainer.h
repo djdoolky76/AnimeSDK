@@ -1,0 +1,210 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK::PluginUI { class MiHoYoSDKUIElement; }
+namespace MiHoYo::SDK::PluginUI { class MiHoYoSDKUIListElement; }
+namespace MiHoYo::SDK::PluginUI { class MiHoYoSDKUIListItem; }
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_APPENDLISTITEMINDEXPARAM_OFFSET UNITYSDK_OFFSET(0x837A6A0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_CLEARELEMENTS_OFFSET UNITYSDK_OFFSET(0x837B410)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_CLOSE_OFFSET UNITYSDK_OFFSET(0x837B3E0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOACTION_OFFSET UNITYSDK_OFFSET(0x837BCB0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMACTION_1_OFFSET UNITYSDK_OFFSET(0x837AD50)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMACTION_OFFSET UNITYSDK_OFFSET(0x837A310)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMDELETEACTION_OFFSET UNITYSDK_OFFSET(0x837B550)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTACTION_OFFSET UNITYSDK_OFFSET(0x837A8F0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTHINTTEXT_OFFSET UNITYSDK_OFFSET(0x837B520)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTTEXT_OFFSET UNITYSDK_OFFSET(0x837B570)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENT_OFFSET UNITYSDK_OFFSET(0x837A910)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTELEMENTITEMS_OFFSET UNITYSDK_OFFSET(0x837A5C0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTELEMENT_OFFSET UNITYSDK_OFFSET(0x837A630)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTITEMATTRIBUTE_1_OFFSET UNITYSDK_OFFSET(0x837BA70)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTITEMATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x837B0E0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ISELEMENTCHECKED_OFFSET UNITYSDK_OFFSET(0x837C060)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ISELEMENTVISIBLE_OFFSET UNITYSDK_OFFSET(0x837B8F0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONELEMENTSTATUSCHANGED_OFFSET UNITYSDK_OFFSET(0x837C080)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONHIDEELEMENT_OFFSET UNITYSDK_OFFSET(0x837B8E0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONRECEIVEMESSAGE_OFFSET UNITYSDK_OFFSET(0x837B6C0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONSHOWELEMENT_OFFSET UNITYSDK_OFFSET(0x837A300)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_PARSEELEMENTS_OFFSET UNITYSDK_OFFSET(0x837AD70)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_REGISTERUPDATETEXTACTION_OFFSET UNITYSDK_OFFSET(0x837B930)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_REMOVELISTITEM_OFFSET UNITYSDK_OFFSET(0x837B5A0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_SENDNOTIFYMESSAGE_OFFSET UNITYSDK_OFFSET(0x837B910)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_SHOW_OFFSET UNITYSDK_OFFSET(0x837C0F0)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_TRYREMOVELISTITEM_OFFSET UNITYSDK_OFFSET(0x837BD70)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTS_OFFSET UNITYSDK_OFFSET(0x837AA20)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTTEXT_OFFSET UNITYSDK_OFFSET(0x837AC00)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTVISIBLEATTR_OFFSET UNITYSDK_OFFSET(0x837B890)
+#define MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x837C090)
+
+namespace MiHoYo::SDK::PluginUI
+{
+	inline static constexpr unsigned int MiHoYoSDKUIContainer_TypeDefinitionIndex = 45835;
+
+	class MiHoYoSDKUIContainer : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*>* m_dicUIElements; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnShowElement(::System::Collections::Generic::List_1<::System::String*>* F265E1265544B852)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONSHOWELEMENT_OFFSET))(this, F265E1265544B852);
+		}
+
+		::System::Void DoListItemAction(::System::String* E94C2A3B46327B3E, ::System::Int32 FA7CAD6FC08944FF, ::System::String* E4FFBF2F59DB9FC6, ::System::Boolean E2DF3108B9C2E2E6, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*, ::System::Boolean, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMACTION_OFFSET))(this, E94C2A3B46327B3E, FA7CAD6FC08944FF, E4FFBF2F59DB9FC6, E2DF3108B9C2E2E6, B3D271288425E9AB);
+		}
+
+		::System::Action_2<::System::String*, ::System::Action_1<::System::String*>*>* GetElementAction(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::Action_2<::System::String*, ::System::Action_1<::System::String*>*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTACTION_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::Void UpdateElements(::System::Collections::Generic::Dictionary_2<::System::String*, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*>* A5F759554AC51E68)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTS_OFFSET))(this, A5F759554AC51E68);
+		}
+
+		::System::Void DoListItemAction_1(::System::String* E94C2A3B46327B3E, ::System::Int32 FA7CAD6FC08944FF, ::System::String* E4FFBF2F59DB9FC6, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMACTION_1_OFFSET))(this, E94C2A3B46327B3E, FA7CAD6FC08944FF, E4FFBF2F59DB9FC6, B3D271288425E9AB);
+		}
+
+		::System::Collections::Generic::List_1<::System::String*>* ParseElements(::System::String* A19C8936C9AFE504)
+		{
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_PARSEELEMENTS_OFFSET))(this, A19C8936C9AFE504);
+		}
+
+		::System::String* GetListItemAttribute(::System::String* E94C2A3B46327B3E, ::System::Int32 FA7CAD6FC08944FF, ::System::String* E5453AF1ED13C6AC)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTITEMATTRIBUTE_OFFSET))(this, E94C2A3B46327B3E, FA7CAD6FC08944FF, E5453AF1ED13C6AC);
+		}
+
+		::System::Void Close()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_CLOSE_OFFSET))(this);
+		}
+
+		::System::String* GetElementHintText(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTHINTTEXT_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::Void DoListItemDeleteAction(::System::String* E94C2A3B46327B3E, ::System::Int32 FA7CAD6FC08944FF, ::System::String* E4FFBF2F59DB9FC6, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOLISTITEMDELETEACTION_OFFSET))(this, E94C2A3B46327B3E, FA7CAD6FC08944FF, E4FFBF2F59DB9FC6, B3D271288425E9AB);
+		}
+
+		::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement* GetElement(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENT_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::String* GetElementText(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETELEMENTTEXT_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::String* AppendListItemIndexParam(::System::String* E4FFBF2F59DB9FC6, ::System::Int32 FA7CAD6FC08944FF)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_APPENDLISTITEMINDEXPARAM_OFFSET))(this, E4FFBF2F59DB9FC6, FA7CAD6FC08944FF);
+		}
+
+		::System::Void UpdateElementText(::System::String* E94C2A3B46327B3E, ::System::String* FDD24E8FDA7ACF36)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTTEXT_OFFSET))(this, E94C2A3B46327B3E, FDD24E8FDA7ACF36);
+		}
+
+		::System::Void RemoveListItem(::System::String* E94C2A3B46327B3E, ::System::Int32 A61EA82835B29D23)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_REMOVELISTITEM_OFFSET))(this, E94C2A3B46327B3E, A61EA82835B29D23);
+		}
+
+		::System::Void OnReceiveMessage(::System::Int32 A38F27D7EB6601FA, ::System::String* E0BEF121DB7C91D9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONRECEIVEMESSAGE_OFFSET))(this, A38F27D7EB6601FA, E0BEF121DB7C91D9);
+		}
+
+		::System::Void OnHideElement(::System::Collections::Generic::List_1<::System::String*>* F265E1265544B852)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONHIDEELEMENT_OFFSET))(this, F265E1265544B852);
+		}
+
+		::System::Boolean IsElementVisible(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ISELEMENTVISIBLE_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListElement* GetListElement(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListElement*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTELEMENT_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::Void SendNotifyMessage(::System::Int32 A38F27D7EB6601FA, ::System::String* E0BEF121DB7C91D9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_SENDNOTIFYMESSAGE_OFFSET))(this, A38F27D7EB6601FA, E0BEF121DB7C91D9);
+		}
+
+		::System::Void RegisterUpdateTextAction(::System::String* E94C2A3B46327B3E, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_REGISTERUPDATETEXTACTION_OFFSET))(this, E94C2A3B46327B3E, B3D271288425E9AB);
+		}
+
+		::System::String* GetListItemAttribute_1(::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListItem* BFADF3D8BE4A3DE6, ::System::String* E5453AF1ED13C6AC)
+		{
+			return ((::System::String*(*)(::PVOID, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListItem*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTITEMATTRIBUTE_1_OFFSET))(this, BFADF3D8BE4A3DE6, E5453AF1ED13C6AC);
+		}
+
+		::System::Void DoAction(::System::String* E94C2A3B46327B3E, ::System::String* E4FFBF2F59DB9FC6, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_DOACTION_OFFSET))(this, E94C2A3B46327B3E, E4FFBF2F59DB9FC6, B3D271288425E9AB);
+		}
+
+		::System::Void TryRemoveListItem(::System::String* E94C2A3B46327B3E, ::System::Int32 FA7CAD6FC08944FF, ::System::String* ADF8B7AF4DC7E245)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_TRYREMOVELISTITEM_OFFSET))(this, E94C2A3B46327B3E, FA7CAD6FC08944FF, ADF8B7AF4DC7E245);
+		}
+
+		::System::Boolean IsElementChecked(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ISELEMENTCHECKED_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::Void UpdateElementVisibleAttr(::System::String* E0BEF121DB7C91D9, ::System::Boolean BBDE1451F5950C15)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_UPDATEELEMENTVISIBLEATTR_OFFSET))(this, E0BEF121DB7C91D9, BBDE1451F5950C15);
+		}
+
+		::System::Collections::Generic::List_1<::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListItem*>* GetListElementItems(::System::String* E94C2A3B46327B3E)
+		{
+			return ((::System::Collections::Generic::List_1<::MiHoYo::SDK::PluginUI::MiHoYoSDKUIListItem*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_GETLISTELEMENTITEMS_OFFSET))(this, E94C2A3B46327B3E);
+		}
+
+		::System::Void OnElementStatusChanged(::System::String* E94C2A3B46327B3E, ::System::String* E61D4028282746E3, ::System::String* F78B39146A26E785)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_ONELEMENTSTATUSCHANGED_OFFSET))(this, E94C2A3B46327B3E, E61D4028282746E3, F78B39146A26E785);
+		}
+
+		::System::Void Show(::System::Collections::Generic::Dictionary_2<::System::String*, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*>* A5F759554AC51E68)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIElement*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_SHOW_OFFSET))(this, A5F759554AC51E68);
+		}
+
+		::System::Void ClearElements()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PLUGINUI_MIHOYOSDKUICONTAINER_CLEARELEMENTS_OFFSET))(this);
+		}
+	};
+}

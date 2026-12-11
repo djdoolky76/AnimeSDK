@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EF71A43DDB083296.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace miHoYo::HYG::AI { class WorldIncidentArbiter; }
+
+#define AE044765EE728DCD_A647147DDFA27E3F_OFFSET UNITYSDK_OFFSET(0x88D4200)
+#define AE044765EE728DCD_EB5B9AA08E845FA0_OFFSET UNITYSDK_OFFSET(0x88D3FA0)
+#define AE044765EE728DCD_EBF1A6699E92B10A_OFFSET UNITYSDK_OFFSET(0x88D3F90)
+#define AE044765EE728DCD_EEC32A73BEA7FF1C_OFFSET UNITYSDK_OFFSET(0x88D4050)
+#define AE044765EE728DCD_FB4ADC8F7028CC81_OFFSET UNITYSDK_OFFSET(0x88D41E0)
+#define AE044765EE728DCD__CTOR_OFFSET UNITYSDK_OFFSET(0x88D4150)
+
+inline static constexpr unsigned int AE044765EE728DCD_TypeDefinitionIndex = 19599;
+
+class AE044765EE728DCD : public ::System::Object
+{
+public:
+	::miHoYo::HYG::AI::WorldIncidentArbiter* FB3B7815C872CCEE; // 0x10
+	::EF71A43DDB083296 AA95AE290556F27F; // 0x18
+
+	::System::Void _ctor(::miHoYo::HYG::AI::WorldIncidentArbiter* BC673B9B22ED930B, ::EF71A43DDB083296 B48323973B7D31A2)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::WorldIncidentArbiter*, ::EF71A43DDB083296))((::PBYTE)hIl2Cpp + AE044765EE728DCD__CTOR_OFFSET))(this, BC673B9B22ED930B, B48323973B7D31A2);
+	}
+
+	::miHoYo::HYG::AI::WorldIncidentArbiter* EBF1A6699E92B10A()
+	{
+		return ((::miHoYo::HYG::AI::WorldIncidentArbiter*(*)(::PVOID))((::PBYTE)hIl2Cpp + AE044765EE728DCD_EBF1A6699E92B10A_OFFSET))(this);
+	}
+
+	::System::Void EB5B9AA08E845FA0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AE044765EE728DCD_EB5B9AA08E845FA0_OFFSET))(this);
+	}
+
+	::System::Void EEC32A73BEA7FF1C(::miHoYo::HYG::Entities::Entity A0554493DC7820D1)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + AE044765EE728DCD_EEC32A73BEA7FF1C_OFFSET))(this, A0554493DC7820D1);
+	}
+
+	::EF71A43DDB083296 FB4ADC8F7028CC81()
+	{
+		return ((::EF71A43DDB083296(*)(::PVOID))((::PBYTE)hIl2Cpp + AE044765EE728DCD_FB4ADC8F7028CC81_OFFSET))(this);
+	}
+
+	::System::Void A647147DDFA27E3F(::miHoYo::HYG::AI::WorldIncidentArbiter* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::AI::WorldIncidentArbiter*))((::PBYTE)hIl2Cpp + AE044765EE728DCD_A647147DDFA27E3F_OFFSET))(this, E195662459BB85EA);
+	}
+};

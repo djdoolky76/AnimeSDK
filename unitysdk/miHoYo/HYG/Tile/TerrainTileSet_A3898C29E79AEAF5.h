@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace miHoYo::HYG::Tile { class TerrainTileConfigDataTemplate; }
+namespace miHoYo::HYG::Tile { class TerrainTileSet; }
+namespace miHoYo::HYG::Tile { class TileConfigData; }
+
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xD01B580)
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xD01B570)
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_B0E754224CE28430_OFFSET UNITYSDK_OFFSET(0xD01B680)
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xD01B6C0)
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xD01B690)
+#define MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5__CTOR_OFFSET UNITYSDK_OFFSET(0xD01B530)
+
+namespace miHoYo::HYG::Tile
+{
+	inline static constexpr unsigned int TerrainTileSet_A3898C29E79AEAF5_TypeDefinitionIndex = 1728;
+
+	class TerrainTileSet_A3898C29E79AEAF5 : public ::System::Object
+	{
+	public:
+		::miHoYo::HYG::Tile::TerrainTileSet* BC616BB28EA26010; // 0x10
+		::miHoYo::HYG::Tile::TileConfigData* AC3EC705822FB9AD; // 0x18
+		::Il2CppArray<::miHoYo::HYG::Tile::TerrainTileConfigDataTemplate*>* F9595AFD8D8A0C3B; // 0x20
+		::System::Int32 E4D79C9F8DCE8F33; // 0x28
+		::System::Int32 B04DF09193A4517F; // 0x2C
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void AB9F6505FD7CB752()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_AB9F6505FD7CB752_OFFSET))(this);
+		}
+
+		::System::Boolean A5513C38E79C17FF()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_A5513C38E79C17FF_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Tile::TileConfigData* B0E754224CE28430()
+		{
+			return ((::miHoYo::HYG::Tile::TileConfigData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_B0E754224CE28430_OFFSET))(this);
+		}
+
+		::System::Void BD5CD81D1E33F13B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_BD5CD81D1E33F13B_OFFSET))(this);
+		}
+
+		::System::Object* B7756E220A545CE7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_TILE_TERRAINTILESET_A3898C29E79AEAF5_B7756E220A545CE7_OFFSET))(this);
+		}
+	};
+}

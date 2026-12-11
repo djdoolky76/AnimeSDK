@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_GETPLANETTREELEVEL_OFFSET UNITYSDK_OFFSET(0xC6319F0)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_ISNODEUNLOCKED_OFFSET UNITYSDK_OFFSET(0xC631B50)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xC632120)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_NEEDPLAYBRANCHPERF_OFFSET UNITYSDK_OFFSET(0xC631CD0)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_SENDUNLOCKNODEREQ_OFFSET UNITYSDK_OFFSET(0xC631E40)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_SENDUPGRADENODEREQ_OFFSET UNITYSDK_OFFSET(0xC631FB0)
+#define MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xC631CC0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsPlanetTreeModuleUtil_TypeDefinitionIndex = 13555;
+
+	class CsPlanetTreeModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::UInt32 GetPlanetTreeLevel()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_GETPLANETTREELEVEL_OFFSET))();
+		}
+
+		static ::System::Boolean IsNodeUnlocked(::System::UInt32 AB8D52812E9FAAEE, ::System::UInt32 E4E28AFF57F21B8A)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_ISNODEUNLOCKED_OFFSET))(AB8D52812E9FAAEE, E4E28AFF57F21B8A);
+		}
+
+		static ::System::Boolean NeedPlayBranchPerf(::System::UInt32 B4B5FF2BFD27DEA6)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_NEEDPLAYBRANCHPERF_OFFSET))(B4B5FF2BFD27DEA6);
+		}
+
+		static ::System::Void SendUnlockNodeReq(::System::UInt32 AB8D52812E9FAAEE, ::System::Action_1<::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_SENDUNLOCKNODEREQ_OFFSET))(AB8D52812E9FAAEE, B3D271288425E9AB);
+		}
+
+		static ::System::Void SendUpgradeNodeReq(::System::UInt32 AB8D52812E9FAAEE, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_SENDUPGRADENODEREQ_OFFSET))(AB8D52812E9FAAEE, B3D271288425E9AB);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSPLANETTREEMODULEUTIL_ISNULL_OFFSET))();
+		}
+	};
+}

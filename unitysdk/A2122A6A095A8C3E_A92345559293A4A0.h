@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/FB606731043CA770.h"
+
+class A2122A6A095A8C3E;
+
+#define A2122A6A095A8C3E_A92345559293A4A0_EC0ACA765907ADBD_OFFSET UNITYSDK_OFFSET(0xA67F8A0)
+#define A2122A6A095A8C3E_A92345559293A4A0__CTOR_OFFSET UNITYSDK_OFFSET(0xA67DFD0)
+
+inline static constexpr unsigned int A2122A6A095A8C3E_A92345559293A4A0_TypeDefinitionIndex = 25530;
+
+class A2122A6A095A8C3E_A92345559293A4A0 : public ::System::Object
+{
+public:
+	::A2122A6A095A8C3E* BC616BB28EA26010; // 0x10
+	::System::Int32 E972E5769EEE98B1; // 0x18
+	::System::Int32 E4827176C2EE746B; // 0x1C
+	::miHoYo::HYG::Entities::Entity A353772D872AD016; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A2122A6A095A8C3E_A92345559293A4A0__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EC0ACA765907ADBD(::FB606731043CA770 E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::FB606731043CA770))((::PBYTE)hIl2Cpp + A2122A6A095A8C3E_A92345559293A4A0_EC0ACA765907ADBD_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

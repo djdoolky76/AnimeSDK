@@ -1,0 +1,229 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x67E5E60)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x67E63C0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x67E5BA0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYMAX_OFFSET UNITYSDK_OFFSET(0x67E5B00)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYMIN_OFFSET UNITYSDK_OFFSET(0x67E6600)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYRECOVERY_OFFSET UNITYSDK_OFFSET(0x67E6320)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYMAX_OFFSET UNITYSDK_OFFSET(0x67E5FD0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYMIN_OFFSET UNITYSDK_OFFSET(0x67E6070)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYRECOVERY_OFFSET UNITYSDK_OFFSET(0x67E59C0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x67E51F0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVEMAX_OFFSET UNITYSDK_OFFSET(0x67E5470)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVEMIN_OFFSET UNITYSDK_OFFSET(0x67E5A60)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVERECOVERY_OFFSET UNITYSDK_OFFSET(0x67E61E0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTMAX_OFFSET UNITYSDK_OFFSET(0x67E53D0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTMIN_OFFSET UNITYSDK_OFFSET(0x67E57A0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTRECOVERY_OFFSET UNITYSDK_OFFSET(0x67E5510)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALMAX_OFFSET UNITYSDK_OFFSET(0x67E5290)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALMIN_OFFSET UNITYSDK_OFFSET(0x67E5F30)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALRECOVERY_OFFSET UNITYSDK_OFFSET(0x67E6560)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTUREMAX_OFFSET UNITYSDK_OFFSET(0x67E6280)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTUREMIN_OFFSET UNITYSDK_OFFSET(0x67E5DC0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTURERECOVERY_OFFSET UNITYSDK_OFFSET(0x67E5330)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x67E5CF0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x67E66A0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x67E5720)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x67E59B0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x67E6110)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x67E5840)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x67E6490)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x67E55B0)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x67E5060)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___INIT_OFFSET UNITYSDK_OFFSET(0x67E5D00)
+#define MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x67E4DA0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BMotiveTraitAxisCfg_TypeDefinitionIndex = 26606;
+
+	struct alignas(4) BMotiveTraitAxisCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 BEBEE30ED7FDF57E, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, BEBEE30ED7FDF57E, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Single get_socialmax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALMAX_OFFSET))(this);
+		}
+
+		::System::Single get_structurerecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTURERECOVERY_OFFSET))(this);
+		}
+
+		::System::Single get_restmax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTMAX_OFFSET))(this);
+		}
+
+		::System::Single get_observemax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVEMAX_OFFSET))(this);
+		}
+
+		::System::Single get_restrecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTRECOVERY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Single get_restmin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_RESTMIN_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Single get_noveltyrecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYRECOVERY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_npcid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NPCID_OFFSET))(this);
+		}
+
+		::System::Single get_observemin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVEMIN_OFFSET))(this);
+		}
+
+		::System::Single get_activitymax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYMAX_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Single get_structuremin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTUREMIN_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Single get_socialmin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALMIN_OFFSET))(this);
+		}
+
+		::System::Single get_noveltymax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYMAX_OFFSET))(this);
+		}
+
+		::System::Single get_noveltymin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_NOVELTYMIN_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg, ::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Single get_observerecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_OBSERVERECOVERY_OFFSET))(this);
+		}
+
+		::System::Single get_structuremax()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_STRUCTUREMAX_OFFSET))(this);
+		}
+
+		::System::Single get_activityrecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYRECOVERY_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg, ::miHoYo::HYG::ExcelData::BMotiveTraitAxisCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Single get_socialrecovery()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_SOCIALRECOVERY_OFFSET))(this);
+		}
+
+		::System::Single get_activitymin()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET_ACTIVITYMIN_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BMOTIVETRAITAXISCFG_GET___EMPTY_OFFSET))(this);
+		}
+	};
+}

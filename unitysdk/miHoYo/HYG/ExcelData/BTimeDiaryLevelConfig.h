@@ -1,0 +1,219 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BF5C50)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6BF57B0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x6BF63F0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETREPLACEDECOLOGYIDLIST_OFFSET UNITYSDK_OFFSET(0x6BF62C0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETREPLACEECOLOGYIDLIST_OFFSET UNITYSDK_OFFSET(0x6BF55E0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_DIARYLIMIT_OFFSET UNITYSDK_OFFSET(0x6BF5FA0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_ECOGROUP_OFFSET UNITYSDK_OFFSET(0x6BF5D50)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_ID_OFFSET UNITYSDK_OFFSET(0x6BF5180)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_LEVELUPEXP_OFFSET UNITYSDK_OFFSET(0x6BF5540)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x6BF5BB0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_NPCID_OFFSET UNITYSDK_OFFSET(0x6BF4B20)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REFRESHSTRATEGY_OFFSET UNITYSDK_OFFSET(0x6BF4C90)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REPLACEDECOLOGYIDLISTLENGTH_OFFSET UNITYSDK_OFFSET(0x6BF5E00)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REPLACEECOLOGYIDLISTLENGTH_OFFSET UNITYSDK_OFFSET(0x6BF5D20)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_TASKDESCRIPTION_OFFSET UNITYSDK_OFFSET(0x6BF6540)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_TASKID_OFFSET UNITYSDK_OFFSET(0x6BF5950)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___BB_OFFSET UNITYSDK_OFFSET(0x6BF63D0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x6BF63E0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6BF5390)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___POS_OFFSET UNITYSDK_OFFSET(0x6BF5DF0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6BF5E30)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x6BF4BC0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6BF5880)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6BF5220)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_REPLACEDECOLOGYIDLIST_OFFSET UNITYSDK_OFFSET(0x6BF6100)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_REPLACEECOLOGYIDLIST_OFFSET UNITYSDK_OFFSET(0x6BF59F0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_TASKDESCRIPTION_EQUALS_OFFSET UNITYSDK_OFFSET(0x6BF5410)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_TASKDESCRIPTION_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6BF6040)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6BF4FF0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___INIT_OFFSET UNITYSDK_OFFSET(0x6BF56F0)
+#define MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x6BF4D30)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BTimeDiaryLevelConfig_TypeDefinitionIndex = 33679;
+
+	struct alignas(4) BTimeDiaryLevelConfig
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Int32 get_npcid()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_NPCID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig, ::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_refreshstrategy()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REFRESHSTRATEGY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::Int32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig(*)(::System::Int32, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_id()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean taskdescription_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_TASKDESCRIPTION_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 get_levelupexp()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_LEVELUPEXP_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::System::UInt32>* Getreplaceecologyidlist()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETREPLACEECOLOGYIDLIST_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig, ::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_taskid()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_TASKID_OFFSET))(this);
+		}
+
+		::System::UInt32 replaceecologyidlist(::System::Int32 E529A3C82D2B0608)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_REPLACEECOLOGYIDLIST_OFFSET))(this, E529A3C82D2B0608);
+		}
+
+		::System::Int32 get_level()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_LEVEL_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Int32 get_replaceecologyidlistLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REPLACEECOLOGYIDLISTLENGTH_OFFSET))(this);
+		}
+
+		::System::Int32 get_ecogroup()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_ECOGROUP_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Int32 get_replacedecologyidlistLength()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_REPLACEDECOLOGYIDLISTLENGTH_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BTimeDiaryLevelConfig>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get_diarylimit()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_DIARYLIMIT_OFFSET))(this);
+		}
+
+		::System::Boolean taskdescription_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_TASKDESCRIPTION_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 replacedecologyidlist(::System::Int32 E529A3C82D2B0608)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_REPLACEDECOLOGYIDLIST_OFFSET))(this, E529A3C82D2B0608);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::System::UInt32>* Getreplacedecologyidlist()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETREPLACEDECOLOGYIDLIST_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___INVALID_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::Int32 GetMainKey()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_taskdescription()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BTIMEDIARYLEVELCONFIG_GET_TASKDESCRIPTION_OFFSET))(this);
+		}
+	};
+}

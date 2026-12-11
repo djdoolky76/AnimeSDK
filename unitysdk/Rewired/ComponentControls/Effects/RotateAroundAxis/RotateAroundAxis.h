@@ -1,0 +1,126 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Rewired/ComponentControls/Effects/RotateAroundAxis/RotateAroundAxis_RotationAxis.h"
+#include "unitysdk/Rewired/ComponentControls/Effects/RotateAroundAxis/RotateAroundAxis_Speed.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/UnityEngine/Space.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_FASTROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0xC564060)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_RELATIVETO_OFFSET UNITYSDK_OFFSET(0xC564490)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_REVERSE_OFFSET UNITYSDK_OFFSET(0xC5645A0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_ROTATEAROUNDAXIS_OFFSET UNITYSDK_OFFSET(0xC564560)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_SLOWROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0xC5645C0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_SPEED_OFFSET UNITYSDK_OFFSET(0xC5644B0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_QQLSYLQDOOJWVWRYCFITCMYVQTXO_OFFSET UNITYSDK_OFFSET(0xC564370)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SETSPEED_1_OFFSET UNITYSDK_OFFSET(0xC5644C0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SETSPEED_OFFSET UNITYSDK_OFFSET(0xC564080)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_FASTROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0xC564050)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_RELATIVETO_OFFSET UNITYSDK_OFFSET(0xC5644A0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_REVERSE_OFFSET UNITYSDK_OFFSET(0xC564570)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_ROTATEAROUNDAXIS_OFFSET UNITYSDK_OFFSET(0xC5645B0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_SLOWROTATIONSPEED_OFFSET UNITYSDK_OFFSET(0xC564070)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_SPEED_OFFSET UNITYSDK_OFFSET(0xC564480)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_UPDATE_OFFSET UNITYSDK_OFFSET(0xC5641C0)
+#define REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS__CTOR_OFFSET UNITYSDK_OFFSET(0xC564580)
+
+namespace Rewired::ComponentControls::Effects::RotateAroundAxis
+{
+	inline static constexpr unsigned int RotateAroundAxis_TypeDefinitionIndex = 13185;
+
+	class RotateAroundAxis : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed _speed; // 0x20
+		::System::Single _slowRotationSpeed; // 0x24
+		::System::Single _fastRotationSpeed; // 0x28
+		::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis _rotateAroundAxis; // 0x2C
+		::UnityEngine::Space _relativeTo; // 0x30
+		::System::Boolean _reverse; // 0x34
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_fastRotationSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_FASTROTATIONSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_fastRotationSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_FASTROTATIONSPEED_OFFSET))(this);
+		}
+
+		::System::Void set_slowRotationSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_SLOWROTATIONSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetSpeed(::System::Int32 F117D6EABE60D695)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SETSPEED_OFFSET))(this, F117D6EABE60D695);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_UPDATE_OFFSET))(this);
+		}
+
+		::System::Void set_speed(::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_SPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Space get_relativeTo()
+		{
+			return ((::UnityEngine::Space(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_RELATIVETO_OFFSET))(this);
+		}
+
+		::System::Void set_relativeTo(::UnityEngine::Space E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Space))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_RELATIVETO_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed get_speed()
+		{
+			return ((::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_SPEED_OFFSET))(this);
+		}
+
+		::System::Void SetSpeed_1(::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed F117D6EABE60D695)
+		{
+			return ((::System::Void(*)(::PVOID, ::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_Speed))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SETSPEED_1_OFFSET))(this, F117D6EABE60D695);
+		}
+
+		static ::UnityEngine::Vector3 QqlsyLQDOOjwVwRycFiTCMyvQTXo(::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis B886A05D1FC7B0BD)
+		{
+			return ((::UnityEngine::Vector3(*)(::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_QQLSYLQDOOJWVWRYCFITCMYVQTXO_OFFSET))(B886A05D1FC7B0BD);
+		}
+
+		::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis get_rotateAroundAxis()
+		{
+			return ((::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_ROTATEAROUNDAXIS_OFFSET))(this);
+		}
+
+		::System::Void set_reverse(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_REVERSE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_reverse()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_REVERSE_OFFSET))(this);
+		}
+
+		::System::Void set_rotateAroundAxis(::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Rewired::ComponentControls::Effects::RotateAroundAxis::RotateAroundAxis_RotationAxis))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_SET_ROTATEAROUNDAXIS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_slowRotationSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + REWIRED_COMPONENTCONTROLS_EFFECTS_ROTATEAROUNDAXIS_ROTATEAROUNDAXIS_GET_SLOWROTATIONSPEED_OFFSET))(this);
+		}
+	};
+}

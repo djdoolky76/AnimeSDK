@@ -1,0 +1,147 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class ParticleSystem; }
+namespace UnityEngine { class Transform; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_CREATEBINDING_OFFSET UNITYSDK_OFFSET(0x8B64E60)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_GET_DEFAULTPARENT_OFFSET UNITYSDK_OFFSET(0x8B65EE0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0x8B64FD0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_LOCKBINDINGROT_OFFSET UNITYSDK_OFFSET(0x8B64D40)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_PLAYPARTICLE_1_OFFSET UNITYSDK_OFFSET(0x8B65F50)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_PLAYPARTICLE_OFFSET UNITYSDK_OFFSET(0x8B65140)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_RECYCLEPARTICLE_OFFSET UNITYSDK_OFFSET(0x8B656A0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_RECYCLE_OFFSET UNITYSDK_OFFSET(0x8B64920)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SET_DEFAULTPARENT_OFFSET UNITYSDK_OFFSET(0x8B648B0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEASYNC_1_OFFSET UNITYSDK_OFFSET(0x8B65560)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEASYNC_OFFSET UNITYSDK_OFFSET(0x8B65380)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEBYTRANS_OFFSET UNITYSDK_OFFSET(0x8B65B30)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLE_1_OFFSET UNITYSDK_OFFSET(0x8B657C0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLE_OFFSET UNITYSDK_OFFSET(0x8B64B70)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SPAWNPARTICLEASYNC_OFFSET UNITYSDK_OFFSET(0x8B65C90)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SPAWNPARTICLE_OFFSET UNITYSDK_OFFSET(0x8B64A40)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLEASYNC_OFFSET UNITYSDK_OFFSET(0x8B65900)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLE_1_OFFSET UNITYSDK_OFFSET(0x8B65DC0)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLE_OFFSET UNITYSDK_OFFSET(0x8B65260)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_TICK_OFFSET UNITYSDK_OFFSET(0x8B65A20)
+#define MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x8B66070)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsUIParticleManagerUtil_TypeDefinitionIndex = 20574;
+
+	class CsUIParticleManagerUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void set_defaultParent(::UnityEngine::Transform* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SET_DEFAULTPARENT_OFFSET))(E195662459BB85EA);
+		}
+
+		static ::System::Void Recycle(::UnityEngine::GameObject* BE688BEEBC74A929)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_RECYCLE_OFFSET))(BE688BEEBC74A929);
+		}
+
+		static ::UnityEngine::GameObject* SpawnParticle(::System::String* F0AEDE923F33A101)
+		{
+			return ((::UnityEngine::GameObject*(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SPAWNPARTICLE_OFFSET))(F0AEDE923F33A101);
+		}
+
+		static ::UnityEngine::GameObject* ShowParticle(::System::String* F0AEDE923F33A101, ::UnityEngine::Vector3 A1B6624EDD6BB55A, ::UnityEngine::Quaternion B2FCE2F5AE4B192B, ::UnityEngine::Vector3 BE6B880A8A179B1B, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::UnityEngine::GameObject*(*)(::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLE_OFFSET))(F0AEDE923F33A101, A1B6624EDD6BB55A, B2FCE2F5AE4B192B, BE6B880A8A179B1B, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void LockBindingRot(::UnityEngine::GameObject* BE688BEEBC74A929)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_LOCKBINDINGROT_OFFSET))(BE688BEEBC74A929);
+		}
+
+		static ::System::Void CreateBinding(::UnityEngine::GameObject* BE688BEEBC74A929, ::UnityEngine::Vector3 AF78CCBDE604A425, ::UnityEngine::Quaternion F4C7D247EFCF8BA4, ::UnityEngine::Transform* A903D29ED30602A4)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_CREATEBINDING_OFFSET))(BE688BEEBC74A929, AF78CCBDE604A425, F4C7D247EFCF8BA4, A903D29ED30602A4);
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_ISNULL_OFFSET))();
+		}
+
+		static ::System::Void PlayParticle(::UnityEngine::GameObject* BE688BEEBC74A929)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_PLAYPARTICLE_OFFSET))(BE688BEEBC74A929);
+		}
+
+		static ::System::Void StopParticle(::UnityEngine::ParticleSystem* BE06697397A5DF46)
+		{
+			return ((::System::Void(*)(::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLE_OFFSET))(BE06697397A5DF46);
+		}
+
+		static ::System::Void ShowParticleAsync(::System::String* F0AEDE923F33A101, ::UnityEngine::Vector3 A1B6624EDD6BB55A, ::UnityEngine::Quaternion B2FCE2F5AE4B192B, ::UnityEngine::Vector3 BE6B880A8A179B1B, ::System::Action_1<::UnityEngine::GameObject*>* AE2F865DA5B14C04, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::System::Void(*)(::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3, ::System::Action_1<::UnityEngine::GameObject*>*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEASYNC_OFFSET))(F0AEDE923F33A101, A1B6624EDD6BB55A, B2FCE2F5AE4B192B, BE6B880A8A179B1B, AE2F865DA5B14C04, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void ShowParticleAsync_1(::System::String* F0AEDE923F33A101, ::System::Action_1<::UnityEngine::GameObject*>* AE2F865DA5B14C04, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Action_1<::UnityEngine::GameObject*>*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEASYNC_1_OFFSET))(F0AEDE923F33A101, AE2F865DA5B14C04, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void RecycleParticle(::System::Int64 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::System::Int64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_RECYCLEPARTICLE_OFFSET))(A49D34EC4D431153);
+		}
+
+		static ::UnityEngine::GameObject* ShowParticle_1(::System::String* F0AEDE923F33A101, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::UnityEngine::GameObject*(*)(::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLE_1_OFFSET))(F0AEDE923F33A101, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void StopParticleAsync(::System::Int64 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::System::Int64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLEASYNC_OFFSET))(A49D34EC4D431153);
+		}
+
+		static ::System::Void Tick()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_TICK_OFFSET))();
+		}
+
+		static ::UnityEngine::GameObject* ShowParticleByTrans(::System::String* F0AEDE923F33A101, ::UnityEngine::Transform* A10143C709BB3C3D, ::System::Single BE6B880A8A179B1B, ::System::Single AFD5C6E23FE127FA)
+		{
+			return ((::UnityEngine::GameObject*(*)(::System::String*, ::UnityEngine::Transform*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SHOWPARTICLEBYTRANS_OFFSET))(F0AEDE923F33A101, A10143C709BB3C3D, BE6B880A8A179B1B, AFD5C6E23FE127FA);
+		}
+
+		static ::System::Void SpawnParticleAsync(::System::String* F0AEDE923F33A101, ::System::Action_1<::UnityEngine::GameObject*>* AE2F865DA5B14C04, ::System::Boolean EA338371F011517E)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Action_1<::UnityEngine::GameObject*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_SPAWNPARTICLEASYNC_OFFSET))(F0AEDE923F33A101, AE2F865DA5B14C04, EA338371F011517E);
+		}
+
+		static ::System::Void StopParticle_1(::UnityEngine::GameObject* BE688BEEBC74A929)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_STOPPARTICLE_1_OFFSET))(BE688BEEBC74A929);
+		}
+
+		static ::UnityEngine::Transform* get_defaultParent()
+		{
+			return ((::UnityEngine::Transform*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_GET_DEFAULTPARENT_OFFSET))();
+		}
+
+		static ::System::Void PlayParticle_1(::UnityEngine::ParticleSystem* BE06697397A5DF46)
+		{
+			return ((::System::Void(*)(::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSUIPARTICLEMANAGERUTIL_PLAYPARTICLE_1_OFFSET))(BE06697397A5DF46);
+		}
+	};
+}

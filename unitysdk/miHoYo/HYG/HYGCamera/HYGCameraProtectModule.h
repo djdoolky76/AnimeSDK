@@ -1,0 +1,324 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/RaycastHit.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/CameraGizmosCat.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraModuleBase.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/ProtectCenterMode.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/LayerMask.h"
+#include "unitysdk/miHoYo/HYG/HYGCamera/HYGCameraProtectModule_CollisionEdgeInfo.h"
+
+class E70C588A568A9BAB;
+namespace System { class Object; }
+namespace UnityEngine { class Camera; }
+namespace miHoYo::HYG::HYGCamera { class CameraPredictProtectConfig; }
+namespace miHoYo::HYG::HYGCamera { class HYGCameraModuleData; }
+
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_APPLYCAMERA_OFFSET UNITYSDK_OFFSET(0xD1455B0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CALCULATECAMERAPOSITIONBYANGLEDIFFERENCE_OFFSET UNITYSDK_OFFSET(0xD146370)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CAMERACOLLISIONTELEPORT_OFFSET UNITYSDK_OFFSET(0xD145350)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CAMERATOLOOKATRAYCAST_OFFSET UNITYSDK_OFFSET(0xD14AF70)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CIRCULARANGLERAYCAST_OFFSET UNITYSDK_OFFSET(0xD148A40)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_DIRECTCAMERARAYCAST_OFFSET UNITYSDK_OFFSET(0xD149B10)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_FINDCOLLISIONEDGEANGLE_OFFSET UNITYSDK_OFFSET(0xD145730)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETCLOSESTHITDISTANCE_OFFSET UNITYSDK_OFFSET(0xD146110)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETLASTCAMERATHISFRAMEPOSITION_OFFSET UNITYSDK_OFFSET(0xD14B330)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETNEARCLIPPLANEOFFSETS_OFFSET UNITYSDK_OFFSET(0xD14A200)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETNEARCLIPPLANEPOINTS_OFFSET UNITYSDK_OFFSET(0xD147AE0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GET_CONFIGREADER_OFFSET UNITYSDK_OFFSET(0xD14B430)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GET_MAINCAMERA_OFFSET UNITYSDK_OFFSET(0xD1474C0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_HASPLAYERMOVEORCAMERAROTATE_OFFSET UNITYSDK_OFFSET(0xD14A9A0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_HASRECOVERDISTANCE_OFFSET UNITYSDK_OFFSET(0xD14BF00)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INCOLLISIONSTATE_OFFSET UNITYSDK_OFFSET(0xD146D70)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INITPREDICTPROTECT_OFFSET UNITYSDK_OFFSET(0xD14BDA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INIT_OFFSET UNITYSDK_OFFSET(0xD14BC10)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ISPOINTINFRUSTUM_OFFSET UNITYSDK_OFFSET(0xD146650)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_KEEPORRECOVER_OFFSET UNITYSDK_OFFSET(0xD14B0A0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_LATEUPDATEDATA_OFFSET UNITYSDK_OFFSET(0xD14B800)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_LOOKATTOCAMERARAYCAST_OFFSET UNITYSDK_OFFSET(0xD145440)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_NEARCLIPPLANE4POINTRAYCAST_OFFSET UNITYSDK_OFFSET(0xD149C90)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_NEARCLIPPLANERAYCAST_OFFSET UNITYSDK_OFFSET(0xD147700)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xD14B760)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xD147500)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PERFORMRAYCAST_OFFSET UNITYSDK_OFFSET(0xD145AE0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PREDICTCOLLISION_OFFSET UNITYSDK_OFFSET(0xD14B440)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PROTECTPREDICT_OFFSET UNITYSDK_OFFSET(0xD14BAA0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PROTECTPUSHANDRECOVER_OFFSET UNITYSDK_OFFSET(0xD14AB80)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_RECOVER_OFFSET UNITYSDK_OFFSET(0xD146840)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_REFRESHCAMERADATA_OFFSET UNITYSDK_OFFSET(0xD146E20)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SETSHAREDDATA_OFFSET UNITYSDK_OFFSET(0xD14C160)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SET_CONFIGREADER_OFFSET UNITYSDK_OFFSET(0xD14C150)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SPHERECASTTEST_OFFSET UNITYSDK_OFFSET(0xD146B20)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_TRYRECOVERTOMINDISTANCE_OFFSET UNITYSDK_OFFSET(0xD1487D0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_WATERSURFACEDETECT_OFFSET UNITYSDK_OFFSET(0xD149850)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE__CCTOR_OFFSET UNITYSDK_OFFSET(0xD14C120)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0xD14C0B0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xD14A990)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_LATEUPDATEDATA_OFFSET UNITYSDK_OFFSET(0xD1474F0)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET UNITYSDK_OFFSET(0xD148A30)
+#define MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_ONSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xD14B750)
+
+namespace miHoYo::HYG::HYGCamera
+{
+	inline static constexpr unsigned int HYGCameraProtectModule_TypeDefinitionIndex = 17423;
+
+	class HYGCameraProtectModule : public ::miHoYo::HYG::HYGCamera::HYGCameraModuleBase
+	{
+	public:
+		static ::Il2CppArray<::UnityEngine::RaycastHit>** StaticGet_s_predictHitBuffer()
+		{
+			return (::Il2CppArray<::UnityEngine::RaycastHit>**)Il2CppClass::FromTypeDefinitionIndex(HYGCameraProtectModule_TypeDefinitionIndex)->GetStaticField(0x106E8, 2);
+		}
+		::Il2CppArray<::Il2CppArray<::System::Object*>*>* collisionEdgeInfos; // 0x18
+		::miHoYo::HYG::HYGCamera::CameraPredictProtectConfig* config; // 0x20
+		::Il2CppArray<::UnityEngine::Vector3>* _nearClipOffsets; // 0x28
+		::Il2CppArray<::UnityEngine::RaycastHit>* _hitBuffer; // 0x30
+		::E70C588A568A9BAB* _configReader_k__BackingField; // 0x38
+		::Il2CppArray<::UnityEngine::Vector3>* nearClipPlanePoints; // 0x40
+		::System::Boolean _hasPredictUpdateThisFrame; // 0x48
+		::System::Boolean hasCameraRot; // 0x49
+		::System::Byte _padding0[0x2];
+		::UnityEngine::Vector3 LookAtPosition; // 0x4C
+		::System::Single _waterSafeDistance; // 0x58
+		::miHoYo::HYG::HYGCamera::ProtectCenterMode centerMode; // 0x5C
+		::System::Int32 _currentFrameIndex; // 0x60
+		::UnityEngine::Vector3 _currPosition; // 0x64
+		::UnityEngine::Vector3 LookAtDirection; // 0x70
+		::System::Single _lastDistanceRatio; // 0x7C
+		::System::Single OriginLength; // 0x80
+		::UnityEngine::Vector2 lastAxis; // 0x84
+		::System::Single _recoverCd; // 0x8C
+		::System::Single _recoveringCd; // 0x90
+		::System::Single _thisFrameForwardRayDis; // 0x94
+		::System::Boolean _lastKeepOrRecover; // 0x98
+		::System::Boolean hasPlayerMove; // 0x99
+		::System::Boolean _inForceRecover; // 0x9A
+		::System::Byte _padding1[0x1];
+		::System::Single _currLength; // 0x9C
+		::System::Boolean _isInitialized; // 0xA0
+		::System::Boolean _thisFramePredictResult; // 0xA1
+		::System::Boolean _hasForwardRayUpdateThisFrame; // 0xA2
+		::System::Boolean _thisFrameForwardRayResult; // 0xA3
+		::System::Single _thisFramePredictDis; // 0xA4
+		::UnityEngine::Vector3 _lastPosition; // 0xA8
+		::UnityEngine::Vector3 MainDirection; // 0xB4
+		::UnityEngine::Vector3 CameraPosition; // 0xC0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE__CCTOR_OFFSET))();
+		}
+
+		::System::Void CameraCollisionTeleport()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CAMERACOLLISIONTELEPORT_OFFSET))(this);
+		}
+
+		::System::Void FindCollisionEdgeAngle(::UnityEngine::Vector3 E4F2735CFD95E913, ::UnityEngine::Vector3 AACE3DC2E2B7D604, ::System::Single B2A2249E9FA86445, ::System::Single EB3C3B7AAB388C42, ::System::Single E248AD2D42DD7878, ::UnityEngine::LayerMask A0B637322D792280, ::Il2CppArray<::UnityEngine::RaycastHit>* A95B10D5C825D212, ::miHoYo::HYG::HYGCamera::HYGCameraProtectModule_CollisionEdgeInfo& EA4F97DD668BF1E6, ::UnityEngine::Color A64B025B7FE0EEBC, ::System::Single E8BD6C343974BF27, ::System::Int32 A2410387BA397F70)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::System::Single, ::UnityEngine::LayerMask, ::Il2CppArray<::UnityEngine::RaycastHit>*, ::miHoYo::HYG::HYGCamera::HYGCameraProtectModule_CollisionEdgeInfo&, ::UnityEngine::Color, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_FINDCOLLISIONEDGEANGLE_OFFSET))(this, E4F2735CFD95E913, AACE3DC2E2B7D604, B2A2249E9FA86445, EB3C3B7AAB388C42, E248AD2D42DD7878, A0B637322D792280, A95B10D5C825D212, EA4F97DD668BF1E6, A64B025B7FE0EEBC, E8BD6C343974BF27, A2410387BA397F70);
+		}
+
+		::System::Single CalculateCameraPositionByAngleDifference()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CALCULATECAMERAPOSITIONBYANGLEDIFFERENCE_OFFSET))(this);
+		}
+
+		::System::Void Recover(::System::Single EC62F66EA50039DE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_RECOVER_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::System::Void RefreshCameraData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_REFRESHCAMERADATA_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_LateUpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_LATEUPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Void OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Boolean NearClipPlaneRaycast(::System::Single& EC62F66EA50039DE, ::System::Single BE5E75D74D793676, ::System::Int32 B13F646701952E5F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_NEARCLIPPLANERAYCAST_OFFSET))(this, EC62F66EA50039DE, BE5E75D74D793676, B13F646701952E5F);
+		}
+
+		::System::Void TryRecoverToMinDistance(::System::Single EC62F66EA50039DE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_TRYRECOVERTOMINDISTANCE_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Boolean CircularAngleRaycast(::System::Single& F4F21BD7151689CE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CIRCULARANGLERAYCAST_OFFSET))(this, F4F21BD7151689CE);
+		}
+
+		::System::Void WaterSurfaceDetect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_WATERSURFACEDETECT_OFFSET))(this);
+		}
+
+		::System::Boolean NearClipPlane4PointRaycast(::UnityEngine::Vector3 A1E9FC52BB90CAF8, ::UnityEngine::Vector3 EB43923D60F530A4, ::System::Single F4166908BE084656, ::System::Int32 A0B637322D792280, ::System::Single& FFCFA476AA4EC9C1, ::UnityEngine::Color A64B025B7FE0EEBC, ::miHoYo::HYG::HYGCamera::CameraGizmosCat E26754DC93BCBDBA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Int32, ::System::Single&, ::UnityEngine::Color, ::miHoYo::HYG::HYGCamera::CameraGizmosCat))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_NEARCLIPPLANE4POINTRAYCAST_OFFSET))(this, A1E9FC52BB90CAF8, EB43923D60F530A4, F4166908BE084656, A0B637322D792280, FFCFA476AA4EC9C1, A64B025B7FE0EEBC, E26754DC93BCBDBA);
+		}
+
+		::System::Void __iFixBaseProxy_Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_INIT_OFFSET))(this);
+		}
+
+		::System::Boolean SphereCastTest(::UnityEngine::Vector3 E208222227CF80FF, ::UnityEngine::Vector3 F0DE40A1FB270E63)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SPHERECASTTEST_OFFSET))(this, E208222227CF80FF, F0DE40A1FB270E63);
+		}
+
+		::System::Boolean HasPlayerMoveOrCameraRotate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_HASPLAYERMOVEORCAMERAROTATE_OFFSET))(this);
+		}
+
+		::System::Void ProtectPushAndRecover()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PROTECTPUSHANDRECOVER_OFFSET))(this);
+		}
+
+		::System::Void GetLastCameraThisFramePosition()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETLASTCAMERATHISFRAMEPOSITION_OFFSET))(this);
+		}
+
+		::System::Void ApplyCamera(::System::Single EC62F66EA50039DE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_APPLYCAMERA_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::E70C588A568A9BAB* get_configReader()
+		{
+			return ((::E70C588A568A9BAB*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GET_CONFIGREADER_OFFSET))(this);
+		}
+
+		static ::System::Boolean PredictCollision(::UnityEngine::Vector3 A7E0CE30C91C5835, ::UnityEngine::Vector3 B28965E3092296EA, ::miHoYo::HYG::HYGCamera::CameraPredictProtectConfig* F060E33C3417F783)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::miHoYo::HYG::HYGCamera::CameraPredictProtectConfig*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PREDICTCOLLISION_OFFSET))(A7E0CE30C91C5835, B28965E3092296EA, F060E33C3417F783);
+		}
+
+		::System::Void __iFixBaseProxy_OnStateEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE___IFIXBASEPROXY_ONSTATEENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnStateDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ONSTATEDISABLE_OFFSET))(this);
+		}
+
+		::System::Void LateUpdateData()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_LATEUPDATEDATA_OFFSET))(this);
+		}
+
+		::System::Int32 PerformRaycast(::UnityEngine::Vector3 E4F2735CFD95E913, ::UnityEngine::Vector3 AACE3DC2E2B7D604, ::System::Single B2A2249E9FA86445, ::System::Single A712D40E2F97C010, ::System::Single E248AD2D42DD7878, ::UnityEngine::LayerMask A0B637322D792280, ::Il2CppArray<::UnityEngine::RaycastHit>* A95B10D5C825D212, ::UnityEngine::Color A64B025B7FE0EEBC)
+		{
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::System::Single, ::UnityEngine::LayerMask, ::Il2CppArray<::UnityEngine::RaycastHit>*, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PERFORMRAYCAST_OFFSET))(this, E4F2735CFD95E913, AACE3DC2E2B7D604, B2A2249E9FA86445, A712D40E2F97C010, E248AD2D42DD7878, A0B637322D792280, A95B10D5C825D212, A64B025B7FE0EEBC);
+		}
+
+		::System::Boolean DirectCameraRaycast(::System::Single& EC62F66EA50039DE, ::System::Single E248AD2D42DD7878, ::System::Int32 B13F646701952E5F)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_DIRECTCAMERARAYCAST_OFFSET))(this, EC62F66EA50039DE, E248AD2D42DD7878, B13F646701952E5F);
+		}
+
+		::System::Void Init()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INIT_OFFSET))(this);
+		}
+
+		::System::Void KeepOrRecover(::System::Single EC62F66EA50039DE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_KEEPORRECOVER_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::System::Void GetNearClipPlanePoints(::Il2CppArray<::UnityEngine::Vector3>* BC3E516DB55DF1DB)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETNEARCLIPPLANEPOINTS_OFFSET))(this, BC3E516DB55DF1DB);
+		}
+
+		::System::Void InitPredictProtect()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INITPREDICTPROTECT_OFFSET))(this);
+		}
+
+		::System::Boolean HasRecoverDistance(::System::Single BFA69B52DD9271A5)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_HASRECOVERDISTANCE_OFFSET))(this, BFA69B52DD9271A5);
+		}
+
+		::System::Boolean ProtectPredict(::System::Single& EC62F66EA50039DE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_PROTECTPREDICT_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::UnityEngine::Camera* get_MainCamera()
+		{
+			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GET_MAINCAMERA_OFFSET))(this);
+		}
+
+		::System::Boolean IsPointInFrustum(::UnityEngine::Vector3 F9EF1CDB5AE4F0DF)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_ISPOINTINFRUSTUM_OFFSET))(this, F9EF1CDB5AE4F0DF);
+		}
+
+		::System::Void GetNearClipPlaneOffsets(::Il2CppArray<::UnityEngine::Vector3>* B42F2408A29BA0FD)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETNEARCLIPPLANEOFFSETS_OFFSET))(this, B42F2408A29BA0FD);
+		}
+
+		::System::Void set_configReader(::E70C588A568A9BAB* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::E70C588A568A9BAB*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SET_CONFIGREADER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean LookAtToCameraRayCast(::System::Single& EC62F66EA50039DE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_LOOKATTOCAMERARAYCAST_OFFSET))(this, EC62F66EA50039DE);
+		}
+
+		::System::Boolean CameraToLookAtRayCast(::System::Single& B74D13FD211784C3)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_CAMERATOLOOKATRAYCAST_OFFSET))(this, B74D13FD211784C3);
+		}
+
+		::System::Single GetClosestHitDistance(::System::Int32 BBADE8C0F6046688, ::Il2CppArray<::UnityEngine::RaycastHit>* A95B10D5C825D212, ::UnityEngine::Vector3& A9B0CEC4D3EBB879, ::UnityEngine::Color A64B025B7FE0EEBC, ::miHoYo::HYG::HYGCamera::CameraGizmosCat A1A78EF3B1542F67)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32, ::Il2CppArray<::UnityEngine::RaycastHit>*, ::UnityEngine::Vector3&, ::UnityEngine::Color, ::miHoYo::HYG::HYGCamera::CameraGizmosCat))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_GETCLOSESTHITDISTANCE_OFFSET))(this, BBADE8C0F6046688, A95B10D5C825D212, A9B0CEC4D3EBB879, A64B025B7FE0EEBC, A1A78EF3B1542F67);
+		}
+
+		::System::Void InCollisionState()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_INCOLLISIONSTATE_OFFSET))(this);
+		}
+
+		::System::Void SetSharedData(::miHoYo::HYG::HYGCamera::HYGCameraModuleData* A9BEF477BD52872F)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::HYGCamera::HYGCameraModuleData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_HYGCAMERA_HYGCAMERAPROTECTMODULE_SETSHAREDDATA_OFFSET))(this, A9BEF477BD52872F);
+		}
+	};
+}

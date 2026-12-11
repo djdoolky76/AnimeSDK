@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Amazon::S3 { class ServerSideEncryptionMethod; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_GET_SERVERSIDEENCRYPTIONALGORITHM_OFFSET UNITYSDK_OFFSET(0xD751A70)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD751A80)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_ISSETSERVERSIDEENCRYPTIONALGORITHM_OFFSET UNITYSDK_OFFSET(0xD70DCB0)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_ISSETSERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD70DD70)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_SET_SERVERSIDEENCRYPTIONALGORITHM_OFFSET UNITYSDK_OFFSET(0xD751A90)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET UNITYSDK_OFFSET(0xD751AB0)
+#define AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT__CTOR_OFFSET UNITYSDK_OFFSET(0xD751AA0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int ServerSideEncryptionByDefault_TypeDefinitionIndex = 53509;
+
+	class ServerSideEncryptionByDefault : public ::System::Object
+	{
+	public:
+		::Amazon::S3::ServerSideEncryptionMethod* serverSideEncryptionAlgorithm; // 0x10
+		::System::String* serverSideEncryptionKeyManagementServiceKeyId; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT__CTOR_OFFSET))(this);
+		}
+
+		::Amazon::S3::ServerSideEncryptionMethod* get_ServerSideEncryptionAlgorithm()
+		{
+			return ((::Amazon::S3::ServerSideEncryptionMethod*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_GET_SERVERSIDEENCRYPTIONALGORITHM_OFFSET))(this);
+		}
+
+		::System::String* get_ServerSideEncryptionKeyManagementServiceKeyId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_GET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_ISSETSERVERSIDEENCRYPTIONALGORITHM_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetServerSideEncryptionKeyManagementServiceKeyId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_ISSETSERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this);
+		}
+
+		::System::Void set_ServerSideEncryptionAlgorithm(::Amazon::S3::ServerSideEncryptionMethod* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ServerSideEncryptionMethod*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_SET_SERVERSIDEENCRYPTIONALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ServerSideEncryptionKeyManagementServiceKeyId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_SERVERSIDEENCRYPTIONBYDEFAULT_SET_SERVERSIDEENCRYPTIONKEYMANAGEMENTSERVICEKEYID_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

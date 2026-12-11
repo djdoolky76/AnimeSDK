@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/NpcVisitReason.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPCPROACTIVELYINVITE_OFFSET UNITYSDK_OFFSET(0xBBFB690)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPSISVISITORLOCK_OFFSET UNITYSDK_OFFSET(0xBBFB730)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPSISVISITOR_OFFSET UNITYSDK_OFFSET(0xBBFB7E0)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_GETPROACTIVEINVITECOUNT_OFFSET UNITYSDK_OFFSET(0xBBFB880)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_HASREACHEDPROACTIVEINVITELIMIT_OFFSET UNITYSDK_OFFSET(0xBBFB910)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_INVITENPCPROACTIVELY_OFFSET UNITYSDK_OFFSET(0xBBFB9A0)
+#define MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xBBFB7D0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsVisitorUtil_TypeDefinitionIndex = 10331;
+
+	class CsVisitorUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean CheckNpcProactivelyInvite(::System::UInt32 F342E1E0860FA90A)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPCPROACTIVELYINVITE_OFFSET))(F342E1E0860FA90A);
+		}
+
+		static ::System::Boolean CheckNpsIsVisitorLock(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPSISVISITORLOCK_OFFSET))(B5E838D11F7E6DA5);
+		}
+
+		static ::System::Boolean CheckNpsIsVisitor(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_CHECKNPSISVISITOR_OFFSET))(B5E838D11F7E6DA5);
+		}
+
+		static ::System::Int32 GetProactiveInviteCount()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_GETPROACTIVEINVITECOUNT_OFFSET))();
+		}
+
+		static ::System::Boolean HasReachedProactiveInviteLimit()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_HASREACHEDPROACTIVEINVITELIMIT_OFFSET))();
+		}
+
+		static ::System::Boolean InviteNpcProactively(::System::UInt32 F342E1E0860FA90A, ::Proto::NpcVisitReason ABF0A19B81CAB3C5)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::Proto::NpcVisitReason))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSVISITORUTIL_INVITENPCPROACTIVELY_OFFSET))(F342E1E0860FA90A, ABF0A19B81CAB3C5);
+		}
+	};
+}

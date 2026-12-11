@@ -1,0 +1,105 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayEvents/IGameplayEventCustomData.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/miHoYo/HYG/RepSerializeDeltaContext.h"
+
+namespace miHoYo::HYG { class RepSerializeContext; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x9D03CF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GENDELTA_OFFSET UNITYSDK_OFFSET(0x9D03430)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GET_MINERPOSITION_OFFSET UNITYSDK_OFFSET(0x9D03EA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GET_MINERROTATION_OFFSET UNITYSDK_OFFSET(0x9D039C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x9D03EC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_RESET_OFFSET UNITYSDK_OFFSET(0x9D03A20)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x9D042D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SET_MINERPOSITION_OFFSET UNITYSDK_OFFSET(0x9D03CB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SET_MINERROTATION_OFFSET UNITYSDK_OFFSET(0x9D03BC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x9D03400)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x9D033F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET UNITYSDK_OFFSET(0x9D03CC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET UNITYSDK_OFFSET(0x9D03CA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x9D03E90)
+
+namespace miHoYo::HYG::Entities::GameplayEvents
+{
+	inline static constexpr unsigned int AxeMineEventData_TypeDefinitionIndex = 22787;
+
+	class AxeMineEventData : public ::miHoYo::HYG::Entities::GameplayEvents::IGameplayEventCustomData
+	{
+	public:
+		::UnityEngine::Vector3 _MinerPosition_k__BackingField; // 0x10
+		::UnityEngine::Vector3 _minerEulerAngles; // 0x1C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Deserialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_DESERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean GenDelta(::miHoYo::HYG::RepSerializeDeltaContext F54CE100B945EAEA, ::System::Boolean E47D7FF7C3DAACC7)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GENDELTA_OFFSET))(this, F54CE100B945EAEA, E47D7FF7C3DAACC7);
+		}
+
+		::UnityEngine::Quaternion get_MinerRotation()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GET_MINERROTATION_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_RESET_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_MergeDelta(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_MERGEDELTA_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void set_MinerPosition(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SET_MINERPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean __iFixBaseProxy_GenDelta(::miHoYo::HYG::RepSerializeDeltaContext BB578268137759BE, ::System::Boolean E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::RepSerializeDeltaContext, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_GENDELTA_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void Deserialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_DESERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void __iFixBaseProxy_Serialize(::miHoYo::HYG::RepSerializeContext* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA___IFIXBASEPROXY_SERIALIZE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::UnityEngine::Vector3 get_MinerPosition()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_GET_MINERPOSITION_OFFSET))(this);
+		}
+
+		::System::Void MergeDelta(::miHoYo::HYG::RepSerializeContext* B8025DF1FB0FB262)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_MERGEDELTA_OFFSET))(this, B8025DF1FB0FB262);
+		}
+
+		::System::Void Serialize(::miHoYo::HYG::RepSerializeContext* B3A520062982CAA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::RepSerializeContext*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SERIALIZE_OFFSET))(this, B3A520062982CAA4);
+		}
+
+		::System::Void set_MinerRotation(::UnityEngine::Quaternion E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYEVENTS_AXEMINEEVENTDATA_SET_MINERROTATION_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

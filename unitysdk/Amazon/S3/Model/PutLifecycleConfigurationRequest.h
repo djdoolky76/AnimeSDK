@@ -1,0 +1,120 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceRequest.h"
+
+namespace Amazon::S3 { class ChecksumAlgorithm; }
+namespace Amazon::S3 { class TransitionDefaultMinimumObjectSize; }
+namespace Amazon::S3::Model { class LifecycleConfiguration; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD714180)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD714170)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_CONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD714160)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD7141B0)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_TRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD714050)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD713F50)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETCHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD713F90)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETCONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD714060)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD713F60)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETTRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD714070)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD7141C0)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_CHECKSUMALGORITHM_OFFSET UNITYSDK_OFFSET(0xD714150)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_CONFIGURATION_OFFSET UNITYSDK_OFFSET(0xD713F80)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET UNITYSDK_OFFSET(0xD714140)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_TRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD714040)
+#define AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0xD714190)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int PutLifecycleConfigurationRequest_TypeDefinitionIndex = 53365;
+
+	class PutLifecycleConfigurationRequest : public ::Amazon::Runtime::AmazonWebServiceRequest
+	{
+	public:
+		::Amazon::S3::TransitionDefaultMinimumObjectSize* _transitionDefaultMinimumObjectSize; // 0x40
+		::Amazon::S3::Model::LifecycleConfiguration* lifecycleConfiguration; // 0x48
+		::Amazon::S3::ChecksumAlgorithm* _checksumAlgorithm; // 0x50
+		::System::String* bucketName; // 0x58
+		::System::String* expectedBucketOwner; // 0x60
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetExpectedBucketOwner()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETEXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_Configuration(::Amazon::S3::Model::LifecycleConfiguration* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::LifecycleConfiguration*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_CONFIGURATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetChecksumAlgorithm()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETCHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::Void set_TransitionDefaultMinimumObjectSize(::Amazon::S3::TransitionDefaultMinimumObjectSize* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::TransitionDefaultMinimumObjectSize*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_TRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::TransitionDefaultMinimumObjectSize* get_TransitionDefaultMinimumObjectSize()
+		{
+			return ((::Amazon::S3::TransitionDefaultMinimumObjectSize*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_TRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetConfiguration()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETCONFIGURATION_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetTransitionDefaultMinimumObjectSize()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_ISSETTRANSITIONDEFAULTMINIMUMOBJECTSIZE_OFFSET))(this);
+		}
+
+		::System::Void set_ExpectedBucketOwner(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_EXPECTEDBUCKETOWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChecksumAlgorithm(::Amazon::S3::ChecksumAlgorithm* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::ChecksumAlgorithm*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_CHECKSUMALGORITHM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::Amazon::S3::Model::LifecycleConfiguration* get_Configuration()
+		{
+			return ((::Amazon::S3::Model::LifecycleConfiguration*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_CONFIGURATION_OFFSET))(this);
+		}
+
+		::Amazon::S3::ChecksumAlgorithm* get_ChecksumAlgorithm()
+		{
+			return ((::Amazon::S3::ChecksumAlgorithm*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_CHECKSUMALGORITHM_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::String* get_ExpectedBucketOwner()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_GET_EXPECTEDBUCKETOWNER_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_PUTLIFECYCLECONFIGURATIONREQUEST_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

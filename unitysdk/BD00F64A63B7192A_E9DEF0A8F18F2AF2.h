@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BNpcAffairConditionPoolCfg.h"
+
+class BD00F64A63B7192A;
+class FCBB81A03D79F771;
+
+#define BD00F64A63B7192A_E9DEF0A8F18F2AF2_B4289058204AB5EC_OFFSET UNITYSDK_OFFSET(0xBCB7CC0)
+#define BD00F64A63B7192A_E9DEF0A8F18F2AF2__CTOR_OFFSET UNITYSDK_OFFSET(0xBCB2C80)
+
+inline static constexpr unsigned int BD00F64A63B7192A_E9DEF0A8F18F2AF2_TypeDefinitionIndex = 10436;
+
+class BD00F64A63B7192A_E9DEF0A8F18F2AF2 : public ::System::Object
+{
+public:
+	::BD00F64A63B7192A* BC616BB28EA26010; // 0x10
+	::miHoYo::HYG::ExcelData::BNpcAffairConditionPoolCfg A9FF222B598023D1; // 0x18
+	::System::UInt32 E93B73CFA685E7AB; // 0x28
+	::System::UInt32 F4C0696FAF4E1A07; // 0x2C
+	::System::UInt32 B5E838D11F7E6DA5; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BD00F64A63B7192A_E9DEF0A8F18F2AF2__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B4289058204AB5EC(::FCBB81A03D79F771* BF2D9C596B514F72)
+	{
+		return ((::System::Void(*)(::PVOID, ::FCBB81A03D79F771*))((::PBYTE)hIl2Cpp + BD00F64A63B7192A_E9DEF0A8F18F2AF2_B4289058204AB5EC_OFFSET))(this, BF2D9C596B514F72);
+	}
+};

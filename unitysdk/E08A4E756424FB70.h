@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BD1177EC22E62A07;
+class FE024499F1B5801D;
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::Tile { class TGridCtrl; }
+
+#define E08A4E756424FB70_A7D15E0E1C2CF1CE_OFFSET UNITYSDK_OFFSET(0x8C37AF0)
+#define E08A4E756424FB70_AC332234A78605AC_OFFSET UNITYSDK_OFFSET(0x8C37AD0)
+#define E08A4E756424FB70_E0CB84CEC9F9857C_OFFSET UNITYSDK_OFFSET(0x8C37AC0)
+#define E08A4E756424FB70_E88392F11B25F7D8_OFFSET UNITYSDK_OFFSET(0x8C37A10)
+#define E08A4E756424FB70_F037CB5C99F0C584_OFFSET UNITYSDK_OFFSET(0x8C37AE0)
+#define E08A4E756424FB70_F9B7706F1724F380_OFFSET UNITYSDK_OFFSET(0x8C37A20)
+#define E08A4E756424FB70__CTOR_OFFSET UNITYSDK_OFFSET(0x8C37B90)
+
+inline static constexpr unsigned int E08A4E756424FB70_TypeDefinitionIndex = 2097;
+
+class E08A4E756424FB70 : public ::System::Object
+{
+public:
+	::miHoYo::HYG::Tile::TGridCtrl* B9A9150A2A96A8DA; // 0x10
+	::System::Collections::Generic::List_1<::BD1177EC22E62A07*>* F944DD3B368D7CCD; // 0x18
+	::FE024499F1B5801D* AC5ABE161E9B5A1C; // 0x20
+
+	::System::Void _ctor(::FE024499F1B5801D* E1620795F1472763, ::miHoYo::HYG::Tile::TGridCtrl* F40299133D2841E7)
+	{
+		return ((::System::Void(*)(::PVOID, ::FE024499F1B5801D*, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + E08A4E756424FB70__CTOR_OFFSET))(this, E1620795F1472763, F40299133D2841E7);
+	}
+
+	::System::Void E88392F11B25F7D8(::miHoYo::HYG::Tile::TGridCtrl* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tile::TGridCtrl*))((::PBYTE)hIl2Cpp + E08A4E756424FB70_E88392F11B25F7D8_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Collections::Generic::IEnumerable_1<::BD1177EC22E62A07*>* F9B7706F1724F380()
+	{
+		return ((::System::Collections::Generic::IEnumerable_1<::BD1177EC22E62A07*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + E08A4E756424FB70_F9B7706F1724F380_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Tile::TGridCtrl* E0CB84CEC9F9857C()
+	{
+		return ((::miHoYo::HYG::Tile::TGridCtrl*(*)(::PVOID))((::PBYTE)hIl2Cpp + E08A4E756424FB70_E0CB84CEC9F9857C_OFFSET))(this);
+	}
+
+	::FE024499F1B5801D* AC332234A78605AC()
+	{
+		return ((::FE024499F1B5801D*(*)(::PVOID))((::PBYTE)hIl2Cpp + E08A4E756424FB70_AC332234A78605AC_OFFSET))(this);
+	}
+
+	::System::Void F037CB5C99F0C584(::FE024499F1B5801D* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::FE024499F1B5801D*))((::PBYTE)hIl2Cpp + E08A4E756424FB70_F037CB5C99F0C584_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void A7D15E0E1C2CF1CE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E08A4E756424FB70_A7D15E0E1C2CF1CE_OFFSET))(this);
+	}
+};

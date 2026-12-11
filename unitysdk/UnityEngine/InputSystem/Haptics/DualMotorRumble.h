@@ -1,0 +1,71 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace UnityEngine::InputSystem { class InputDevice; }
+
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_HIGHFREQUENCYMOTORSPEED_OFFSET UNITYSDK_OFFSET(0x14B6B330)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_ISRUMBLING_OFFSET UNITYSDK_OFFSET(0x14B6B2B0)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_LOWFREQUENCYMOTORSPEED_OFFSET UNITYSDK_OFFSET(0x14B6B2A0)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_PAUSEHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B669C0)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_RESETHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B66390)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_RESUMEHAPTICS_OFFSET UNITYSDK_OFFSET(0x14B66100)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SETMOTORSPEEDS_OFFSET UNITYSDK_OFFSET(0x14B66660)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SET_HIGHFREQUENCYMOTORSPEED_OFFSET UNITYSDK_OFFSET(0x14B6B340)
+#define UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SET_LOWFREQUENCYMOTORSPEED_OFFSET UNITYSDK_OFFSET(0x14B6B320)
+
+namespace UnityEngine::InputSystem::Haptics
+{
+	inline static constexpr unsigned int DualMotorRumble_TypeDefinitionIndex = 51430;
+
+	struct alignas(4) DualMotorRumble
+	{
+		::System::Single _lowFrequencyMotorSpeed_k__BackingField; // 0x10
+		::System::Single _highFrequencyMotorSpeed_k__BackingField; // 0x14
+
+		::System::Single get_lowFrequencyMotorSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_LOWFREQUENCYMOTORSPEED_OFFSET))(this);
+		}
+
+		::System::Void ResetHaptics(::UnityEngine::InputSystem::InputDevice* EB64A76F246F8DD5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::InputDevice*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_RESETHAPTICS_OFFSET))(this, EB64A76F246F8DD5);
+		}
+
+		::System::Void set_lowFrequencyMotorSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SET_LOWFREQUENCYMOTORSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_isRumbling()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_ISRUMBLING_OFFSET))(this);
+		}
+
+		::System::Void ResumeHaptics(::UnityEngine::InputSystem::InputDevice* EB64A76F246F8DD5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::InputDevice*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_RESUMEHAPTICS_OFFSET))(this, EB64A76F246F8DD5);
+		}
+
+		::System::Void PauseHaptics(::UnityEngine::InputSystem::InputDevice* EB64A76F246F8DD5)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::InputDevice*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_PAUSEHAPTICS_OFFSET))(this, EB64A76F246F8DD5);
+		}
+
+		::System::Single get_highFrequencyMotorSpeed()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_GET_HIGHFREQUENCYMOTORSPEED_OFFSET))(this);
+		}
+
+		::System::Void set_highFrequencyMotorSpeed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SET_HIGHFREQUENCYMOTORSPEED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetMotorSpeeds(::UnityEngine::InputSystem::InputDevice* EB64A76F246F8DD5, ::System::Single ECF511D1318B4A89, ::System::Single EA755BEAFD3CE3B6)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::InputDevice*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_HAPTICS_DUALMOTORRUMBLE_SETMOTORSPEEDS_OFFSET))(this, EB64A76F246F8DD5, ECF511D1318B4A89, EA755BEAFD3CE3B6);
+		}
+	};
+}

@@ -1,0 +1,234 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Display/DisplayRootState.h"
+#include "unitysdk/miHoYo/HYG/Entities/Display/DisplayType.h"
+#include "unitysdk/E96631FC14EB85CD.h"
+#include "unitysdk/F348862B01437127.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/Bounds.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+namespace System { class String; }
+namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class Transform; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_APPENDPATHSUFFIX_OFFSET UNITYSDK_OFFSET(0x99EE390)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEDISPLAYRACKFORENTITY_OFFSET UNITYSDK_OFFSET(0x99ED3D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEDISPLAYROOT_OFFSET UNITYSDK_OFFSET(0x99EE5E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEMODELPREVIEWWITHMODEL_OFFSET UNITYSDK_OFFSET(0x99ECEE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEMODELPREVIEW_OFFSET UNITYSDK_OFFSET(0x99EC660)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEUIPREVIEWDISPLAYROOT_OFFSET UNITYSDK_OFFSET(0x99EEA90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYDISPLAYRACKFORENTITY_OFFSET UNITYSDK_OFFSET(0x99ED690)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYDISPLAYROOT_OFFSET UNITYSDK_OFFSET(0x99EEDE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYMODELPREVIEW_OFFSET UNITYSDK_OFFSET(0x99ED150)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYRENDERGAMEOBJECTS_OFFSET UNITYSDK_OFFSET(0x99F0780)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYROOTDEGRADEREASON_OFFSET UNITYSDK_OFFSET(0x99EF6E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYROOTSTATE_OFFSET UNITYSDK_OFFSET(0x99EF2D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETPREVIEWASSETPATH_OFFSET UNITYSDK_OFFSET(0x99EDD20)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISDISPLAYCONFIGVALID_OFFSET UNITYSDK_OFFSET(0x99EE8E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISHANDHELDDISPLAYITEM_OFFSET UNITYSDK_OFFSET(0x99EE250)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISUNLOCKCARD_OFFSET UNITYSDK_OFFSET(0x99ED8D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVECLOTHMODELCONFIGID_OFFSET UNITYSDK_OFFSET(0x99EDAD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEITEMMODELPATH_OFFSET UNITYSDK_OFFSET(0x99EDE70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEMODELASSETPATH_OFFSET UNITYSDK_OFFSET(0x99ECC60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVETOOLSKINASSETPATH_OFFSET UNITYSDK_OFFSET(0x99EE0D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEUNLOCKCARDSTYLEID_OFFSET UNITYSDK_OFFSET(0x99EC9C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYPRESENTATION_OFFSET UNITYSDK_OFFSET(0x99EFB80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYRACKVISIBLE_OFFSET UNITYSDK_OFFSET(0x99EF980)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYROOTSTATECALLBACK_OFFSET UNITYSDK_OFFSET(0x99EF4E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYROOTVISIBLE_OFFSET UNITYSDK_OFFSET(0x99EF780)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SWITCHDISPLAYITEM_OFFSET UNITYSDK_OFFSET(0x99EF060)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYITEMENTITY_OFFSET UNITYSDK_OFFSET(0x99F0980)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYRACKLOCALBOUNDS_OFFSET UNITYSDK_OFFSET(0x99F0280)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYRACKWORLDBOUNDS_OFFSET UNITYSDK_OFFSET(0x99F0500)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYROOTLOCALBOUNDS_OFFSET UNITYSDK_OFFSET(0x99EFD90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYROOTWORLDBOUNDS_OFFSET UNITYSDK_OFFSET(0x99F0010)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYRESOLVEHANDHELDDISPLAYVARIANT_OFFSET UNITYSDK_OFFSET(0x99EDF50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY__CCTOR_OFFSET UNITYSDK_OFFSET(0x99F0CC0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Display_TypeDefinitionIndex = 22187;
+
+	class GameplayUtilities_Display : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet__uiPreviewHideLineRendererConfigIds()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Display_TypeDefinitionIndex)->GetStaticField(0x89F8, 2);
+		}
+		// static const ::System::String* HandheldDisplayVariantSuffix; // 0x0
+		// static const ::System::String* UI_PREVIEW_LAYER_NAME; // 0x0
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY__CCTOR_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateModelPreview(::System::UInt32 A798D77589A1327C, ::F348862B01437127 ACC27FDF5E202582, ::System::Boolean B3267DCE310E8869, ::System::Action_1<::UnityEngine::GameObject*>* B2EE8CBB223E6B95, ::System::Action_3<::miHoYo::HYG::Entities::Entity, ::UnityEngine::GameObject*, ::System::Boolean>* EE176FA955C718F0)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::UInt32, ::F348862B01437127, ::System::Boolean, ::System::Action_1<::UnityEngine::GameObject*>*, ::System::Action_3<::miHoYo::HYG::Entities::Entity, ::UnityEngine::GameObject*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEMODELPREVIEW_OFFSET))(A798D77589A1327C, ACC27FDF5E202582, B3267DCE310E8869, B2EE8CBB223E6B95, EE176FA955C718F0);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateModelPreviewWithModel(::System::String* F0AEDE923F33A101, ::System::Action_1<::UnityEngine::GameObject*>* B2EE8CBB223E6B95)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::String*, ::System::Action_1<::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEMODELPREVIEWWITHMODEL_OFFSET))(F0AEDE923F33A101, B2EE8CBB223E6B95);
+		}
+
+		static ::System::Boolean DestroyModelPreview(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYMODELPREVIEW_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean CreateDisplayRackForEntity(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::F348862B01437127 ACC27FDF5E202582, ::System::UInt32 A798D77589A1327C, ::System::Action_3<::miHoYo::HYG::Entities::Entity, ::UnityEngine::GameObject*, ::System::Boolean>* EE176FA955C718F0)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::F348862B01437127, ::System::UInt32, ::System::Action_3<::miHoYo::HYG::Entities::Entity, ::UnityEngine::GameObject*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEDISPLAYRACKFORENTITY_OFFSET))(EE32B1CCBFAD5A5B, ACC27FDF5E202582, A798D77589A1327C, EE176FA955C718F0);
+		}
+
+		static ::System::Boolean DestroyDisplayRackForEntity(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYDISPLAYRACKFORENTITY_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean IsUnlockCard(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISUNLOCKCARD_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::UInt32 ResolveUnlockCardStyleId(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEUNLOCKCARDSTYLEID_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::UInt32 ResolveClothModelConfigId(::System::UInt32 F1F319980FADE31B)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVECLOTHMODELCONFIGID_OFFSET))(F1F319980FADE31B);
+		}
+
+		static ::System::String* GetPreviewAssetPath(::System::UInt32 A798D77589A1327C, ::System::Boolean B3267DCE310E8869)
+		{
+			return ((::System::String*(*)(::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETPREVIEWASSETPATH_OFFSET))(A798D77589A1327C, B3267DCE310E8869);
+		}
+
+		static ::System::String* ResolveItemModelPath(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Display::DisplayType E39BF9EA50955349)
+		{
+			return ((::System::String*(*)(::System::UInt32, ::miHoYo::HYG::Entities::Display::DisplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEITEMMODELPATH_OFFSET))(A798D77589A1327C, E39BF9EA50955349);
+		}
+
+		static ::System::String* ResolveModelAssetPath(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::Display::DisplayType E39BF9EA50955349)
+		{
+			return ((::System::String*(*)(::System::UInt32, ::miHoYo::HYG::Entities::Display::DisplayType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVEMODELASSETPATH_OFFSET))(A798D77589A1327C, E39BF9EA50955349);
+		}
+
+		static ::System::Boolean IsHandheldDisplayItem(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISHANDHELDDISPLAYITEM_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::String* TryResolveHandheldDisplayVariant(::System::String* A33F67AB85D011BF)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYRESOLVEHANDHELDDISPLAYVARIANT_OFFSET))(A33F67AB85D011BF);
+		}
+
+		static ::System::String* AppendPathSuffix(::System::String* F3750C4E81B54C2E, ::System::String* B03A2CA4485736E4)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_APPENDPATHSUFFIX_OFFSET))(F3750C4E81B54C2E, B03A2CA4485736E4);
+		}
+
+		static ::System::String* ResolveToolSkinAssetPath(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::String*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_RESOLVETOOLSKINASSETPATH_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateDisplayRoot(::System::UInt32 A798D77589A1327C, ::F348862B01437127 ACC27FDF5E202582, ::System::Boolean B3267DCE310E8869, ::System::Action_2<::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Display::DisplayRootState>* ABCA32707FB60E72, ::System::Nullable_1<::E96631FC14EB85CD> B22A838E1558BAD0)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::UInt32, ::F348862B01437127, ::System::Boolean, ::System::Action_2<::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Display::DisplayRootState>*, ::System::Nullable_1<::E96631FC14EB85CD>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEDISPLAYROOT_OFFSET))(A798D77589A1327C, ACC27FDF5E202582, B3267DCE310E8869, ABCA32707FB60E72, B22A838E1558BAD0);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateUIPreviewDisplayRoot(::System::UInt32 A798D77589A1327C, ::UnityEngine::Transform* B047D8644A566BBB)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::System::UInt32, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_CREATEUIPREVIEWDISPLAYROOT_OFFSET))(A798D77589A1327C, B047D8644A566BBB);
+		}
+
+		static ::System::Boolean IsDisplayConfigValid(::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_ISDISPLAYCONFIGVALID_OFFSET))(A798D77589A1327C);
+		}
+
+		static ::System::Boolean DestroyDisplayRoot(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_DESTROYDISPLAYROOT_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean SwitchDisplayItem(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 A798D77589A1327C, ::F348862B01437127 ACC27FDF5E202582)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::F348862B01437127))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SWITCHDISPLAYITEM_OFFSET))(EE32B1CCBFAD5A5B, A798D77589A1327C, ACC27FDF5E202582);
+		}
+
+		static ::miHoYo::HYG::Entities::Display::DisplayRootState GetDisplayRootState(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::miHoYo::HYG::Entities::Display::DisplayRootState(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYROOTSTATE_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean SetDisplayRootStateCallback(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Action_2<::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Display::DisplayRootState>* B3D271288425E9AB)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::Action_2<::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Display::DisplayRootState>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYROOTSTATECALLBACK_OFFSET))(EE32B1CCBFAD5A5B, B3D271288425E9AB);
+		}
+
+		static ::System::String* GetDisplayRootDegradeReason(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::String*(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYROOTDEGRADEREASON_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean SetDisplayRootVisible(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean A1C40090928E984D)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYROOTVISIBLE_OFFSET))(EE32B1CCBFAD5A5B, A1C40090928E984D);
+		}
+
+		static ::System::Boolean SetDisplayRackVisible(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean A1C40090928E984D)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYRACKVISIBLE_OFFSET))(EE32B1CCBFAD5A5B, A1C40090928E984D);
+		}
+
+		static ::System::Boolean SetDisplayPresentation(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::E96631FC14EB85CD& B22A838E1558BAD0)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::E96631FC14EB85CD&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_SETDISPLAYPRESENTATION_OFFSET))(EE32B1CCBFAD5A5B, B22A838E1558BAD0);
+		}
+
+		static ::System::Boolean TryGetDisplayRootLocalBounds(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Bounds& A8ED4D0DFAAA0FDA)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Bounds&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYROOTLOCALBOUNDS_OFFSET))(EE32B1CCBFAD5A5B, A8ED4D0DFAAA0FDA);
+		}
+
+		static ::System::Boolean TryGetDisplayRootWorldBounds(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Bounds& A8ED4D0DFAAA0FDA)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Bounds&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYROOTWORLDBOUNDS_OFFSET))(EE32B1CCBFAD5A5B, A8ED4D0DFAAA0FDA);
+		}
+
+		static ::System::Boolean TryGetDisplayRackLocalBounds(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Bounds& A8ED4D0DFAAA0FDA)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Bounds&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYRACKLOCALBOUNDS_OFFSET))(EE32B1CCBFAD5A5B, A8ED4D0DFAAA0FDA);
+		}
+
+		static ::System::Boolean TryGetDisplayRackWorldBounds(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Bounds& A8ED4D0DFAAA0FDA)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Bounds&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYRACKWORLDBOUNDS_OFFSET))(EE32B1CCBFAD5A5B, A8ED4D0DFAAA0FDA);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* GetDisplayRenderGameObjects(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_GETDISPLAYRENDERGAMEOBJECTS_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Boolean TryGetDisplayItemEntity(::miHoYo::HYG::Entities::Entity BC540AF61DCC47B7, ::miHoYo::HYG::Entities::Entity& E14F42E21DA7C59E)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DISPLAY_TRYGETDISPLAYITEMENTITY_OFFSET))(BC540AF61DCC47B7, E14F42E21DA7C59E);
+		}
+	};
+}

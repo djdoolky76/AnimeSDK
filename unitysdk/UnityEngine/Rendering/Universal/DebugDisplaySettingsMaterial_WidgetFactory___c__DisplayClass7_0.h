@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace UnityEngine::Rendering::Universal { class DebugDisplaySettingsMaterial_SettingsPanel; }
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__0_OFFSET UNITYSDK_OFFSET(0x14E28530)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__1_OFFSET UNITYSDK_OFFSET(0x14E28590)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__2_OFFSET UNITYSDK_OFFSET(0x14E285F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14E275F0)
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int DebugDisplaySettingsMaterial_WidgetFactory___c__DisplayClass7_0_TypeDefinitionIndex = 47904;
+
+	class DebugDisplaySettingsMaterial_WidgetFactory___c__DisplayClass7_0 : public ::System::Object
+	{
+	public:
+		::UnityEngine::Rendering::Universal::DebugDisplaySettingsMaterial_SettingsPanel* panel; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CTOR_OFFSET))(this);
+		}
+
+		::System::Single _CreateAlbedoHueTolerance_b__0()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__0_OFFSET))(this);
+		}
+
+		::System::Void _CreateAlbedoHueTolerance_b__1(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean _CreateAlbedoHueTolerance_b__2()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_DEBUGDISPLAYSETTINGSMATERIAL_WIDGETFACTORY___C__DISPLAYCLASS7_0__CREATEALBEDOHUETOLERANCE_B__2_OFFSET))(this);
+		}
+	};
+}

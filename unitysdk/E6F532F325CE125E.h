@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/A64878635F058D72.h"
+
+#define E6F532F325CE125E_B2529706E61EA43E_OFFSET UNITYSDK_OFFSET(0xC8BF370)
+#define E6F532F325CE125E_EE56310D007945E9_OFFSET UNITYSDK_OFFSET(0xC8BF220)
+
+inline static constexpr unsigned int E6F532F325CE125E_TypeDefinitionIndex = 14709;
+
+class E6F532F325CE125E : public ::System::Object
+{
+public:
+	static ::System::Boolean EE56310D007945E9(::A64878635F058D72 EFF8DE3240CAF48C)
+	{
+		return ((::System::Boolean(*)(::A64878635F058D72))((::PBYTE)hIl2Cpp + E6F532F325CE125E_EE56310D007945E9_OFFSET))(EFF8DE3240CAF48C);
+	}
+
+	static ::System::Void B2529706E61EA43E(::A64878635F058D72 EFF8DE3240CAF48C)
+	{
+		return ((::System::Void(*)(::A64878635F058D72))((::PBYTE)hIl2Cpp + E6F532F325CE125E_B2529706E61EA43E_OFFSET))(EFF8DE3240CAF48C);
+	}
+};

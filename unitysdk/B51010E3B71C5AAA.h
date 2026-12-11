@@ -1,0 +1,89 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A821B09B135E9B20.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace miHoYo::HYG::Entities { class NPCLogicData; }
+namespace miHoYo::HYG::Map::Icon { class MapIconRendererBase; }
+
+#define B51010E3B71C5AAA_A03CF054C5B17F15_OFFSET UNITYSDK_OFFSET(0xB9BCDE0)
+#define B51010E3B71C5AAA_AD68085D78A71B67_OFFSET UNITYSDK_OFFSET(0xB9BD7D0)
+#define B51010E3B71C5AAA_B06EE7BFDF78BCC3_OFFSET UNITYSDK_OFFSET(0xB9BCEC0)
+#define B51010E3B71C5AAA_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xB9BD5F0)
+#define B51010E3B71C5AAA_E79783431F979915_OFFSET UNITYSDK_OFFSET(0xB9BD880)
+#define B51010E3B71C5AAA_EA961BBB85DE4E9D_OFFSET UNITYSDK_OFFSET(0xB9BD4E0)
+#define B51010E3B71C5AAA_ECD295760E6ECD3F_OFFSET UNITYSDK_OFFSET(0xB9BCC60)
+#define B51010E3B71C5AAA_ED1950EBD725A6E8_OFFSET UNITYSDK_OFFSET(0xB9BCFE0)
+#define B51010E3B71C5AAA_F0DE54DCBF709E88_OFFSET UNITYSDK_OFFSET(0xB9BD360)
+#define B51010E3B71C5AAA_F74B9E1B0177A329_OFFSET UNITYSDK_OFFSET(0xB9BD1C0)
+#define B51010E3B71C5AAA__CTOR_OFFSET UNITYSDK_OFFSET(0xB9BD740)
+
+inline static constexpr unsigned int B51010E3B71C5AAA_TypeDefinitionIndex = 1056;
+
+class B51010E3B71C5AAA : public ::A821B09B135E9B20
+{
+public:
+	::miHoYo::HYG::Entities::NPCLogicData* BB5F21B155568EDB; // 0x10
+	::miHoYo::HYG::Map::Icon::MapIconRendererBase* EB3A68E4F5544D81; // 0x18
+	::System::Boolean AF80AA479121E9F9; // 0x20
+	::System::Boolean FC075D570F3DCBB8; // 0x21
+	::System::Byte _padding0[0x2];
+	::System::UInt32 FAB896A136A0C160; // 0x24
+	::System::UInt64 E3630444EF8FEBAA; // 0x28
+
+	::System::Void _ctor(::System::UInt32 B5E838D11F7E6DA5)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA__CTOR_OFFSET))(this, B5E838D11F7E6DA5);
+	}
+
+	::UnityEngine::Quaternion ECD295760E6ECD3F()
+	{
+		return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_ECD295760E6ECD3F_OFFSET))(this);
+	}
+
+	::System::Boolean B06EE7BFDF78BCC3()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_B06EE7BFDF78BCC3_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector3 F74B9E1B0177A329()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_F74B9E1B0177A329_OFFSET))(this);
+	}
+
+	::System::Boolean F0DE54DCBF709E88()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_F0DE54DCBF709E88_OFFSET))(this);
+	}
+
+	::System::Void EA961BBB85DE4E9D(::System::UInt32 A798D77589A1327C, ::System::UInt32 FA612E07FD9416A8, ::System::UInt64 F949F4906C841228)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::UInt64))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_EA961BBB85DE4E9D_OFFSET))(this, A798D77589A1327C, FA612E07FD9416A8, F949F4906C841228);
+	}
+
+	::System::UInt64 ED1950EBD725A6E8()
+	{
+		return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_ED1950EBD725A6E8_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Entities::NPCLogicData* A03CF054C5B17F15()
+	{
+		return ((::miHoYo::HYG::Entities::NPCLogicData*(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_A03CF054C5B17F15_OFFSET))(this);
+	}
+
+	::System::Boolean AD68085D78A71B67()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_AD68085D78A71B67_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::Map::Icon::MapIconRendererBase* E79783431F979915()
+	{
+		return ((::miHoYo::HYG::Map::Icon::MapIconRendererBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + B51010E3B71C5AAA_E79783431F979915_OFFSET))(this);
+	}
+};

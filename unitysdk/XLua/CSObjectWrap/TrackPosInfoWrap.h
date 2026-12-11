@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB6FBC10)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_HASH_OFFSET UNITYSDK_OFFSET(0xB6FAD50)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_ISHIDEEFFECT_OFFSET UNITYSDK_OFFSET(0xB6FA920)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_POSINFO_OFFSET UNITYSDK_OFFSET(0xB6FAB80)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_HASH_OFFSET UNITYSDK_OFFSET(0xB6FAFB0)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_ISHIDEEFFECT_OFFSET UNITYSDK_OFFSET(0xB6FB480)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_POSINFO_OFFSET UNITYSDK_OFFSET(0xB6FB200)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB6FB6D0)
+#define XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB6FB920)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int TrackPosInfoWrap_TypeDefinitionIndex = 8478;
+
+	class TrackPosInfoWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _g_get_isHideEffect(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_ISHIDEEFFECT_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_posInfo(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_POSINFO_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_hash(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__G_GET_HASH_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_hash(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_HASH_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_posInfo(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_POSINFO_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _s_set_isHideEffect(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP__S_SET_ISHIDEEFFECT_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_TRACKPOSINFOWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

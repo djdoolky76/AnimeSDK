@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_GET_ONCLOSEBTNCLICKED_OFFSET UNITYSDK_OFFSET(0x13FD81C0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_GET_ONCONFIRMBTNCLICKED_OFFSET UNITYSDK_OFFSET(0x13FD81A0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_HIDEPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13FD7BC0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_HIDE_OFFSET UNITYSDK_OFFSET(0x13FD8170)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SET_ONCLOSEBTNCLICKED_OFFSET UNITYSDK_OFFSET(0x13FD81B0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SET_ONCONFIRMBTNCLICKED_OFFSET UNITYSDK_OFFSET(0x13FD7C90)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SHOWPLUGINUI_OFFSET UNITYSDK_OFFSET(0x13FD7CB0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SHOW_OFFSET UNITYSDK_OFFSET(0x13FD7CA0)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__CTOR_OFFSET UNITYSDK_OFFSET(0x13FD8160)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__SHOWPLUGINUI_B__8_0_OFFSET UNITYSDK_OFFSET(0x13FD8180)
+#define MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__SHOWPLUGINUI_B__8_1_OFFSET UNITYSDK_OFFSET(0x13FD81D0)
+
+namespace MiHoYo::SDK::UI::External::OS
+{
+	inline static constexpr unsigned int AlertPluginUI_TypeDefinitionIndex = 44822;
+
+	class AlertPluginUI : public ::System::Object
+	{
+	public:
+		::System::Action* _OnConfirmBtnClicked_k__BackingField; // 0x10
+		::System::Action* _OnCloseBtnClicked_k__BackingField; // 0x18
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Boolean HidePluginUI()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_HIDEPLUGINUI_OFFSET))();
+		}
+
+		::System::Void set_OnConfirmBtnClicked(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SET_ONCONFIRMBTNCLICKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Show(::System::String* E4F2DCCA5EBA2BCF, ::System::String* EE94D4D05946F428, ::System::Boolean BF601FD1E6076890)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SHOW_OFFSET))(this, E4F2DCCA5EBA2BCF, EE94D4D05946F428, BF601FD1E6076890);
+		}
+
+		::System::Void Hide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_HIDE_OFFSET))(this);
+		}
+
+		::System::Void _ShowPluginUI_b__8_0(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* E3919BB33D44F0FD)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__SHOWPLUGINUI_B__8_0_OFFSET))(this, B1E4C0E19A6E5555, E3919BB33D44F0FD);
+		}
+
+		::System::Action* get_OnConfirmBtnClicked()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_GET_ONCONFIRMBTNCLICKED_OFFSET))(this);
+		}
+
+		::System::Void set_OnCloseBtnClicked(::System::Action* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SET_ONCLOSEBTNCLICKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Action* get_OnCloseBtnClicked()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_GET_ONCLOSEBTNCLICKED_OFFSET))(this);
+		}
+
+		::System::Boolean ShowPluginUI(::System::String* EE7BAD7D08F5004D, ::System::String* AD891910B4BE6F1B, ::System::Boolean B15CD5DCE79D70DA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI_SHOWPLUGINUI_OFFSET))(this, EE7BAD7D08F5004D, AD891910B4BE6F1B, B15CD5DCE79D70DA);
+		}
+
+		::System::Void _ShowPluginUI_b__8_1(::System::String* B1E4C0E19A6E5555, ::System::Action_1<::System::String*>* F9E3C05D5C29A9CE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_EXTERNAL_OS_ALERTPLUGINUI__SHOWPLUGINUI_B__8_1_OFFSET))(this, B1E4C0E19A6E5555, F9E3C05D5C29A9CE);
+		}
+	};
+}

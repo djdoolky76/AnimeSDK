@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Scripting/EventNode.h"
+
+namespace System { class Action; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_GET_ONREMOVEABILITY_OFFSET UNITYSDK_OFFSET(0xCAEF1C0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xCAEF070)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_ONREMOVEABILITYIMPL_OFFSET UNITYSDK_OFFSET(0xCAEF110)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_REGISTERHANDLER_OFFSET UNITYSDK_OFFSET(0xCAEF230)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_UNREGISTERHANDLER_OFFSET UNITYSDK_OFFSET(0xCAEF3E0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY__CTOR_OFFSET UNITYSDK_OFFSET(0xCAEF220)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int ScriptOnRemoveAbility_TypeDefinitionIndex = 15337;
+
+	class ScriptOnRemoveAbility : public ::miHoYo::HYG::Scripting::EventNode
+	{
+	public:
+		::System::Action* _onRemoveAbility; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Void OnRemoveAbilityImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_ONREMOVEABILITYIMPL_OFFSET))(this);
+		}
+
+		::System::Action* get_OnRemoveAbility()
+		{
+			return ((::System::Action*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_GET_ONREMOVEABILITY_OFFSET))(this);
+		}
+
+		::System::Void RegisterHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_REGISTERHANDLER_OFFSET))(this);
+		}
+
+		::System::Void UnregisterHandler()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_SCRIPTONREMOVEABILITY_UNREGISTERHANDLER_OFFSET))(this);
+		}
+	};
+}

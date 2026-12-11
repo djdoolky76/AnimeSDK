@@ -1,0 +1,358 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MiHoYo/SDK/OldPayPlat.h"
+#include "unitysdk/MiHoYo/SDK/PayDialogType.h"
+#include "unitysdk/MiHoYo/SDK/PayVendor.h"
+#include "unitysdk/MiHoYo/SDK/ReportType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MiHoYo/SDK/UniWebViewMessage.h"
+
+namespace MiHoYo::SDK { class JSONNode; }
+namespace MiHoYo::SDK { class JSONObject; }
+namespace MiHoYo::SDK { class NetworkResponseModel; }
+namespace MiHoYo::SDK { class NetworkResponseModelEx; }
+namespace MiHoYo::SDK { class Web; }
+namespace System { class Action; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class Coroutine; }
+
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CHECKORDER_OFFSET UNITYSDK_OFFSET(0x13E91480)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CHECKPARAMETERS_OFFSET UNITYSDK_OFFSET(0x13E8EAD0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLICKPAYBUTTON_OFFSET UNITYSDK_OFFSET(0x13E93870)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLOSEADYENACTION_OFFSET UNITYSDK_OFFSET(0x13E8F910)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLOSEPAYDIALOG_OFFSET UNITYSDK_OFFSET(0x13E88680)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CREATEFAILPAYCALLBACK_OFFSET UNITYSDK_OFFSET(0x13E90BA0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CREATORDER_OFFSET UNITYSDK_OFFSET(0x13E8C200)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETADYENPAYURL_OFFSET UNITYSDK_OFFSET(0x13E89610)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETCREATEORDERMODEL_OFFSET UNITYSDK_OFFSET(0x13E8A790)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETOLDPAYURL_OFFSET UNITYSDK_OFFSET(0x13E927C0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETPAYVENDOR_OFFSET UNITYSDK_OFFSET(0x13E8BF90)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETREPORTDIC_OFFSET UNITYSDK_OFFSET(0x13E87EB0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETREPORTTYPE_OFFSET UNITYSDK_OFFSET(0x13E880C0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_HIDEADYENPAY_OFFSET UNITYSDK_OFFSET(0x13E8F490)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_HIDEPAYDIALOG_OFFSET UNITYSDK_OFFSET(0x13E87E10)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_LISTPAYPLAT_OFFSET UNITYSDK_OFFSET(0x13E8E4D0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENPAGECLOSE_OFFSET UNITYSDK_OFFSET(0x13E8F900)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENPAYTIMEOUT_OFFSET UNITYSDK_OFFSET(0x13E8FA00)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENUNIWEBVIEWMESSAGE_OFFSET UNITYSDK_OFFSET(0x13E86F40)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONCHECKORDER_OFFSET UNITYSDK_OFFSET(0x13E8C3C0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONCLICKESCAPE_OFFSET UNITYSDK_OFFSET(0x13E932E0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONGETPAYPLAT_OFFSET UNITYSDK_OFFSET(0x13E918B0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONGETUNIWEBVIEWMESSAGE_OFFSET UNITYSDK_OFFSET(0x13E8F750)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYAGELIMITWEBMESSAGE_OFFSET UNITYSDK_OFFSET(0x13E8F060)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKCANCEL_OFFSET UNITYSDK_OFFSET(0x13E890C0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKFAIL_OFFSET UNITYSDK_OFFSET(0x13E8DFE0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKSUCCESS_OFFSET UNITYSDK_OFFSET(0x13E88340)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONREDIRECTWEBBEFORENAVIGATIONMESSAGE_OFFSET UNITYSDK_OFFSET(0x13E88E90)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_OPENAGELIMITWEBPASSPORT_OFFSET UNITYSDK_OFFSET(0x13E8FCA0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_PAYDIALOGSUCCESS_OFFSET UNITYSDK_OFFSET(0x13E88E20)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_PAY_OFFSET UNITYSDK_OFFSET(0x13E8CE20)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTADYENCREATEORDER_OFFSET UNITYSDK_OFFSET(0x13E88B00)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTCREATEORDER_OFFSET UNITYSDK_OFFSET(0x13E8C080)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTPAYPLAT_OFFSET UNITYSDK_OFFSET(0x13E8E450)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTQUERYORDERSTATUS_OFFSET UNITYSDK_OFFSET(0x13E93380)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SAVEPAYVENDOR_OFFSET UNITYSDK_OFFSET(0x13E8F980)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOULDCLOSEPAYAGELIMITNEWFLOW_OFFSET UNITYSDK_OFFSET(0x13E8F0D0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENACTION_OFFSET UNITYSDK_OFFSET(0x13E88700)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENERROR_OFFSET UNITYSDK_OFFSET(0x13E88180)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENPAY_OFFSET UNITYSDK_OFFSET(0x13E90E60)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWLOGININVALIDDIALOG_OFFSET UNITYSDK_OFFSET(0x13E90DD0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMITLEGACY_OFFSET UNITYSDK_OFFSET(0x13E86B80)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMITNEWFLOW_OFFSET UNITYSDK_OFFSET(0x13E869D0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMIT_OFFSET UNITYSDK_OFFSET(0x13E86910)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYDIALOG_OFFSET UNITYSDK_OFFSET(0x13E924D0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E89060)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x13E890B0)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__ONCHECKORDER_B__48_0_OFFSET UNITYSDK_OFFSET(0x13E8F410)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__SHOWADYENACTION_B__67_0_OFFSET UNITYSDK_OFFSET(0x13E93400)
+#define MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__SHOWADYENACTION_B__67_1_OFFSET UNITYSDK_OFFSET(0x13E8CD00)
+
+namespace MiHoYo::SDK::Win
+{
+	inline static constexpr unsigned int OverseaPayManager_TypeDefinitionIndex = 44133;
+
+	class OverseaPayManager : public ::System::Object
+	{
+	public:
+		static ::MiHoYo::SDK::Win::OverseaPayManager** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::Win::OverseaPayManager**)Il2CppClass::FromTypeDefinitionIndex(OverseaPayManager_TypeDefinitionIndex)->GetStaticField(0x23F28, 2);
+		}
+		// static const ::System::String* PayVendorInfo; // 0x0
+		// static const ::System::Int32 CreateOrderTimeoutSeconds = 0xA; // 0x0
+		// static const ::System::String* EVT_KEY_LIFECYCLEID; // 0x0
+		// static const ::System::String* EVT_KEY_ORDERID; // 0x0
+		// static const ::System::String* EVT_KEY_GOODSID; // 0x0
+		// static const ::System::String* EVT_KEY_CURRENCY; // 0x0
+		// static const ::System::String* EVT_KEY_AMOUNT; // 0x0
+		// static const ::System::String* EVT_KEY_CREATEORDER_RETCODE; // 0x0
+		// static const ::System::String* EVT_KEY_CREATEORDER_MESSAGE; // 0x0
+		// static const ::System::String* EVT_KEY_CHECKORDER_RETCODE; // 0x0
+		// static const ::System::String* EVT_KEY_CHECKORDER_MESSAGE; // 0x0
+		::MiHoYo::SDK::Web* payWeb; // 0x10
+		::MiHoYo::SDK::JSONObject* payVendors; // 0x18
+		::System::String* adyenJwtToken; // 0x20
+		::System::String* orderNumber; // 0x28
+		::System::Action_1<::System::String*>* payCallback; // 0x30
+		::System::String* cluster; // 0x38
+		::System::String* adyenPayUrl; // 0x40
+		::System::String* payLifecycleId; // 0x48
+		::MiHoYo::SDK::JSONObject* reportExtra; // 0x50
+		::UnityEngine::Coroutine* payWebCoroutine; // 0x58
+		::MiHoYo::SDK::Web* redirectWeb; // 0x60
+		::MiHoYo::SDK::JSONNode* gamePayInfo; // 0x68
+		::MiHoYo::SDK::OldPayPlat nativePayPlat; // 0x70
+		::MiHoYo::SDK::PayDialogType payDialogType; // 0x74
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ShowPayAgeLimit(::System::Action* F1D1157568D63435)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMIT_OFFSET))(this, F1D1157568D63435);
+		}
+
+		::System::Void OnAdyenUniWebViewMessage(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENUNIWEBVIEWMESSAGE_OFFSET))(this, BAB21A90D9E70EC9, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void OnPayCallbackSuccess()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKSUCCESS_OFFSET))(this);
+		}
+
+		::System::Void PayDialogSuccess()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_PAYDIALOGSUCCESS_OFFSET))(this);
+		}
+
+		::System::Void OnRedirectWebBeforeNavigationMessage(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::System::String* F5A00129B31EBC0C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONREDIRECTWEBBEFORENAVIGATIONMESSAGE_OFFSET))(this, BAB21A90D9E70EC9, F5A00129B31EBC0C);
+		}
+
+		::System::Void OnPayCallbackCancel()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKCANCEL_OFFSET))(this);
+		}
+
+		::System::String* GetAdyenPayURL(::System::String* F5A00129B31EBC0C, ::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::System::String* EF3BE4DF57E62F19)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::MiHoYo::SDK::JSONNode*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETADYENPAYURL_OFFSET))(this, F5A00129B31EBC0C, FB92772C92E62459, EF3BE4DF57E62F19);
+		}
+
+		::MiHoYo::SDK::PayVendor GetPayVendor()
+		{
+			return ((::MiHoYo::SDK::PayVendor(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETPAYVENDOR_OFFSET))(this);
+		}
+
+		::System::Void ShowPayAgeLimitNewFlow(::System::Action* F1D1157568D63435)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMITNEWFLOW_OFFSET))(this, F1D1157568D63435);
+		}
+
+		::System::Void RequestCreateOrder(::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::MiHoYo::SDK::JSONNode* B607AD1CF1730A97)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTCREATEORDER_OFFSET))(this, FB92772C92E62459, B607AD1CF1730A97);
+		}
+
+		::System::Void OnCheckOrder(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONCHECKORDER_OFFSET))(this, A936280392CF0003);
+		}
+
+		::MiHoYo::SDK::ReportType GetReportType()
+		{
+			return ((::MiHoYo::SDK::ReportType(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETREPORTTYPE_OFFSET))(this);
+		}
+
+		::System::Void _ShowAdyenAction_b__67_1(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::Web* A2E3AD62FB1A3D7A)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::Web*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__SHOWADYENACTION_B__67_1_OFFSET))(this, BAB21A90D9E70EC9, A2E3AD62FB1A3D7A);
+		}
+
+		::System::Void Pay(::System::String* A75578962033A1D2, ::System::Action_1<::System::String*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_PAY_OFFSET))(this, A75578962033A1D2, B3D271288425E9AB);
+		}
+
+		::System::Void ListPayPlat(::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_LISTPAYPLAT_OFFSET))(this, FB92772C92E62459, B3D271288425E9AB);
+		}
+
+		::System::Void OnPayAgeLimitWebMessage(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYAGELIMITWEBMESSAGE_OFFSET))(this, BAB21A90D9E70EC9, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void _OnCheckOrder_b__48_0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__ONCHECKORDER_B__48_0_OFFSET))(this);
+		}
+
+		::System::Void HideAdyenPay()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_HIDEADYENPAY_OFFSET))(this);
+		}
+
+		::System::Void OnGetUniWebViewMessage(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONGETUNIWEBVIEWMESSAGE_OFFSET))(this, BAB21A90D9E70EC9, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void OnAdyenPageClose(::MiHoYo::SDK::Web* BEAB263367AE2082)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENPAGECLOSE_OFFSET))(this, BEAB263367AE2082);
+		}
+
+		::System::Void ClosePayDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLOSEPAYDIALOG_OFFSET))(this);
+		}
+
+		::System::Void CloseAdyenAction(::MiHoYo::SDK::Web* BAB21A90D9E70EC9)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLOSEADYENACTION_OFFSET))(this, BAB21A90D9E70EC9);
+		}
+
+		::System::Void SavePayVendor(::MiHoYo::SDK::PayVendor B607AD1CF1730A97)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::PayVendor))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SAVEPAYVENDOR_OFFSET))(this, B607AD1CF1730A97);
+		}
+
+		::System::Void OnAdyenPayTimeout()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONADYENPAYTIMEOUT_OFFSET))(this);
+		}
+
+		::System::Void RequestAdyenCreateOrder(::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::System::Boolean A1E944C5FEF7848D)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTADYENCREATEORDER_OFFSET))(this, FB92772C92E62459, A1E944C5FEF7848D);
+		}
+
+		::System::Void OpenAgeLimitWebPassport(::System::String* F2412E1C651F2089, ::System::String* E313137650D60646, ::System::Action* F1D1157568D63435)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_OPENAGELIMITWEBPASSPORT_OFFSET))(this, F2412E1C651F2089, E313137650D60646, F1D1157568D63435);
+		}
+
+		::System::Void OnPayCallbackFail(::System::String* F07B6055D5A1CF3E, ::System::String* EC57FAD56003296C, ::System::Int32 A315CCB7B9A70099)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONPAYCALLBACKFAIL_OFFSET))(this, F07B6055D5A1CF3E, EC57FAD56003296C, A315CCB7B9A70099);
+		}
+
+		::System::Boolean ShouldClosePayAgeLimitNewFlow(::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOULDCLOSEPAYAGELIMITNEWFLOW_OFFSET))(this, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void ShowLoginInvalidDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWLOGININVALIDDIALOG_OFFSET))(this);
+		}
+
+		::System::Void HidePayDialog()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_HIDEPAYDIALOG_OFFSET))(this);
+		}
+
+		::System::Void ShowAdyenPay(::System::String* F5A00129B31EBC0C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENPAY_OFFSET))(this, F5A00129B31EBC0C);
+		}
+
+		::System::String* CreateFailPayCallback(::System::String* F07B6055D5A1CF3E, ::System::Int32 A315CCB7B9A70099, ::System::String* EC57FAD56003296C)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CREATEFAILPAYCALLBACK_OFFSET))(this, F07B6055D5A1CF3E, A315CCB7B9A70099, EC57FAD56003296C);
+		}
+
+		::System::Void CheckOrder(::System::String* B5FC9597A0140EDE, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CHECKORDER_OFFSET))(this, B5FC9597A0140EDE, B3D271288425E9AB);
+		}
+
+		::System::Void OnGetPayPlat(::MiHoYo::SDK::NetworkResponseModel* A936280392CF0003)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONGETPAYPLAT_OFFSET))(this, A936280392CF0003);
+		}
+
+		::System::Void ShowPayDialog(::MiHoYo::SDK::JSONObject* F84597088CA1BAA7)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONObject*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYDIALOG_OFFSET))(this, F84597088CA1BAA7);
+		}
+
+		::System::String* GetOldPayURL(::System::String* F5A00129B31EBC0C, ::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::MiHoYo::SDK::JSONNode* B0D06E1C30E68FF2)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETOLDPAYURL_OFFSET))(this, F5A00129B31EBC0C, FB92772C92E62459, B0D06E1C30E68FF2);
+		}
+
+		::System::Void ShowAdyenError(::System::String* F95CCA69D734CFAE, ::System::String* F56E2486BF4E6A59, ::System::Boolean F9D49CE11D68BE8E, ::System::String* EC57FAD56003296C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENERROR_OFFSET))(this, F95CCA69D734CFAE, F56E2486BF4E6A59, F9D49CE11D68BE8E, EC57FAD56003296C);
+		}
+
+		::System::Void OnClickEscape()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_ONCLICKESCAPE_OFFSET))(this);
+		}
+
+		::System::Void CreatOrder(::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::MiHoYo::SDK::JSONNode* B607AD1CF1730A97, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModelEx*>* B3D271288425E9AB, ::MiHoYo::SDK::JSONNode* F08A4B5855D50CFE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::JSONNode*, ::System::Action_1<::MiHoYo::SDK::NetworkResponseModelEx*>*, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CREATORDER_OFFSET))(this, FB92772C92E62459, B607AD1CF1730A97, B3D271288425E9AB, F08A4B5855D50CFE);
+		}
+
+		::System::Void ShowAdyenAction(::System::String* F5A00129B31EBC0C, ::System::String* A47DAD0076F79DA4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWADYENACTION_OFFSET))(this, F5A00129B31EBC0C, A47DAD0076F79DA4);
+		}
+
+		::System::Void RequestPayPlat()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTPAYPLAT_OFFSET))(this);
+		}
+
+		::System::Void RequestQueryOrderStatus()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_REQUESTQUERYORDERSTATUS_OFFSET))(this);
+		}
+
+		::System::Boolean CheckParameters(::MiHoYo::SDK::JSONNode* FB92772C92E62459)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CHECKPARAMETERS_OFFSET))(this, FB92772C92E62459);
+		}
+
+		::System::Void _ShowAdyenAction_b__67_0(::MiHoYo::SDK::Web* BAB21A90D9E70EC9, ::MiHoYo::SDK::UniWebViewMessage E4F2DCCA5EBA2BCF)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER__SHOWADYENACTION_B__67_0_OFFSET))(this, BAB21A90D9E70EC9, E4F2DCCA5EBA2BCF);
+		}
+
+		::System::Void ClickPayButton(::MiHoYo::SDK::PayVendor B607AD1CF1730A97)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::PayVendor))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_CLICKPAYBUTTON_OFFSET))(this, B607AD1CF1730A97);
+		}
+
+		::System::Void ShowPayAgeLimitLegacy(::System::Action* F1D1157568D63435)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_SHOWPAYAGELIMITLEGACY_OFFSET))(this, F1D1157568D63435);
+		}
+
+		::MiHoYo::SDK::JSONObject* GetCreateOrderModel(::MiHoYo::SDK::JSONNode* FB92772C92E62459, ::MiHoYo::SDK::JSONNode* B607AD1CF1730A97)
+		{
+			return ((::MiHoYo::SDK::JSONObject*(*)(::PVOID, ::MiHoYo::SDK::JSONNode*, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETCREATEORDERMODEL_OFFSET))(this, FB92772C92E62459, B607AD1CF1730A97);
+		}
+
+		::MiHoYo::SDK::JSONObject* GetReportDic()
+		{
+			return ((::MiHoYo::SDK::JSONObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAPAYMANAGER_GETREPORTDIC_OFFSET))(this);
+		}
+	};
+}

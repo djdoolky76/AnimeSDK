@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayEvents/GameplayEventData.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace miHoYo::HYG { class DOActionClipConfigBase; }
+
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB43150)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_GET_ONRECEIVEEVENT_OFFSET UNITYSDK_OFFSET(0xCB42E40)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_ONRECEIVEEVENTIMPL_OFFSET UNITYSDK_OFFSET(0xCB43260)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xCB42BD0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_REGISTER_OFFSET UNITYSDK_OFFSET(0xCB42EF0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_UNLINK_OFFSET UNITYSDK_OFFSET(0xCB430A0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_UNREGISTER_OFFSET UNITYSDK_OFFSET(0xCB42CA0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP__CTOR_1_OFFSET UNITYSDK_OFFSET(0xCB43090)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0xCB42EB0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB434B0)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xCB42B00)
+#define MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_UNLINK_OFFSET UNITYSDK_OFFSET(0xCB42AF0)
+
+namespace miHoYo::HYG::DOAnimation
+{
+	inline static constexpr unsigned int DoSendEventOnReceiveEventClip_TypeDefinitionIndex = 15429;
+
+	class DoSendEventOnReceiveEventClip
+	{
+	public:
+		::System::Action_2<::miHoYo::HYG::GameplayTags::GameplayTag, ::miHoYo::HYG::Entities::GameplayEvents::GameplayEventData>* _onReceiveEvent; // 0x30
+		::System::Boolean _hasRegistered; // 0x38
+
+		::System::Void _ctor(::miHoYo::HYG::DOActionClipConfigBase* F060E33C3417F783)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::DOActionClipConfigBase*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP__CTOR_OFFSET))(this, F060E33C3417F783);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void Unregister()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_UNREGISTER_OFFSET))(this);
+		}
+
+		::System::Void Register()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_REGISTER_OFFSET))(this);
+		}
+
+		::System::Void OnRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_ONRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void Unlink()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_UNLINK_OFFSET))(this);
+		}
+
+		::System::Void Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_EVALUATE_OFFSET))(this);
+		}
+
+		::System::Void OnReceiveEventImpl(::miHoYo::HYG::GameplayTags::GameplayTag E9AF42A331F4B8B1, ::miHoYo::HYG::Entities::GameplayEvents::GameplayEventData A4B9D9E250027540)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::GameplayTags::GameplayTag, ::miHoYo::HYG::Entities::GameplayEvents::GameplayEventData))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_ONRECEIVEEVENTIMPL_OFFSET))(this, E9AF42A331F4B8B1, A4B9D9E250027540);
+		}
+
+		::System::Action_2<::miHoYo::HYG::GameplayTags::GameplayTag, ::miHoYo::HYG::Entities::GameplayEvents::GameplayEventData>* get_OnReceiveEvent()
+		{
+			return ((::System::Action_2<::miHoYo::HYG::GameplayTags::GameplayTag, ::miHoYo::HYG::Entities::GameplayEvents::GameplayEventData>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP_GET_ONRECEIVEEVENT_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Evaluate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_DOANIMATION_DOSENDEVENTONRECEIVEEVENTCLIP___IFIXBASEPROXY_EVALUATE_OFFSET))(this);
+		}
+	};
+}

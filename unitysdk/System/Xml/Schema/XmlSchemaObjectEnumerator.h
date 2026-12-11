@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections { class IEnumerator; }
+namespace System::Xml::Schema { class XmlSchemaObject; }
+
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1499D6D0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1499D7A0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1499D8A0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1499D820)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1499D920)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1495B0D0)
+
+namespace System::Xml::Schema
+{
+	inline static constexpr unsigned int XmlSchemaObjectEnumerator_TypeDefinitionIndex = 51188;
+
+	class XmlSchemaObjectEnumerator : public ::System::Object
+	{
+	public:
+		::System::Collections::IEnumerator* enumerator; // 0x10
+
+		::System::Void _ctor(::System::Collections::IEnumerator* EEE233DF2B159D6B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::IEnumerator*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR__CTOR_OFFSET))(this, EEE233DF2B159D6B);
+		}
+
+		::System::Xml::Schema::XmlSchemaObject* get_Current()
+		{
+			return ((::System::Xml::Schema::XmlSchemaObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Boolean System_Collections_IEnumerator_MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_XML_SCHEMA_XMLSCHEMAOBJECTENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+	};
+}

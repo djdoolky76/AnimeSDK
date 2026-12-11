@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class B10B73EE56D20541;
+namespace Proto { class LittlePlanetDiyGetRsp; }
+namespace System { class String; }
+
+#define B10B73EE56D20541_E508C7F73A62EB34_A41400CEC798BB1C_OFFSET UNITYSDK_OFFSET(0xA420EE0)
+#define B10B73EE56D20541_E508C7F73A62EB34_A67810F532EAFA59_OFFSET UNITYSDK_OFFSET(0xA421120)
+#define B10B73EE56D20541_E508C7F73A62EB34_EFAF1B0EB90B1005_OFFSET UNITYSDK_OFFSET(0xA421110)
+#define B10B73EE56D20541_E508C7F73A62EB34__CTOR_OFFSET UNITYSDK_OFFSET(0xA41FD30)
+
+inline static constexpr unsigned int B10B73EE56D20541_E508C7F73A62EB34_TypeDefinitionIndex = 24848;
+
+class B10B73EE56D20541_E508C7F73A62EB34 : public ::System::Object
+{
+public:
+	::System::String* A803DEC8A8C2319F; // 0x10
+	::System::String* BF6E8977227AFB29; // 0x18
+	::Il2CppArray<::System::String*>* E5DB6261E67E2145; // 0x20
+	::B10B73EE56D20541* BC616BB28EA26010; // 0x28
+	::System::UInt32 ABF0A19B81CAB3C5; // 0x30
+	::System::Boolean E818D5182A6E4176; // 0x34
+	::System::Boolean F3D3BC25F114DDAF; // 0x35
+	::System::Byte _padding0[0x2];
+	::System::UInt32 A0F6B95CAABDFA0B; // 0x38
+	::System::UInt32 E7D821DB917CE219; // 0x3C
+	::System::UInt32 F2E3DA31F38387F3; // 0x40
+	::System::UInt32 B50E95E1C00053CE; // 0x44
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B10B73EE56D20541_E508C7F73A62EB34__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A41400CEC798BB1C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B10B73EE56D20541_E508C7F73A62EB34_A41400CEC798BB1C_OFFSET))(this);
+	}
+
+	::System::Void EFAF1B0EB90B1005(::Il2CppArray<::System::String*>* F67567B42A00CE24)
+	{
+		return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + B10B73EE56D20541_E508C7F73A62EB34_EFAF1B0EB90B1005_OFFSET))(this, F67567B42A00CE24);
+	}
+
+	::System::Void A67810F532EAFA59(::Proto::LittlePlanetDiyGetRsp* F3ADCF1D2021A0DC)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::LittlePlanetDiyGetRsp*))((::PBYTE)hIl2Cpp + B10B73EE56D20541_E508C7F73A62EB34_A67810F532EAFA59_OFFSET))(this, F3ADCF1D2021A0DC);
+	}
+};

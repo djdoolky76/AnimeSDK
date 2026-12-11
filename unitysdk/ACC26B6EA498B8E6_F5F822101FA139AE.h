@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ACC26B6EA498B8E6_A7B3F4B095EF4D19.h"
+#include "unitysdk/Proto/AiQueueGameplayType.h"
+#include "unitysdk/System/ValueType.h"
+
+#define ACC26B6EA498B8E6_F5F822101FA139AE_B680C45A7285A49C_OFFSET UNITYSDK_OFFSET(0xA525B20)
+#define ACC26B6EA498B8E6_F5F822101FA139AE_F9F7B2FD87445509_OFFSET UNITYSDK_OFFSET(0xA525B30)
+
+inline static constexpr unsigned int ACC26B6EA498B8E6_F5F822101FA139AE_TypeDefinitionIndex = 25195;
+
+struct alignas(4) ACC26B6EA498B8E6_F5F822101FA139AE
+{
+	::Proto::AiQueueGameplayType B028FCC67FC33841; // 0x10
+	::System::Byte _padding0[0x4];
+	::ACC26B6EA498B8E6_A7B3F4B095EF4D19 E296304DB2985993; // 0x18
+
+	::System::Boolean B680C45A7285A49C()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + ACC26B6EA498B8E6_F5F822101FA139AE_B680C45A7285A49C_OFFSET))(this);
+	}
+
+	::System::Void F9F7B2FD87445509()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACC26B6EA498B8E6_F5F822101FA139AE_F9F7B2FD87445509_OFFSET))(this);
+	}
+};

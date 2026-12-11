@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace UnityEngine::PlayerLoop
+{
+	inline static constexpr unsigned int FixedUpdate_ClearLines_TypeDefinitionIndex = 52916;
+
+	struct alignas(4) FixedUpdate_ClearLines
+	{
+	};
+}

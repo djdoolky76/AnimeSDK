@@ -1,0 +1,594 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A1FB7E544E1AD9E1.h"
+#include "unitysdk/Proto/AppearanceAttribType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/ClothServerDataSource.h"
+#include "unitysdk/miHoYo/HYG/Entities/DressUpHidePartSource.h"
+#include "unitysdk/miHoYo/HYG/Entities/DressUpRecordCollectionType.h"
+#include "unitysdk/miHoYo/HYG/Entities/GameplayUtilities_Dressup_ClothTargetType.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BHeadWearCfg.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BNpcThidClassifyCfg.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/GameSceneAccessor.h"
+
+class B975143E68182A93;
+namespace HYGProtoTool { template <typename T1, typename T2> class ProtoDict_2; }
+namespace Proto { class AppearanceBatchEquipReq; }
+namespace Proto { class EquipedAppearanceInfo; }
+namespace Proto { class PlayerSyncData; }
+namespace System { class String; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace XLua { class LuaTable; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_APPENDAPPEARANCEBATCHENTRIES_OFFSET UNITYSDK_OFFSET(0x99F8080)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_BUILDFULLDRESSUPBATCHREQ_OFFSET UNITYSDK_OFFSET(0x99F84A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CHECKCLOTHTARGETTYPE_OFFSET UNITYSDK_OFFSET(0x99F0D60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CLEARHEADWEARSOCKETNAMECACHE_OFFSET UNITYSDK_OFFSET(0x99F5380)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CREATELOCALPLAYERWITHSYNCDATA_OFFSET UNITYSDK_OFFSET(0x99F5AA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ENSURECLOTHIDMAPINIT_OFFSET UNITYSDK_OFFSET(0x99F9400)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPCOLORBYREGION_OFFSET UNITYSDK_OFFSET(0x99F7E90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPCOLOR_OFFSET UNITYSDK_OFFSET(0x99F7BF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPSTYLE_OFFSET UNITYSDK_OFFSET(0x99F7B00)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLISTBYDATATYPE_1_OFFSET UNITYSDK_OFFSET(0x99FB640)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLISTBYDATATYPE_OFFSET UNITYSDK_OFFSET(0x99FAF70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_1_OFFSET UNITYSDK_OFFSET(0x99FB510)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_2_OFFSET UNITYSDK_OFFSET(0x99FB0F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_3_OFFSET UNITYSDK_OFFSET(0x99FAE80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_OFFSET UNITYSDK_OFFSET(0x99FAD20)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETAPPEARANCEATTRIBTYPE_OFFSET UNITYSDK_OFFSET(0x99F19C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORAPPEARANCEATTRIBTYPE_1_OFFSET UNITYSDK_OFFSET(0x99F59F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORAPPEARANCEATTRIBTYPE_OFFSET UNITYSDK_OFFSET(0x99F58E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORBLOCKGAMEPLAYTAG_OFFSET UNITYSDK_OFFSET(0x99F76F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDCOLORFROMMODULE_OFFSET UNITYSDK_OFFSET(0x99F6B10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDCOLORFRONENTITY_OFFSET UNITYSDK_OFFSET(0x99F7920)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDSTYLENONALLOCFROMENTITY_OFFSET UNITYSDK_OFFSET(0x99F7840)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDSTYLENONALLOCFROMMODULE_OFFSET UNITYSDK_OFFSET(0x99F6870)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETHEADWEARSOCKETNAMES_OFFSET UNITYSDK_OFFSET(0x99F4E80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETISEYEBROWFOLLOWCOLOR_OFFSET UNITYSDK_OFFSET(0x99F7A30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCANDPLAYERSAMESTYLECLOTHES_OFFSET UNITYSDK_OFFSET(0x99FA0B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCCANCHANGEOUTFIT_OFFSET UNITYSDK_OFFSET(0x99F3FE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCDEFAULTCLOTH_OFFSET UNITYSDK_OFFSET(0x99F4120)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETPLAYEREQUIPEDAPPEARANCEID_OFFSET UNITYSDK_OFFSET(0x99F6C80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETUNLOCKEDCOLORFROMMODULE_OFFSET UNITYSDK_OFFSET(0x99F6F70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETUNLOCKEDSTYLENONALLOCFROMMODULE_OFFSET UNITYSDK_OFFSET(0x99F69C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETWORNCLOTHIDSBYPART_OFFSET UNITYSDK_OFFSET(0x99F1430)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HASHAIRHIGHLIGHTAREA_OFFSET UNITYSDK_OFFSET(0x99F7D10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HASVALIDHEADWEARSOCKETNAME_OFFSET UNITYSDK_OFFSET(0x99F4B90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HIDEDRESSUPPART_OFFSET UNITYSDK_OFFSET(0x99F1DF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISENTITYWEARINGSAMESTYLECLOTH_OFFSET UNITYSDK_OFFSET(0x99FA9B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISEYEBROWFOLLOWCOLOR_OFFSET UNITYSDK_OFFSET(0x99F70E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISNPCCLOTHUNLOCKPLAYERCLOTHCOUNTREACHED_OFFSET UNITYSDK_OFFSET(0x99F9CE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESPRECHECKPUTON_OFFSET UNITYSDK_OFFSET(0x99FB960)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESPUTONBYSERVER_OFFSET UNITYSDK_OFFSET(0x99FBFB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESTAKEOFFALLBYSERVER_OFFSET UNITYSDK_OFFSET(0x99FBB90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESTAKEOFFBYLIST_OFFSET UNITYSDK_OFFSET(0x99FC340)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHES_OFFSET UNITYSDK_OFFSET(0x99FB780)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCLOTHIDTOPLAYERCLOTHID_OFFSET UNITYSDK_OFFSET(0x99F9AA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCPUTONCLOTHLIST_OFFSET UNITYSDK_OFFSET(0x99F3520)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCPUTONCLOTH_OFFSET UNITYSDK_OFFSET(0x99F2EB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCTAKEOFFCLOTH_OFFSET UNITYSDK_OFFSET(0x99F2F90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PARSEWEARABLELIST_OFFSET UNITYSDK_OFFSET(0x99F3070)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PLAYERCLOTHIDTONPCCLOTHID_OFFSET UNITYSDK_OFFSET(0x99F9BC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONCLOTHANDSTYLE_OFFSET UNITYSDK_OFFSET(0x99F1830)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONCLOTH_OFFSET UNITYSDK_OFFSET(0x99F1710)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONWITHSERVERDATA_OFFSET UNITYSDK_OFFSET(0x99F9230)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_REGISTEREYEBROWFOLLOWCOLORCHANGED_OFFSET UNITYSDK_OFFSET(0x99F62E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_REGISTERPLAYERAPPEARANCECHANGED_OFFSET UNITYSDK_OFFSET(0x99F6040)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETEYEBROWFOLLOWCOLORLOCAL_OFFSET UNITYSDK_OFFSET(0x99F9160)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETEYEBROWFOLLOWCOLORSERVER_OFFSET UNITYSDK_OFFSET(0x99F6580)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETNPCPUTONCLOTHES_OFFSET UNITYSDK_OFFSET(0x99F3910)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETOVERRIDEMATERIAL_OFFSET UNITYSDK_OFFSET(0x99F9320)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SYNCALLDRESSUPTOSERVER_OFFSET UNITYSDK_OFFSET(0x99F8F60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SYNCAPPEARANCETOSERVER_OFFSET UNITYSDK_OFFSET(0x99F7FB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TAKEOFFCLOTHBYPART_OFFSET UNITYSDK_OFFSET(0x99F1BE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TAKEOFFCLOTH_OFFSET UNITYSDK_OFFSET(0x99F1AD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYFILLHEADWEARSOCKETNAMES_OFFSET UNITYSDK_OFFSET(0x99F4CD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETEYEBROWFOLLOWCOLOR_OFFSET UNITYSDK_OFFSET(0x99F66D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETFIRSTCLASSIFYID_OFFSET UNITYSDK_OFFSET(0x99F4460)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETHEADWEARSOCKETCFG_OFFSET UNITYSDK_OFFSET(0x99F4A10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCCLOTHCFGID_OFFSET UNITYSDK_OFFSET(0x99F2950)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCCLOTHFIRSTGUID_OFFSET UNITYSDK_OFFSET(0x99F2490)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCFIRSTCLASSIFYID_OFFSET UNITYSDK_OFFSET(0x99F54A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCTHIDCLASSIFYCFG_OFFSET UNITYSDK_OFFSET(0x99F5690)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCTHIDCLASSIFYID_OFFSET UNITYSDK_OFFSET(0x99F4840)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETPLAYERAPPEARANCEDATA_OFFSET UNITYSDK_OFFSET(0x99F5ED0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETSKINCOLORFROMSTYLEID_OFFSET UNITYSDK_OFFSET(0x99F7230)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETTHIDCLASSIFYID_OFFSET UNITYSDK_OFFSET(0x99F4650)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYRESOLVEPARTSLOTS_OFFSET UNITYSDK_OFFSET(0x99F0FA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNHIDEDRESSUPPART_OFFSET UNITYSDK_OFFSET(0x99F2030)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNREGISTEREYEBROWFOLLOWCOLORCHANGED_OFFSET UNITYSDK_OFFSET(0x99F6430)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNREGISTERPLAYERAPPEARANCECHANGED_OFFSET UNITYSDK_OFFSET(0x99F6190)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTHLIST_OFFSET UNITYSDK_OFFSET(0x99F2BA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTHWITHGUID_OFFSET UNITYSDK_OFFSET(0x99F2710)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTH_OFFSET UNITYSDK_OFFSET(0x99F2250)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP__CCTOR_OFFSET UNITYSDK_OFFSET(0x99FC7A0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Dressup_TypeDefinitionIndex = 22189;
+
+	class GameplayUtilities_Dressup : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_NpcWearableDedupSet()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A00, 2);
+		}
+		static ::Il2CppArray<::Proto::AppearanceAttribType>** StaticGet_s_batchEquipStyleTypes()
+		{
+			return (::Il2CppArray<::Proto::AppearanceAttribType>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A08, 2);
+		}
+		static ::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>** StaticGet__npcClothInfoBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A10, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet__npcChangeClothesDefaultClothBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A18, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_NpcWearableParseBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A20, 2);
+		}
+		static ::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>** StaticGet__allClothInfoBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A28, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_NpcTakeOffSlotBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A30, 2);
+		}
+		static ::Il2CppArray<::System::String*>** StaticGet_EmptyHeadwearSocketNames()
+		{
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A38, 2);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::Il2CppArray<::System::String*>*>** StaticGet_HeadwearSocketNameCache()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt64, ::Il2CppArray<::System::String*>*>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A40, 2);
+		}
+		static ::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>** StaticGet__playerClothInfoBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::A1FB7E544E1AD9E1>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A48, 2);
+		}
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_NpcTakeOnReplaceSlotBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A50, 2);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet__playerWearablesBuffer()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A58, 2);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet__npcToPlayerClothId()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A60, 2);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet__playerToNpcClothId()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x8A68, 2);
+		}
+		static ::System::Boolean* StaticGet__headwearSocketCacheHooked()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x6900, 1);
+		}
+		static ::System::Boolean* StaticGet__clothIdMapInited()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Dressup_TypeDefinitionIndex)->GetStaticField(0x6901, 1);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean CheckClothTargetType(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType F1C05D11F916753E, ::System::String* BC45CF34E1481A3D)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CHECKCLOTHTARGETTYPE_OFFSET))(EE32B1CCBFAD5A5B, F1C05D11F916753E, BC45CF34E1481A3D);
+		}
+
+		static ::System::Boolean TryResolvePartSlots(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType F1C05D11F916753E, ::System::String* AA1A5792ED568CC1, ::System::Collections::Generic::List_1<::System::UInt32>*& A1DCFC54E0C277D1, ::System::String* BC45CF34E1481A3D)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType, ::System::String*, ::System::Collections::Generic::List_1<::System::UInt32>*&, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYRESOLVEPARTSLOTS_OFFSET))(EE32B1CCBFAD5A5B, F1C05D11F916753E, AA1A5792ED568CC1, A1DCFC54E0C277D1, BC45CF34E1481A3D);
+		}
+
+		static ::System::Void GetWornClothIdsByPart(::System::Collections::Generic::List_1<::System::UInt32>* EA4F97DD668BF1E6, ::System::UInt64 AF22ABFA810E1526, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType F1C05D11F916753E, ::System::String* AA1A5792ED568CC1)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::UInt32>*, ::System::UInt64, ::miHoYo::HYG::Entities::GameplayUtilities_Dressup_ClothTargetType, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETWORNCLOTHIDSBYPART_OFFSET))(EA4F97DD668BF1E6, AF22ABFA810E1526, F1C05D11F916753E, AA1A5792ED568CC1);
+		}
+
+		static ::System::Void PutOnCloth(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 B9691324E8B96282, ::System::Boolean BE442604CC05D131, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONCLOTH_OFFSET))(EE32B1CCBFAD5A5B, B9691324E8B96282, BE442604CC05D131, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void PutOnClothAndStyle(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 FA16A60531B2FF62, ::System::Boolean BE442604CC05D131, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONCLOTHANDSTYLE_OFFSET))(EE32B1CCBFAD5A5B, FA16A60531B2FF62, BE442604CC05D131, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void TakeOffCloth(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 B9691324E8B96282, ::System::Boolean BE442604CC05D131, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TAKEOFFCLOTH_OFFSET))(EE32B1CCBFAD5A5B, B9691324E8B96282, BE442604CC05D131, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void TakeOffClothByPart(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Int32 BA663D6955C537D8, ::System::Boolean BE442604CC05D131)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TAKEOFFCLOTHBYPART_OFFSET))(EE32B1CCBFAD5A5B, BA663D6955C537D8, BE442604CC05D131);
+		}
+
+		static ::System::Void HideDressUpPart(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::DressUpHidePartSource FF234AD3F764F6AB, ::System::Collections::Generic::List_1<::System::UInt32>* AC7341962B47C7D7, ::System::Collections::Generic::List_1<::System::UInt32>* BC2CFDD4AA3F5276, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::DressUpHidePartSource, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HIDEDRESSUPPART_OFFSET))(EE32B1CCBFAD5A5B, FF234AD3F764F6AB, AC7341962B47C7D7, BC2CFDD4AA3F5276, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void UnhideDressUpPart(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::DressUpHidePartSource FF234AD3F764F6AB, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::DressUpHidePartSource, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNHIDEDRESSUPPART_OFFSET))(EE32B1CCBFAD5A5B, FF234AD3F764F6AB, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void UpdateNPCCloth(::System::UInt64 A44B896FEB8EAF37, ::System::UInt32 B9691324E8B96282, ::System::Boolean FBCDAFF54A677C8F, ::System::Boolean E260A2ACBE1577EA, ::System::Boolean FF1105DEFA944344, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTH_OFFSET))(A44B896FEB8EAF37, B9691324E8B96282, FBCDAFF54A677C8F, E260A2ACBE1577EA, FF1105DEFA944344, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void UpdateNPCClothWithGuid(::System::UInt64 A44B896FEB8EAF37, ::System::UInt64 FD5B91EFB488FB08, ::System::Boolean FBCDAFF54A677C8F, ::System::Boolean E260A2ACBE1577EA, ::System::Boolean FF1105DEFA944344, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt64, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTHWITHGUID_OFFSET))(A44B896FEB8EAF37, FD5B91EFB488FB08, FBCDAFF54A677C8F, E260A2ACBE1577EA, FF1105DEFA944344, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void UpdateNPCClothList(::System::UInt64 A44B896FEB8EAF37, ::System::Collections::Generic::List_1<::System::UInt32>* E35136D3F9C59332, ::System::Boolean E260A2ACBE1577EA, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UPDATENPCCLOTHLIST_OFFSET))(A44B896FEB8EAF37, E35136D3F9C59332, E260A2ACBE1577EA, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void NpcPutOnCloth(::System::UInt64 BCFA5FF307C9B842, ::System::UInt32 B9691324E8B96282, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCPUTONCLOTH_OFFSET))(BCFA5FF307C9B842, B9691324E8B96282, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void NpcTakeOffCloth(::System::UInt64 BCFA5FF307C9B842, ::System::UInt32 B9691324E8B96282, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCTAKEOFFCLOTH_OFFSET))(BCFA5FF307C9B842, B9691324E8B96282, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void ParseWearableList(::XLua::LuaTable* AF43C7B6E6D921D8, ::System::Collections::Generic::List_1<::System::UInt32>* EA4F97DD668BF1E6, ::System::Boolean E608B18B3E0E61F6)
+		{
+			return ((::System::Void(*)(::XLua::LuaTable*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PARSEWEARABLELIST_OFFSET))(AF43C7B6E6D921D8, EA4F97DD668BF1E6, E608B18B3E0E61F6);
+		}
+
+		static ::System::Void NpcPutOnClothList(::System::UInt64 BCFA5FF307C9B842, ::XLua::LuaTable* AF43C7B6E6D921D8, ::System::Boolean F5EF3B0674D117C8)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::XLua::LuaTable*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCPUTONCLOTHLIST_OFFSET))(BCFA5FF307C9B842, AF43C7B6E6D921D8, F5EF3B0674D117C8);
+		}
+
+		static ::System::Void SetNpcPutOnClothes(::System::UInt32 B788E12567C9D8B4, ::System::Collections::Generic::List_1<::System::UInt32>* E35136D3F9C59332)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETNPCPUTONCLOTHES_OFFSET))(B788E12567C9D8B4, E35136D3F9C59332);
+		}
+
+		static ::System::Boolean GetNpcCanChangeOutfit(::System::UInt32 B788E12567C9D8B4)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCCANCHANGEOUTFIT_OFFSET))(B788E12567C9D8B4);
+		}
+
+		static ::System::Boolean TryGetNPCClothCfgID(::System::UInt32 B788E12567C9D8B4, ::System::UInt64 B436F21C5DC81DF8, ::System::UInt32& FA16A60531B2FF62)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt64, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCCLOTHCFGID_OFFSET))(B788E12567C9D8B4, B436F21C5DC81DF8, FA16A60531B2FF62);
+		}
+
+		static ::System::Boolean TryGetNPCClothFirstGuid(::System::UInt32 B788E12567C9D8B4, ::System::UInt32 EEC8256BE37F4055, ::System::UInt64& B436F21C5DC81DF8)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32, ::System::UInt64&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCCLOTHFIRSTGUID_OFFSET))(B788E12567C9D8B4, EEC8256BE37F4055, B436F21C5DC81DF8);
+		}
+
+		static ::System::Void GetNPCDefaultCloth(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::System::UInt32 B788E12567C9D8B4)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCDEFAULTCLOTH_OFFSET))(E35136D3F9C59332, B788E12567C9D8B4);
+		}
+
+		static ::System::Boolean TryGetFirstClassifyId(::System::UInt32 B9691324E8B96282, ::System::UInt32& A4F5F6FEEDBF0648)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETFIRSTCLASSIFYID_OFFSET))(B9691324E8B96282, A4F5F6FEEDBF0648);
+		}
+
+		static ::System::Boolean TryGetThidClassifyId(::System::UInt32 B9691324E8B96282, ::System::UInt32& BBF6ECB4B32CDF04)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETTHIDCLASSIFYID_OFFSET))(B9691324E8B96282, BBF6ECB4B32CDF04);
+		}
+
+		static ::System::Boolean TryGetHeadwearSocketCfg(::System::UInt32 E15F9E2514DB233D, ::System::UInt32 E40E1E531D425ADD, ::miHoYo::HYG::ExcelData::BHeadWearCfg& A9FF222B598023D1)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32, ::miHoYo::HYG::ExcelData::BHeadWearCfg&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETHEADWEARSOCKETCFG_OFFSET))(E15F9E2514DB233D, E40E1E531D425ADD, A9FF222B598023D1);
+		}
+
+		static ::System::Boolean TryFillHeadwearSocketNames(::System::UInt32 E15F9E2514DB233D, ::System::UInt32 E40E1E531D425ADD, ::System::Collections::Generic::List_1<::System::String*>* F3F90E374CFA20B5)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYFILLHEADWEARSOCKETNAMES_OFFSET))(E15F9E2514DB233D, E40E1E531D425ADD, F3F90E374CFA20B5);
+		}
+
+		static ::Il2CppArray<::System::String*>* GetHeadwearSocketNames(::System::UInt32 E15F9E2514DB233D, ::System::UInt32 E40E1E531D425ADD)
+		{
+			return ((::Il2CppArray<::System::String*>*(*)(::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETHEADWEARSOCKETNAMES_OFFSET))(E15F9E2514DB233D, E40E1E531D425ADD);
+		}
+
+		static ::System::Void ClearHeadwearSocketNameCache()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CLEARHEADWEARSOCKETNAMECACHE_OFFSET))();
+		}
+
+		static ::System::Boolean HasValidHeadwearSocketName(::System::String* F3F90E374CFA20B5)
+		{
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HASVALIDHEADWEARSOCKETNAME_OFFSET))(F3F90E374CFA20B5);
+		}
+
+		static ::System::Boolean TryGetNPCFirstClassifyId(::System::UInt32 B9691324E8B96282, ::System::UInt32& A4F5F6FEEDBF0648)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCFIRSTCLASSIFYID_OFFSET))(B9691324E8B96282, A4F5F6FEEDBF0648);
+		}
+
+		static ::System::Boolean TryGetNPCThidClassifyId(::System::UInt32 B9691324E8B96282, ::System::UInt32& BBF6ECB4B32CDF04)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCTHIDCLASSIFYID_OFFSET))(B9691324E8B96282, BBF6ECB4B32CDF04);
+		}
+
+		static ::System::Boolean TryGetNPCThidClassifyCfg(::System::UInt32 B9691324E8B96282, ::System::UInt32 E19B4D6AD433D1C6, ::miHoYo::HYG::ExcelData::BNpcThidClassifyCfg& A9FF222B598023D1)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32, ::miHoYo::HYG::ExcelData::BNpcThidClassifyCfg&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETNPCTHIDCLASSIFYCFG_OFFSET))(B9691324E8B96282, E19B4D6AD433D1C6, A9FF222B598023D1);
+		}
+
+		static ::Proto::AppearanceAttribType GetAppearanceAttribType(::System::UInt32 F74E7E4DCED21404)
+		{
+			return ((::Proto::AppearanceAttribType(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETAPPEARANCEATTRIBTYPE_OFFSET))(F74E7E4DCED21404);
+		}
+
+		static ::Proto::AppearanceAttribType GetColorAppearanceAttribType(::System::UInt32 F74E7E4DCED21404)
+		{
+			return ((::Proto::AppearanceAttribType(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORAPPEARANCEATTRIBTYPE_OFFSET))(F74E7E4DCED21404);
+		}
+
+		static ::Proto::AppearanceAttribType GetColorAppearanceAttribType_1(::Proto::AppearanceAttribType F001312809ED3B48)
+		{
+			return ((::Proto::AppearanceAttribType(*)(::Proto::AppearanceAttribType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORAPPEARANCEATTRIBTYPE_1_OFFSET))(F001312809ED3B48);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateLocalPlayerWithSyncData(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::Proto::PlayerSyncData* B4C713BDFBABD562)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::miHoYo::HYG::GameSceneAccessor, ::Proto::PlayerSyncData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_CREATELOCALPLAYERWITHSYNCDATA_OFFSET))(E15E6FFE3340D730, B4C713BDFBABD562);
+		}
+
+		static ::System::Boolean TryGetPlayerAppearanceData(::System::UInt32 EB66921A5324E31D, ::B975143E68182A93*& AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::B975143E68182A93*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETPLAYERAPPEARANCEDATA_OFFSET))(EB66921A5324E31D, AB86B43DFE29D347);
+		}
+
+		static ::System::Void RegisterPlayerAppearanceChanged(::System::Action_2<::System::UInt32, ::B975143E68182A93*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_2<::System::UInt32, ::B975143E68182A93*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_REGISTERPLAYERAPPEARANCECHANGED_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void UnregisterPlayerAppearanceChanged(::System::Action_2<::System::UInt32, ::B975143E68182A93*>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_2<::System::UInt32, ::B975143E68182A93*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNREGISTERPLAYERAPPEARANCECHANGED_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void RegisterEyebrowFollowColorChanged(::System::Action_2<::System::UInt32, ::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_2<::System::UInt32, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_REGISTEREYEBROWFOLLOWCOLORCHANGED_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void UnregisterEyebrowFollowColorChanged(::System::Action_2<::System::UInt32, ::System::Boolean>* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::System::Action_2<::System::UInt32, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_UNREGISTEREYEBROWFOLLOWCOLORCHANGED_OFFSET))(B3D271288425E9AB);
+		}
+
+		static ::System::Void SetEyebrowFollowColorServer(::System::Boolean B4D2A179EF85B51C)
+		{
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETEYEBROWFOLLOWCOLORSERVER_OFFSET))(B4D2A179EF85B51C);
+		}
+
+		static ::System::Boolean TryGetEyeBrowFollowColor(::System::UInt32 B5582577F4CE280A, ::System::UInt32& E5A16D6DA712915A)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETEYEBROWFOLLOWCOLOR_OFFSET))(B5582577F4CE280A, E5A16D6DA712915A);
+		}
+
+		static ::System::Void GetEquipedStyleNonAllocFromModule(::System::Collections::Generic::List_1<::System::UInt32>* B7A5DDA2E471A7DE)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDSTYLENONALLOCFROMMODULE_OFFSET))(B7A5DDA2E471A7DE);
+		}
+
+		static ::System::Void GetUnlockedStyleNonAllocFromModule(::System::Collections::Generic::List_1<::System::UInt32>* B7A5DDA2E471A7DE)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETUNLOCKEDSTYLENONALLOCFROMMODULE_OFFSET))(B7A5DDA2E471A7DE);
+		}
+
+		static ::System::Void GetEquipedColorFromModule(::System::UInt32 F1F319980FADE31B, ::System::UInt32 B085E4DED88BEAD1, ::System::UInt32& EAED615C2F9B180C)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDCOLORFROMMODULE_OFFSET))(F1F319980FADE31B, B085E4DED88BEAD1, EAED615C2F9B180C);
+		}
+
+		static ::System::UInt32 GetPlayerEquipedAppearanceID(::Proto::AppearanceAttribType E62D7455E8B18A3D)
+		{
+			return ((::System::UInt32(*)(::Proto::AppearanceAttribType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETPLAYEREQUIPEDAPPEARANCEID_OFFSET))(E62D7455E8B18A3D);
+		}
+
+		static ::System::Void GetUnlockedColorFromModule(::System::UInt32 F1F319980FADE31B, ::System::UInt32 B085E4DED88BEAD1, ::System::UInt32& EAED615C2F9B180C)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETUNLOCKEDCOLORFROMMODULE_OFFSET))(F1F319980FADE31B, B085E4DED88BEAD1, EAED615C2F9B180C);
+		}
+
+		static ::System::Boolean IsEyebrowFollowColor()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISEYEBROWFOLLOWCOLOR_OFFSET))();
+		}
+
+		static ::System::Boolean TryGetSkinColorFromStyleID(::System::UInt32 F74E7E4DCED21404, ::System::UInt32& AE4FB0FC3778981E)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_TRYGETSKINCOLORFROMSTYLEID_OFFSET))(F74E7E4DCED21404, AE4FB0FC3778981E);
+		}
+
+		static ::miHoYo::HYG::GameplayTags::GameplayTag GetColorBlockGameplayTag(::System::UInt32 AE4FB0FC3778981E)
+		{
+			return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETCOLORBLOCKGAMEPLAYTAG_OFFSET))(AE4FB0FC3778981E);
+		}
+
+		static ::System::Void GetEquipedStyleNonAllocFromEntity(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Collections::Generic::List_1<::System::UInt32>* B7A5DDA2E471A7DE)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDSTYLENONALLOCFROMENTITY_OFFSET))(EE32B1CCBFAD5A5B, B7A5DDA2E471A7DE);
+		}
+
+		static ::System::Void GetEquipedColorFronEntity(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 F74E7E4DCED21404, ::System::UInt32 B085E4DED88BEAD1, ::System::UInt32& AE4FB0FC3778981E)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::UInt32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETEQUIPEDCOLORFRONENTITY_OFFSET))(EE32B1CCBFAD5A5B, F74E7E4DCED21404, B085E4DED88BEAD1, AE4FB0FC3778981E);
+		}
+
+		static ::System::Boolean GetIsEyebrowFollowColor(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETISEYEBROWFOLLOWCOLOR_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void EquipStyle(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 F74E7E4DCED21404, ::System::Boolean AA312D102E69B8E6)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPSTYLE_OFFSET))(EE32B1CCBFAD5A5B, F74E7E4DCED21404, AA312D102E69B8E6);
+		}
+
+		static ::System::Void EquipColor(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 F74E7E4DCED21404, ::System::UInt32 AE4FB0FC3778981E, ::System::UInt32 B085E4DED88BEAD1, ::System::Boolean AA312D102E69B8E6)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPCOLOR_OFFSET))(EE32B1CCBFAD5A5B, F74E7E4DCED21404, AE4FB0FC3778981E, B085E4DED88BEAD1, AA312D102E69B8E6);
+		}
+
+		static ::System::Boolean HasHairHighlightArea(::System::UInt32 F74E7E4DCED21404)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_HASHAIRHIGHLIGHTAREA_OFFSET))(F74E7E4DCED21404);
+		}
+
+		static ::System::Void EquipColorByRegion(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::UInt32 F74E7E4DCED21404, ::System::UInt32 AE4FB0FC3778981E, ::System::UInt32 EB7284481085B5BD, ::System::Boolean AA312D102E69B8E6)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_EQUIPCOLORBYREGION_OFFSET))(EE32B1CCBFAD5A5B, F74E7E4DCED21404, AE4FB0FC3778981E, EB7284481085B5BD, AA312D102E69B8E6);
+		}
+
+		static ::System::Void SyncAppearanceToServer(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SYNCAPPEARANCETOSERVER_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void AppendAppearanceBatchEntries(::HYGProtoTool::ProtoDict_2<::System::Int32, ::Proto::EquipedAppearanceInfo*>* B7D1897D495E26E3, ::Proto::AppearanceBatchEquipReq* E81EDDA2E9A67668)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::ProtoDict_2<::System::Int32, ::Proto::EquipedAppearanceInfo*>*, ::Proto::AppearanceBatchEquipReq*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_APPENDAPPEARANCEBATCHENTRIES_OFFSET))(B7D1897D495E26E3, E81EDDA2E9A67668);
+		}
+
+		static ::System::Boolean BuildFullDressUpBatchReq(::miHoYo::HYG::Entities::Entity FF234AD3F764F6AB, ::Proto::AppearanceBatchEquipReq* E81EDDA2E9A67668)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::Proto::AppearanceBatchEquipReq*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_BUILDFULLDRESSUPBATCHREQ_OFFSET))(FF234AD3F764F6AB, E81EDDA2E9A67668);
+		}
+
+		static ::System::Boolean SyncAllDressUpToServer(::miHoYo::HYG::Entities::Entity FF234AD3F764F6AB)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SYNCALLDRESSUPTOSERVER_OFFSET))(FF234AD3F764F6AB);
+		}
+
+		static ::System::Void SetEyebrowFollowColorLocal(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean B4D2A179EF85B51C)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETEYEBROWFOLLOWCOLORLOCAL_OFFSET))(EE32B1CCBFAD5A5B, B4D2A179EF85B51C);
+		}
+
+		static ::System::Void PutOnWithServerData(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::ClothServerDataSource FF234AD3F764F6AB, ::Proto::PlayerSyncData* B4C713BDFBABD562)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::ClothServerDataSource, ::Proto::PlayerSyncData*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PUTONWITHSERVERDATA_OFFSET))(EE32B1CCBFAD5A5B, FF234AD3F764F6AB, B4C713BDFBABD562);
+		}
+
+		static ::System::Void SetOverrideMaterial(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::String* FE06BCD529586865)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_SETOVERRIDEMATERIAL_OFFSET))(EE32B1CCBFAD5A5B, FE06BCD529586865);
+		}
+
+		static ::System::Void EnsureClothIdMapInit()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ENSURECLOTHIDMAPINIT_OFFSET))();
+		}
+
+		static ::System::UInt32 NpcClothIdToPlayerClothId(::System::UInt32 BFB5F8F4D7EE66C4)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCLOTHIDTOPLAYERCLOTHID_OFFSET))(BFB5F8F4D7EE66C4);
+		}
+
+		static ::System::UInt32 PlayerClothIdToNpcClothId(::System::UInt32 EC9AC0699C4D513E)
+		{
+			return ((::System::UInt32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_PLAYERCLOTHIDTONPCCLOTHID_OFFSET))(EC9AC0699C4D513E);
+		}
+
+		static ::System::Boolean IsNpcClothUnlockPlayerClothCountReached()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISNPCCLOTHUNLOCKPLAYERCLOTHCOUNTREACHED_OFFSET))();
+		}
+
+		static ::System::Void GetNpcAndPlayerSameStyleClothes(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::System::UInt64 BCFA5FF307C9B842)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETNPCANDPLAYERSAMESTYLECLOTHES_OFFSET))(E35136D3F9C59332, BCFA5FF307C9B842);
+		}
+
+		static ::System::Boolean IsEntityWearingSameStyleCloth(::System::UInt64 A44B896FEB8EAF37, ::System::UInt32 F4B0A30B79BC172B)
+		{
+			return ((::System::Boolean(*)(::System::UInt64, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_ISENTITYWEARINGSAMESTYLECLOTH_OFFSET))(A44B896FEB8EAF37, F4B0A30B79BC172B);
+		}
+
+		static ::System::Void GetAllClothIdList(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::System::UInt64 A44B896FEB8EAF37)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_OFFSET))(E35136D3F9C59332, A44B896FEB8EAF37);
+		}
+
+		static ::System::Void GetAllClothIdListByDataType(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::System::UInt64 A44B896FEB8EAF37, ::miHoYo::HYG::Entities::DressUpRecordCollectionType B622DBBE53D4CFAB)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::System::UInt64, ::miHoYo::HYG::Entities::DressUpRecordCollectionType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLISTBYDATATYPE_OFFSET))(E35136D3F9C59332, A44B896FEB8EAF37, B622DBBE53D4CFAB);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* GetAllClothIdList_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_1_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>* GetAllClothIdListByDataType_1(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::DressUpRecordCollectionType B622DBBE53D4CFAB)
+		{
+			return ((::System::Collections::Generic::List_1<::System::UInt32>*(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::DressUpRecordCollectionType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLISTBYDATATYPE_1_OFFSET))(EE32B1CCBFAD5A5B, B622DBBE53D4CFAB);
+		}
+
+		static ::System::Void GetAllClothIdList_2(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::Entities::DressUpRecordCollectionType B622DBBE53D4CFAB)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::DressUpRecordCollectionType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_2_OFFSET))(E35136D3F9C59332, EE32B1CCBFAD5A5B, B622DBBE53D4CFAB);
+		}
+
+		static ::System::Void GetAllClothIdList_3(::System::Collections::Generic::IList_1<::System::UInt32>* E35136D3F9C59332, ::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::System::Collections::Generic::IList_1<::System::UInt32>*, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_GETALLCLOTHIDLIST_3_OFFSET))(E35136D3F9C59332, EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void NpcChangeClothes(::System::UInt32 B788E12567C9D8B4, ::System::Boolean AE3A95640870CF7D, ::System::Collections::Generic::List_1<::System::UInt32>* ABBF7682CA89709B, ::System::Collections::Generic::List_1<::System::UInt32>* E36041F68CE8456A)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Boolean, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHES_OFFSET))(B788E12567C9D8B4, AE3A95640870CF7D, ABBF7682CA89709B, E36041F68CE8456A);
+		}
+
+		static ::System::Void NpcChangeClothesTakeOffAllByServer(::System::UInt32 B788E12567C9D8B4)
+		{
+			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESTAKEOFFALLBYSERVER_OFFSET))(B788E12567C9D8B4);
+		}
+
+		static ::System::Boolean NpcChangeClothesTakeOffByList(::System::UInt32 B788E12567C9D8B4, ::System::Collections::Generic::List_1<::System::UInt32>* E36041F68CE8456A)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESTAKEOFFBYLIST_OFFSET))(B788E12567C9D8B4, E36041F68CE8456A);
+		}
+
+		static ::System::Boolean NpcChangeClothesPrecheckPutOn(::System::UInt32 B788E12567C9D8B4, ::System::Collections::Generic::List_1<::System::UInt32>* E60FA9ADFAAFB328)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESPRECHECKPUTON_OFFSET))(B788E12567C9D8B4, E60FA9ADFAAFB328);
+		}
+
+		static ::System::Void NpcChangeClothesPutOnByServer(::System::UInt32 B788E12567C9D8B4, ::System::Collections::Generic::List_1<::System::UInt32>* E60FA9ADFAAFB328)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_DRESSUP_NPCCHANGECLOTHESPUTONBYSERVER_OFFSET))(B788E12567C9D8B4, E60FA9ADFAAFB328);
+		}
+	};
+}

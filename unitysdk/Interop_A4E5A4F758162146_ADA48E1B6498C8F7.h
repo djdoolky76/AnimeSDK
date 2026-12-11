@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/DateTimeOffset.h"
+
+#define INTEROP_A4E5A4F758162146_ADA48E1B6498C8F7_AE4BB9EF3E5C2968_OFFSET UNITYSDK_OFFSET(0x143B61F0)
+#define INTEROP_A4E5A4F758162146_ADA48E1B6498C8F7_BDE112F1C6E90362_OFFSET UNITYSDK_OFFSET(0x143B61E0)
+
+inline static constexpr unsigned int Interop_A4E5A4F758162146_ADA48E1B6498C8F7_TypeDefinitionIndex = 43328;
+
+struct alignas(4) Interop_A4E5A4F758162146_ADA48E1B6498C8F7
+{
+	::System::UInt32 E8C754A9D092AE1A; // 0x10
+	::System::UInt32 A13DD01AF9759C3D; // 0x14
+
+	::System::Int64 BDE112F1C6E90362()
+	{
+		return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + INTEROP_A4E5A4F758162146_ADA48E1B6498C8F7_BDE112F1C6E90362_OFFSET))(this);
+	}
+
+	::System::DateTimeOffset AE4BB9EF3E5C2968()
+	{
+		return ((::System::DateTimeOffset(*)(::PVOID))((::PBYTE)hIl2Cpp + INTEROP_A4E5A4F758162146_ADA48E1B6498C8F7_AE4BB9EF3E5C2968_OFFSET))(this);
+	}
+};

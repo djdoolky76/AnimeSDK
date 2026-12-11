@@ -1,0 +1,375 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORCONTENT_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E1580)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORCONTENT_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E2530)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORFROM_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E2400)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORFROM_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1020)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORTO_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E09E0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORTO_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1830)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x66DFFE0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FORMATPATH_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E2290)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FORMATPATH_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1AF0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMPARAMSTR_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E03B0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMPARAMSTR_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E10E0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E26C0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1A30)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x66E0650)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x66E0720)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORCONTENT_OFFSET UNITYSDK_OFFSET(0x66DFD90)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORFROM_OFFSET UNITYSDK_OFFSET(0x66E2830)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORTO_OFFSET UNITYSDK_OFFSET(0x66DFFA0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_CONTENT_OFFSET UNITYSDK_OFFSET(0x66E25F0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_EXPIRETIMESECONDS_OFFSET UNITYSDK_OFFSET(0x66E1430)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FORMATPATH_OFFSET UNITYSDK_OFFSET(0x66E04E0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMFORMATSTR_OFFSET UNITYSDK_OFFSET(0x66E21D0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMPARAMSTR_OFFSET UNITYSDK_OFFSET(0x66E23C0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMTYPE_OFFSET UNITYSDK_OFFSET(0x66E17F0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x66E0310)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_LETTERNAME_OFFSET UNITYSDK_OFFSET(0x66E01D0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PICPARAM_OFFSET UNITYSDK_OFFSET(0x66E27F0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PICTYPE_OFFSET UNITYSDK_OFFSET(0x66E1D30)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PREFABID_OFFSET UNITYSDK_OFFSET(0x66E1350)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PROFILEPICTUREID_OFFSET UNITYSDK_OFFSET(0x66E0130)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_RANDOMPOOLID_OFFSET UNITYSDK_OFFSET(0x66E13F0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_REWARDSHOWTYPE_OFFSET UNITYSDK_OFFSET(0x66DFDD0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_SHOWTYPE_OFFSET UNITYSDK_OFFSET(0x66E14E0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_CONTENT_OFFSET UNITYSDK_OFFSET(0x66E19B0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_FROMFORMATSTR_OFFSET UNITYSDK_OFFSET(0x66E16B0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_LETTERNAME_OFFSET UNITYSDK_OFFSET(0x66E0290)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_TOFORMATSTR_OFFSET UNITYSDK_OFFSET(0x66E1C70)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TOFORMATSTR_OFFSET UNITYSDK_OFFSET(0x66E1BB0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TOTYPE_OFFSET UNITYSDK_OFFSET(0x66E1CF0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_UNLOCKTRACKERID_OFFSET UNITYSDK_OFFSET(0x66E1DD0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x66E26B0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1340)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x66E00B0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x66E14D0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x66E1270)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x66E0870)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x66E2060)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x66E11A0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_PICPARAM_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E0520)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_PICPARAM_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1FA0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_RANDOMPOOLID_EQUALS_OFFSET UNITYSDK_OFFSET(0x66E1E70)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_RANDOMPOOLID_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E1730)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_TOTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x66DFE70)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG_TOTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x66E18F0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x66E0DD0)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG___INIT_OFFSET UNITYSDK_OFFSET(0x66E0F60)
+#define MIHOYO_HYG_EXCELDATA_BLETTERCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x66E0B10)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BLetterCfg_TypeDefinitionIndex = 31109;
+
+	struct alignas(4) BLetterCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::String* get_colorcontent()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORCONTENT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_rewardshowtype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_REWARDSHOWTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean totype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_TOTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_colorto()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORTO_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::UInt32 get_profilepictureid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PROFILEPICTUREID_OFFSET))(this);
+		}
+
+		::System::String* get_lettername()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_LETTERNAME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean fromparamstr_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMPARAMSTR_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_formatpath()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FORMATPATH_OFFSET))(this);
+		}
+
+		::System::Boolean picparam_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_PICPARAM_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BLetterCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BLetterCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BLetterCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BLetterCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean colorto_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORTO_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BLetterCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BLetterCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		/*
+		::miHoYo::HYG::ExcelData::BLetterCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BLetterCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean colorfrom_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORFROM_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean fromparamstr_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMPARAMSTR_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BLetterCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BLetterCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BLetterCfg, ::miHoYo::HYG::ExcelData::BLetterCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BLetterCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BLetterCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BLetterCfg, ::miHoYo::HYG::ExcelData::BLetterCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_prefabid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PREFABID_OFFSET))(this);
+		}
+
+		::System::String* get_randompoolid()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_RANDOMPOOLID_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_lettername()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_LETTERNAME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_expiretimeseconds()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_EXPIRETIMESECONDS_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::UInt32 get_showtype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_SHOWTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean colorcontent_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORCONTENT_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::EEF2130EE90ED77F get_textid_fromformatstr()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_FROMFORMATSTR_OFFSET))(this);
+		}
+
+		::System::Boolean randompoolid_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_RANDOMPOOLID_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_fromtype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean colorto_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORTO_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean totype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_TOTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_content()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_CONTENT_OFFSET))(this);
+		}
+
+		::System::Boolean fromtype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean formatpath_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FORMATPATH_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_toformatstr()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TOFORMATSTR_OFFSET))(this);
+		}
+
+		::System::String* get_totype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TOTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_pictype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PICTYPE_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_toformatstr()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_TEXTID_TOFORMATSTR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_unlocktrackerid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_UNLOCKTRACKERID_OFFSET))(this);
+		}
+
+		::System::Boolean randompoolid_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_RANDOMPOOLID_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean picparam_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_PICPARAM_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BLetterCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BLetterCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BLetterCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BLetterCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_fromformatstr()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMFORMATSTR_OFFSET))(this);
+		}
+
+		::System::Boolean formatpath_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FORMATPATH_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_fromparamstr()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_FROMPARAMSTR_OFFSET))(this);
+		}
+
+		::System::Boolean colorfrom_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORFROM_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean colorcontent_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_COLORCONTENT_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_content()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_CONTENT_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean fromtype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_FROMTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_picparam()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_PICPARAM_OFFSET))(this);
+		}
+
+		::System::String* get_colorfrom()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BLETTERCFG_GET_COLORFROM_OFFSET))(this);
+		}
+	};
+}

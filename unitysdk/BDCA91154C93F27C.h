@@ -1,0 +1,72 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A92A67E9CCD30141.h"
+#include "unitysdk/FC83441BA4D5531D.h"
+
+class FCE6109C46320903;
+namespace System { class String; }
+namespace System::Collections { class IEnumerator; }
+namespace UnityEngine { class GameObject; }
+namespace miHoYo::HYG::Entities { class AreaSelectTool; }
+
+#define BDCA91154C93F27C_A4EA6317B7B462E6_OFFSET UNITYSDK_OFFSET(0xB9B11E0)
+#define BDCA91154C93F27C_AA28A453A74D37E3_OFFSET UNITYSDK_OFFSET(0xB9B0F00)
+#define BDCA91154C93F27C_E523008C0A7E5035_OFFSET UNITYSDK_OFFSET(0xB9B1010)
+#define BDCA91154C93F27C_E5AA619F6C7DBE10_OFFSET UNITYSDK_OFFSET(0xB9B0FE0)
+#define BDCA91154C93F27C_E87636EA75CBE23D_OFFSET UNITYSDK_OFFSET(0xB9B1210)
+#define BDCA91154C93F27C_F4373CD85862F210_OFFSET UNITYSDK_OFFSET(0xB9B11C0)
+#define BDCA91154C93F27C_F61B0468B7FCAD6A_OFFSET UNITYSDK_OFFSET(0xB9B10D0)
+#define BDCA91154C93F27C__CTOR_OFFSET UNITYSDK_OFFSET(0xB9B11D0)
+
+inline static constexpr unsigned int BDCA91154C93F27C_TypeDefinitionIndex = 1036;
+
+class BDCA91154C93F27C : public ::A92A67E9CCD30141
+{
+public:
+	// static const ::System::String* F4EFC55523EB4F63; // 0x0
+	// static const ::System::Single F9D8A1FD6B747DF9; // 0x0
+	::miHoYo::HYG::Entities::AreaSelectTool* BC413FF146CEE980; // 0x80
+	::System::Boolean E76765C69DDEA3A7; // 0x88
+	::System::Byte _padding0[0x3];
+	::System::UInt32 B0F28D0A99173F68; // 0x8C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BDCA91154C93F27C__CTOR_OFFSET))(this);
+	}
+
+	::System::Void AA28A453A74D37E3(::FC83441BA4D5531D EFF8DE3240CAF48C)
+	{
+		return ((::System::Void(*)(::PVOID, ::FC83441BA4D5531D))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_AA28A453A74D37E3_OFFSET))(this, EFF8DE3240CAF48C);
+	}
+
+	::System::String* E5AA619F6C7DBE10()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_E5AA619F6C7DBE10_OFFSET))(this);
+	}
+
+	::FCE6109C46320903* E523008C0A7E5035()
+	{
+		return ((::FCE6109C46320903*(*)(::PVOID))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_E523008C0A7E5035_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* F61B0468B7FCAD6A()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_F61B0468B7FCAD6A_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* F4373CD85862F210()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_F4373CD85862F210_OFFSET))(this);
+	}
+
+	::System::Void A4EA6317B7B462E6(::FC83441BA4D5531D BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::FC83441BA4D5531D))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_A4EA6317B7B462E6_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void E87636EA75CBE23D(::System::UInt64 A558629AC86B2EC8, ::System::Boolean B43ACA30C7AD4716, ::System::UInt32 E60C781D5FF2FD9B, ::UnityEngine::GameObject* E6305A864FEE47A4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Boolean, ::System::UInt32, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + BDCA91154C93F27C_E87636EA75CBE23D_OFFSET))(this, A558629AC86B2EC8, B43ACA30C7AD4716, E60C781D5FF2FD9B, E6305A864FEE47A4);
+	}
+};

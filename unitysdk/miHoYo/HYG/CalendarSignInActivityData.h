@@ -1,0 +1,310 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/ProtoRef_1.h"
+#include "unitysdk/System/ValueTuple_2.h"
+#include "unitysdk/miHoYo/HYG/ActivityCenterData.h"
+#include "unitysdk/miHoYo/HYG/ExcelData/BActivityCfg.h"
+
+namespace Google::Protobuf::Collections { template <typename T> class RepeatedField_1; }
+namespace Proto { class ActivityAdvanceInfo; }
+namespace Proto { class ActivityCalendarSignInData; }
+namespace Proto { class ActivityComponentData; }
+namespace Proto { class ActivityInfo; }
+namespace Proto { class CalendarSignInCumulativeSlotData; }
+namespace Proto { class CalendarSignInSlotData; }
+namespace Proto { class ItemParams; }
+namespace System { class Action; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ACCUMULATEREWARDS_OFFSET UNITYSDK_OFFSET(0xC5D6FC0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_APPLYCOMPONENTS_OFFSET UNITYSDK_OFFSET(0xC5D9EE0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_BEGINREQUEST_OFFSET UNITYSDK_OFFSET(0xC5D7D50)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_CANREQUEST_OFFSET UNITYSDK_OFFSET(0xC5D79A0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_CLEARLASTREWARDS_OFFSET UNITYSDK_OFFSET(0xC5D7FA0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_FINISHIFNOTSENT_OFFSET UNITYSDK_OFFSET(0xC5D7E00)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_FINISHREQUEST_OFFSET UNITYSDK_OFFSET(0xC5D6EB0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETCUMULATIVESLOT_OFFSET UNITYSDK_OFFSET(0xC5D9B10)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETLASTREWARDITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D95E0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETLASTREWARDITEMID_OFFSET UNITYSDK_OFFSET(0xC5D9D00)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETMAKEUPCOSTITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D7350)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETMAKEUPCOSTITEMID_OFFSET UNITYSDK_OFFSET(0xC5D9470)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETSLOTDATA_OFFSET UNITYSDK_OFFSET(0xC5D8CB0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_CALENDAR_OFFSET UNITYSDK_OFFSET(0xC5D74C0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_COMPONENTID_OFFSET UNITYSDK_OFFSET(0xC5D92A0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_CUMULATIVESLOTCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D9DF0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_LASTREWARDCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D9450)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESREMAIN_OFFSET UNITYSDK_OFFSET(0xC5D8B20)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESTOTAL_OFFSET UNITYSDK_OFFSET(0xC5D75B0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESUSED_OFFSET UNITYSDK_OFFSET(0xC5D92B0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCOSTCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D8270)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_SIGNEDDAYCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D7520)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_TODAYINDEX_OFFSET UNITYSDK_OFFSET(0xC5D8720)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_TOTALDAYS_OFFSET UNITYSDK_OFFSET(0xC5D7530)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_HASSIGNEDSLOT_OFFSET UNITYSDK_OFFSET(0xC5D8520)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_HASUNCLAIMEDREWARD_OFFSET UNITYSDK_OFFSET(0xC5D8300)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ISCUMULATIVEUNLOCKED_OFFSET UNITYSDK_OFFSET(0xC5D7B40)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ISREQUESTING_OFFSET UNITYSDK_OFFSET(0xC5D9200)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONINIT_OFFSET UNITYSDK_OFFSET(0xC5D6DE0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONOBSOLETE_OFFSET UNITYSDK_OFFSET(0xC5D9A50)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONSERVERADVANCEDATAUPDATE_OFFSET UNITYSDK_OFFSET(0xC5DA220)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONSERVERDATAUPDATE_OFFSET UNITYSDK_OFFSET(0xC5D9E10)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REBUILDINDEXES_OFFSET UNITYSDK_OFFSET(0xC5D8E70)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTCLAIMALLDAILY_OFFSET UNITYSDK_OFFSET(0xC5D96D0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTCLAIMCUMULATIVE_OFFSET UNITYSDK_OFFSET(0xC5D7620)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTMAKEUP_OFFSET UNITYSDK_OFFSET(0xC5D8790)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_RESETCALENDAR_OFFSET UNITYSDK_OFFSET(0xC5D80E0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_SET_COMPONENTID_OFFSET UNITYSDK_OFFSET(0xC5D9CC0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_SET_SIGNEDDAYCOUNT_OFFSET UNITYSDK_OFFSET(0xC5D82F0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xC5D9320)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_HASUNCLAIMEDREWARD_OFFSET UNITYSDK_OFFSET(0xC5D9CE0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONINIT_OFFSET UNITYSDK_OFFSET(0xC5D80C0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONOBSOLETE_OFFSET UNITYSDK_OFFSET(0xC5D9CD0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONSERVERADVANCEDATAUPDATE_OFFSET UNITYSDK_OFFSET(0xC5D9CF0)
+#define MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONSERVERDATAUPDATE_OFFSET UNITYSDK_OFFSET(0xC5D75A0)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int CalendarSignInActivityData_TypeDefinitionIndex = 13403;
+
+	class CalendarSignInActivityData : public ::miHoYo::HYG::ActivityCenterData
+	{
+	public:
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _lastRewardIndexes; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _slotIndexByDay; // 0x68
+		::System::Collections::Generic::List_1<::System::Int32>* _cumulativeOrder; // 0x70
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>>* _lastRewards; // 0x78
+		::HYGProtoTool::ProtoRef_1<::Proto::ActivityCalendarSignInData*> _calendar; // 0x80
+		::System::Byte _padding0[0x8];
+		::System::Boolean _isRequesting; // 0x90
+		::System::Boolean _isObsolete; // 0x91
+		::System::Byte _padding1[0x2];
+		::System::UInt32 _ComponentId_k__BackingField; // 0x94
+		::System::UInt32 _SignedDayCount_k__BackingField; // 0x98
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnInit(::System::UInt32 F91819856C862CCF, ::miHoYo::HYG::ExcelData::BActivityCfg AB4F348909CDB8C7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::ExcelData::BActivityCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONINIT_OFFSET))(this, F91819856C862CCF, AB4F348909CDB8C7);
+		}
+
+		::System::Void FinishRequest(::System::Int32 EFF6FE5826549D43, ::Google::Protobuf::Collections::RepeatedField_1<::Proto::ItemParams*>* B4D2452C517767AF, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::Protobuf::Collections::RepeatedField_1<::Proto::ItemParams*>*, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_FINISHREQUEST_OFFSET))(this, EFF6FE5826549D43, B4D2452C517767AF, B3D271288425E9AB);
+		}
+
+		::System::UInt32 GetMakeupCostItemCount(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETMAKEUPCOSTITEMCOUNT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::UInt32 get_SignedDayCount()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_SIGNEDDAYCOUNT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_TotalDays()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_TOTALDAYS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnServerDataUpdate(::Proto::ActivityInfo* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ActivityInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONSERVERDATAUPDATE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::UInt32 get_MakeupChancesTotal()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESTOTAL_OFFSET))(this);
+		}
+
+		::System::Void RequestClaimCumulative(::System::UInt32 F4F77F863A39DE09, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTCLAIMCUMULATIVE_OFFSET))(this, F4F77F863A39DE09, B3D271288425E9AB);
+		}
+
+		::System::Void ClearLastRewards()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_CLEARLASTREWARDS_OFFSET))(this);
+		}
+
+		::Proto::ActivityCalendarSignInData* get_Calendar()
+		{
+			return ((::Proto::ActivityCalendarSignInData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_CALENDAR_OFFSET))(this);
+		}
+
+		::System::Boolean IsCumulativeUnlocked(::System::UInt32 F4F77F863A39DE09)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ISCUMULATIVEUNLOCKED_OFFSET))(this, F4F77F863A39DE09);
+		}
+
+		::System::Void __iFixBaseProxy_OnInit(::System::UInt32 BB578268137759BE, ::miHoYo::HYG::ExcelData::BActivityCfg E69A57FE9294A46A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::miHoYo::HYG::ExcelData::BActivityCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONINIT_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void ResetCalendar()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_RESETCALENDAR_OFFSET))(this);
+		}
+
+		::System::Int32 get_MakeupCostCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCOSTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SignedDayCount(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_SET_SIGNEDDAYCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean HasUnclaimedReward()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_HASUNCLAIMEDREWARD_OFFSET))(this);
+		}
+
+		::System::Boolean CanRequest()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_CANREQUEST_OFFSET))(this);
+		}
+
+		::System::Void BeginRequest()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_BEGINREQUEST_OFFSET))(this);
+		}
+
+		::System::Void RequestMakeUp(::System::UInt32 A17A69A25B12D3C3, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTMAKEUP_OFFSET))(this, A17A69A25B12D3C3, B3D271288425E9AB);
+		}
+
+		::System::Void RebuildIndexes()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REBUILDINDEXES_OFFSET))(this);
+		}
+
+		::System::Boolean IsRequesting()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ISREQUESTING_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ComponentId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_COMPONENTID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_MakeupChancesRemain()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESREMAIN_OFFSET))(this);
+		}
+
+		::System::Int32 get_LastRewardCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_LASTREWARDCOUNT_OFFSET))(this);
+		}
+
+		::Proto::CalendarSignInSlotData* GetSlotData(::System::UInt32 A17A69A25B12D3C3)
+		{
+			return ((::Proto::CalendarSignInSlotData*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETSLOTDATA_OFFSET))(this, A17A69A25B12D3C3);
+		}
+
+		::System::UInt32 get_TodayIndex()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_TODAYINDEX_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMakeupCostItemId(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETMAKEUPCOSTITEMID_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::UInt32 GetLastRewardItemCount(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETLASTREWARDITEMCOUNT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void RequestClaimAllDaily(::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_REQUESTCLAIMALLDAILY_OFFSET))(this, B3D271288425E9AB);
+		}
+
+		::System::Void FinishIfNotSent(::System::UInt32 BE7163C1AC26419C, ::System::Action* B3D271288425E9AB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_FINISHIFNOTSENT_OFFSET))(this, BE7163C1AC26419C, B3D271288425E9AB);
+		}
+
+		::System::Boolean HasSignedSlot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_HASSIGNEDSLOT_OFFSET))(this);
+		}
+
+		::System::Void OnObsolete()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONOBSOLETE_OFFSET))(this);
+		}
+
+		::Proto::CalendarSignInCumulativeSlotData* GetCumulativeSlot(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::Proto::CalendarSignInCumulativeSlotData*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETCUMULATIVESLOT_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void set_ComponentId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_SET_COMPONENTID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void __iFixBaseProxy_OnObsolete()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONOBSOLETE_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_HasUnclaimedReward()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_HASUNCLAIMEDREWARD_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_OnServerAdvanceDataUpdate(::Proto::ActivityAdvanceInfo* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ActivityAdvanceInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA___IFIXBASEPROXY_ONSERVERADVANCEDATAUPDATE_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::UInt32 GetLastRewardItemId(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::UInt32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GETLASTREWARDITEMID_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::UInt32 get_MakeupChancesUsed()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_MAKEUPCHANCESUSED_OFFSET))(this);
+		}
+
+		::System::Int32 get_CumulativeSlotCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_GET_CUMULATIVESLOTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void OnServerDataUpdate(::Proto::ActivityInfo* B3024CD6CFE45067)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ActivityInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONSERVERDATAUPDATE_OFFSET))(this, B3024CD6CFE45067);
+		}
+
+		::System::Void OnServerAdvanceDataUpdate(::Proto::ActivityAdvanceInfo* B3024CD6CFE45067)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::ActivityAdvanceInfo*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ONSERVERADVANCEDATAUPDATE_OFFSET))(this, B3024CD6CFE45067);
+		}
+
+		::System::Void AccumulateRewards(::Google::Protobuf::Collections::RepeatedField_1<::Proto::ItemParams*>* B4D2452C517767AF)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Collections::RepeatedField_1<::Proto::ItemParams*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_ACCUMULATEREWARDS_OFFSET))(this, B4D2452C517767AF);
+		}
+
+		::System::Void ApplyComponents(::Google::Protobuf::Collections::RepeatedField_1<::Proto::ActivityComponentData*>* F1E6B81FCABF775F)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Collections::RepeatedField_1<::Proto::ActivityComponentData*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_CALENDARSIGNINACTIVITYDATA_APPLYCOMPONENTS_OFFSET))(this, F1E6B81FCABF775F);
+		}
+	};
+}

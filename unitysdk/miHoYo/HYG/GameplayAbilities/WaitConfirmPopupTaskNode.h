@@ -1,0 +1,160 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Scripting/TaskNode.h"
+#include "unitysdk/miHoYo/HYG/UI/ConfirmPopupStyle.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/System/Span_1.h"
+
+class AC21C7896C12C352;
+class AE8DEEE1F8493ABF;
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::GameplayTasks { class GameplayTask; }
+namespace miHoYo::HYG::Scripting { class OutExecPort; }
+namespace miHoYo::HYG::Scripting { template <typename T> class InDataPortWithField_1; }
+namespace miHoYo::HYG::Scripting { template <typename T> class OutDataPort_1; }
+
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_ACTIVATETASK_OFFSET UNITYSDK_OFFSET(0x9CA3340)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_CLONE_OFFSET UNITYSDK_OFFSET(0x9CA3EC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_COPYPORTS_OFFSET UNITYSDK_OFFSET(0x9CA3890)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0x9CA2C40)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0x9CA3730)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTS_OFFSET UNITYSDK_OFFSET(0x9CA27E0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GET_TASK_OFFSET UNITYSDK_OFFSET(0x9CA3EA0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9CA2A10)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x9CA3BB0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x9CA3650)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONNO_OFFSET UNITYSDK_OFFSET(0x9CA3550)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONYES_OFFSET UNITYSDK_OFFSET(0x9CA3AD0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x9CA32D0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_CLONE_OFFSET UNITYSDK_OFFSET(0x9CA3640)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET UNITYSDK_OFFSET(0x9CA3720)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0x9CA3630)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0x9CA3540)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET UNITYSDK_OFFSET(0x9CA27C0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0x9CA3AC0)
+#define MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x9CA3EB0)
+
+namespace miHoYo::HYG::GameplayAbilities
+{
+	inline static constexpr unsigned int WaitConfirmPopupTaskNode_TypeDefinitionIndex = 22725;
+
+	class WaitConfirmPopupTaskNode : public ::miHoYo::HYG::Scripting::TaskNode
+	{
+	public:
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* YesTextId; // 0x40
+		::miHoYo::HYG::Scripting::OutExecPort* OnNo; // 0x48
+		::miHoYo::HYG::Scripting::OutDataPort_1<::System::Boolean>* OnYes_1; // 0x50
+		::miHoYo::HYG::Scripting::OutDataPort_1<::System::Boolean>* OnClose_1; // 0x58
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* NoTextId; // 0x60
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* ContentText; // 0x68
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* ContentTextId; // 0x70
+		::miHoYo::HYG::Scripting::OutExecPort* OnClose; // 0x78
+		::miHoYo::HYG::Scripting::OutExecPort* OnYes; // 0x80
+		::miHoYo::HYG::Scripting::OutDataPort_1<::System::Boolean>* OnNo_1; // 0x88
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::miHoYo::HYG::UI::ConfirmPopupStyle>* Style; // 0x90
+		::AE8DEEE1F8493ABF* _task; // 0x98
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::String*>* TitleTextId; // 0xA0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPorts(::System::Span_1<::System::UInt32> BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTS_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Int32 GetPorts(::System::Span_1<::System::UInt32> BA51FE6B5520EDA9, ::System::Int32 BD97C0C885FFF891)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTS_OFFSET))(this, BA51FE6B5520EDA9, BD97C0C885FFF891);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Int32 GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void ActivateTask()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_ACTIVATETASK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_GetPorts_1(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void TaskEventHandler_OnNo(::System::Boolean A380D9F5F663ABA0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONNO_OFFSET))(this, A380D9F5F663ABA0);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Object* __iFixBaseProxy_Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void TaskEventHandler_OnClose(::System::Boolean F7989BCED31FDB7B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONCLOSE_OFFSET))(this, F7989BCED31FDB7B);
+		}
+
+		::System::Void __iFixBaseProxy_CopyPorts(::System::Object* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_COPYPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void GetPorts_1(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* AD9081CEA015AF42)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GETPORTS_1_OFFSET))(this, AD9081CEA015AF42);
+		}
+
+		::System::Void CopyPorts(::System::Object* ECE6D5F0B189DD1A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_COPYPORTS_OFFSET))(this, ECE6D5F0B189DD1A);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void TaskEventHandler_OnYes(::System::Boolean B447DBC932CD1105)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_TASKEVENTHANDLER_ONYES_OFFSET))(this, B447DBC932CD1105);
+		}
+
+		::System::Void Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_INITIALIZE_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::GameplayTasks::GameplayTask* get_Task()
+		{
+			return ((::miHoYo::HYG::GameplayTasks::GameplayTask*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_GET_TASK_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE___IFIXBASEPROXY_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYABILITIES_WAITCONFIRMPOPUPTASKNODE_CLONE_OFFSET))(this);
+		}
+	};
+}

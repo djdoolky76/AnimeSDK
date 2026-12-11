@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/AnimationEventSource.h"
+#include "unitysdk/UnityEngine/AnimatorClipInfo.h"
+#include "unitysdk/UnityEngine/AnimatorStateInfo.h"
+
+namespace System { class String; }
+namespace UnityEngine { class AnimationState; }
+namespace UnityEngine { class Object; }
+
+#define UNITYENGINE_ANIMATIONEVENT_GET_FUNCTIONNAME_OFFSET UNITYSDK_OFFSET(0x1501B880)
+#define UNITYENGINE_ANIMATIONEVENT_GET_TIME_OFFSET UNITYSDK_OFFSET(0x1501B870)
+#define UNITYENGINE_ANIMATIONEVENT_SET_FUNCTIONNAME_OFFSET UNITYSDK_OFFSET(0x1501B820)
+#define UNITYENGINE_ANIMATIONEVENT_SET_STRINGPARAMETER_OFFSET UNITYSDK_OFFSET(0x1501B890)
+#define UNITYENGINE_ANIMATIONEVENT_SET_TIME_OFFSET UNITYSDK_OFFSET(0x1501B860)
+#define UNITYENGINE_ANIMATIONEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1501B830)
+
+namespace UnityEngine
+{
+	inline static constexpr unsigned int AnimationEvent_TypeDefinitionIndex = 59877;
+
+	class AnimationEvent : public ::System::Object
+	{
+	public:
+		::System::Single m_Time; // 0x10
+		::System::Byte _padding0[0x4];
+		::System::String* m_FunctionName; // 0x18
+		::System::String* m_StringParameter; // 0x20
+		::UnityEngine::Object* m_ObjectReferenceParameter; // 0x28
+		::System::Single m_FloatParameter; // 0x30
+		::System::Int32 m_IntParameter; // 0x34
+		::System::Int32 m_MessageOptions; // 0x38
+		::UnityEngine::AnimationEventSource m_Source; // 0x3C
+		::UnityEngine::AnimationState* m_StateSender; // 0x40
+		::UnityEngine::AnimatorStateInfo m_AnimatorStateInfo; // 0x48
+		::UnityEngine::AnimatorClipInfo m_AnimatorClipInfo; // 0x6C
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_functionName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT_SET_FUNCTIONNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_time(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT_SET_TIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_time()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT_GET_TIME_OFFSET))(this);
+		}
+
+		::System::String* get_functionName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT_GET_FUNCTIONNAME_OFFSET))(this);
+		}
+
+		::System::Void set_stringParameter(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_ANIMATIONEVENT_SET_STRINGPARAMETER_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

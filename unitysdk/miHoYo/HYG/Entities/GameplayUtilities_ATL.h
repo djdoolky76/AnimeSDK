@@ -1,0 +1,112 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLBlockInfo.h"
+#include "unitysdk/miHoYo/HYG/ATL/ATLStateHint.h"
+#include "unitysdk/miHoYo/HYG/Entities/ATLStateInfo.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+
+namespace System { class String; }
+namespace System { class Type; }
+namespace System::Collections::Generic { template <typename T> class IList_1; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_GETBLOCKINFOWITHHINT_OFFSET UNITYSDK_OFFSET(0x9948FA0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_GETSTATEINFO_OFFSET UNITYSDK_OFFSET(0x9948E30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_HASDOAMODIFIERONANYLAYER_OFFSET UNITYSDK_OFFSET(0x9948D90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISANYATLTAGDYNAMICMASKINGSIT_OFFSET UNITYSDK_OFFSET(0x9949BE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISATLPAUSED_OFFSET UNITYSDK_OFFSET(0x994A4E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISATLTAGDYNAMICMASKINGSIT_OFFSET UNITYSDK_OFFSET(0x99499C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_JUMPTOBLOCK_OFFSET UNITYSDK_OFFSET(0x9949330)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_PLAY_OFFSET UNITYSDK_OFFSET(0x99491C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_SETATLPAUSED_OFFSET UNITYSDK_OFFSET(0x994A410)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_SETATLSYNCSTATE_OFFSET UNITYSDK_OFFSET(0x99494E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_STOP_OFFSET UNITYSDK_OFFSET(0x99490E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYGETCODEXCREATUREDISPLAYATLTAGBYCONFIGID_OFFSET UNITYSDK_OFFSET(0x994A180)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYGETCREATUREDISPLAYATLTAGBYCONFIGID_OFFSET UNITYSDK_OFFSET(0x9949F50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYMATCHATLWITHNAME_OFFSET UNITYSDK_OFFSET(0x99497D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYMATCHATLWITHTAG_OFFSET UNITYSDK_OFFSET(0x99495E0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_ATL_TypeDefinitionIndex = 22097;
+
+	class GameplayUtilities_ATL : public ::System::Object
+	{
+	public:
+		static ::System::Boolean HasDOAModifierOnAnyLayer(::System::UInt64 A44B896FEB8EAF37, ::System::Type* FBC42ED69986CB56)
+		{
+			return ((::System::Boolean(*)(::System::UInt64, ::System::Type*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_HASDOAMODIFIERONANYLAYER_OFFSET))(A44B896FEB8EAF37, FBC42ED69986CB56);
+		}
+
+		static ::miHoYo::HYG::Entities::ATLStateInfo GetStateInfo(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::ATL::ATLStateHint& FF63D2ABC94DF4BA)
+		{
+			return ((::miHoYo::HYG::Entities::ATLStateInfo(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::ATL::ATLStateHint&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_GETSTATEINFO_OFFSET))(EE32B1CCBFAD5A5B, FF63D2ABC94DF4BA);
+		}
+
+		static ::miHoYo::HYG::ATL::ATLBlockInfo GetBlockInfoWithHint(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::ATL::ATLStateHint& FF63D2ABC94DF4BA, ::System::UInt32 EE9491F598FE1188)
+		{
+			return ((::miHoYo::HYG::ATL::ATLBlockInfo(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::ATL::ATLStateHint&, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_GETBLOCKINFOWITHHINT_OFFSET))(EE32B1CCBFAD5A5B, FF63D2ABC94DF4BA, EE9491F598FE1188);
+		}
+
+		static ::System::Void Stop(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::ATL::ATLStateHint& FF63D2ABC94DF4BA)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::ATL::ATLStateHint&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_STOP_OFFSET))(EE32B1CCBFAD5A5B, FF63D2ABC94DF4BA);
+		}
+
+		static ::System::Void Play(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::GameplayTags::GameplayTag AE3EDE2EB4DC8564, ::System::Single F4844B65682B98AA, ::System::Int32 F4B7AD4BF3D4C0D1, ::System::Boolean FF94F611B7546A12, ::System::Single FD5A0E3A843EDEC5)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::GameplayTags::GameplayTag, ::System::Single, ::System::Int32, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_PLAY_OFFSET))(EE32B1CCBFAD5A5B, AE3EDE2EB4DC8564, F4844B65682B98AA, F4B7AD4BF3D4C0D1, FF94F611B7546A12, FD5A0E3A843EDEC5);
+		}
+
+		static ::System::Void JumpToBlock(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::ATL::ATLStateHint& FF63D2ABC94DF4BA, ::System::Int32 F38CEBF9E63719B8, ::System::Boolean EF4698F64DA650FF)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::ATL::ATLStateHint&, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_JUMPTOBLOCK_OFFSET))(EE32B1CCBFAD5A5B, FF63D2ABC94DF4BA, F38CEBF9E63719B8, EF4698F64DA650FF);
+		}
+
+		static ::System::Void SetATLSyncState(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean E441ECABAB38938C)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_SETATLSYNCSTATE_OFFSET))(EE32B1CCBFAD5A5B, E441ECABAB38938C);
+		}
+
+		static ::System::Boolean TryMatchATLWithTag(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::GameplayTags::GameplayTag AE3EDE2EB4DC8564, ::System::UInt64& A4976DFCF4542F84)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::GameplayTags::GameplayTag, ::System::UInt64&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYMATCHATLWITHTAG_OFFSET))(EE32B1CCBFAD5A5B, AE3EDE2EB4DC8564, A4976DFCF4542F84);
+		}
+
+		static ::System::Boolean TryMatchATLWithName(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::String* E72BDBB74FF9E4A2, ::System::UInt64& A4976DFCF4542F84)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::String*, ::System::UInt64&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYMATCHATLWITHNAME_OFFSET))(EE32B1CCBFAD5A5B, E72BDBB74FF9E4A2, A4976DFCF4542F84);
+		}
+
+		static ::System::Boolean IsATLTagDynamicMaskingSit(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::miHoYo::HYG::GameplayTags::GameplayTag AE3EDE2EB4DC8564)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISATLTAGDYNAMICMASKINGSIT_OFFSET))(EE32B1CCBFAD5A5B, AE3EDE2EB4DC8564);
+		}
+
+		static ::System::Boolean IsAnyATLTagDynamicMaskingSit(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Collections::Generic::IList_1<::miHoYo::HYG::GameplayTags::GameplayTag>* A94F28652327A5A2)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::System::Collections::Generic::IList_1<::miHoYo::HYG::GameplayTags::GameplayTag>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISANYATLTAGDYNAMICMASKINGSIT_OFFSET))(EE32B1CCBFAD5A5B, A94F28652327A5A2);
+		}
+
+		static ::System::Boolean TryGetCreatureDisplayATLTagByConfigId(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::GameplayTags::GameplayTag& AF861BD530DB4C30)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::miHoYo::HYG::GameplayTags::GameplayTag&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYGETCREATUREDISPLAYATLTAGBYCONFIGID_OFFSET))(A798D77589A1327C, AF861BD530DB4C30);
+		}
+
+		static ::System::Boolean TryGetCodexCreatureDisplayATLTagByConfigId(::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::GameplayTags::GameplayTag& AF861BD530DB4C30)
+		{
+			return ((::System::Boolean(*)(::System::UInt32, ::miHoYo::HYG::GameplayTags::GameplayTag&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_TRYGETCODEXCREATUREDISPLAYATLTAGBYCONFIGID_OFFSET))(A798D77589A1327C, AF861BD530DB4C30);
+		}
+
+		static ::System::Void SetATLPaused(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::System::Boolean A73F3E90F025A03B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_SETATLPAUSED_OFFSET))(EE32B1CCBFAD5A5B, A73F3E90F025A03B);
+		}
+
+		static ::System::Boolean IsATLPaused(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ATL_ISATLPAUSED_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+	};
+}

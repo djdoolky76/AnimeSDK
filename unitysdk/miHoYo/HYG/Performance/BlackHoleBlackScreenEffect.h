@@ -1,0 +1,250 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Performance/BlackHoleCircleToLineTarget.h"
+#include "unitysdk/miHoYo/HYG/Performance/BlackHoleMaskMode.h"
+#include "unitysdk/miHoYo/HYG/Performance/PersistentScreenEffect.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class String; }
+namespace UnityEngine { class AnimationCurve; }
+namespace UnityEngine { class Texture2D; }
+namespace miHoYo::HYG::Performance { class PerformanceBlackHoleMaskView; }
+
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYANIMATIONS_OFFSET UNITYSDK_OFFSET(0xAD93420)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYCIRCLETOLINEAT_OFFSET UNITYSDK_OFFSET(0xAD92090)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYMASKANDINITIALSTATE_OFFSET UNITYSDK_OFFSET(0xAD91B30)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_BEGINPARAMTWEENS_OFFSET UNITYSDK_OFFSET(0xAD91F30)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_CLEANUP_OFFSET UNITYSDK_OFFSET(0xAD91840)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_CLOSEUI_OFFSET UNITYSDK_OFFSET(0xAD91A60)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_DEFAULTEASECURVE_OFFSET UNITYSDK_OFFSET(0xAD92980)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_EVALUATECURVE_OFFSET UNITYSDK_OFFSET(0xAD92A50)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_HASTARGETACTOR_OFFSET UNITYSDK_OFFSET(0xAD92250)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_ISCIRCLEMODE_OFFSET UNITYSDK_OFFSET(0xAD91DD0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_ISTEXTUREMODE_OFFSET UNITYSDK_OFFSET(0xAD92240)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWCIRCLETOLINECURVE_OFFSET UNITYSDK_OFFSET(0xAD93670)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWCIRCLETOLINEPARAMS_OFFSET UNITYSDK_OFFSET(0xAD936A0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWMASKALPHACURVE_OFFSET UNITYSDK_OFFSET(0xAD92A30)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWRADIUSCURVE_OFFSET UNITYSDK_OFFSET(0xAD92A20)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWSCREENPOSCURVE_OFFSET UNITYSDK_OFFSET(0xAD93590)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xAD938D0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONEND_OFFSET UNITYSDK_OFFSET(0xAD93B20)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONFORCEEND_OFFSET UNITYSDK_OFFSET(0xAD924F0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONSTART_OFFSET UNITYSDK_OFFSET(0xAD936C0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_OPENUI_OFFSET UNITYSDK_OFFSET(0xAD935A0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_PRECOMPUTEANIMATIONS_OFFSET UNITYSDK_OFFSET(0xAD92FB0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_RESOLVETWEENTARGETSFROMVIEW_OFFSET UNITYSDK_OFFSET(0xAD91DE0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_SETUPCIRCLETOLINEANIM_OFFSET UNITYSDK_OFFSET(0xAD92590)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TICK_OFFSET UNITYSDK_OFFSET(0xAD93170)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYBINDVIEW_OFFSET UNITYSDK_OFFSET(0xAD92BA0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYRESOLVEACTORSCREEN01_OFFSET UNITYSDK_OFFSET(0xAD92270)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYWORLDTOSCREEN01_OFFSET UNITYSDK_OFFSET(0xAD92DB0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_UPDATEFOLLOWACTORSCREENTARGET_OFFSET UNITYSDK_OFFSET(0xAD932D0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xAD92640)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xAD936B0)
+#define MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT___IFIXBASEPROXY_TICK_OFFSET UNITYSDK_OFFSET(0xAD938C0)
+
+namespace miHoYo::HYG::Performance
+{
+	inline static constexpr unsigned int BlackHoleBlackScreenEffect_TypeDefinitionIndex = 5128;
+
+	class BlackHoleBlackScreenEffect : public ::miHoYo::HYG::Performance::PersistentScreenEffect
+	{
+	public:
+		// static const ::System::String* MaskTexPath; // 0x0
+		// static const ::System::Single RefAspectX; // 0x0
+		::UnityEngine::AnimationCurve* circleToLineCurve; // 0x20
+		::System::String* targetActor; // 0x28
+		::UnityEngine::AnimationCurve* radiusCurve; // 0x30
+		::miHoYo::HYG::Performance::PerformanceBlackHoleMaskView* _view; // 0x38
+		::UnityEngine::AnimationCurve* screenPosMoveCurve; // 0x40
+		::UnityEngine::Texture2D* _maskTex; // 0x48
+		::UnityEngine::AnimationCurve* maskAlphaCurve; // 0x50
+		::System::Single circleToLineDuration; // 0x58
+		::System::Single circleToLineDelay; // 0x5C
+		::System::Single radiusDuration; // 0x60
+		::System::Single screenPosMoveDuration; // 0x64
+		::UnityEngine::Vector2 _resolvedTargetScreen01; // 0x68
+		::UnityEngine::Vector3 positionOffset; // 0x70
+		::System::Boolean _uiOpened; // 0x7C
+		::System::Boolean _hasCircleToLineAnim; // 0x7D
+		::System::Boolean enableCircleToLine; // 0x7E
+		::System::Boolean _maskApplied; // 0x7F
+		::System::Boolean _followActorScreen; // 0x80
+		::System::Byte _padding0[0x3];
+		::System::UInt32 _texHandle; // 0x84
+		::miHoYo::HYG::Performance::BlackHoleMaskMode maskMode; // 0x88
+		::System::Single _resolvedTargetAlpha; // 0x8C
+		::System::Single _elapsed; // 0x90
+		::System::Single _startCircleToLine; // 0x94
+		::System::Single maskAlphaDuration; // 0x98
+		::System::Single maskScale; // 0x9C
+		::UnityEngine::Vector2 targetScreen01; // 0xA0
+		::System::Single _animEndTime; // 0xA8
+		::System::Single maskAlpha; // 0xAC
+		::miHoYo::HYG::Performance::BlackHoleCircleToLineTarget targetHole; // 0xB0
+		::System::Single _resolvedTargetScaleOrRadius; // 0xB4
+		::System::Single circleRadius; // 0xB8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void CleanUp()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_CLEANUP_OFFSET))(this);
+		}
+
+		::System::Void ApplyMaskAndInitialState()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYMASKANDINITIALSTATE_OFFSET))(this);
+		}
+
+		::System::Void ResolveTweenTargetsFromView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_RESOLVETWEENTARGETSFROMVIEW_OFFSET))(this);
+		}
+
+		::System::Void OnForceEnd()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONFORCEEND_OFFSET))(this);
+		}
+
+		::System::Void SetupCircleToLineAnim()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_SETUPCIRCLETOLINEANIM_OFFSET))(this);
+		}
+
+		::System::Boolean get_ShowRadiusCurve()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWRADIUSCURVE_OFFSET))(this);
+		}
+
+		::System::Boolean get_ShowMaskAlphaCurve()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWMASKALPHACURVE_OFFSET))(this);
+		}
+
+		::System::Void ApplyCircleToLineAt(::System::Single E5287A500EB71D9D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYCIRCLETOLINEAT_OFFSET))(this, E5287A500EB71D9D);
+		}
+
+		::System::Boolean TryBindView()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYBINDVIEW_OFFSET))(this);
+		}
+
+		::System::Boolean TryResolveActorScreen01(::UnityEngine::Vector2& BC4FF2B7C80E32EC)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYRESOLVEACTORSCREEN01_OFFSET))(this, BC4FF2B7C80E32EC);
+		}
+
+		::System::Void PrecomputeAnimations()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_PRECOMPUTEANIMATIONS_OFFSET))(this);
+		}
+
+		::System::Void Tick(::System::Single E137857F053F828C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TICK_OFFSET))(this, E137857F053F828C);
+		}
+
+		::System::Boolean get_ShowScreenPosCurve()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWSCREENPOSCURVE_OFFSET))(this);
+		}
+
+		::System::Void OpenUi()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_OPENUI_OFFSET))(this);
+		}
+
+		::System::Boolean get_ShowCircleToLineCurve()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWCIRCLETOLINECURVE_OFFSET))(this);
+		}
+
+		::System::Void BeginParamTweens()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_BEGINPARAMTWEENS_OFFSET))(this);
+		}
+
+		::System::Boolean get_ShowCircleToLineParams()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_SHOWCIRCLETOLINEPARAMS_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsCircleMode()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_ISCIRCLEMODE_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void OnStart()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONSTART_OFFSET))(this);
+		}
+
+		static ::UnityEngine::AnimationCurve* DefaultEaseCurve()
+		{
+			return ((::UnityEngine::AnimationCurve*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_DEFAULTEASECURVE_OFFSET))();
+		}
+
+		::System::Void __iFixBaseProxy_Tick(::System::Single BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT___IFIXBASEPROXY_TICK_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean get_IsTextureMode()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_ISTEXTUREMODE_OFFSET))(this);
+		}
+
+		static ::System::Boolean TryWorldToScreen01(::UnityEngine::Vector3 AEC8D42E59162A9C, ::UnityEngine::Vector2& BC4FF2B7C80E32EC)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_TRYWORLDTOSCREEN01_OFFSET))(AEC8D42E59162A9C, BC4FF2B7C80E32EC);
+		}
+
+		::System::Void UpdateFollowActorScreenTarget()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_UPDATEFOLLOWACTORSCREENTARGET_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasTargetActor()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_GET_HASTARGETACTOR_OFFSET))(this);
+		}
+
+		::System::Void CloseUi()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_CLOSEUI_OFFSET))(this);
+		}
+
+		static ::System::Single EvaluateCurve(::UnityEngine::AnimationCurve* FF7CBD80374EBF06, ::System::Single FDD39B2279BB09C0)
+		{
+			return ((::System::Single(*)(::UnityEngine::AnimationCurve*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_EVALUATECURVE_OFFSET))(FF7CBD80374EBF06, FDD39B2279BB09C0);
+		}
+
+		::System::Void ApplyAnimations(::System::Single E137857F053F828C, ::System::Single E5287A500EB71D9D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_APPLYANIMATIONS_OFFSET))(this, E137857F053F828C, E5287A500EB71D9D);
+		}
+
+		::System::Void OnEnd()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PERFORMANCE_BLACKHOLEBLACKSCREENEFFECT_ONEND_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A7FD4DDF615A1DB0.h"
+#include "unitysdk/FEDCB5AC369011C9.h"
+
+class E614251C7D90F7AD;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+namespace miHoYo::HYG::Entities { class ModelPlayVideoData; }
+
+#define E54700C689A02409_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0xC1C19C0)
+#define E54700C689A02409_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0xC1C18B0)
+#define E54700C689A02409_F055B226FA9965BD_OFFSET UNITYSDK_OFFSET(0xC1C19D0)
+#define E54700C689A02409_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xC1C1770)
+#define E54700C689A02409_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xC1C1B50)
+#define E54700C689A02409__CTOR_OFFSET UNITYSDK_OFFSET(0xC16E5A0)
+
+inline static constexpr unsigned int E54700C689A02409_TypeDefinitionIndex = 11874;
+
+class E54700C689A02409 : public ::A7FD4DDF615A1DB0
+{
+public:
+	::E614251C7D90F7AD* B59A47C3748F040B; // 0xA0
+	::miHoYo::HYG::Entities::ModelPlayVideoData* F458058F68B3C0AB; // 0xA8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E54700C689A02409__CTOR_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + E54700C689A02409_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E54700C689A02409_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E54700C689A02409_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void F055B226FA9965BD(::FEDCB5AC369011C9& BA7C6ED53DB25D8F)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEDCB5AC369011C9&))((::PBYTE)hIl2Cpp + E54700C689A02409_F055B226FA9965BD_OFFSET))(this, BA7C6ED53DB25D8F);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + E54700C689A02409_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+};

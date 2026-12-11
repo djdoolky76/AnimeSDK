@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AC21C7896C12C352;
+class EA1BA6EA1432F2D7;
+
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_CLONE_OFFSET UNITYSDK_OFFSET(0xD9A1910)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_CHILD_OFFSET UNITYSDK_OFFSET(0xD9A1930)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_GUID_OFFSET UNITYSDK_OFFSET(0xD9A1920)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_OWNER_OFFSET UNITYSDK_OFFSET(0xD9A1940)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_CHILD_OFFSET UNITYSDK_OFFSET(0xD9A1960)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_GUID_OFFSET UNITYSDK_OFFSET(0xD9A18F0)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_OWNER_OFFSET UNITYSDK_OFFSET(0xD9A1950)
+#define MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT__CTOR_OFFSET UNITYSDK_OFFSET(0xD9A1900)
+
+namespace miHoYo::HYG::FGraph
+{
+	inline static constexpr unsigned int AnyOutputPort_TypeDefinitionIndex = 61119;
+
+	class AnyOutputPort : public ::System::Object
+	{
+	public:
+		::System::UInt32 _Guid_k__BackingField; // 0x10
+		::System::Byte _padding0[0x4];
+		::EA1BA6EA1432F2D7* _Owner_k__BackingField; // 0x18
+		::AC21C7896C12C352* _Child_k__BackingField; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_Guid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_GUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_CLONE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_Guid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_GUID_OFFSET))(this);
+		}
+
+		::AC21C7896C12C352* get_Child()
+		{
+			return ((::AC21C7896C12C352*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_CHILD_OFFSET))(this);
+		}
+
+		::EA1BA6EA1432F2D7* get_Owner()
+		{
+			return ((::EA1BA6EA1432F2D7*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_GET_OWNER_OFFSET))(this);
+		}
+
+		::System::Void set_Owner(::EA1BA6EA1432F2D7* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::EA1BA6EA1432F2D7*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_OWNER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Child(::AC21C7896C12C352* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::AC21C7896C12C352*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_FGRAPH_ANYOUTPUTPORT_SET_CHILD_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

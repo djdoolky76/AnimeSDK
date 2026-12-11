@@ -1,0 +1,99 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Amazon::S3 { class AnalyticsS3ExportFileFormat; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_BUCKETACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD77A260)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD77A290)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0xD740FE0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD77A2B0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETBUCKETACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD7410B0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETBUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD7410D0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETFORMAT_OFFSET UNITYSDK_OFFSET(0xD740F30)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETPREFIX_OFFSET UNITYSDK_OFFSET(0xD7410F0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_BUCKETACCOUNTID_OFFSET UNITYSDK_OFFSET(0xD77A2A0)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_BUCKETNAME_OFFSET UNITYSDK_OFFSET(0xD77A270)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_FORMAT_OFFSET UNITYSDK_OFFSET(0xD756900)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_PREFIX_OFFSET UNITYSDK_OFFSET(0xD77A280)
+#define AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION__CTOR_OFFSET UNITYSDK_OFFSET(0xD7568F0)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int AnalyticsS3BucketDestination_TypeDefinitionIndex = 53636;
+
+	class AnalyticsS3BucketDestination : public ::System::Object
+	{
+	public:
+		::System::String* prefix; // 0x10
+		::System::String* bucketName; // 0x18
+		::System::String* accountId; // 0x20
+		::Amazon::S3::AnalyticsS3ExportFileFormat* analyticsS3ExportFileFormat; // 0x28
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_Format(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_FORMAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_BucketAccountId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_BUCKETACCOUNTID_OFFSET))(this);
+		}
+
+		::System::Void set_BucketName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_BUCKETNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Prefix(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_PREFIX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Format()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_FORMAT_OFFSET))(this);
+		}
+
+		::System::String* get_BucketName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_BUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketName()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETBUCKETNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetBucketAccountId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETBUCKETACCOUNTID_OFFSET))(this);
+		}
+
+		::System::Void set_BucketAccountId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_SET_BUCKETACCOUNTID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetPrefix()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETPREFIX_OFFSET))(this);
+		}
+
+		::System::String* get_Prefix()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_GET_PREFIX_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetFormat()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_ANALYTICSS3BUCKETDESTINATION_ISSETFORMAT_OFFSET))(this);
+		}
+	};
+}

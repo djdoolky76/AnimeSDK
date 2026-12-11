@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/EntityBlueprint/StateMachineEbpEvent.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+class EDB8E3B286D50671;
+namespace System { class String; }
+
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBA06920)
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xBA06750)
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_MATCHES_OFFSET UNITYSDK_OFFSET(0xBA067F0)
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_TRYGETSTATEHASH_OFFSET UNITYSDK_OFFSET(0xBA06A20)
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0xBA06910)
+#define MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xBA06900)
+
+namespace miHoYo::HYG::EntityBlueprint
+{
+	inline static constexpr unsigned int StateMachineStateLifecycleEvent_TypeDefinitionIndex = 9601;
+
+	class StateMachineStateLifecycleEvent : public ::miHoYo::HYG::EntityBlueprint::StateMachineEbpEvent
+	{
+	public:
+		::System::String* stateName; // 0x40
+		::System::UInt32 _stateHash; // 0x48
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT__CTOR_OFFSET))(this);
+		}
+
+		::System::Void Initialize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_INITIALIZE_OFFSET))(this);
+		}
+
+		::System::Boolean Matches(::EDB8E3B286D50671* F292D0538C50B485)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::EDB8E3B286D50671*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_MATCHES_OFFSET))(this, F292D0538C50B485);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean TryGetStateHash(::System::UInt32& B74638374181DD32)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITYBLUEPRINT_STATEMACHINESTATELIFECYCLEEVENT_TRYGETSTATEHASH_OFFSET))(this, B74638374181DD32);
+		}
+	};
+}

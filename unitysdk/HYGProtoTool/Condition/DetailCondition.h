@@ -1,0 +1,3438 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HYGProtoTool/Condition/DetailCondition_DetailOneofCase.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace HYGProtoTool::Condition { class ActivateLucaHeartFromResidentNpcExtension; }
+namespace HYGProtoTool::Condition { class ActivityClosedExtension; }
+namespace HYGProtoTool::Condition { class ActivityOpenedExtension; }
+namespace HYGProtoTool::Condition { class ActivityTypeOpenedExtension; }
+namespace HYGProtoTool::Condition { class AddStationGiftCountExtension; }
+namespace HYGProtoTool::Condition { class AddStationSouvenirCountExtension; }
+namespace HYGProtoTool::Condition { class BagContainBlueprintItemExtension; }
+namespace HYGProtoTool::Condition { class BagHaveItemExtension; }
+namespace HYGProtoTool::Condition { class BagIsUnfilledExtension; }
+namespace HYGProtoTool::Condition { class BagItemChangeExtension; }
+namespace HYGProtoTool::Condition { class BazzarShopExchangeRecordExtension; }
+namespace HYGProtoTool::Condition { class BeachcombByIdExtension; }
+namespace HYGProtoTool::Condition { class BeachcombByTagExtension; }
+namespace HYGProtoTool::Condition { class BecomeFriendsByPasserbyActionExtension; }
+namespace HYGProtoTool::Condition { class BecomePasserByCountExtension; }
+namespace HYGProtoTool::Condition { class BirthdayPhotoUploadedExtension; }
+namespace HYGProtoTool::Condition { class BlueprintCountExtension; }
+namespace HYGProtoTool::Condition { class BlueprintMaxStarLevelExtension; }
+namespace HYGProtoTool::Condition { class BlueprintPlacementTaskFinishCountExtension; }
+namespace HYGProtoTool::Condition { class BlueprintScoreCountExtension; }
+namespace HYGProtoTool::Condition { class BuildSnowmanCountExtension; }
+namespace HYGProtoTool::Condition { class CalendarSeasonEndedExtension; }
+namespace HYGProtoTool::Condition { class CalendarSeasonEqualsExtension; }
+namespace HYGProtoTool::Condition { class CalendarSeasonOpenedExtension; }
+namespace HYGProtoTool::Condition { class ChangeRoomFloorCountExtension; }
+namespace HYGProtoTool::Condition { class ChangeRoomWallpaperCountExtension; }
+namespace HYGProtoTool::Condition { class ChapterStageExtension; }
+namespace HYGProtoTool::Condition { class CheckBlueprintPlacementTaskExtension; }
+namespace HYGProtoTool::Condition { class CheckConstructionDemandCountExtension; }
+namespace HYGProtoTool::Condition { class CheckConstructionOrderExtension; }
+namespace HYGProtoTool::Condition { class CheckFinishTaskCountExtension; }
+namespace HYGProtoTool::Condition { class CheckHoldStateExtension; }
+namespace HYGProtoTool::Condition { class CheckInSceneExtension; }
+namespace HYGProtoTool::Condition { class CheckNpcBlueprintHistoryEnableExtension; }
+namespace HYGProtoTool::Condition { class CheckObtainedItemsExtension; }
+namespace HYGProtoTool::Condition { class CheckSceneExtension; }
+namespace HYGProtoTool::Condition { class CheckTagExtension; }
+namespace HYGProtoTool::Condition { class CheckTerrainTypeAroundPlayerExtension; }
+namespace HYGProtoTool::Condition { class CheckTimePeriodExtension; }
+namespace HYGProtoTool::Condition { class ChefLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class ChooseGalaxyExtension; }
+namespace HYGProtoTool::Condition { class ClientEventExtension; }
+namespace HYGProtoTool::Condition { class ClientInteractionExtension; }
+namespace HYGProtoTool::Condition { class CodexTopicAllFinishCountExtension; }
+namespace HYGProtoTool::Condition { class CodexUnlockedNumGreaterOrEqualExt; }
+namespace HYGProtoTool::Condition { class CoffeeShopBuyCoffeeCountExtension; }
+namespace HYGProtoTool::Condition { class CoffeeShopOrderForOtherCountExtension; }
+namespace HYGProtoTool::Condition { class CollectSnowmanAppearanceCountExtension; }
+namespace HYGProtoTool::Condition { class CompareTimestampExtension; }
+namespace HYGProtoTool::Condition { class ConditionImpossibleExtension; }
+namespace HYGProtoTool::Condition { class ConsumeStaminaExtension; }
+namespace HYGProtoTool::Condition { class ContinualLoginCountExtension; }
+namespace HYGProtoTool::Condition { class CookCostIngredientByIdExtension; }
+namespace HYGProtoTool::Condition { class CookFoodCountExtension; }
+namespace HYGProtoTool::Condition { class CountArchporNumExtension; }
+namespace HYGProtoTool::Condition { class CountBehaviorExtension; }
+namespace HYGProtoTool::Condition { class CountCookRecipeCookLvExtension; }
+namespace HYGProtoTool::Condition { class CountCookingRecipeExtension; }
+namespace HYGProtoTool::Condition { class CountDailyRefreshExtension; }
+namespace HYGProtoTool::Condition { class CountGetFlowerFromPlayerExtension; }
+namespace HYGProtoTool::Condition { class CountNpcExtension; }
+namespace HYGProtoTool::Condition { class CountNpcGrowthLevelExtension; }
+namespace HYGProtoTool::Condition { class CountNpcSpecialInteractionExtension; }
+namespace HYGProtoTool::Condition { class CountSendFlowerToPlayerExtension; }
+namespace HYGProtoTool::Condition { class CountWithinDaysExtension; }
+namespace HYGProtoTool::Condition { class CropMarketDailySellGoldExtension; }
+namespace HYGProtoTool::Condition { class CropTradeCountExtension; }
+namespace HYGProtoTool::Condition { class CropTradeInFriendWorldCountExtension; }
+namespace HYGProtoTool::Condition { class CurTrackerProgressExtension; }
+namespace HYGProtoTool::Condition { class DailySDKStepCountExtension; }
+namespace HYGProtoTool::Condition { class DecorateRoomCountExtension; }
+namespace HYGProtoTool::Condition { class DecorationOrderFirstFinishDaysExtension; }
+namespace HYGProtoTool::Condition { class EmbedLucaFeatureExtension; }
+namespace HYGProtoTool::Condition { class EnterNpcSecondEncounterSceneExtension; }
+namespace HYGProtoTool::Condition { class EnterSceneFromStellarSeaExtension; }
+namespace HYGProtoTool::Condition { class EquipItemExtension; }
+namespace HYGProtoTool::Condition { class FertilizerBlendingDoneCountExtension; }
+namespace HYGProtoTool::Condition { class FertilizerBlendingReqCountExtension; }
+namespace HYGProtoTool::Condition { class FertilizerUsedCountExtension; }
+namespace HYGProtoTool::Condition { class FinishConstructionOrderExtension; }
+namespace HYGProtoTool::Condition { class FinishDecorationOrderExtension; }
+namespace HYGProtoTool::Condition { class FinishDecorationOrderHistoryCountExtension; }
+namespace HYGProtoTool::Condition { class FinishGameplayExtension; }
+namespace HYGProtoTool::Condition { class FinishNpcTrackerAllCountExtension; }
+namespace HYGProtoTool::Condition { class FinishNpcTrackerNpcCountExtension; }
+namespace HYGProtoTool::Condition { class FinishTaskCountByTagExtension; }
+namespace HYGProtoTool::Condition { class FinishTaskCountExtension; }
+namespace HYGProtoTool::Condition { class FinishTutuCardCountExtension; }
+namespace HYGProtoTool::Condition { class FishByIdExtension; }
+namespace HYGProtoTool::Condition { class FishByTagExtension; }
+namespace HYGProtoTool::Condition { class FunctionUnlockedExtension; }
+namespace HYGProtoTool::Condition { class GoStellarSeaCountExtension; }
+namespace HYGProtoTool::Condition { class HabitatArchitectLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class HabitatRestoredExtension; }
+namespace HYGProtoTool::Condition { class HabitatRestoredInSceneExtension; }
+namespace HYGProtoTool::Condition { class HabitatSiteExistExtension; }
+namespace HYGProtoTool::Condition { class HangoutCompleteCountExtension; }
+namespace HYGProtoTool::Condition { class HasActivateLucaHeartExtension; }
+namespace HYGProtoTool::Condition { class HasUnlockLucaHeartExtension; }
+namespace HYGProtoTool::Condition { class HitActivityGadgetCountExtension; }
+namespace HYGProtoTool::Condition { class IsMultiSceneExtension; }
+namespace HYGProtoTool::Condition { class ItemMaxSizeScaleGreaterOrEqualExt; }
+namespace HYGProtoTool::Condition { class JoinPrizeWheelExtension; }
+namespace HYGProtoTool::Condition { class JoinSceneActivityExtension; }
+namespace HYGProtoTool::Condition { class LanternRiddleActiveValueExtension; }
+namespace HYGProtoTool::Condition { class LearnCookRecipeInCategoryExtension; }
+namespace HYGProtoTool::Condition { class LearnRecipeByItemExtension; }
+namespace HYGProtoTool::Condition { class LeaveSceneExtension; }
+namespace HYGProtoTool::Condition { class LuomiTargetNumExtension; }
+namespace HYGProtoTool::Condition { class MainIslandFlowerEqualsExtension; }
+namespace HYGProtoTool::Condition { class MaxTodayOnlineHoursExtension; }
+namespace HYGProtoTool::Condition { class MemoryEqualsExtension; }
+namespace HYGProtoTool::Condition { class MuseumDonateCountExtension; }
+namespace HYGProtoTool::Condition { class NPCMovePointExtension; }
+namespace HYGProtoTool::Condition { class NPCMovePosExtension; }
+namespace HYGProtoTool::Condition { class NettingByIdExtension; }
+namespace HYGProtoTool::Condition { class NettingByTagExtension; }
+namespace HYGProtoTool::Condition { class NpcBirthdayFeatureOpenExtension; }
+namespace HYGProtoTool::Condition { class NpcCoPhotoCountExtension; }
+namespace HYGProtoTool::Condition { class NpcFavorAtLevelUpExtension; }
+namespace HYGProtoTool::Condition { class NpcFavorLevelUnlockExtension; }
+namespace HYGProtoTool::Condition { class NpcInSpecialInteractionDispatchExtension; }
+namespace HYGProtoTool::Condition { class NpcLevelUpExtension; }
+namespace HYGProtoTool::Condition { class NpcOutfitWearCountExtension; }
+namespace HYGProtoTool::Condition { class NpcOutfitWearSpecifiedClothCountExtension; }
+namespace HYGProtoTool::Condition { class NpcPartnerCollectOperationCountExtension; }
+namespace HYGProtoTool::Condition { class NpcPartnerTimeCountExtension; }
+namespace HYGProtoTool::Condition { class NpcSpecialActivityEnabledExtension; }
+namespace HYGProtoTool::Condition { class NpcSpecialInteractQteCountExtension; }
+namespace HYGProtoTool::Condition { class NpcStateCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerBirthdayCompanyExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerCompanionValueExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerCountActionRecordExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerCountAffairSettleExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerCropHarvestCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerDispatchRewardObtainCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerFinishTaskCountByTagExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerFinishTaskCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerFirstFinishDecoLevelExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerFirstIslandExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerHangoutCompleteCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerHasExchangeContactExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerHomeDecorationStarExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerHouseLevelExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerNpcLabelAllUnlockedExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerReceiveGiftCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerResidentDaysExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerSparkMaxLevelDaysExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerSpecialInteractCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerSpecialInteractQteCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerSpecialInteractWinCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerStarExplorationCountExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerTimeCapsuleBuriedExtension; }
+namespace HYGProtoTool::Condition { class NpcTrackerWeedHarvestCountExtension; }
+namespace HYGProtoTool::Condition { class NpcWearCrossExtension; }
+namespace HYGProtoTool::Condition { class NpcWeedingBoxHasGrassExtension; }
+namespace HYGProtoTool::Condition { class ObtainedCreatureCountAtMaxSizeScaleExtension; }
+namespace HYGProtoTool::Condition { class ObtainedCreatureCountByStarLevelExtension; }
+namespace HYGProtoTool::Condition { class PerformExtension; }
+namespace HYGProtoTool::Condition { class PerformanceIntWatcherValueExtension; }
+namespace HYGProtoTool::Condition { class PerformanceWatcherChangeExtension; }
+namespace HYGProtoTool::Condition { class PlanetTreeUpgradeToLevelExt; }
+namespace HYGProtoTool::Condition { class PlantCropCountExtension; }
+namespace HYGProtoTool::Condition { class PlantLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class PlayerAvatarActionExtension; }
+namespace HYGProtoTool::Condition { class PlayerBirthdayEndedExtension; }
+namespace HYGProtoTool::Condition { class PlayerBirthdayFeatureOpenExtension; }
+namespace HYGProtoTool::Condition { class PlayerBirthdayOperationYearExtension; }
+namespace HYGProtoTool::Condition { class PlayerBirthdayStartExtension; }
+namespace HYGProtoTool::Condition { class PlayerChangeClothCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerChatCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerCounterValueExtension; }
+namespace HYGProtoTool::Condition { class PlayerDuoReactionCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerFriendInteractionCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerHairDyeCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerHairDyeDyeItemCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerHairDyeFlowerCountExtension; }
+namespace HYGProtoTool::Condition { class PlayerInteractionExtension; }
+namespace HYGProtoTool::Condition { class PlayerMoveNPCExtension; }
+namespace HYGProtoTool::Condition { class PlayerMovePointExtension; }
+namespace HYGProtoTool::Condition { class PlayerMovePosExtension; }
+namespace HYGProtoTool::Condition { class PlayerOrNpcBirthdayExtension; }
+namespace HYGProtoTool::Condition { class PlayerReactionUnlockCountExtension; }
+namespace HYGProtoTool::Condition { class ReadLetterExt; }
+namespace HYGProtoTool::Condition { class ReadStarMessageFromOthersCountExtension; }
+namespace HYGProtoTool::Condition { class RecipeUnlockedExtension; }
+namespace HYGProtoTool::Condition { class RiderLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerClientEventExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerInterestWithTheCfgIdExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNPCMovePointExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNPCMovePosExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerChatCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerChatTopicDiscoverExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerChatTypeCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerFocusTopicCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerInterestChatCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerInvitationCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerStarExpressFinishCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerStarLandingCountExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerUnlockChildNameExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerNpcTrackerUnlockFavorLabelsExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerPerformExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerPlayerMoveNPCExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerPlayerMovePointExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerPlayerMovePosExtension; }
+namespace HYGProtoTool::Condition { class SaveToServerPlayerWateringAtPositionExtension; }
+namespace HYGProtoTool::Condition { class SceneActivityCheerCountExtension; }
+namespace HYGProtoTool::Condition { class SceneEntityCountExtension; }
+namespace HYGProtoTool::Condition { class SceneEntityOnTileTypeCountExtension; }
+namespace HYGProtoTool::Condition { class SceneExistExtension; }
+namespace HYGProtoTool::Condition { class SceneUGCEditDurationExtension; }
+namespace HYGProtoTool::Condition { class SceneUGCSaveCountExtension; }
+namespace HYGProtoTool::Condition { class SelfStarMessageWrittenExtension; }
+namespace HYGProtoTool::Condition { class SendNpcGiftExtension; }
+namespace HYGProtoTool::Condition { class SnowdriftSweepCountExtension; }
+namespace HYGProtoTool::Condition { class SocialBestieBecomeCountExtension; }
+namespace HYGProtoTool::Condition { class SocialFriendCountExtension; }
+namespace HYGProtoTool::Condition { class StarExplorationCountExtension; }
+namespace HYGProtoTool::Condition { class StarExpressFinishOrderCountExtension; }
+namespace HYGProtoTool::Condition { class StellarSeaCarLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class StellarSeaGalaxyStarCollectedDewdropCountExtension; }
+namespace HYGProtoTool::Condition { class StellarSeaVisitDifferentStarCountExtension; }
+namespace HYGProtoTool::Condition { class StreetRadarScoreExtension; }
+namespace HYGProtoTool::Condition { class TakePhotoExtension; }
+namespace HYGProtoTool::Condition { class TaskStageExtension; }
+namespace HYGProtoTool::Condition { class TaskTagStageExtension; }
+namespace HYGProtoTool::Condition { class ThemeSeasonBpStageOpenedExtension; }
+namespace HYGProtoTool::Condition { class ThemeSeasonOperationExtension; }
+namespace HYGProtoTool::Condition { class TodayNpcChatCountExtension; }
+namespace HYGProtoTool::Condition { class TodaySendNpcGiftCountExtension; }
+namespace HYGProtoTool::Condition { class TrackersSatisfiedCountExtension; }
+namespace HYGProtoTool::Condition { class TriggerCondition; }
+namespace HYGProtoTool::Condition { class TvShopRecordItemExtension; }
+namespace HYGProtoTool::Condition { class UnlockNpcFriendPlayerClothExtension; }
+namespace HYGProtoTool::Condition { class UnlockSouvenirSlotExtension; }
+namespace HYGProtoTool::Condition { class UnlockedCodexCountByTypeExtension; }
+namespace HYGProtoTool::Condition { class VisitFriendsExtension; }
+namespace HYGProtoTool::Condition { class VisitOthersCountExtension; }
+namespace HYGProtoTool::Condition { class VisitedByFriendsExtension; }
+namespace HYGProtoTool::Condition { class WaitTimeIntervalExtension; }
+namespace HYGProtoTool::Condition { class WearCrossExtension; }
+namespace HYGProtoTool::Condition { class WearTitleByTagCountExtension; }
+namespace HYGProtoTool::Condition { class WeatherExtendTypeConditionExtension; }
+namespace HYGProtoTool::Condition { class WithinDailyTimeRangeExtension; }
+namespace HYGProtoTool::Condition { class XhsActivityPostLikedCountExtension; }
+namespace HYGProtoTool::Condition { class XhsCreatorLevelGreaterOrEqualExtension; }
+namespace HYGProtoTool::Condition { class XhsPostByTagCountExtension; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0xCFBCA60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0xCFBCE70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLEARDETAIL_OFFSET UNITYSDK_OFFSET(0xCFEE8A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLEAR_OFFSET UNITYSDK_OFFSET(0xCFC95E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLONE_OFFSET UNITYSDK_OFFSET(0xCFEE950)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xCFEB0B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0xCFC6460)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_EQUALS_OFFSET UNITYSDK_OFFSET(0xCFCD300)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVATELUCAHEARTFROMRESIDENTNPC_OFFSET UNITYSDK_OFFSET(0xCFC3440)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYCLOSED_OFFSET UNITYSDK_OFFSET(0xCFC4B80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYOPENED_OFFSET UNITYSDK_OFFSET(0xCFBC640)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYTYPEOPENED_OFFSET UNITYSDK_OFFSET(0xCFC4F00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ADDSTATIONGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4200)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ADDSTATIONSOUVENIRCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC41C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGCONTAINBLUEPRINTITEM_OFFSET UNITYSDK_OFFSET(0xCFC3DC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGHAVEITEMEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC2FC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGISUNFILLED_OFFSET UNITYSDK_OFFSET(0xCFC2C00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGITEMCHANGE_OFFSET UNITYSDK_OFFSET(0xCFBC860)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAZZARSHOPEXCHANGERECORD_OFFSET UNITYSDK_OFFSET(0xCFC3D40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BEACHCOMBBYID_OFFSET UNITYSDK_OFFSET(0xCFC2AC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BEACHCOMBBYTAG_OFFSET UNITYSDK_OFFSET(0xCFC2B00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BECOMEFRIENDSBYPASSERBYACTION_OFFSET UNITYSDK_OFFSET(0xCFC4140)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BECOMEPASSERBYCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4300)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BIRTHDAYPHOTOUPLOADED_OFFSET UNITYSDK_OFFSET(0xCFC43C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC180)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTMAXSTARLEVEL_OFFSET UNITYSDK_OFFSET(0xCFBCBD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTPLACEMENTTASKFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC39C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTSCORECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3800)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BUILDSNOWMANCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4AC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONENDED_OFFSET UNITYSDK_OFFSET(0xCFC5740)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONEQUALS_OFFSET UNITYSDK_OFFSET(0xCFC4E80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONOPENED_OFFSET UNITYSDK_OFFSET(0xCFC56E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHANGEROOMFLOORCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3A80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHANGEROOMWALLPAPERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3A40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHAPTERSTAGE_OFFSET UNITYSDK_OFFSET(0xCFC2900)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKBLUEPRINTPLACEMENTTASK_OFFSET UNITYSDK_OFFSET(0xCFBCD70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKCONSTRUCTIONDEMANDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3C80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKCONSTRUCTIONORDERSTATE_OFFSET UNITYSDK_OFFSET(0xCFC3280)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKFINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4EC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKHOLDSTATE_OFFSET UNITYSDK_OFFSET(0xCFC25E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKINSCENE_OFFSET UNITYSDK_OFFSET(0xCFC3CC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKNPCBLUEPRINTHISTORYENABLE_OFFSET UNITYSDK_OFFSET(0xCFC4700)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKOBTAINEDITEMSEXTESION_OFFSET UNITYSDK_OFFSET(0xCFC33C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKSCENE_OFFSET UNITYSDK_OFFSET(0xCFC2F40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTAGEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC25A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTERRAINTYPEAROUNDPLAYEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC2560)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTIMEPERIOD_OFFSET UNITYSDK_OFFSET(0xCFC2EC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHEFLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC4BC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHOOSEGALAXY_OFFSET UNITYSDK_OFFSET(0xCFC3700)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CLIENTEVENTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC24E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CLIENTINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFBC480)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CODEXTOPICALLFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC090)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CODEXUNLOCKEDNUMGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC3540)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COFFEESHOPBUYCOFFEECOUNT_OFFSET UNITYSDK_OFFSET(0xCFBBE90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COFFEESHOPORDERFOROTHERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4DC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COLLECTSNOWMANAPPEARANCECOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC5A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COMPARETIMESTAMP_OFFSET UNITYSDK_OFFSET(0xCFC4A40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONDITIONIMPOSSIBLE_OFFSET UNITYSDK_OFFSET(0xCFBCE10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONSUMESTAMINA_OFFSET UNITYSDK_OFFSET(0xCFC3200)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONTINUALLOGIN_OFFSET UNITYSDK_OFFSET(0xCFBC280)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COOKCOSTINGREDIENTBYID_OFFSET UNITYSDK_OFFSET(0xCFBC6E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COOKFOODCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC57A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTARCHPORNUM_OFFSET UNITYSDK_OFFSET(0xCFC2660)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTBEHAVIOREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC2F00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTCOOKRECIPECOOKLV_OFFSET UNITYSDK_OFFSET(0xCFC5800)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTCOOKRECIPE_OFFSET UNITYSDK_OFFSET(0xCFC3240)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTDAILYREFRESH_OFFSET UNITYSDK_OFFSET(0xCFC3400)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTGETFLOWEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3380)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTNPCEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3040)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTNPCGROWTHLEVEL_OFFSET UNITYSDK_OFFSET(0xCFC2620)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTSENDFLOWEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3340)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTSPECIALINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFC3300)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTWITHINDAYS_OFFSET UNITYSDK_OFFSET(0xCFC4F60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPMARKETDAILYSELLGOLD_OFFSET UNITYSDK_OFFSET(0xCFC5260)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPTRADECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3D00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPTRADEINFRIENDWORLDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC6A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CURTRACKERPROGRESSEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3100)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DAILYSDKSTEPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5620)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DECORATEROOMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3AC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DECORATIONORDERFIRSTFINISHDAYS_OFFSET UNITYSDK_OFFSET(0xCFC4D80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xCFCD210)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DETAILCASE_OFFSET UNITYSDK_OFFSET(0xCFCD2D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_EMBEDLUCAFEATURE_OFFSET UNITYSDK_OFFSET(0xCFC2C80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ENTERNPCSECONDENCOUNTERSCENE_OFFSET UNITYSDK_OFFSET(0xCFC46C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ENTERSCENEFROMSTELLARSEA_OFFSET UNITYSDK_OFFSET(0xCFC3C00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_EQUIPITEM_OFFSET UNITYSDK_OFFSET(0xCFC28C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERBLENDINGDONECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3FC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERBLENDINGREQCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC42C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERUSEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4000)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHCONSTRUCTIONORDEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3080)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHDECORATIONORDEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC30C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHDECORATIONORDERHISTORYCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4980)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHGAMEPLAYEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC24A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHNPCTRACKERALLCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3B40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHNPCTRACKERNPCCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3B00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTASKCOUNTBYTAG_OFFSET UNITYSDK_OFFSET(0xCFBC420)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2BC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTUTUCARDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4B40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FISHBYID_OFFSET UNITYSDK_OFFSET(0xCFC29C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FISHBYTAG_OFFSET UNITYSDK_OFFSET(0xCFC2A00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FORCEBACKTRACKONREGISTER_OFFSET UNITYSDK_OFFSET(0xCFBC0D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FRIENDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2D00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFC2F80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_GOSTELLARSEACOUNTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3140)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATARCHITECTLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC4C80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATRESTOREDINSCENE_OFFSET UNITYSDK_OFFSET(0xCFC4C40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATRESTORED_OFFSET UNITYSDK_OFFSET(0xCFBC740)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATSITEEXIST_OFFSET UNITYSDK_OFFSET(0xCFBBEF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HANGOUTCOMPLETECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4C00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HASACTIVATELUCAHEARTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBC8A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HASUNLOCKLUCAHEARTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3180)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HITACTIVITYGADGETCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC52C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISMULTISCENE_OFFSET UNITYSDK_OFFSET(0xCFBC600)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISNEEDINIT_OFFSET UNITYSDK_OFFSET(0xCFDE5B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISNOT_OFFSET UNITYSDK_OFFSET(0xCFC5F60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ITEMMAXSIZESCALEGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC3500)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_JOINPRIZEWHEEL_OFFSET UNITYSDK_OFFSET(0xCFC3880)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_JOINSCENEACTIVITY_OFFSET UNITYSDK_OFFSET(0xCFC3840)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LANTERNRIDDLEACTIVEVALUE_OFFSET UNITYSDK_OFFSET(0xCFC4D00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEARNCOOKRECIPEINCATEGORY_OFFSET UNITYSDK_OFFSET(0xCFC51A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEARNRECIPEBYITEM_OFFSET UNITYSDK_OFFSET(0xCFC3F40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEAVESCENE_OFFSET UNITYSDK_OFFSET(0xCFC3C40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LUOMITARGETNUM_OFFSET UNITYSDK_OFFSET(0xCFC32C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MAINISLANDFLOWEREQUALS_OFFSET UNITYSDK_OFFSET(0xCFC50E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MAXTODAYONLINEHOURS_OFFSET UNITYSDK_OFFSET(0xCFC4640)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MEMORYEQUALS_OFFSET UNITYSDK_OFFSET(0xCFC2E40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MUSEUMDONATECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2780)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NETTINGBYID_OFFSET UNITYSDK_OFFSET(0xCFC2A40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NETTINGBYTAG_OFFSET UNITYSDK_OFFSET(0xCFC2A80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCBIRTHDAYFEATUREOPEN_OFFSET UNITYSDK_OFFSET(0xCFBC0E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCCOPHOTOCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4A00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCFAVORATLEVELUP_OFFSET UNITYSDK_OFFSET(0xCFC2940)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCFAVORLEVELUNLOCK_OFFSET UNITYSDK_OFFSET(0xCFC4B00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCINSPECIALINTERACTIONDISPATCH_OFFSET UNITYSDK_OFFSET(0xCFC3D80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCLEVELUP_OFFSET UNITYSDK_OFFSET(0xCFBC380)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFC23A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFC2360)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCOUTFITWEARCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4880)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCOUTFITWEARSPECIFIEDCLOTHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC48C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCPARTNERCOLLECTOPERATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4900)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCPARTNERTIMECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC49C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSPECIALACTIVITYENABLED_OFFSET UNITYSDK_OFFSET(0xCFC5560)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSPECIALINTERACTQTECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4780)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSTATECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2C40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERBIRTHDAYCOMPANY_OFFSET UNITYSDK_OFFSET(0xCFC4480)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOMPANIONVALUE_OFFSET UNITYSDK_OFFSET(0xCFC4580)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOUNTACTIONRECORD_OFFSET UNITYSDK_OFFSET(0xCFC36C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOUNTAFFAIRSETTLE_OFFSET UNITYSDK_OFFSET(0xCFBC820)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCROPHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3E00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERDISPATCHREWARDOBTAINCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3E80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFINISHTASKCOUNTBYTAG_OFFSET UNITYSDK_OFFSET(0xCFC45C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC010)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFIRSTFINISHDECOLEVEL_OFFSET UNITYSDK_OFFSET(0xCFC4500)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFIRSTISLAND_OFFSET UNITYSDK_OFFSET(0xCFC3640)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHANGOUTCOMPLETECOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC140)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHASEXCHANGECONTACT_OFFSET UNITYSDK_OFFSET(0xCFC37C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHOMEDECORATIONSTAR_OFFSET UNITYSDK_OFFSET(0xCFC44C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHOUSELEVEL_OFFSET UNITYSDK_OFFSET(0xCFC4540)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERNPCLABELALLUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFC4740)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERRECEIVEGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3600)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERRESIDENTDAYS_OFFSET UNITYSDK_OFFSET(0xCFC4440)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPARKMAXLEVELDAYS_OFFSET UNITYSDK_OFFSET(0xCFC4A80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3EC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTQTECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC47C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTWINCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4040)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSTAREXPLORATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC35C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERTIMECAPSULEBURIED_OFFSET UNITYSDK_OFFSET(0xCFC53E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERWEEDHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3E40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCWEARCROSS_OFFSET UNITYSDK_OFFSET(0xCFC3740)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCWEEDINGBOXHASGRASS_OFFSET UNITYSDK_OFFSET(0xCFC55C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_OBTAINEDCREATURECOUNTATMAXSIZESCALE_OFFSET UNITYSDK_OFFSET(0xCFC40C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_OBTAINEDCREATURECOUNTBYSTARLEVEL_OFFSET UNITYSDK_OFFSET(0xCFC4080)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PARSER_OFFSET UNITYSDK_OFFSET(0xCFEEA40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORMANCEINTWATCHERVALUE_OFFSET UNITYSDK_OFFSET(0xCFC5140)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORMANCEWATCHERCHANGEEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC3000)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORM_OFFSET UNITYSDK_OFFSET(0xCFC2320)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANETTREEUPGRADETOLEVEL_OFFSET UNITYSDK_OFFSET(0xCFC34C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANTCROPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3780)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANTLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC4E40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERAVATARACTION_OFFSET UNITYSDK_OFFSET(0xCFBC7A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYENDED_OFFSET UNITYSDK_OFFSET(0xCFC4380)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYFEATUREOPEN_OFFSET UNITYSDK_OFFSET(0xCFC5380)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYOPERATIONYEAR_OFFSET UNITYSDK_OFFSET(0xCFC4680)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYSTART_OFFSET UNITYSDK_OFFSET(0xCFC4340)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCHANGECLOTHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3B80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3BC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0xCFC4280)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERDUOREACTIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2720)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERFRIENDINTERACTIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5440)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4D40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYEDYEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBBF30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYEFLOWERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCB30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFC2E00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVENPC_OFFSET UNITYSDK_OFFSET(0xCFC2460)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFC2420)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFC23E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERORNPCBIRTHDAY_OFFSET UNITYSDK_OFFSET(0xCFC4400)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERREACTIONUNLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3980)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_READLETTEREXT_OFFSET UNITYSDK_OFFSET(0xCFC3480)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_READSTARMESSAGEFROMOTHERSCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4100)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_RECIPEUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFC5680)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_RIDERLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC5020)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERCLIENTEVENTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC59A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERINTERESTWITHTHECFGID_OFFSET UNITYSDK_OFFSET(0xCFC5960)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFC58A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFBC2E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC59E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATTOPICDISCOVER_OFFSET UNITYSDK_OFFSET(0xCFBC220)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATTYPECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5AE0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERFOCUSTOPICCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5A20)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERINTERESTCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5AA0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERINVITATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5A60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERSTAREXPRESSFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5C00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERSTARLANDINGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5BA0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERUNLOCKCHILDNAME_OFFSET UNITYSDK_OFFSET(0xCFC5B60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERUNLOCKFAVORLABELS_OFFSET UNITYSDK_OFFSET(0xCFC5B20)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPERFORM_OFFSET UNITYSDK_OFFSET(0xCFC5860)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVENPC_OFFSET UNITYSDK_OFFSET(0xCFBC340)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFC5920)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFC58E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERWATERINGATPOSITION_OFFSET UNITYSDK_OFFSET(0xCFC5C60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEACTIVITYCHEERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4E00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEENTITYONTILETYPECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5080)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEEXIST_OFFSET UNITYSDK_OFFSET(0xCFC3F00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2800)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEUGCEDITDURATION_OFFSET UNITYSDK_OFFSET(0xCFC5200)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEUGCSAVECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3A00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SELFSTARMESSAGEWRITTEN_OFFSET UNITYSDK_OFFSET(0xCFC54A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SENDNPCGIFT_OFFSET UNITYSDK_OFFSET(0xCFC2840)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SNOWDRIFTSWEEPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC560)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SOCIALBESTIEBECOMECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4240)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STAREXPLORATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC2E80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STAREXPRESSFINISHORDERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3F80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEACARLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC3900)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEAGALAXYSTARCOLLECTEDDEWDROPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC38C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEAVISITDIFFERENTSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC3940)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STREETSCORERADARSCORE_OFFSET UNITYSDK_OFFSET(0xCFC2DC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TAKEPHOTO_OFFSET UNITYSDK_OFFSET(0xCFC3580)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TASKSTAGE_OFFSET UNITYSDK_OFFSET(0xCFC27C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TASKTAGSTAGE_OFFSET UNITYSDK_OFFSET(0xCFC2980)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THEMESEASONBPSTAGEOPENED_OFFSET UNITYSDK_OFFSET(0xCFC26E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THEMESEASONOPERATION_OFFSET UNITYSDK_OFFSET(0xCFC26A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THRESH_OFFSET UNITYSDK_OFFSET(0xCFEB0A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TODAYNPCCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4800)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TODAYSENDNPCGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4840)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TRACKERSSATISFIEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4CC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TRIGGERCONDITION_OFFSET UNITYSDK_OFFSET(0xCFC2520)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TVSHOPRECORDITEMEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBC3E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKEDCODEXCOUNTBYTYPE_OFFSET UNITYSDK_OFFSET(0xCFC3680)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKNPCFRIENDPLAYERCLOTH_OFFSET UNITYSDK_OFFSET(0xCFC5320)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKSOUVENIRSLOT_OFFSET UNITYSDK_OFFSET(0xCFC2CC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITEDBYFRIENDS_OFFSET UNITYSDK_OFFSET(0xCFC2D80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITFRIENDS_OFFSET UNITYSDK_OFFSET(0xCFC2D40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITOTHERSCOUNTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC31C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WAITTIMEINTERVAL_OFFSET UNITYSDK_OFFSET(0xCFC2B80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEARCROSS_OFFSET UNITYSDK_OFFSET(0xCFC2B40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEARTITLEBYTAGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4940)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEATHEREXTENDTYPECONDITION_OFFSET UNITYSDK_OFFSET(0xCFC4600)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WITHINDAILYTIMERANGE_OFFSET UNITYSDK_OFFSET(0xCFC2880)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSACTIVITYPOSTLIKEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4180)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSCREATORLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC5500)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSPOSTBYTAGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC4FC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0xCFDE5C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_MERGEFROM_OFFSET UNITYSDK_OFFSET(0xCFC6010)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_ONCLONE_OFFSET UNITYSDK_OFFSET(0xCFEAF00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xCFC6220)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0xCFCD3E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0xCFD7A80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0xCFEAFF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVATELUCAHEARTFROMRESIDENTNPC_OFFSET UNITYSDK_OFFSET(0xCFCC490)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYCLOSED_OFFSET UNITYSDK_OFFSET(0xCFC5E60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYOPENED_OFFSET UNITYSDK_OFFSET(0xCFCCD10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYTYPEOPENED_OFFSET UNITYSDK_OFFSET(0xCFCCEF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ADDSTATIONGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC970)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ADDSTATIONSOUVENIRCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC950)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGCONTAINBLUEPRINTITEM_OFFSET UNITYSDK_OFFSET(0xCFBC540)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGHAVEITEMEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC310)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGISUNFILLED_OFFSET UNITYSDK_OFFSET(0xCFCC150)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGITEMCHANGE_OFFSET UNITYSDK_OFFSET(0xCFCC130)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAZZARSHOPEXCHANGERECORD_OFFSET UNITYSDK_OFFSET(0xCFCC830)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BEACHCOMBBYID_OFFSET UNITYSDK_OFFSET(0xCFBCCB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BEACHCOMBBYTAG_OFFSET UNITYSDK_OFFSET(0xCFCC0B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BECOMEFRIENDSBYPASSERBYACTION_OFFSET UNITYSDK_OFFSET(0xCFCC930)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BECOMEPASSERBYCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC9F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BIRTHDAYPHOTOUPLOADED_OFFSET UNITYSDK_OFFSET(0xCFCCA30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC5D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTMAXSTARLEVEL_OFFSET UNITYSDK_OFFSET(0xCFCC630)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTPLACEMENTTASKFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCB70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTSCORECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC610)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BUILDSNOWMANCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCC90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONENDED_OFFSET UNITYSDK_OFFSET(0xCFBCC30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONEQUALS_OFFSET UNITYSDK_OFFSET(0xCFCCED0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONOPENED_OFFSET UNITYSDK_OFFSET(0xCFCD070)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHANGEROOMFLOORCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC710)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHANGEROOMWALLPAPERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC6F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHAPTERSTAGE_OFFSET UNITYSDK_OFFSET(0xCFCBFF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKBLUEPRINTPLACEMENTTASK_OFFSET UNITYSDK_OFFSET(0xCFCC030)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKCONSTRUCTIONDEMANDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC7D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKCONSTRUCTIONORDERSTATE_OFFSET UNITYSDK_OFFSET(0xCFC6400)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKFINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCD30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKHOLDSTATE_OFFSET UNITYSDK_OFFSET(0xCFBCDF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKINSCENE_OFFSET UNITYSDK_OFFSET(0xCFCC7F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKNPCBLUEPRINTHISTORYENABLE_OFFSET UNITYSDK_OFFSET(0xCFCCB70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKOBTAINEDITEMSEXTESION_OFFSET UNITYSDK_OFFSET(0xCFCC450)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKSCENE_OFFSET UNITYSDK_OFFSET(0xCFCC2D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTAGEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC6360)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTERRAINTYPEAROUNDPLAYEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFC6420)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTIMEPERIOD_OFFSET UNITYSDK_OFFSET(0xCFCC270)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHEFLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFCCD30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHOOSEGALAXY_OFFSET UNITYSDK_OFFSET(0xCFC5E80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CLIENTEVENTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCBE90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CLIENTINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFCC290)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CODEXTOPICALLFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC670)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CODEXUNLOCKEDNUMGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC62E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COFFEESHOPBUYCOFFEECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5EA0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COFFEESHOPORDERFOROTHERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCE70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COLLECTSNOWMANAPPEARANCECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD050)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COMPARETIMESTAMP_OFFSET UNITYSDK_OFFSET(0xCFC5F20)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONDITIONIMPOSSIBLE_OFFSET UNITYSDK_OFFSET(0xCFBC070)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONSUMESTAMINA_OFFSET UNITYSDK_OFFSET(0xCFBC1E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONTINUALLOGIN_OFFSET UNITYSDK_OFFSET(0xCFBC720)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COOKCOSTINGREDIENTBYID_OFFSET UNITYSDK_OFFSET(0xCFCC0D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COOKFOODCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD090)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTARCHPORNUM_OFFSET UNITYSDK_OFFSET(0xCFBC460)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTBEHAVIOREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC2B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTCOOKRECIPECOOKLV_OFFSET UNITYSDK_OFFSET(0xCFBC7E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTCOOKRECIPE_OFFSET UNITYSDK_OFFSET(0xCFCC3D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTDAILYREFRESH_OFFSET UNITYSDK_OFFSET(0xCFCC470)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTGETFLOWEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC430)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTNPCEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBCD10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTNPCGROWTHLEVEL_OFFSET UNITYSDK_OFFSET(0xCFCBEF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTSENDFLOWEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC410)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTSPECIALINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFCC3F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTWITHINDAYS_OFFSET UNITYSDK_OFFSET(0xCFC5F90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPMARKETDAILYSELLGOLD_OFFSET UNITYSDK_OFFSET(0xCFBCB90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPTRADECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC810)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPTRADEINFRIENDWORLDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC590)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CURTRACKERPROGRESSEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC390)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DAILYSDKSTEPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCD50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DECORATEROOMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC730)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DECORATIONORDERFIRSTFINISHDAYS_OFFSET UNITYSDK_OFFSET(0xCFBBF70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_EMBEDLUCAFEATURE_OFFSET UNITYSDK_OFFSET(0xCFC5E20)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ENTERNPCSECONDENCOUNTERSCENE_OFFSET UNITYSDK_OFFSET(0xCFCCB50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ENTERSCENEFROMSTELLARSEA_OFFSET UNITYSDK_OFFSET(0xCFCC7B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_EQUIPITEM_OFFSET UNITYSDK_OFFSET(0xCFCBFD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERBLENDINGDONECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5D80)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERBLENDINGREQCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC9D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERUSEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC8B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHCONSTRUCTIONORDEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC350)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHDECORATIONORDEREXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC370)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHDECORATIONORDERHISTORYCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCC30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHGAMEPLAYEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCBE70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHNPCTRACKERALLCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC770)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHNPCTRACKERNPCCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC750)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTASKCOUNTBYTAG_OFFSET UNITYSDK_OFFSET(0xCFCC570)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5FF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTUTUCARDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCCD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FISHBYID_OFFSET UNITYSDK_OFFSET(0xCFCC050)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FISHBYTAG_OFFSET UNITYSDK_OFFSET(0xCFCC070)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FORCEBACKTRACKONREGISTER_OFFSET UNITYSDK_OFFSET(0xCFEAEF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FRIENDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC1B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFCC2F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_GOSTELLARSEACOUNTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBBF90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATARCHITECTLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFBBFB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATRESTOREDINSCENE_OFFSET UNITYSDK_OFFSET(0xCFBC260)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATRESTORED_OFFSET UNITYSDK_OFFSET(0xCFCCDB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATSITEEXIST_OFFSET UNITYSDK_OFFSET(0xCFCCD90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HANGOUTCOMPLETECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC6440)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HASACTIVATELUCAHEARTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBC780)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HASUNLOCKLUCAHEARTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFBBED0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HITACTIVITYGADGETCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC63C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISMULTISCENE_OFFSET UNITYSDK_OFFSET(0xCFCBED0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISNEEDINIT_OFFSET UNITYSDK_OFFSET(0xCFC5E10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISNOT_OFFSET UNITYSDK_OFFSET(0xCFDE4F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ITEMMAXSIZESCALEGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFCC4D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_JOINPRIZEWHEEL_OFFSET UNITYSDK_OFFSET(0xCFC5D00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_JOINSCENEACTIVITY_OFFSET UNITYSDK_OFFSET(0xCFCC650)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LANTERNRIDDLEACTIVEVALUE_OFFSET UNITYSDK_OFFSET(0xCFCCDF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEARNCOOKRECIPEINCATEGORY_OFFSET UNITYSDK_OFFSET(0xCFBCCD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEARNRECIPEBYITEM_OFFSET UNITYSDK_OFFSET(0xCFCC870)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEAVESCENE_OFFSET UNITYSDK_OFFSET(0xCFBBFF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LUOMITARGETNUM_OFFSET UNITYSDK_OFFSET(0xCFC5DA0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MAINISLANDFLOWEREQUALS_OFFSET UNITYSDK_OFFSET(0xCFBBFD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MAXTODAYONLINEHOURS_OFFSET UNITYSDK_OFFSET(0xCFCCB30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MEMORYEQUALS_OFFSET UNITYSDK_OFFSET(0xCFCC230)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MUSEUMDONATECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCBF50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NETTINGBYID_OFFSET UNITYSDK_OFFSET(0xCFCC090)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NETTINGBYTAG_OFFSET UNITYSDK_OFFSET(0xCFBC500)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCBIRTHDAYFEATUREOPEN_OFFSET UNITYSDK_OFFSET(0xCFCCF90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCCOPHOTOCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC1C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCFAVORATLEVELUP_OFFSET UNITYSDK_OFFSET(0xCFC63E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCFAVORLEVELUNLOCK_OFFSET UNITYSDK_OFFSET(0xCFCCCB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCINSPECIALINTERACTIONDISPATCH_OFFSET UNITYSDK_OFFSET(0xCFCC850)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCLEVELUP_OFFSET UNITYSDK_OFFSET(0xCFCC0F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFCBE10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFC5FD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCOUTFITWEARCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCBD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCOUTFITWEARSPECIFIEDCLOTHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCBF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCPARTNERCOLLECTOPERATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5EE0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCPARTNERTIMECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCC50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSPECIALACTIVITYENABLED_OFFSET UNITYSDK_OFFSET(0xCFCD010)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSPECIALINTERACTQTECOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCC70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSTATECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC170)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERBIRTHDAYCOMPANY_OFFSET UNITYSDK_OFFSET(0xCFC5DC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOMPANIONVALUE_OFFSET UNITYSDK_OFFSET(0xCFCCAD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOUNTACTIONRECORD_OFFSET UNITYSDK_OFFSET(0xCFBCE50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOUNTAFFAIRSETTLE_OFFSET UNITYSDK_OFFSET(0xCFBC680)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCROPHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC320)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERDISPATCHREWARDOBTAINCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC6320)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFINISHTASKCOUNTBYTAG_OFFSET UNITYSDK_OFFSET(0xCFCCAF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFINISHTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5D40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFIRSTFINISHDECOLEVEL_OFFSET UNITYSDK_OFFSET(0xCFCCAB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFIRSTISLAND_OFFSET UNITYSDK_OFFSET(0xCFCC530)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHANGOUTCOMPLETECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCD50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHASEXCHANGECONTACT_OFFSET UNITYSDK_OFFSET(0xCFCC5F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHOMEDECORATIONSTAR_OFFSET UNITYSDK_OFFSET(0xCFCCA90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHOUSELEVEL_OFFSET UNITYSDK_OFFSET(0xCFC6300)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERNPCLABELALLUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFCCB90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERRECEIVEGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC510)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERRESIDENTDAYS_OFFSET UNITYSDK_OFFSET(0xCFCCA70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPARKMAXLEVELDAYS_OFFSET UNITYSDK_OFFSET(0xCFCCC70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCDD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTQTECOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5D20)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTWINCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC8D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSTAREXPLORATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCC10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERTIMECAPSULEBURIED_OFFSET UNITYSDK_OFFSET(0xCFCCFB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERWEEDHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5F00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCWEARCROSS_OFFSET UNITYSDK_OFFSET(0xCFBBE70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCWEEDINGBOXHASGRASS_OFFSET UNITYSDK_OFFSET(0xCFCD030)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_OBTAINEDCREATURECOUNTATMAXSIZESCALE_OFFSET UNITYSDK_OFFSET(0xCFCC8F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_OBTAINEDCREATURECOUNTBYSTARLEVEL_OFFSET UNITYSDK_OFFSET(0xCFC61E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORMANCEINTWATCHERVALUE_OFFSET UNITYSDK_OFFSET(0xCFCCF50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORMANCEWATCHERCHANGEEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC330)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORM_OFFSET UNITYSDK_OFFSET(0xCFCBDF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANETTREEUPGRADETOLEVEL_OFFSET UNITYSDK_OFFSET(0xCFCC4B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANTCROPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC5B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANTLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFCCEB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERAVATARACTION_OFFSET UNITYSDK_OFFSET(0xCFCCCF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYENDED_OFFSET UNITYSDK_OFFSET(0xCFCCA10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYFEATUREOPEN_OFFSET UNITYSDK_OFFSET(0xCFC5D60)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYOPERATIONYEAR_OFFSET UNITYSDK_OFFSET(0xCFBC2C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYSTART_OFFSET UNITYSDK_OFFSET(0xCFBCDB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCHANGECLOTHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC790)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCCF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0xCFCC9B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERDUOREACTIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5CC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERFRIENDINTERACTIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCFD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCE10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYEDYEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCE50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYEFLOWERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCE30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERINTERACTION_OFFSET UNITYSDK_OFFSET(0xCFCC210)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVENPC_OFFSET UNITYSDK_OFFSET(0xCFCBE50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFBC4E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFCBE30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERORNPCBIRTHDAY_OFFSET UNITYSDK_OFFSET(0xCFCCA50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERREACTIONUNLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC6B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_READLETTEREXT_OFFSET UNITYSDK_OFFSET(0xCFBC520)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_READSTARMESSAGEFROMOTHERSCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC910)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_RECIPEUNLOCKED_OFFSET UNITYSDK_OFFSET(0xCFC5FB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_RIDERLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFCCF10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERCLIENTEVENTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCD0F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERINTERESTWITHTHECFGID_OFFSET UNITYSDK_OFFSET(0xCFCD0D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFBC3C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFBCBB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC6380)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATTOPICDISCOVER_OFFSET UNITYSDK_OFFSET(0xCFC5E40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATTYPECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD170)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERFOCUSTOPICCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD110)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERINTERESTCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD150)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERINVITATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD130)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERSTAREXPRESSFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD1D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERSTARLANDINGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCD1B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERUNLOCKCHILDNAME_OFFSET UNITYSDK_OFFSET(0xCFBC050)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERUNLOCKFAVORLABELS_OFFSET UNITYSDK_OFFSET(0xCFCD190)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPERFORM_OFFSET UNITYSDK_OFFSET(0xCFBCC50)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVENPC_OFFSET UNITYSDK_OFFSET(0xCFBC4C0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVEPOINT_OFFSET UNITYSDK_OFFSET(0xCFCD0B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVEPOS_OFFSET UNITYSDK_OFFSET(0xCFBC200)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERWATERINGATPOSITION_OFFSET UNITYSDK_OFFSET(0xCFCD1F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEACTIVITYCHEERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCE90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEENTITYONTILETYPECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCF30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEEXIST_OFFSET UNITYSDK_OFFSET(0xCFC6200)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCBF90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEUGCEDITDURATION_OFFSET UNITYSDK_OFFSET(0xCFCCF70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEUGCSAVECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC6D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SELFSTARMESSAGEWRITTEN_OFFSET UNITYSDK_OFFSET(0xCFCCFF0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SENDNPCGIFT_OFFSET UNITYSDK_OFFSET(0xCFBCC90)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SNOWDRIFTSWEEPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCD70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SOCIALBESTIEBECOMECOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC990)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STAREXPLORATIONCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC250)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STAREXPRESSFINISHORDERCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCC890)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEACARLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFCC690)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEAGALAXYSTARCOLLECTEDDEWDROPCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5F40)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEAVISITDIFFERENTSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBCB10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STREETSCORERADARSCORE_OFFSET UNITYSDK_OFFSET(0xCFCC1F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TAKEPHOTO_OFFSET UNITYSDK_OFFSET(0xCFCC4F0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TASKSTAGE_OFFSET UNITYSDK_OFFSET(0xCFCBF70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TASKTAGSTAGE_OFFSET UNITYSDK_OFFSET(0xCFCC010)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THEMESEASONBPSTAGEOPENED_OFFSET UNITYSDK_OFFSET(0xCFCBF30)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THEMESEASONOPERATION_OFFSET UNITYSDK_OFFSET(0xCFCBF10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THRESH_OFFSET UNITYSDK_OFFSET(0xCFC5E00)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TODAYNPCCHATCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCBB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TODAYSENDNPCGIFTCOUNT_OFFSET UNITYSDK_OFFSET(0xCFBC800)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TRACKERSSATISFIEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCDD0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TRIGGERCONDITION_OFFSET UNITYSDK_OFFSET(0xCFC63A0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TVSHOPRECORDITEMEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCBEB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKEDCODEXCOUNTBYTYPE_OFFSET UNITYSDK_OFFSET(0xCFCC550)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKNPCFRIENDPLAYERCLOTH_OFFSET UNITYSDK_OFFSET(0xCFC5DE0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKSOUVENIRSLOT_OFFSET UNITYSDK_OFFSET(0xCFCC190)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITEDBYFRIENDS_OFFSET UNITYSDK_OFFSET(0xCFCC1D0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITFRIENDS_OFFSET UNITYSDK_OFFSET(0xCFC5CA0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITOTHERSCOUNTEXTENSION_OFFSET UNITYSDK_OFFSET(0xCFCC3B0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WAITTIMEINTERVAL_OFFSET UNITYSDK_OFFSET(0xCFCC110)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEARCROSS_OFFSET UNITYSDK_OFFSET(0xCFC6340)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEARTITLEBYTAGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFCCC10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEATHEREXTENDTYPECONDITION_OFFSET UNITYSDK_OFFSET(0xCFCCB10)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WITHINDAILYTIMERANGE_OFFSET UNITYSDK_OFFSET(0xCFCBFB0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSACTIVITYPOSTLIKEDCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5EC0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSCREATORLEVELGREATEROREQUAL_OFFSET UNITYSDK_OFFSET(0xCFC5CE0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSPOSTBYTAGCOUNT_OFFSET UNITYSDK_OFFSET(0xCFC5F70)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCFDE500)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION_WRITETO_OFFSET UNITYSDK_OFFSET(0xCFBC8E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION__CCTOR_OFFSET UNITYSDK_OFFSET(0xCFCD310)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xCFEB280)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xCFCD2E0)
+#define HYGPROTOTOOL_CONDITION_DETAILCONDITION___IFIXBASEPROXY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCFDE4E0)
+
+namespace HYGProtoTool::Condition
+{
+	inline static constexpr unsigned int DetailCondition_TypeDefinitionIndex = 17078;
+
+	class DetailCondition : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(DetailCondition_TypeDefinitionIndex)->GetStaticField(0xF378, 2);
+		}
+		::System::Object* detail_; // 0x20
+		::System::UInt32 thresh_; // 0x28
+		::System::Boolean isNot_; // 0x2C
+		::System::Boolean forceBacktrackOnRegister_; // 0x2D
+		::System::Boolean isNeedInit_; // 0x2E
+		::System::Byte _padding0[0x1];
+		::HYGProtoTool::Condition::DetailCondition_DetailOneofCase detailCase_; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1(::HYGProtoTool::Condition::DetailCondition* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION__CTOR_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_NpcWearCross(::HYGProtoTool::Condition::NpcWearCrossExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcWearCrossExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCWEARCROSS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CoffeeShopBuyCoffeeCountExtension* get_CoffeeShopBuyCoffeeCount()
+		{
+			return ((::HYGProtoTool::Condition::CoffeeShopBuyCoffeeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COFFEESHOPBUYCOFFEECOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_HasUnlockLucaHeartExtension(::HYGProtoTool::Condition::HasUnlockLucaHeartExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HasUnlockLucaHeartExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HASUNLOCKLUCAHEARTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::HabitatSiteExistExtension* get_HabitatSiteExist()
+		{
+			return ((::HYGProtoTool::Condition::HabitatSiteExistExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATSITEEXIST_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerHairDyeDyeItemCountExtension* get_PlayerHairDyeDyeItemCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerHairDyeDyeItemCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYEDYEITEMCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_DecorationOrderFirstFinishDays(::HYGProtoTool::Condition::DecorationOrderFirstFinishDaysExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DecorationOrderFirstFinishDaysExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DECORATIONORDERFIRSTFINISHDAYS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_GoStellarSeaCountExtension(::HYGProtoTool::Condition::GoStellarSeaCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::GoStellarSeaCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_GOSTELLARSEACOUNTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HabitatArchitectLevelGreaterOrEqual(::HYGProtoTool::Condition::HabitatArchitectLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HabitatArchitectLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATARCHITECTLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MainIslandFlowerEquals(::HYGProtoTool::Condition::MainIslandFlowerEqualsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MainIslandFlowerEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MAINISLANDFLOWEREQUALS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LeaveScene(::HYGProtoTool::Condition::LeaveSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::LeaveSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEAVESCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerFinishTaskCountExtension* get_NpcTrackerFinishTaskCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerFinishTaskCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFINISHTASKCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerUnlockChildName(::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockChildNameExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockChildNameExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERUNLOCKCHILDNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ConditionImpossible(::HYGProtoTool::Condition::ConditionImpossibleExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ConditionImpossibleExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONDITIONIMPOSSIBLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CodexTopicAllFinishCountExtension* get_CodexTopicAllFinishCount()
+		{
+			return ((::HYGProtoTool::Condition::CodexTopicAllFinishCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CODEXTOPICALLFINISHCOUNT_OFFSET))(this);
+		}
+
+		::System::Boolean get_ForceBacktrackOnRegister()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FORCEBACKTRACKONREGISTER_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcBirthdayFeatureOpenExtension* get_NpcBirthdayFeatureOpen()
+		{
+			return ((::HYGProtoTool::Condition::NpcBirthdayFeatureOpenExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCBIRTHDAYFEATUREOPEN_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerHangoutCompleteCountExtension* get_NpcTrackerHangoutCompleteCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerHangoutCompleteCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHANGOUTCOMPLETECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BlueprintCountExtension* get_BlueprintCount()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcCoPhotoCount(::HYGProtoTool::Condition::NpcCoPhotoCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcCoPhotoCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCCOPHOTOCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ConsumeStamina(::HYGProtoTool::Condition::ConsumeStaminaExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ConsumeStaminaExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONSUMESTAMINA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerPlayerMovePos(::HYGProtoTool::Condition::SaveToServerPlayerMovePosExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPlayerMovePosExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVEPOS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTopicDiscoverExtension* get_SaveToServerNpcTrackerChatTopicDiscover()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTopicDiscoverExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATTOPICDISCOVER_OFFSET))(this);
+		}
+
+		::System::Void set_HabitatRestoredInScene(::HYGProtoTool::Condition::HabitatRestoredInSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HabitatRestoredInSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATRESTOREDINSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ContinualLoginCountExtension* get_ContinualLogin()
+		{
+			return ((::HYGProtoTool::Condition::ContinualLoginCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONTINUALLOGIN_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerBirthdayOperationYear(::HYGProtoTool::Condition::PlayerBirthdayOperationYearExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerBirthdayOperationYearExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYOPERATIONYEAR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNPCMovePosExtension* get_SaveToServerNpcMovePos()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNPCMovePosExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCMOVEPOS_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerCropHarvestCount(::HYGProtoTool::Condition::NpcTrackerCropHarvestCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerCropHarvestCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCROPHARVESTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPlayerMoveNPCExtension* get_SaveToServerPlayerMoveNpc()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPlayerMoveNPCExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVENPC_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcLevelUpExtension* get_NpcLevelUp()
+		{
+			return ((::HYGProtoTool::Condition::NpcLevelUpExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCLEVELUP_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcMovePoint(::HYGProtoTool::Condition::SaveToServerNPCMovePointExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNPCMovePointExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCMOVEPOINT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::TvShopRecordItemExtension* get_TvShopRecordItemExtension()
+		{
+			return ((::HYGProtoTool::Condition::TvShopRecordItemExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TVSHOPRECORDITEMEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FinishTaskCountByTagExtension* get_FinishTaskCountByTag()
+		{
+			return ((::HYGProtoTool::Condition::FinishTaskCountByTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTASKCOUNTBYTAG_OFFSET))(this);
+		}
+
+		::System::Void set_CountArchporNum(::HYGProtoTool::Condition::CountArchporNumExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountArchporNumExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTARCHPORNUM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ClientInteractionExtension* get_ClientInteraction()
+		{
+			return ((::HYGProtoTool::Condition::ClientInteractionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CLIENTINTERACTION_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerPlayerMoveNpc(::HYGProtoTool::Condition::SaveToServerPlayerMoveNPCExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPlayerMoveNPCExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVENPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerMovePoint(::HYGProtoTool::Condition::PlayerMovePointExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerMovePointExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVEPOINT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NettingByTag(::HYGProtoTool::Condition::NettingByTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NettingByTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NETTINGBYTAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ReadLetterExt(::HYGProtoTool::Condition::ReadLetterExt* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ReadLetterExt*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_READLETTEREXT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BagContainBlueprintItem(::HYGProtoTool::Condition::BagContainBlueprintItemExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BagContainBlueprintItemExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGCONTAINBLUEPRINTITEM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SnowdriftSweepCountExtension* get_SnowdriftSweepCount()
+		{
+			return ((::HYGProtoTool::Condition::SnowdriftSweepCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SNOWDRIFTSWEEPCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CollectSnowmanAppearanceCountExtension* get_CollectSnowmanAppearanceCount()
+		{
+			return ((::HYGProtoTool::Condition::CollectSnowmanAppearanceCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COLLECTSNOWMANAPPEARANCECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::IsMultiSceneExtension* get_IsMultiScene()
+		{
+			return ((::HYGProtoTool::Condition::IsMultiSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISMULTISCENE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ActivityOpenedExtension* get_ActivityOpened()
+		{
+			return ((::HYGProtoTool::Condition::ActivityOpenedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYOPENED_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerCountAffairSettle(::HYGProtoTool::Condition::NpcTrackerCountAffairSettleExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerCountAffairSettleExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOUNTAFFAIRSETTLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CropTradeInFriendWorldCountExtension* get_CropTradeInFriendWorldCount()
+		{
+			return ((::HYGProtoTool::Condition::CropTradeInFriendWorldCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPTRADEINFRIENDWORLDCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CookCostIngredientByIdExtension* get_CookCostIngredientById()
+		{
+			return ((::HYGProtoTool::Condition::CookCostIngredientByIdExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COOKCOSTINGREDIENTBYID_OFFSET))(this);
+		}
+
+		::System::Void set_ContinualLogin(::HYGProtoTool::Condition::ContinualLoginCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ContinualLoginCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CONTINUALLOGIN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::HabitatRestoredExtension* get_HabitatRestored()
+		{
+			return ((::HYGProtoTool::Condition::HabitatRestoredExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATRESTORED_OFFSET))(this);
+		}
+
+		::System::Void set_HasActivateLucaHeartExtension(::HYGProtoTool::Condition::HasActivateLucaHeartExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HasActivateLucaHeartExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HASACTIVATELUCAHEARTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerAvatarActionExtension* get_PlayerAvatarAction()
+		{
+			return ((::HYGProtoTool::Condition::PlayerAvatarActionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERAVATARACTION_OFFSET))(this);
+		}
+
+		::System::Void set_CountCookRecipeCookLv(::HYGProtoTool::Condition::CountCookRecipeCookLvExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountCookRecipeCookLvExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTCOOKRECIPECOOKLV_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TodaySendNpcGiftCount(::HYGProtoTool::Condition::TodaySendNpcGiftCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TodaySendNpcGiftCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TODAYSENDNPCGIFTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerCountAffairSettleExtension* get_NpcTrackerCountAffairSettle()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerCountAffairSettleExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOUNTAFFAIRSETTLE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BagItemChangeExtension* get_BagItemChange()
+		{
+			return ((::HYGProtoTool::Condition::BagItemChangeExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGITEMCHANGE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::HasActivateLucaHeartExtension* get_HasActivateLucaHeartExtension()
+		{
+			return ((::HYGProtoTool::Condition::HasActivateLucaHeartExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HASACTIVATELUCAHEARTEXTENSION_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_StellarSeaVisitDifferentStarCount(::HYGProtoTool::Condition::StellarSeaVisitDifferentStarCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StellarSeaVisitDifferentStarCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEAVISITDIFFERENTSTARCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerHairDyeFlowerCountExtension* get_PlayerHairDyeFlowerCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerHairDyeFlowerCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYEFLOWERCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_BlueprintPlacementTaskFinishCount(::HYGProtoTool::Condition::BlueprintPlacementTaskFinishCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintPlacementTaskFinishCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTPLACEMENTTASKFINISHCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CropMarketDailySellGold(::HYGProtoTool::Condition::CropMarketDailySellGoldExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CropMarketDailySellGoldExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPMARKETDAILYSELLGOLD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerNpcMovePos(::HYGProtoTool::Condition::SaveToServerNPCMovePosExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNPCMovePosExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCMOVEPOS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BlueprintMaxStarLevelExtension* get_BlueprintMaxStarLevel()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintMaxStarLevelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTMAXSTARLEVEL_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerStarExplorationCount(::HYGProtoTool::Condition::NpcTrackerStarExplorationCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerStarExplorationCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSTAREXPLORATIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CalendarSeasonEnded(::HYGProtoTool::Condition::CalendarSeasonEndedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CalendarSeasonEndedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONENDED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerPerform(::HYGProtoTool::Condition::SaveToServerPerformExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPERFORM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcSpecialInteractQteCount(::HYGProtoTool::Condition::NpcSpecialInteractQteCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcSpecialInteractQteCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSPECIALINTERACTQTECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SendNpcGift(::HYGProtoTool::Condition::SendNpcGiftExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SendNpcGiftExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SENDNPCGIFT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BeachcombById(::HYGProtoTool::Condition::BeachcombByIdExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BeachcombByIdExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BEACHCOMBBYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LearnCookRecipeInCategory(::HYGProtoTool::Condition::LearnCookRecipeInCategoryExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::LearnCookRecipeInCategoryExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEARNCOOKRECIPEINCATEGORY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerChatCount(::HYGProtoTool::Condition::PlayerChatCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChatCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCHATCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CountNpcExtension(::HYGProtoTool::Condition::CountNpcExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountNpcExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTNPCEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckFinishTaskCount(::HYGProtoTool::Condition::CheckFinishTaskCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckFinishTaskCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKFINISHTASKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DailySdkStepCount(::HYGProtoTool::Condition::DailySDKStepCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DailySDKStepCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DAILYSDKSTEPCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckBlueprintPlacementTaskExtension* get_CheckBlueprintPlacementTask()
+		{
+			return ((::HYGProtoTool::Condition::CheckBlueprintPlacementTaskExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKBLUEPRINTPLACEMENTTASK_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerBirthdayStart(::HYGProtoTool::Condition::PlayerBirthdayStartExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerBirthdayStartExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYSTART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerSpecialInteractCount(::HYGProtoTool::Condition::NpcTrackerSpecialInteractCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerSpecialInteractCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckHoldState(::HYGProtoTool::Condition::CheckHoldStateExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckHoldStateExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKHOLDSTATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ConditionImpossibleExtension* get_ConditionImpossible()
+		{
+			return ((::HYGProtoTool::Condition::ConditionImpossibleExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONDITIONIMPOSSIBLE_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerCountActionRecord(::HYGProtoTool::Condition::NpcTrackerCountActionRecordExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerCountActionRecordExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOUNTACTIONRECORD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TodayNpcChatCountExtension* get_TodayNpcChatCount()
+		{
+			return ((::HYGProtoTool::Condition::TodayNpcChatCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TODAYNPCCHATCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_VisitFriends(::HYGProtoTool::Condition::VisitFriendsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::VisitFriendsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITFRIENDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerDuoReactionCount(::HYGProtoTool::Condition::PlayerDuoReactionCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerDuoReactionCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERDUOREACTIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_XhsCreatorLevelGreaterOrEqual(::HYGProtoTool::Condition::XhsCreatorLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsCreatorLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSCREATORLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_JoinPrizeWheel(::HYGProtoTool::Condition::JoinPrizeWheelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::JoinPrizeWheelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_JOINPRIZEWHEEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerSpecialInteractQteCount(::HYGProtoTool::Condition::NpcTrackerSpecialInteractQteCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerSpecialInteractQteCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTQTECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckTagExtension* get_CheckTagExtension()
+		{
+			return ((::HYGProtoTool::Condition::CheckTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTAGEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::RiderLevelGreaterOrEqualExtension* get_RiderLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::RiderLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_RIDERLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerFinishTaskCount(::HYGProtoTool::Condition::NpcTrackerFinishTaskCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerFinishTaskCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFINISHTASKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::LearnRecipeByItemExtension* get_LearnRecipeByItem()
+		{
+			return ((::HYGProtoTool::Condition::LearnRecipeByItemExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEARNRECIPEBYITEM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcFavorLevelUnlockExtension* get_NpcFavorLevelUnlock()
+		{
+			return ((::HYGProtoTool::Condition::NpcFavorLevelUnlockExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCFAVORLEVELUNLOCK_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::XhsPostByTagCountExtension* get_XhsPostByTagCount()
+		{
+			return ((::HYGProtoTool::Condition::XhsPostByTagCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSPOSTBYTAGCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNPCMovePointExtension* get_SaveToServerNpcMovePoint()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNPCMovePointExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCMOVEPOINT_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerBirthdayFeatureOpen(::HYGProtoTool::Condition::PlayerBirthdayFeatureOpenExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerBirthdayFeatureOpenExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYFEATUREOPEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::StarExpressFinishOrderCountExtension* get_StarExpressFinishOrderCount()
+		{
+			return ((::HYGProtoTool::Condition::StarExpressFinishOrderCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STAREXPRESSFINISHORDERCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NPCMovePosExtension* get_NpcMovePos()
+		{
+			return ((::HYGProtoTool::Condition::NPCMovePosExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCMOVEPOS_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BeachcombByIdExtension* get_BeachcombById()
+		{
+			return ((::HYGProtoTool::Condition::BeachcombByIdExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BEACHCOMBBYID_OFFSET))(this);
+		}
+
+		::System::Void set_FertilizerBlendingDoneCount(::HYGProtoTool::Condition::FertilizerBlendingDoneCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FertilizerBlendingDoneCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERBLENDINGDONECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerTimeCapsuleBuriedExtension* get_NpcTrackerTimeCapsuleBuried()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerTimeCapsuleBuriedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERTIMECAPSULEBURIED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerResidentDaysExtension* get_NpcTrackerResidentDays()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerResidentDaysExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERRESIDENTDAYS_OFFSET))(this);
+		}
+
+		::System::Void set_LuomiTargetNum(::HYGProtoTool::Condition::LuomiTargetNumExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::LuomiTargetNumExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LUOMITARGETNUM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerBirthdayCompany(::HYGProtoTool::Condition::NpcTrackerBirthdayCompanyExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerBirthdayCompanyExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERBIRTHDAYCOMPANY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UnlockNpcFriendPlayerCloth(::HYGProtoTool::Condition::UnlockNpcFriendPlayerClothExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UnlockNpcFriendPlayerClothExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKNPCFRIENDPLAYERCLOTH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Thresh(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THRESH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsNeedInit(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISNEEDINIT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::FinishTutuCardCountExtension* get_FinishTutuCardCount()
+		{
+			return ((::HYGProtoTool::Condition::FinishTutuCardCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTUTUCARDCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_EmbedLucaFeature(::HYGProtoTool::Condition::EmbedLucaFeatureExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::EmbedLucaFeatureExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_EMBEDLUCAFEATURE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerChatTopicDiscover(::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTopicDiscoverExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTopicDiscoverExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATTOPICDISCOVER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerStarExplorationCountExtension* get_NpcTrackerStarExplorationCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerStarExplorationCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSTAREXPLORATIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_ActivityClosed(::HYGProtoTool::Condition::ActivityClosedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ActivityClosedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYCLOSED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerFirstFinishDecoLevelExtension* get_NpcTrackerFirstFinishDecoLevel()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerFirstFinishDecoLevelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFIRSTFINISHDECOLEVEL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPlayerMovePointExtension* get_SaveToServerPlayerMovePoint()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPlayerMovePointExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVEPOINT_OFFSET))(this);
+		}
+
+		::System::Void set_ChooseGalaxy(::HYGProtoTool::Condition::ChooseGalaxyExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ChooseGalaxyExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHOOSEGALAXY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SocialFriendCountExtension* get_FriendCount()
+		{
+			return ((::HYGProtoTool::Condition::SocialFriendCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FRIENDCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerNpcLabelAllUnlockedExtension* get_NpcTrackerNpcLabelAllUnlocked()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerNpcLabelAllUnlockedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERNPCLABELALLUNLOCKED_OFFSET))(this);
+		}
+
+		::System::Void set_CoffeeShopBuyCoffeeCount(::HYGProtoTool::Condition::CoffeeShopBuyCoffeeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CoffeeShopBuyCoffeeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COFFEESHOPBUYCOFFEECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::FinishNpcTrackerAllCountExtension* get_FinishNpcTrackerAllCount()
+		{
+			return ((::HYGProtoTool::Condition::FinishNpcTrackerAllCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHNPCTRACKERALLCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_XhsActivityPostLikedCount(::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSACTIVITYPOSTLIKEDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ReadStarMessageFromOthersCountExtension* get_ReadStarMessageFromOthersCount()
+		{
+			return ((::HYGProtoTool::Condition::ReadStarMessageFromOthersCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_READSTARMESSAGEFROMOTHERSCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcPartnerCollectOperationCount(::HYGProtoTool::Condition::NpcPartnerCollectOperationCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcPartnerCollectOperationCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCPARTNERCOLLECTOPERATIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerWeedHarvestCount(::HYGProtoTool::Condition::NpcTrackerWeedHarvestCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerWeedHarvestCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERWEEDHARVESTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CompareTimestamp(::HYGProtoTool::Condition::CompareTimestampExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CompareTimestampExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COMPARETIMESTAMP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::FinishTaskCountExtension* get_FinishTaskCount()
+		{
+			return ((::HYGProtoTool::Condition::FinishTaskCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHTASKCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SceneUGCSaveCountExtension* get_SceneUgcSaveCount()
+		{
+			return ((::HYGProtoTool::Condition::SceneUGCSaveCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEUGCSAVECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SendNpcGiftExtension* get_SendNpcGift()
+		{
+			return ((::HYGProtoTool::Condition::SendNpcGiftExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SENDNPCGIFT_OFFSET))(this);
+		}
+
+		::System::Void set_StellarSeaGalaxyStarCollectedDewdropCount(::HYGProtoTool::Condition::StellarSeaGalaxyStarCollectedDewdropCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StellarSeaGalaxyStarCollectedDewdropCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEAGALAXYSTARCOLLECTEDDEWDROPCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_IsNot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISNOT_OFFSET))(this);
+		}
+
+		::System::Void set_XhsPostByTagCount(::HYGProtoTool::Condition::XhsPostByTagCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::XhsPostByTagCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_XHSPOSTBYTAGCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CountWithinDays(::HYGProtoTool::Condition::CountWithinDaysExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountWithinDaysExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTWITHINDAYS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RecipeUnlocked(::HYGProtoTool::Condition::RecipeUnlockedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::RecipeUnlockedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_RECIPEUNLOCKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::HabitatArchitectLevelGreaterOrEqualExtension* get_HabitatArchitectLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::HabitatArchitectLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATARCHITECTLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::System::Void set_NpcMovePos(::HYGProtoTool::Condition::NPCMovePosExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NPCMovePosExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCMOVEPOS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BeachcombByTagExtension* get_BeachcombByTag()
+		{
+			return ((::HYGProtoTool::Condition::BeachcombByTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BEACHCOMBBYTAG_OFFSET))(this);
+		}
+
+		::System::Void set_FinishTaskCount(::HYGProtoTool::Condition::FinishTaskCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishTaskCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTASKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_MERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_ObtainedCreatureCountByStarLevel(::HYGProtoTool::Condition::ObtainedCreatureCountByStarLevelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ObtainedCreatureCountByStarLevelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_OBTAINEDCREATURECOUNTBYSTARLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ChooseGalaxyExtension* get_ChooseGalaxy()
+		{
+			return ((::HYGProtoTool::Condition::ChooseGalaxyExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHOOSEGALAXY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::DecorationOrderFirstFinishDaysExtension* get_DecorationOrderFirstFinishDays()
+		{
+			return ((::HYGProtoTool::Condition::DecorationOrderFirstFinishDaysExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DECORATIONORDERFIRSTFINISHDAYS_OFFSET))(this);
+		}
+
+		::System::Void set_SceneExist(::HYGProtoTool::Condition::SceneExistExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneExistExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEEXIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerInterestWithTheCfgIdExtension* get_SaveToServerInterestWithTheCfgId()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerInterestWithTheCfgIdExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERINTERESTWITHTHECFGID_OFFSET))(this);
+		}
+
+		static ::System::Void OnCreateInstance(::HYGProtoTool::Condition::DetailCondition*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::HYGProtoTool::Condition::DetailCondition*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void set_CodexUnlockedNumGreaterOrEqual(::HYGProtoTool::Condition::CodexUnlockedNumGreaterOrEqualExt* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CodexUnlockedNumGreaterOrEqualExt*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CODEXUNLOCKEDNUMGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerHouseLevel(::HYGProtoTool::Condition::NpcTrackerHouseLevelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerHouseLevelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHOUSELEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CurTrackerProgressExtension* get_CurTrackerProgressExtension()
+		{
+			return ((::HYGProtoTool::Condition::CurTrackerProgressExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CURTRACKERPROGRESSEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TodaySendNpcGiftCountExtension* get_TodaySendNpcGiftCount()
+		{
+			return ((::HYGProtoTool::Condition::TodaySendNpcGiftCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TODAYSENDNPCGIFTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerDispatchRewardObtainCount(::HYGProtoTool::Condition::NpcTrackerDispatchRewardObtainCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerDispatchRewardObtainCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERDISPATCHREWARDOBTAINCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerFocusTopicCountExtension* get_SaveToServerNpcTrackerFocusTopicCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerFocusTopicCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERFOCUSTOPICCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::LuomiTargetNumExtension* get_LuomiTargetNum()
+		{
+			return ((::HYGProtoTool::Condition::LuomiTargetNumExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LUOMITARGETNUM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountNpcExtension* get_CountNpcExtension()
+		{
+			return ((::HYGProtoTool::Condition::CountNpcExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTNPCEXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_WearCross(::HYGProtoTool::Condition::WearCrossExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::WearCrossExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEARCROSS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckTagExtension(::HYGProtoTool::Condition::CheckTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTAGEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerWeedHarvestCountExtension* get_NpcTrackerWeedHarvestCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerWeedHarvestCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERWEEDHARVESTCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerSpecialInteractQteCountExtension* get_NpcTrackerSpecialInteractQteCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerSpecialInteractQteCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTQTECOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerChatCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerChatCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerChatCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TriggerCondition(::HYGProtoTool::Condition::TriggerCondition* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TriggerCondition*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TRIGGERCONDITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HitActivityGadgetCount(::HYGProtoTool::Condition::HitActivityGadgetCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HitActivityGadgetCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HITACTIVITYGADGETCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcFavorAtLevelUp(::HYGProtoTool::Condition::NpcFavorAtLevelUpExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcFavorAtLevelUpExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCFAVORATLEVELUP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerClientEventExtension* get_SaveToServerClientEventExtension()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerClientEventExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERCLIENTEVENTEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::StellarSeaVisitDifferentStarCountExtension* get_StellarSeaVisitDifferentStarCount()
+		{
+			return ((::HYGProtoTool::Condition::StellarSeaVisitDifferentStarCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEAVISITDIFFERENTSTARCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CheckConstructionOrderState(::HYGProtoTool::Condition::CheckConstructionOrderExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckConstructionOrderExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKCONSTRUCTIONORDERSTATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckTerrainTypeAroundPlayerExtension(::HYGProtoTool::Condition::CheckTerrainTypeAroundPlayerExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckTerrainTypeAroundPlayerExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTERRAINTYPEAROUNDPLAYEREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HangoutCompleteCount(::HYGProtoTool::Condition::HangoutCompleteCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HangoutCompleteCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HANGOUTCOMPLETECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerInterestChatCountExtension* get_SaveToServerNpcTrackerInterestChatCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerInterestChatCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERINTERESTCHATCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FunctionUnlockedExtension* get_FunctionUnlocked()
+		{
+			return ((::HYGProtoTool::Condition::FunctionUnlockedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FUNCTIONUNLOCKED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerChatCountExtension* get_SaveToServerNpcTrackerChatCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerChatCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ConsumeStaminaExtension* get_ConsumeStamina()
+		{
+			return ((::HYGProtoTool::Condition::ConsumeStaminaExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CONSUMESTAMINA_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FinishDecorationOrderExtension* get_FinishDecorationOrderExtension()
+		{
+			return ((::HYGProtoTool::Condition::FinishDecorationOrderExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHDECORATIONORDEREXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerReceiveGiftCountExtension* get_NpcTrackerReceiveGiftCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerReceiveGiftCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERRECEIVEGIFTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void DeepCopyfrom(::HYGProtoTool::Condition::DetailCondition* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_CurTrackerProgressExtension(::HYGProtoTool::Condition::CurTrackerProgressExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CurTrackerProgressExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CURTRACKERPROGRESSEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TodayNpcChatCount(::HYGProtoTool::Condition::TodayNpcChatCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TodayNpcChatCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TODAYNPCCHATCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlantCropCountExtension* get_PlantCropCount()
+		{
+			return ((::HYGProtoTool::Condition::PlantCropCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANTCROPCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FishByTagExtension* get_FishByTag()
+		{
+			return ((::HYGProtoTool::Condition::FishByTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FISHBYTAG_OFFSET))(this);
+		}
+
+		::System::Void set_FinishDecorationOrderExtension(::HYGProtoTool::Condition::FinishDecorationOrderExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishDecorationOrderExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHDECORATIONORDEREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_UnlockSouvenirSlot(::HYGProtoTool::Condition::UnlockSouvenirSlotExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UnlockSouvenirSlotExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKSOUVENIRSLOT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::AddStationGiftCountExtension* get_AddStationGiftCount()
+		{
+			return ((::HYGProtoTool::Condition::AddStationGiftCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ADDSTATIONGIFTCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CheckSceneExtension* get_CheckScene()
+		{
+			return ((::HYGProtoTool::Condition::CheckSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKSCENE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::LanternRiddleActiveValueExtension* get_LanternRiddleActiveValue()
+		{
+			return ((::HYGProtoTool::Condition::LanternRiddleActiveValueExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LANTERNRIDDLEACTIVEVALUE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcOutfitWearSpecifiedClothCountExtension* get_NpcOutfitWearSpecifiedClothCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcOutfitWearSpecifiedClothCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCOUTFITWEARSPECIFIEDCLOTHCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::LeaveSceneExtension* get_LeaveScene()
+		{
+			return ((::HYGProtoTool::Condition::LeaveSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEAVESCENE_OFFSET))(this);
+		}
+
+		::System::Void set_TvShopRecordItemExtension(::HYGProtoTool::Condition::TvShopRecordItemExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TvShopRecordItemExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TVSHOPRECORDITEMEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_WaitTimeInterval(::HYGProtoTool::Condition::WaitTimeIntervalExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::WaitTimeIntervalExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WAITTIMEINTERVAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_RiderLevelGreaterOrEqual(::HYGProtoTool::Condition::RiderLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::RiderLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_RIDERLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BagIsUnfilledExtension* get_BagIsUnfilled()
+		{
+			return ((::HYGProtoTool::Condition::BagIsUnfilledExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGISUNFILLED_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerSpecialInteractWinCount(::HYGProtoTool::Condition::NpcTrackerSpecialInteractWinCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerSpecialInteractWinCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPECIALINTERACTWINCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ChangeRoomFloorCountExtension* get_ChangeRoomFloorCount()
+		{
+			return ((::HYGProtoTool::Condition::ChangeRoomFloorCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHANGEROOMFLOORCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerFocusTopicCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerFocusTopicCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerFocusTopicCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERFOCUSTOPICCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::VisitFriendsExtension* get_VisitFriends()
+		{
+			return ((::HYGProtoTool::Condition::VisitFriendsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITFRIENDS_OFFSET))(this);
+		}
+
+		::System::Void set_BlueprintMaxStarLevel(::HYGProtoTool::Condition::BlueprintMaxStarLevelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintMaxStarLevelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTMAXSTARLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerHasExchangeContact(::HYGProtoTool::Condition::NpcTrackerHasExchangeContactExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerHasExchangeContactExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHASEXCHANGECONTACT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcWearCrossExtension* get_NpcWearCross()
+		{
+			return ((::HYGProtoTool::Condition::NpcWearCrossExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCWEARCROSS_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerMovePos(::HYGProtoTool::Condition::PlayerMovePosExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerMovePosExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVEPOS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_IsMultiScene(::HYGProtoTool::Condition::IsMultiSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::IsMultiSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISMULTISCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerSpecialInteractWinCountExtension* get_NpcTrackerSpecialInteractWinCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerSpecialInteractWinCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTWINCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::HasUnlockLucaHeartExtension* get_HasUnlockLucaHeartExtension()
+		{
+			return ((::HYGProtoTool::Condition::HasUnlockLucaHeartExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HASUNLOCKLUCAHEARTEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::DecorateRoomCountExtension* get_DecorateRoomCount()
+		{
+			return ((::HYGProtoTool::Condition::DecorateRoomCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DECORATEROOMCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerReactionUnlockCountExtension* get_PlayerReactionUnlockCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerReactionUnlockCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERREACTIONUNLOCKCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcBirthdayFeatureOpen(::HYGProtoTool::Condition::NpcBirthdayFeatureOpenExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcBirthdayFeatureOpenExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCBIRTHDAYFEATUREOPEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FertilizerUsedCount(::HYGProtoTool::Condition::FertilizerUsedCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FertilizerUsedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERUSEDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerHairDyeCountExtension* get_PlayerHairDyeCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerHairDyeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERHAIRDYECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerHomeDecorationStarExtension* get_NpcTrackerHomeDecorationStar()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerHomeDecorationStarExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHOMEDECORATIONSTAR_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ChapterStageExtension* get_ChapterStage()
+		{
+			return ((::HYGProtoTool::Condition::ChapterStageExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHAPTERSTAGE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerCountActionRecordExtension* get_NpcTrackerCountActionRecord()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerCountActionRecordExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOUNTACTIONRECORD_OFFSET))(this);
+		}
+
+		::System::Void set_SceneUgcSaveCount(::HYGProtoTool::Condition::SceneUGCSaveCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneUGCSaveCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEUGCSAVECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcSpecialInteractQteCountExtension* get_NpcSpecialInteractQteCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcSpecialInteractQteCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSPECIALINTERACTQTECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BirthdayPhotoUploadedExtension* get_BirthdayPhotoUploaded()
+		{
+			return ((::HYGProtoTool::Condition::BirthdayPhotoUploadedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BIRTHDAYPHOTOUPLOADED_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerClientEventExtension(::HYGProtoTool::Condition::SaveToServerClientEventExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerClientEventExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERCLIENTEVENTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_WeatherExtendTypeCondition(::HYGProtoTool::Condition::WeatherExtendTypeConditionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::WeatherExtendTypeConditionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEATHEREXTENDTYPECONDITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BeachcombByTag(::HYGProtoTool::Condition::BeachcombByTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BeachcombByTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BEACHCOMBBYTAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckConstructionDemandCount(::HYGProtoTool::Condition::CheckConstructionDemandCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckConstructionDemandCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKCONSTRUCTIONDEMANDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CountDailyRefreshExtension* get_CountDailyRefresh()
+		{
+			return ((::HYGProtoTool::Condition::CountDailyRefreshExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTDAILYREFRESH_OFFSET))(this);
+		}
+
+		::System::Void set_CollectSnowmanAppearanceCount(::HYGProtoTool::Condition::CollectSnowmanAppearanceCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CollectSnowmanAppearanceCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COLLECTSNOWMANAPPEARANCECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerBirthdayOperationYearExtension* get_PlayerBirthdayOperationYear()
+		{
+			return ((::HYGProtoTool::Condition::PlayerBirthdayOperationYearExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYOPERATIONYEAR_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_EquipItem(::HYGProtoTool::Condition::EquipItemExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::EquipItemExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_EQUIPITEM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BecomePasserByCount(::HYGProtoTool::Condition::BecomePasserByCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BecomePasserByCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BECOMEPASSERBYCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcSpecialActivityEnabledExtension* get_NpcSpecialActivityEnabled()
+		{
+			return ((::HYGProtoTool::Condition::NpcSpecialActivityEnabledExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSPECIALACTIVITYENABLED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TakePhotoExtension* get_TakePhoto()
+		{
+			return ((::HYGProtoTool::Condition::TakePhotoExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TAKEPHOTO_OFFSET))(this);
+		}
+
+		::System::Void set_CheckNpcBlueprintHistoryEnable(::HYGProtoTool::Condition::CheckNpcBlueprintHistoryEnableExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckNpcBlueprintHistoryEnableExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKNPCBLUEPRINTHISTORYENABLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_WearTitleByTagCount(::HYGProtoTool::Condition::WearTitleByTagCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::WearTitleByTagCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WEARTITLEBYTAGCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerMoveNPCExtension* get_PlayerMoveNpc()
+		{
+			return ((::HYGProtoTool::Condition::PlayerMoveNPCExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVENPC_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BlueprintScoreCountExtension* get_BlueprintScoreCount()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintScoreCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTSCORECOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_ActivityOpened(::HYGProtoTool::Condition::ActivityOpenedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ActivityOpenedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYOPENED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerInvitationCountExtension* get_SaveToServerNpcTrackerInvitationCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerInvitationCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERINVITATIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerFriendInteractionCount(::HYGProtoTool::Condition::PlayerFriendInteractionCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerFriendInteractionCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERFRIENDINTERACTIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckInSceneExtension* get_CheckInScene()
+		{
+			return ((::HYGProtoTool::Condition::CheckInSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKINSCENE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerBirthdayCompanyExtension* get_NpcTrackerBirthdayCompany()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerBirthdayCompanyExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERBIRTHDAYCOMPANY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::DetailCondition_DetailOneofCase get_DetailCase()
+		{
+			return ((::HYGProtoTool::Condition::DetailCondition_DetailOneofCase(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DETAILCASE_OFFSET))(this);
+		}
+
+		::System::Void set_StellarSeaCarLevelGreaterOrEqual(::HYGProtoTool::Condition::StellarSeaCarLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StellarSeaCarLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STELLARSEACARLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckObtainedItemsExtension* get_CheckObtainedItemsExtesion()
+		{
+			return ((::HYGProtoTool::Condition::CheckObtainedItemsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKOBTAINEDITEMSEXTESION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::EquipItemExtension* get_EquipItem()
+		{
+			return ((::HYGProtoTool::Condition::EquipItemExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_EQUIPITEM_OFFSET))(this);
+		}
+
+		::System::Void set_BlueprintCount(::HYGProtoTool::Condition::BlueprintCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SceneActivityCheerCountExtension* get_SceneActivityCheerCount()
+		{
+			return ((::HYGProtoTool::Condition::SceneActivityCheerCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEACTIVITYCHEERCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountCookingRecipeExtension* get_CountCookRecipe()
+		{
+			return ((::HYGProtoTool::Condition::CountCookingRecipeExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTCOOKRECIPE_OFFSET))(this);
+		}
+
+		::System::Void set_ReadStarMessageFromOthersCount(::HYGProtoTool::Condition::ReadStarMessageFromOthersCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ReadStarMessageFromOthersCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_READSTARMESSAGEFROMOTHERSCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcOutfitWearCountExtension* get_NpcOutfitWearCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcOutfitWearCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCOUTFITWEARCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CheckObtainedItemsExtesion(::HYGProtoTool::Condition::CheckObtainedItemsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckObtainedItemsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKOBTAINEDITEMSEXTESION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CountWithinDaysExtension* get_CountWithinDays()
+		{
+			return ((::HYGProtoTool::Condition::CountWithinDaysExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTWITHINDAYS_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FinishDecorationOrderHistoryCountExtension* get_FinishDecorationOrderHistoryCount()
+		{
+			return ((::HYGProtoTool::Condition::FinishDecorationOrderHistoryCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHDECORATIONORDERHISTORYCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcLevelUp(::HYGProtoTool::Condition::NpcLevelUpExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcLevelUpExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCLEVELUP_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerHairDyeCount(::HYGProtoTool::Condition::PlayerHairDyeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerHairDyeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NettingByTagExtension* get_NettingByTag()
+		{
+			return ((::HYGProtoTool::Condition::NettingByTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NETTINGBYTAG_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::StarExplorationCountExtension* get_StarExplorationCount()
+		{
+			return ((::HYGProtoTool::Condition::StarExplorationCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STAREXPLORATIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NettingById(::HYGProtoTool::Condition::NettingByIdExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NettingByIdExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NETTINGBYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CalendarSeasonEquals(::HYGProtoTool::Condition::CalendarSeasonEqualsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CalendarSeasonEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONEQUALS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BagHaveItemExtension* get_BagHaveItemExtension()
+		{
+			return ((::HYGProtoTool::Condition::BagHaveItemExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGHAVEITEMEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerStarLandingCountExtension* get_SaveToServerNpcTrackerStarLandingCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerStarLandingCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERSTARLANDINGCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SelfStarMessageWrittenExtension* get_SelfStarMessageWritten()
+		{
+			return ((::HYGProtoTool::Condition::SelfStarMessageWrittenExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SELFSTARMESSAGEWRITTEN_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::JoinSceneActivityExtension* get_JoinSceneActivity()
+		{
+			return ((::HYGProtoTool::Condition::JoinSceneActivityExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_JOINSCENEACTIVITY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerBirthdayFeatureOpenExtension* get_PlayerBirthdayFeatureOpen()
+		{
+			return ((::HYGProtoTool::Condition::PlayerBirthdayFeatureOpenExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYFEATUREOPEN_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FinishConstructionOrderExtension* get_FinishConstructionOrderExtension()
+		{
+			return ((::HYGProtoTool::Condition::FinishConstructionOrderExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHCONSTRUCTIONORDEREXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_FinishGameplayExtension(::HYGProtoTool::Condition::FinishGameplayExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishGameplayExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHGAMEPLAYEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BuildSnowmanCount(::HYGProtoTool::Condition::BuildSnowmanCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BuildSnowmanCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BUILDSNOWMANCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerSparkMaxLevelDays(::HYGProtoTool::Condition::NpcTrackerSparkMaxLevelDaysExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerSparkMaxLevelDaysExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERSPARKMAXLEVELDAYS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean Equals(::HYGProtoTool::Condition::DetailCondition* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerStarExpressFinishCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerStarExpressFinishCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerStarExpressFinishCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERSTAREXPRESSFINISHCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcStateCount(::HYGProtoTool::Condition::NpcStateCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcStateCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSTATECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerHouseLevelExtension* get_NpcTrackerHouseLevel()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerHouseLevelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHOUSELEVEL_OFFSET))(this);
+		}
+
+		::System::Void set_BecomeFriendsByPasserbyAction(::HYGProtoTool::Condition::BecomeFriendsByPasserbyActionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BecomeFriendsByPasserbyActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BECOMEFRIENDSBYPASSERBYACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockChildNameExtension* get_SaveToServerNpcTrackerUnlockChildName()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockChildNameExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERUNLOCKCHILDNAME_OFFSET))(this);
+		}
+
+		::System::Void set_CountBehaviorExtension(::HYGProtoTool::Condition::CountBehaviorExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountBehaviorExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTBEHAVIOREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerResidentDays(::HYGProtoTool::Condition::NpcTrackerResidentDaysExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerResidentDaysExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERRESIDENTDAYS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcWeedingBoxHasGrassExtension* get_NpcWeedingBoxHasGrass()
+		{
+			return ((::HYGProtoTool::Condition::NpcWeedingBoxHasGrassExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCWEEDINGBOXHASGRASS_OFFSET))(this);
+		}
+
+		::System::Void set_CountSendFlowerExtension(::HYGProtoTool::Condition::CountSendFlowerToPlayerExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountSendFlowerToPlayerExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTSENDFLOWEREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SocialBestieBecomeCount(::HYGProtoTool::Condition::SocialBestieBecomeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SocialBestieBecomeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SOCIALBESTIEBECOMECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ClientInteraction(::HYGProtoTool::Condition::ClientInteractionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ClientInteractionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CLIENTINTERACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockFavorLabelsExtension* get_SaveToServerNpcTrackerUnlockFavorLabels()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockFavorLabelsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERUNLOCKFAVORLABELS_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::DailySDKStepCountExtension* get_DailySdkStepCount()
+		{
+			return ((::HYGProtoTool::Condition::DailySDKStepCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_DAILYSDKSTEPCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_TaskStage(::HYGProtoTool::Condition::TaskStageExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TaskStageExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TASKSTAGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckFinishTaskCountExtension* get_CheckFinishTaskCount()
+		{
+			return ((::HYGProtoTool::Condition::CheckFinishTaskCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKFINISHTASKCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_BlueprintScoreCount(::HYGProtoTool::Condition::BlueprintScoreCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BlueprintScoreCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BLUEPRINTSCORECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcFavorAtLevelUpExtension* get_NpcFavorAtLevelUp()
+		{
+			return ((::HYGProtoTool::Condition::NpcFavorAtLevelUpExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCFAVORATLEVELUP_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BagContainBlueprintItemExtension* get_BagContainBlueprintItem()
+		{
+			return ((::HYGProtoTool::Condition::BagContainBlueprintItemExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAGCONTAINBLUEPRINTITEM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FertilizerBlendingDoneCountExtension* get_FertilizerBlendingDoneCount()
+		{
+			return ((::HYGProtoTool::Condition::FertilizerBlendingDoneCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERBLENDINGDONECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BazzarShopExchangeRecordExtension* get_BazzarShopExchangeRecord()
+		{
+			return ((::HYGProtoTool::Condition::BazzarShopExchangeRecordExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BAZZARSHOPEXCHANGERECORD_OFFSET))(this);
+		}
+
+		::System::Void set_SceneEntityOnTileTypeCount(::HYGProtoTool::Condition::SceneEntityOnTileTypeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneEntityOnTileTypeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEENTITYONTILETYPECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ThemeSeasonOperationExtension* get_ThemeSeasonOperation()
+		{
+			return ((::HYGProtoTool::Condition::ThemeSeasonOperationExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THEMESEASONOPERATION_OFFSET))(this);
+		}
+
+		::System::Void set_CountCookRecipe(::HYGProtoTool::Condition::CountCookingRecipeExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountCookingRecipeExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTCOOKRECIPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckConstructionDemandCountExtension* get_CheckConstructionDemandCount()
+		{
+			return ((::HYGProtoTool::Condition::CheckConstructionDemandCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKCONSTRUCTIONDEMANDCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcOutfitWearSpecifiedClothCount(::HYGProtoTool::Condition::NpcOutfitWearSpecifiedClothCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcOutfitWearSpecifiedClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCOUTFITWEARSPECIFIEDCLOTHCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerStarExpressFinishCountExtension* get_SaveToServerNpcTrackerStarExpressFinishCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerStarExpressFinishCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERSTAREXPRESSFINISHCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::StellarSeaCarLevelGreaterOrEqualExtension* get_StellarSeaCarLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::StellarSeaCarLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEACARLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NPCMovePointExtension* get_NpcMovePoint()
+		{
+			return ((::HYGProtoTool::Condition::NPCMovePointExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCMOVEPOINT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::BuildSnowmanCountExtension* get_BuildSnowmanCount()
+		{
+			return ((::HYGProtoTool::Condition::BuildSnowmanCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BUILDSNOWMANCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CountDailyRefresh(::HYGProtoTool::Condition::CountDailyRefreshExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountDailyRefreshExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTDAILYREFRESH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcFavorLevelUnlock(::HYGProtoTool::Condition::NpcFavorLevelUnlockExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcFavorLevelUnlockExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCFAVORLEVELUNLOCK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerReceiveGiftCount(::HYGProtoTool::Condition::NpcTrackerReceiveGiftCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerReceiveGiftCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERRECEIVEGIFTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcSpecialActivityEnabled(::HYGProtoTool::Condition::NpcSpecialActivityEnabledExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcSpecialActivityEnabledExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCSPECIALACTIVITYENABLED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PerformanceWatcherChangeExtension(::HYGProtoTool::Condition::PerformanceWatcherChangeExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PerformanceWatcherChangeExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORMANCEWATCHERCHANGEEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcWeedingBoxHasGrass(::HYGProtoTool::Condition::NpcWeedingBoxHasGrassExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcWeedingBoxHasGrassExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCWEEDINGBOXHASGRASS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::JoinPrizeWheelExtension* get_JoinPrizeWheel()
+		{
+			return ((::HYGProtoTool::Condition::JoinPrizeWheelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_JOINPRIZEWHEEL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ActivateLucaHeartFromResidentNpcExtension* get_ActivateLucaHeartFromResidentNpc()
+		{
+			return ((::HYGProtoTool::Condition::ActivateLucaHeartFromResidentNpcExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVATELUCAHEARTFROMRESIDENTNPC_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Void set_SaveToServerInterestWithTheCfgId(::HYGProtoTool::Condition::SaveToServerInterestWithTheCfgIdExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerInterestWithTheCfgIdExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERINTERESTWITHTHECFGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlantLevelGreaterOrEqualExtension* get_PlantLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::PlantLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANTLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FertilizerUsedCountExtension* get_FertilizerUsedCount()
+		{
+			return ((::HYGProtoTool::Condition::FertilizerUsedCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERUSEDCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_FinishConstructionOrderExtension(::HYGProtoTool::Condition::FinishConstructionOrderExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishConstructionOrderExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHCONSTRUCTIONORDEREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::VisitOthersCountExtension* get_VisitOthersCountExtension()
+		{
+			return ((::HYGProtoTool::Condition::VisitOthersCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITOTHERSCOUNTEXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CalendarSeasonOpenedExtension* get_CalendarSeasonOpened()
+		{
+			return ((::HYGProtoTool::Condition::CalendarSeasonOpenedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONOPENED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcInSpecialInteractionDispatchExtension* get_NpcInSpecialInteractionDispatch()
+		{
+			return ((::HYGProtoTool::Condition::NpcInSpecialInteractionDispatchExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCINSPECIALINTERACTIONDISPATCH_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerFirstIslandExtension* get_NpcTrackerFirstIsland()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerFirstIslandExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFIRSTISLAND_OFFSET))(this);
+		}
+
+		::System::Void set_StarExplorationCount(::HYGProtoTool::Condition::StarExplorationCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StarExplorationCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STAREXPLORATIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerChangeClothCountExtension* get_PlayerChangeClothCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerChangeClothCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCHANGECLOTHCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PerformExtension* get_Perform()
+		{
+			return ((::HYGProtoTool::Condition::PerformExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CheckTerrainTypeAroundPlayerExtension* get_CheckTerrainTypeAroundPlayerExtension()
+		{
+			return ((::HYGProtoTool::Condition::CheckTerrainTypeAroundPlayerExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTERRAINTYPEAROUNDPLAYEREXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_TrackersSatisfiedCount(::HYGProtoTool::Condition::TrackersSatisfiedCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TrackersSatisfiedCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TRACKERSSATISFIEDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlanetTreeUpgradeToLevel(::HYGProtoTool::Condition::PlanetTreeUpgradeToLevelExt* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlanetTreeUpgradeToLevelExt*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANETTREEUPGRADETOLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CheckNpcBlueprintHistoryEnableExtension* get_CheckNpcBlueprintHistoryEnable()
+		{
+			return ((::HYGProtoTool::Condition::CheckNpcBlueprintHistoryEnableExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKNPCBLUEPRINTHISTORYENABLE_OFFSET))(this);
+		}
+
+		::System::Void set_CheckBlueprintPlacementTask(::HYGProtoTool::Condition::CheckBlueprintPlacementTaskExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckBlueprintPlacementTaskExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKBLUEPRINTPLACEMENTTASK_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CodexTopicAllFinishCount(::HYGProtoTool::Condition::CodexTopicAllFinishCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CodexTopicAllFinishCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CODEXTOPICALLFINISHCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ChangeRoomWallpaperCountExtension* get_ChangeRoomWallpaperCount()
+		{
+			return ((::HYGProtoTool::Condition::ChangeRoomWallpaperCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHANGEROOMWALLPAPERCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CoffeeShopOrderForOtherCountExtension* get_CoffeeShopOrderForOtherCount()
+		{
+			return ((::HYGProtoTool::Condition::CoffeeShopOrderForOtherCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COFFEESHOPORDERFOROTHERCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_ItemMaxSizeScaleGreaterOrEqual(::HYGProtoTool::Condition::ItemMaxSizeScaleGreaterOrEqualExt* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ItemMaxSizeScaleGreaterOrEqualExt*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ITEMMAXSIZESCALEGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerMovePosExtension* get_PlayerMovePos()
+		{
+			return ((::HYGProtoTool::Condition::PlayerMovePosExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVEPOS_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::MaxTodayOnlineHoursExtension* get_MaxTodayOnlineHours()
+		{
+			return ((::HYGProtoTool::Condition::MaxTodayOnlineHoursExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MAXTODAYONLINEHOURS_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerMoveNpc(::HYGProtoTool::Condition::PlayerMoveNPCExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerMoveNPCExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERMOVENPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerOrNpcBirthday(::HYGProtoTool::Condition::PlayerOrNpcBirthdayExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerOrNpcBirthdayExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERORNPCBIRTHDAY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPlayerWateringAtPositionExtension* get_SaveToServerPlayerWateringAtPosition()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPlayerWateringAtPositionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERWATERINGATPOSITION_OFFSET))(this);
+		}
+
+		::System::Void set_FinishNpcTrackerNpcCount(::HYGProtoTool::Condition::FinishNpcTrackerNpcCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishNpcTrackerNpcCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHNPCTRACKERNPCCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SceneExistExtension* get_SceneExist()
+		{
+			return ((::HYGProtoTool::Condition::SceneExistExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEEXIST_OFFSET))(this);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::HYGProtoTool::Condition::ActivityClosedExtension* get_ActivityClosed()
+		{
+			return ((::HYGProtoTool::Condition::ActivityClosedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYCLOSED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerDuoReactionCountExtension* get_PlayerDuoReactionCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerDuoReactionCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERDUOREACTIONCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcStateCountExtension* get_NpcStateCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcStateCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCSTATECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTypeCountExtension* get_SaveToServerNpcTrackerChatTypeCount()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTypeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERNPCTRACKERCHATTYPECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CheckHoldStateExtension* get_CheckHoldState()
+		{
+			return ((::HYGProtoTool::Condition::CheckHoldStateExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKHOLDSTATE_OFFSET))(this);
+		}
+
+		::System::Void set_FinishTutuCardCount(::HYGProtoTool::Condition::FinishTutuCardCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishTutuCardCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTUTUCARDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_SelfStarMessageWritten(::HYGProtoTool::Condition::SelfStarMessageWrittenExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SelfStarMessageWrittenExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SELFSTARMESSAGEWRITTEN_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StreetScoreRadarScore(::HYGProtoTool::Condition::StreetRadarScoreExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StreetRadarScoreExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STREETSCORERADARSCORE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcInSpecialInteractionDispatch(::HYGProtoTool::Condition::NpcInSpecialInteractionDispatchExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcInSpecialInteractionDispatchExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCINSPECIALINTERACTIONDISPATCH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::HitActivityGadgetCountExtension* get_HitActivityGadgetCount()
+		{
+			return ((::HYGProtoTool::Condition::HitActivityGadgetCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HITACTIVITYGADGETCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ClientEventExtension* get_ClientEventExtension()
+		{
+			return ((::HYGProtoTool::Condition::ClientEventExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CLIENTEVENTEXTENSION_OFFSET))(this);
+		}
+
+		::System::String* __iFixBaseProxy_ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION___IFIXBASEPROXY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerCompanionValue(::HYGProtoTool::Condition::NpcTrackerCompanionValueExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerCompanionValueExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERCOMPANIONVALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcPartnerTimeCountExtension* get_NpcPartnerTimeCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcPartnerTimeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCPARTNERTIMECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerFinishTaskCountByTagExtension* get_NpcTrackerFinishTaskCountByTag()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerFinishTaskCountByTagExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERFINISHTASKCOUNTBYTAG_OFFSET))(this);
+		}
+
+		::System::Void set_IsNot(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ISNOT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::FinishGameplayExtension* get_FinishGameplayExtension()
+		{
+			return ((::HYGProtoTool::Condition::FinishGameplayExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHGAMEPLAYEXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_HabitatRestored(::HYGProtoTool::Condition::HabitatRestoredExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HabitatRestoredExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATRESTORED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_BazzarShopExchangeRecord(::HYGProtoTool::Condition::BazzarShopExchangeRecordExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BazzarShopExchangeRecordExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAZZARSHOPEXCHANGERECORD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcOutfitWearCount(::HYGProtoTool::Condition::NpcOutfitWearCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcOutfitWearCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCOUTFITWEARCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TaskTagStage(::HYGProtoTool::Condition::TaskTagStageExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TaskTagStageExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TASKTAGSTAGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckTimePeriod(::HYGProtoTool::Condition::CheckTimePeriodExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckTimePeriodExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKTIMEPERIOD_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ObtainedCreatureCountAtMaxSizeScale(::HYGProtoTool::Condition::ObtainedCreatureCountAtMaxSizeScaleExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ObtainedCreatureCountAtMaxSizeScaleExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_OBTAINEDCREATURECOUNTATMAXSIZESCALE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::StreetRadarScoreExtension* get_StreetScoreRadarScore()
+		{
+			return ((::HYGProtoTool::Condition::StreetRadarScoreExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STREETSCORERADARSCORE_OFFSET))(this);
+		}
+
+		::System::Void set_AddStationSouvenirCount(::HYGProtoTool::Condition::AddStationSouvenirCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::AddStationSouvenirCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ADDSTATIONSOUVENIRCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerInvitationCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerInvitationCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerInvitationCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERINVITATIONCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPerformExtension* get_SaveToServerPerform()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPerformExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPERFORM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerBirthdayStartExtension* get_PlayerBirthdayStart()
+		{
+			return ((::HYGProtoTool::Condition::PlayerBirthdayStartExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYSTART_OFFSET))(this);
+		}
+
+		::System::Void set_CountGetFlowerExtension(::HYGProtoTool::Condition::CountGetFlowerFromPlayerExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountGetFlowerFromPlayerExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTGETFLOWEREXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_VisitOthersCountExtension(::HYGProtoTool::Condition::VisitOthersCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::VisitOthersCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITOTHERSCOUNTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerBirthdayEndedExtension* get_PlayerBirthdayEnded()
+		{
+			return ((::HYGProtoTool::Condition::PlayerBirthdayEndedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERBIRTHDAYENDED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountSendFlowerToPlayerExtension* get_CountSendFlowerExtension()
+		{
+			return ((::HYGProtoTool::Condition::CountSendFlowerToPlayerExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTSENDFLOWEREXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerInteraction(::HYGProtoTool::Condition::PlayerInteractionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerInteractionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERINTERACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerCounterValue(::HYGProtoTool::Condition::PlayerCounterValueExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerCounterValueExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCOUNTERVALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcPartnerCollectOperationCountExtension* get_NpcPartnerCollectOperationCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcPartnerCollectOperationCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCPARTNERCOLLECTOPERATIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_FishById(::HYGProtoTool::Condition::FishByIdExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FishByIdExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FISHBYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MuseumDonateCount(::HYGProtoTool::Condition::MuseumDonateCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MuseumDonateCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MUSEUMDONATECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerFriendInteractionCountExtension* get_PlayerFriendInteractionCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerFriendInteractionCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERFRIENDINTERACTIONCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SnowdriftSweepCount(::HYGProtoTool::Condition::SnowdriftSweepCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SnowdriftSweepCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SNOWDRIFTSWEEPCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_JoinSceneActivity(::HYGProtoTool::Condition::JoinSceneActivityExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::JoinSceneActivityExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_JOINSCENEACTIVITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_TakePhoto(::HYGProtoTool::Condition::TakePhotoExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::TakePhotoExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_TAKEPHOTO_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerCompanionValueExtension* get_NpcTrackerCompanionValue()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerCompanionValueExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCOMPANIONVALUE_OFFSET))(this);
+		}
+
+		::System::Void set_LanternRiddleActiveValue(::HYGProtoTool::Condition::LanternRiddleActiveValueExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::LanternRiddleActiveValueExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LANTERNRIDDLEACTIVEVALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PerformanceIntWatcherValue(::HYGProtoTool::Condition::PerformanceIntWatcherValueExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PerformanceIntWatcherValueExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORMANCEINTWATCHERVALUE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MemoryEquals(::HYGProtoTool::Condition::MemoryEqualsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MemoryEqualsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MEMORYEQUALS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ThemeSeasonBpStageOpened(::HYGProtoTool::Condition::ThemeSeasonBpStageOpenedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ThemeSeasonBpStageOpenedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THEMESEASONBPSTAGEOPENED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_TOSTRING_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TrackersSatisfiedCountExtension* get_TrackersSatisfiedCount()
+		{
+			return ((::HYGProtoTool::Condition::TrackersSatisfiedCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TRACKERSSATISFIEDCOUNT_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsNeedInit()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ISNEEDINIT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FinishNpcTrackerNpcCountExtension* get_FinishNpcTrackerNpcCount()
+		{
+			return ((::HYGProtoTool::Condition::FinishNpcTrackerNpcCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FINISHNPCTRACKERNPCCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::MemoryEqualsExtension* get_MemoryEquals()
+		{
+			return ((::HYGProtoTool::Condition::MemoryEqualsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MEMORYEQUALS_OFFSET))(this);
+		}
+
+		::System::Void set_BagItemChange(::HYGProtoTool::Condition::BagItemChangeExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BagItemChangeExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGITEMCHANGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CropTradeCountExtension* get_CropTradeCount()
+		{
+			return ((::HYGProtoTool::Condition::CropTradeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPTRADECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CheckTimePeriodExtension* get_CheckTimePeriod()
+		{
+			return ((::HYGProtoTool::Condition::CheckTimePeriodExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKTIMEPERIOD_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountNpcSpecialInteractionExtension* get_CountSpecialInteraction()
+		{
+			return ((::HYGProtoTool::Condition::CountNpcSpecialInteractionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTSPECIALINTERACTION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SceneEntityCountExtension* get_SceneItemCount()
+		{
+			return ((::HYGProtoTool::Condition::SceneEntityCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEITEMCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerFinishTaskCountByTag(::HYGProtoTool::Condition::NpcTrackerFinishTaskCountByTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerFinishTaskCountByTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFINISHTASKCOUNTBYTAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_StarExpressFinishOrderCount(::HYGProtoTool::Condition::StarExpressFinishOrderCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::StarExpressFinishOrderCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_STAREXPRESSFINISHORDERCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BlueprintPlacementTaskFinishCountExtension* get_BlueprintPlacementTaskFinishCount()
+		{
+			return ((::HYGProtoTool::Condition::BlueprintPlacementTaskFinishCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BLUEPRINTPLACEMENTTASKFINISHCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CropTradeCount(::HYGProtoTool::Condition::CropTradeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CropTradeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPTRADECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DecorateRoomCount(::HYGProtoTool::Condition::DecorateRoomCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DecorateRoomCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_DECORATEROOMCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SceneUgcEditDuration(::HYGProtoTool::Condition::SceneUGCEditDurationExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneUGCEditDurationExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEUGCEDITDURATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CalendarSeasonEndedExtension* get_CalendarSeasonEnded()
+		{
+			return ((::HYGProtoTool::Condition::CalendarSeasonEndedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONENDED_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerHomeDecorationStar(::HYGProtoTool::Condition::NpcTrackerHomeDecorationStarExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerHomeDecorationStarExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHOMEDECORATIONSTAR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FriendCount(::HYGProtoTool::Condition::SocialFriendCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SocialFriendCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FRIENDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerHangoutCompleteCount(::HYGProtoTool::Condition::NpcTrackerHangoutCompleteCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerHangoutCompleteCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERHANGOUTCOMPLETECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::XhsCreatorLevelGreaterOrEqualExtension* get_XhsCreatorLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::XhsCreatorLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSCREATORLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::System::Void set_FishByTag(::HYGProtoTool::Condition::FishByTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FishByTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FISHBYTAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcTrackerNpcLabelAllUnlocked(::HYGProtoTool::Condition::NpcTrackerNpcLabelAllUnlockedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerNpcLabelAllUnlockedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERNPCLABELALLUNLOCKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::RecipeUnlockedExtension* get_RecipeUnlocked()
+		{
+			return ((::HYGProtoTool::Condition::RecipeUnlockedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_RECIPEUNLOCKED_OFFSET))(this);
+		}
+
+		::System::Void set_CookCostIngredientById(::HYGProtoTool::Condition::CookCostIngredientByIdExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CookCostIngredientByIdExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COOKCOSTINGREDIENTBYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BecomeFriendsByPasserbyActionExtension* get_BecomeFriendsByPasserbyAction()
+		{
+			return ((::HYGProtoTool::Condition::BecomeFriendsByPasserbyActionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BECOMEFRIENDSBYPASSERBYACTION_OFFSET))(this);
+		}
+
+		::System::Void set_LearnRecipeByItem(::HYGProtoTool::Condition::LearnRecipeByItemExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::LearnRecipeByItemExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_LEARNRECIPEBYITEM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_EnterNpcSecondEncounterScene(::HYGProtoTool::Condition::EnterNpcSecondEncounterSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::EnterNpcSecondEncounterSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ENTERNPCSECONDENCOUNTERSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerUnlockFavorLabels(::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockFavorLabelsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerUnlockFavorLabelsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERUNLOCKFAVORLABELS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ActivityTypeOpened(::HYGProtoTool::Condition::ActivityTypeOpenedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ActivityTypeOpenedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVITYTYPEOPENED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension* get_XhsActivityPostLikedCount()
+		{
+			return ((::HYGProtoTool::Condition::XhsActivityPostLikedCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_XHSACTIVITYPOSTLIKEDCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CountNpcGrowthLevel(::HYGProtoTool::Condition::CountNpcGrowthLevelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountNpcGrowthLevelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTNPCGROWTHLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::HYGProtoTool::Condition::DetailCondition* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_MERGEFROM_1_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::HYGProtoTool::Condition::WaitTimeIntervalExtension* get_WaitTimeInterval()
+		{
+			return ((::HYGProtoTool::Condition::WaitTimeIntervalExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WAITTIMEINTERVAL_OFFSET))(this);
+		}
+
+		::System::Void set_SceneActivityCheerCount(::HYGProtoTool::Condition::SceneActivityCheerCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneActivityCheerCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEACTIVITYCHEERCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ForceBacktrackOnRegister(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FORCEBACKTRACKONREGISTER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::StellarSeaGalaxyStarCollectedDewdropCountExtension* get_StellarSeaGalaxyStarCollectedDewdropCount()
+		{
+			return ((::HYGProtoTool::Condition::StellarSeaGalaxyStarCollectedDewdropCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_STELLARSEAGALAXYSTARCOLLECTEDDEWDROPCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_BirthdayPhotoUploaded(::HYGProtoTool::Condition::BirthdayPhotoUploadedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BirthdayPhotoUploadedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BIRTHDAYPHOTOUPLOADED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CountCookRecipeCookLvExtension* get_CountCookRecipeCookLv()
+		{
+			return ((::HYGProtoTool::Condition::CountCookRecipeCookLvExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTCOOKRECIPECOOKLV_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerFirstFinishDecoLevel(::HYGProtoTool::Condition::NpcTrackerFirstFinishDecoLevelExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerFirstFinishDecoLevelExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFIRSTFINISHDECOLEVEL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::WearCrossExtension* get_WearCross()
+		{
+			return ((::HYGProtoTool::Condition::WearCrossExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEARCROSS_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerReactionUnlockCount(::HYGProtoTool::Condition::PlayerReactionUnlockCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerReactionUnlockCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERREACTIONUNLOCKCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerPlayerMovePoint(::HYGProtoTool::Condition::SaveToServerPlayerMovePointExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPlayerMovePointExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERMOVEPOINT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SceneUGCEditDurationExtension* get_SceneUgcEditDuration()
+		{
+			return ((::HYGProtoTool::Condition::SceneUGCEditDurationExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEUGCEDITDURATION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CalendarSeasonEqualsExtension* get_CalendarSeasonEquals()
+		{
+			return ((::HYGProtoTool::Condition::CalendarSeasonEqualsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CALENDARSEASONEQUALS_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerHairDyeDyeItemCount(::HYGProtoTool::Condition::PlayerHairDyeDyeItemCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerHairDyeDyeItemCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYEDYEITEMCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::FishByIdExtension* get_FishById()
+		{
+			return ((::HYGProtoTool::Condition::FishByIdExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FISHBYID_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::LearnCookRecipeInCategoryExtension* get_LearnCookRecipeInCategory()
+		{
+			return ((::HYGProtoTool::Condition::LearnCookRecipeInCategoryExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_LEARNCOOKRECIPEINCATEGORY_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerOrNpcBirthdayExtension* get_PlayerOrNpcBirthday()
+		{
+			return ((::HYGProtoTool::Condition::PlayerOrNpcBirthdayExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERORNPCBIRTHDAY_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::HYGProtoTool::Condition::DetailCondition*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::DetailCondition*&))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::Void set_PlantCropCount(::HYGProtoTool::Condition::PlantCropCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlantCropCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANTCROPCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerChangeClothCount(::HYGProtoTool::Condition::PlayerChangeClothCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerChangeClothCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERCHANGECLOTHCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerCropHarvestCountExtension* get_NpcTrackerCropHarvestCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerCropHarvestCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERCROPHARVESTCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountNpcGrowthLevelExtension* get_CountNpcGrowthLevel()
+		{
+			return ((::HYGProtoTool::Condition::CountNpcGrowthLevelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTNPCGROWTHLEVEL_OFFSET))(this);
+		}
+
+		::System::Void set_FertilizerBlendingReqCount(::HYGProtoTool::Condition::FertilizerBlendingReqCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FertilizerBlendingReqCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FERTILIZERBLENDINGREQCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_Thresh()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THRESH_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlanetTreeUpgradeToLevelExt* get_PlanetTreeUpgradeToLevel()
+		{
+			return ((::HYGProtoTool::Condition::PlanetTreeUpgradeToLevelExt*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLANETTREEUPGRADETOLEVEL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NettingByIdExtension* get_NettingById()
+		{
+			return ((::HYGProtoTool::Condition::NettingByIdExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NETTINGBYID_OFFSET))(this);
+		}
+
+		::System::Void set_EnterSceneFromStellarSea(::HYGProtoTool::Condition::EnterSceneFromStellarSeaExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::EnterSceneFromStellarSeaExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ENTERSCENEFROMSTELLARSEA_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::UnlockSouvenirSlotExtension* get_UnlockSouvenirSlot()
+		{
+			return ((::HYGProtoTool::Condition::UnlockSouvenirSlotExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKSOUVENIRSLOT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TaskStageExtension* get_TaskStage()
+		{
+			return ((::HYGProtoTool::Condition::TaskStageExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TASKSTAGE_OFFSET))(this);
+		}
+
+		::System::Void set_CropTradeInFriendWorldCount(::HYGProtoTool::Condition::CropTradeInFriendWorldCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CropTradeInFriendWorldCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CROPTRADEINFRIENDWORLDCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CountSpecialInteraction(::HYGProtoTool::Condition::CountNpcSpecialInteractionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CountNpcSpecialInteractionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COUNTSPECIALINTERACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PerformanceIntWatcherValueExtension* get_PerformanceIntWatcherValue()
+		{
+			return ((::HYGProtoTool::Condition::PerformanceIntWatcherValueExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORMANCEINTWATCHERVALUE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountBehaviorExtension* get_CountBehaviorExtension()
+		{
+			return ((::HYGProtoTool::Condition::CountBehaviorExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTBEHAVIOREXTENSION_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CountArchporNumExtension* get_CountArchporNum()
+		{
+			return ((::HYGProtoTool::Condition::CountArchporNumExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTARCHPORNUM_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CheckConstructionOrderExtension* get_CheckConstructionOrderState()
+		{
+			return ((::HYGProtoTool::Condition::CheckConstructionOrderExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHECKCONSTRUCTIONORDERSTATE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::VisitedByFriendsExtension* get_VisitedByFriends()
+		{
+			return ((::HYGProtoTool::Condition::VisitedByFriendsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_VISITEDBYFRIENDS_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PerformanceWatcherChangeExtension* get_PerformanceWatcherChangeExtension()
+		{
+			return ((::HYGProtoTool::Condition::PerformanceWatcherChangeExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PERFORMANCEWATCHERCHANGEEXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_ChangeRoomWallpaperCount(::HYGProtoTool::Condition::ChangeRoomWallpaperCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ChangeRoomWallpaperCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHANGEROOMWALLPAPERCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_CheckScene(::HYGProtoTool::Condition::CheckSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SocialBestieBecomeCountExtension* get_SocialBestieBecomeCount()
+		{
+			return ((::HYGProtoTool::Condition::SocialBestieBecomeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SOCIALBESTIEBECOMECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::HangoutCompleteCountExtension* get_HangoutCompleteCount()
+		{
+			return ((::HYGProtoTool::Condition::HangoutCompleteCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HANGOUTCOMPLETECOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerTimeCapsuleBuried(::HYGProtoTool::Condition::NpcTrackerTimeCapsuleBuriedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerTimeCapsuleBuriedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERTIMECAPSULEBURIED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::BecomePasserByCountExtension* get_BecomePasserByCount()
+		{
+			return ((::HYGProtoTool::Condition::BecomePasserByCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_BECOMEPASSERBYCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ThemeSeasonBpStageOpenedExtension* get_ThemeSeasonBpStageOpened()
+		{
+			return ((::HYGProtoTool::Condition::ThemeSeasonBpStageOpenedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_THEMESEASONBPSTAGEOPENED_OFFSET))(this);
+		}
+
+		static ::HYGProtoTool::Condition::DetailCondition* CreateInstance()
+		{
+			return ((::HYGProtoTool::Condition::DetailCondition*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void set_CheckInScene(::HYGProtoTool::Condition::CheckInSceneExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CheckInSceneExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHECKINSCENE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChefLevelGreaterOrEqual(::HYGProtoTool::Condition::ChefLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ChefLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHEFLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerChatCountExtension* get_PlayerChatCount()
+		{
+			return ((::HYGProtoTool::Condition::PlayerChatCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCHATCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_AddStationGiftCount(::HYGProtoTool::Condition::AddStationGiftCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::AddStationGiftCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ADDSTATIONGIFTCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerSparkMaxLevelDaysExtension* get_NpcTrackerSparkMaxLevelDays()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerSparkMaxLevelDaysExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPARKMAXLEVELDAYS_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerChatTypeCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTypeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerChatTypeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERCHATTYPECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_FinishDecorationOrderHistoryCount(::HYGProtoTool::Condition::FinishDecorationOrderHistoryCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishDecorationOrderHistoryCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHDECORATIONORDERHISTORYCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::SaveToServerPlayerMovePosExtension* get_SaveToServerPlayerMovePos()
+		{
+			return ((::HYGProtoTool::Condition::SaveToServerPlayerMovePosExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SAVETOSERVERPLAYERMOVEPOS_OFFSET))(this);
+		}
+
+		::System::Void set_CalendarSeasonOpened(::HYGProtoTool::Condition::CalendarSeasonOpenedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CalendarSeasonOpenedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CALENDARSEASONOPENED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::EnterNpcSecondEncounterSceneExtension* get_EnterNpcSecondEncounterScene()
+		{
+			return ((::HYGProtoTool::Condition::EnterNpcSecondEncounterSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ENTERNPCSECONDENCOUNTERSCENE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::SceneEntityOnTileTypeCountExtension* get_SceneEntityOnTileTypeCount()
+		{
+			return ((::HYGProtoTool::Condition::SceneEntityOnTileTypeCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_SCENEENTITYONTILETYPECOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_FinishTaskCountByTag(::HYGProtoTool::Condition::FinishTaskCountByTagExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishTaskCountByTagExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHTASKCOUNTBYTAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::PlayerCounterValueExtension* get_PlayerCounterValue()
+		{
+			return ((::HYGProtoTool::Condition::PlayerCounterValueExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERCOUNTERVALUE_OFFSET))(this);
+		}
+
+		::System::Void set_NpcPartnerTimeCount(::HYGProtoTool::Condition::NpcPartnerTimeCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcPartnerTimeCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCPARTNERTIMECOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::NpcCoPhotoCountExtension* get_NpcCoPhotoCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcCoPhotoCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCCOPHOTOCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_CoffeeShopOrderForOtherCount(::HYGProtoTool::Condition::CoffeeShopOrderForOtherCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CoffeeShopOrderForOtherCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COFFEESHOPORDERFOROTHERCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::GoStellarSeaCountExtension* get_GoStellarSeaCountExtension()
+		{
+			return ((::HYGProtoTool::Condition::GoStellarSeaCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_GOSTELLARSEACOUNTEXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerStarLandingCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerStarLandingCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerStarLandingCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERSTARLANDINGCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CountGetFlowerFromPlayerExtension* get_CountGetFlowerExtension()
+		{
+			return ((::HYGProtoTool::Condition::CountGetFlowerFromPlayerExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COUNTGETFLOWEREXTENSION_OFFSET))(this);
+		}
+
+		::System::Void set_UnlockedCodexCountByType(::HYGProtoTool::Condition::UnlockedCodexCountByTypeExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::UnlockedCodexCountByTypeExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_UNLOCKEDCODEXCOUNTBYTYPE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::MuseumDonateCountExtension* get_MuseumDonateCount()
+		{
+			return ((::HYGProtoTool::Condition::MuseumDonateCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MUSEUMDONATECOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerDispatchRewardObtainCountExtension* get_NpcTrackerDispatchRewardObtainCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerDispatchRewardObtainCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERDISPATCHREWARDOBTAINCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_ClientEventExtension(::HYGProtoTool::Condition::ClientEventExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ClientEventExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CLIENTEVENTEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::TaskTagStageExtension* get_TaskTagStage()
+		{
+			return ((::HYGProtoTool::Condition::TaskTagStageExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TASKTAGSTAGE_OFFSET))(this);
+		}
+
+		::System::Void set_CookFoodCount(::HYGProtoTool::Condition::CookFoodCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::CookFoodCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_COOKFOODCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::WearTitleByTagCountExtension* get_WearTitleByTagCount()
+		{
+			return ((::HYGProtoTool::Condition::WearTitleByTagCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEARTITLEBYTAGCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::AddStationSouvenirCountExtension* get_AddStationSouvenirCount()
+		{
+			return ((::HYGProtoTool::Condition::AddStationSouvenirCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ADDSTATIONSOUVENIRCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_SaveToServerNpcTrackerInterestChatCount(::HYGProtoTool::Condition::SaveToServerNpcTrackerInterestChatCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerNpcTrackerInterestChatCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERNPCTRACKERINTERESTCHATCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlantLevelGreaterOrEqual(::HYGProtoTool::Condition::PlantLevelGreaterOrEqualExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlantLevelGreaterOrEqualExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLANTLEVELGREATEROREQUAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_SaveToServerPlayerWateringAtPosition(::HYGProtoTool::Condition::SaveToServerPlayerWateringAtPositionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SaveToServerPlayerWateringAtPositionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SAVETOSERVERPLAYERWATERINGATPOSITION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::MainIslandFlowerEqualsExtension* get_MainIslandFlowerEquals()
+		{
+			return ((::HYGProtoTool::Condition::MainIslandFlowerEqualsExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_MAINISLANDFLOWEREQUALS_OFFSET))(this);
+		}
+
+		::System::Void set_BagHaveItemExtension(::HYGProtoTool::Condition::BagHaveItemExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BagHaveItemExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGHAVEITEMEXTENSION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_NpcMovePoint(::HYGProtoTool::Condition::NPCMovePointExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NPCMovePointExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCMOVEPOINT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ThemeSeasonOperation(::HYGProtoTool::Condition::ThemeSeasonOperationExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ThemeSeasonOperationExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_THEMESEASONOPERATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChapterStage(::HYGProtoTool::Condition::ChapterStageExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ChapterStageExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHAPTERSTAGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CodexUnlockedNumGreaterOrEqualExt* get_CodexUnlockedNumGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::CodexUnlockedNumGreaterOrEqualExt*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CODEXUNLOCKEDNUMGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerHairDyeFlowerCount(::HYGProtoTool::Condition::PlayerHairDyeFlowerCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerHairDyeFlowerCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERHAIRDYEFLOWERCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerAvatarAction(::HYGProtoTool::Condition::PlayerAvatarActionExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerAvatarActionExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERAVATARACTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ItemMaxSizeScaleGreaterOrEqualExt* get_ItemMaxSizeScaleGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::ItemMaxSizeScaleGreaterOrEqualExt*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ITEMMAXSIZESCALEGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerSpecialInteractCountExtension* get_NpcTrackerSpecialInteractCount()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerSpecialInteractCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERSPECIALINTERACTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_BagIsUnfilled(::HYGProtoTool::Condition::BagIsUnfilledExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::BagIsUnfilledExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_BAGISUNFILLED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ChangeRoomFloorCount(::HYGProtoTool::Condition::ChangeRoomFloorCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ChangeRoomFloorCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_CHANGEROOMFLOORCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::UnlockedCodexCountByTypeExtension* get_UnlockedCodexCountByType()
+		{
+			return ((::HYGProtoTool::Condition::UnlockedCodexCountByTypeExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKEDCODEXCOUNTBYTYPE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::UnlockNpcFriendPlayerClothExtension* get_UnlockNpcFriendPlayerCloth()
+		{
+			return ((::HYGProtoTool::Condition::UnlockNpcFriendPlayerClothExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_UNLOCKNPCFRIENDPLAYERCLOTH_OFFSET))(this);
+		}
+
+		::System::Void set_VisitedByFriends(::HYGProtoTool::Condition::VisitedByFriendsExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::VisitedByFriendsExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_VISITEDBYFRIENDS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CookFoodCountExtension* get_CookFoodCount()
+		{
+			return ((::HYGProtoTool::Condition::CookFoodCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COOKFOODCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_MaxTodayOnlineHours(::HYGProtoTool::Condition::MaxTodayOnlineHoursExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::MaxTodayOnlineHoursExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_MAXTODAYONLINEHOURS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ObtainedCreatureCountByStarLevelExtension* get_ObtainedCreatureCountByStarLevel()
+		{
+			return ((::HYGProtoTool::Condition::ObtainedCreatureCountByStarLevelExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_OBTAINEDCREATURECOUNTBYSTARLEVEL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::TriggerCondition* get_TriggerCondition()
+		{
+			return ((::HYGProtoTool::Condition::TriggerCondition*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_TRIGGERCONDITION_OFFSET))(this);
+		}
+
+		::System::Void set_SceneItemCount(::HYGProtoTool::Condition::SceneEntityCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::SceneEntityCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_SCENEITEMCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_HabitatSiteExist(::HYGProtoTool::Condition::HabitatSiteExistExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::HabitatSiteExistExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_HABITATSITEEXIST_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ActivityTypeOpenedExtension* get_ActivityTypeOpened()
+		{
+			return ((::HYGProtoTool::Condition::ActivityTypeOpenedExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ACTIVITYTYPEOPENED_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::CompareTimestampExtension* get_CompareTimestamp()
+		{
+			return ((::HYGProtoTool::Condition::CompareTimestampExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_COMPARETIMESTAMP_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ReadLetterExt* get_ReadLetterExt()
+		{
+			return ((::HYGProtoTool::Condition::ReadLetterExt*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_READLETTEREXT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerInteractionExtension* get_PlayerInteraction()
+		{
+			return ((::HYGProtoTool::Condition::PlayerInteractionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERINTERACTION_OFFSET))(this);
+		}
+
+		::System::Void set_WithinDailyTimeRange(::HYGProtoTool::Condition::WithinDailyTimeRangeExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::WithinDailyTimeRangeExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_WITHINDAILYTIMERANGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::EmbedLucaFeatureExtension* get_EmbedLucaFeature()
+		{
+			return ((::HYGProtoTool::Condition::EmbedLucaFeatureExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_EMBEDLUCAFEATURE_OFFSET))(this);
+		}
+
+		::System::Void ClearDetail()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLEARDETAIL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::DetailCondition* Clone()
+		{
+			return ((::HYGProtoTool::Condition::DetailCondition*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_CLONE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::ChefLevelGreaterOrEqualExtension* get_ChefLevelGreaterOrEqual()
+		{
+			return ((::HYGProtoTool::Condition::ChefLevelGreaterOrEqualExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CHEFLEVELGREATEROREQUAL_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::PlayerMovePointExtension* get_PlayerMovePoint()
+		{
+			return ((::HYGProtoTool::Condition::PlayerMovePointExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PLAYERMOVEPOINT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::NpcTrackerHasExchangeContactExtension* get_NpcTrackerHasExchangeContact()
+		{
+			return ((::HYGProtoTool::Condition::NpcTrackerHasExchangeContactExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_NPCTRACKERHASEXCHANGECONTACT_OFFSET))(this);
+		}
+
+		::System::Void set_ActivateLucaHeartFromResidentNpc(::HYGProtoTool::Condition::ActivateLucaHeartFromResidentNpcExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::ActivateLucaHeartFromResidentNpcExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_ACTIVATELUCAHEARTFROMRESIDENTNPC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::EnterSceneFromStellarSeaExtension* get_EnterSceneFromStellarSea()
+		{
+			return ((::HYGProtoTool::Condition::EnterSceneFromStellarSeaExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_ENTERSCENEFROMSTELLARSEA_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::HabitatRestoredInSceneExtension* get_HabitatRestoredInScene()
+		{
+			return ((::HYGProtoTool::Condition::HabitatRestoredInSceneExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_HABITATRESTOREDINSCENE_OFFSET))(this);
+		}
+
+		::System::Void set_FunctionUnlocked(::HYGProtoTool::Condition::FunctionUnlockedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FunctionUnlockedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FUNCTIONUNLOCKED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_PARSER_OFFSET))();
+		}
+
+		::HYGProtoTool::Condition::WithinDailyTimeRangeExtension* get_WithinDailyTimeRange()
+		{
+			return ((::HYGProtoTool::Condition::WithinDailyTimeRangeExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WITHINDAILYTIMERANGE_OFFSET))(this);
+		}
+
+		::System::Void set_PlayerBirthdayEnded(::HYGProtoTool::Condition::PlayerBirthdayEndedExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PlayerBirthdayEndedExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PLAYERBIRTHDAYENDED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::ObtainedCreatureCountAtMaxSizeScaleExtension* get_ObtainedCreatureCountAtMaxSizeScale()
+		{
+			return ((::HYGProtoTool::Condition::ObtainedCreatureCountAtMaxSizeScaleExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_OBTAINEDCREATURECOUNTATMAXSIZESCALE_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::FertilizerBlendingReqCountExtension* get_FertilizerBlendingReqCount()
+		{
+			return ((::HYGProtoTool::Condition::FertilizerBlendingReqCountExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_FERTILIZERBLENDINGREQCOUNT_OFFSET))(this);
+		}
+
+		::HYGProtoTool::Condition::WeatherExtendTypeConditionExtension* get_WeatherExtendTypeCondition()
+		{
+			return ((::HYGProtoTool::Condition::WeatherExtendTypeConditionExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_WEATHEREXTENDTYPECONDITION_OFFSET))(this);
+		}
+
+		::System::Void set_NpcTrackerFirstIsland(::HYGProtoTool::Condition::NpcTrackerFirstIslandExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::NpcTrackerFirstIslandExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_NPCTRACKERFIRSTISLAND_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::HYGProtoTool::Condition::CropMarketDailySellGoldExtension* get_CropMarketDailySellGold()
+		{
+			return ((::HYGProtoTool::Condition::CropMarketDailySellGoldExtension*(*)(::PVOID))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_GET_CROPMARKETDAILYSELLGOLD_OFFSET))(this);
+		}
+
+		::System::Void set_FinishNpcTrackerAllCount(::HYGProtoTool::Condition::FinishNpcTrackerAllCountExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::FinishNpcTrackerAllCountExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_FINISHNPCTRACKERALLCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Perform(::HYGProtoTool::Condition::PerformExtension* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::HYGProtoTool::Condition::PerformExtension*))((::PBYTE)hIl2Cpp + HYGPROTOTOOL_CONDITION_DETAILCONDITION_SET_PERFORM_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

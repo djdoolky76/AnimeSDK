@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_GET_PARENTTAGID_OFFSET UNITYSDK_OFFSET(0xA0F8060)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_GET_PARENTTAGPATHNAME_OFFSET UNITYSDK_OFFSET(0xA0F7F00)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_RESOLVEPARENTTAG_OFFSET UNITYSDK_OFFSET(0xA0F7F20)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_SET_PARENTTAGID_OFFSET UNITYSDK_OFFSET(0xA0F8040)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_SET_PARENTTAGPATHNAME_OFFSET UNITYSDK_OFFSET(0xA0F7F10)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0xA0F8050)
+#define MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0xA0F7EF0)
+
+namespace miHoYo::HYG::GameplayTags
+{
+	inline static constexpr unsigned int GameplayTagParentAttribute_TypeDefinitionIndex = 23840;
+
+	class GameplayTagParentAttribute : public ::System::Attribute
+	{
+	public:
+		::System::String* _ParentTagPathName_k__BackingField; // 0x10
+		::System::UInt32 _ParentTagId_k__BackingField; // 0x18
+
+		::System::Void _ctor(::System::String* A255AA0352A6E002)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE__CTOR_OFFSET))(this, A255AA0352A6E002);
+		}
+
+		::System::Void _ctor_1(::System::UInt32 F1DC24AB9E28A0E4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE__CTOR_1_OFFSET))(this, F1DC24AB9E28A0E4);
+		}
+
+		::System::String* get_ParentTagPathName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_GET_PARENTTAGPATHNAME_OFFSET))(this);
+		}
+
+		::System::Void set_ParentTagPathName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_SET_PARENTTAGPATHNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::miHoYo::HYG::GameplayTags::GameplayTag ResolveParentTag()
+		{
+			return ((::miHoYo::HYG::GameplayTags::GameplayTag(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_RESOLVEPARENTTAG_OFFSET))(this);
+		}
+
+		::System::Void set_ParentTagId(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_SET_PARENTTAGID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_ParentTagId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_GAMEPLAYTAGS_GAMEPLAYTAGPARENTATTRIBUTE_GET_PARENTTAGID_OFFSET))(this);
+		}
+	};
+}

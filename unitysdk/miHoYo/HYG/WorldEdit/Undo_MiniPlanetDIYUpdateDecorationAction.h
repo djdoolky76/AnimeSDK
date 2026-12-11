@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/EditingEntityData.h"
+#include "unitysdk/miHoYo/HYG/WorldEdit/Undo_MiniPlanetDIYEditAction.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0xA91ECE0)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_GET_MEMORYSIZE_OFFSET UNITYSDK_OFFSET(0xA91ECC0)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_ONREDO_OFFSET UNITYSDK_OFFSET(0xA91EF90)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_ONUNDO_OFFSET UNITYSDK_OFFSET(0xA91EDD0)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RECORD_OFFSET UNITYSDK_OFFSET(0xA917A10)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RECYCLE_OFFSET UNITYSDK_OFFSET(0xA91F150)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RESETSNAPSHOTSIFEXIST_OFFSET UNITYSDK_OFFSET(0xA91ED10)
+#define MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION__CTOR_OFFSET UNITYSDK_OFFSET(0xA91F330)
+
+namespace miHoYo::HYG::WorldEdit
+{
+	inline static constexpr unsigned int Undo_MiniPlanetDIYUpdateDecorationAction_TypeDefinitionIndex = 3604;
+
+	class Undo_MiniPlanetDIYUpdateDecorationAction : public ::miHoYo::HYG::WorldEdit::Undo_MiniPlanetDIYEditAction
+	{
+	public:
+		::miHoYo::HYG::Entities::EditingEntityData _redoSnapshot; // 0x18
+		::miHoYo::HYG::Entities::EditingEntityData _undoSnapshot; // 0x6B8
+		::System::Boolean _isClientCreated; // 0xD58
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION__CTOR_OFFSET))(this);
+		}
+
+		::System::Int64 get_MemorySize()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_GET_MEMORYSIZE_OFFSET))(this);
+		}
+
+		::System::String* get_DisplayName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_GET_DISPLAYNAME_OFFSET))(this);
+		}
+
+		::System::Boolean Record(::miHoYo::HYG::Entities::EditingEntityData E0CA2391F70402ED, ::miHoYo::HYG::Entities::EditingEntityData B0687D94B30E98AD, ::System::Boolean FEDD3651246B023C)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::EditingEntityData, ::miHoYo::HYG::Entities::EditingEntityData, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RECORD_OFFSET))(this, E0CA2391F70402ED, B0687D94B30E98AD, FEDD3651246B023C);
+		}
+
+		::System::Void OnUndo()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_ONUNDO_OFFSET))(this);
+		}
+
+		::System::Void OnRedo()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_ONREDO_OFFSET))(this);
+		}
+
+		::System::Void Recycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RECYCLE_OFFSET))(this);
+		}
+
+		::System::Void ResetSnapshotsIfExist()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_WORLDEDIT_UNDO_MINIPLANETDIYUPDATEDECORATIONACTION_RESETSNAPSHOTSIFEXIST_OFFSET))(this);
+		}
+	};
+}

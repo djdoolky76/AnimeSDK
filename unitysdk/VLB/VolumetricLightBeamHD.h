@@ -1,0 +1,653 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Color.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/VLB/AttenuationEquationHD.h"
+#include "unitysdk/VLB/BlendingMode.h"
+#include "unitysdk/VLB/ColorMode.h"
+#include "unitysdk/VLB/Dimensions.h"
+#include "unitysdk/VLB/DirtyProps.h"
+#include "unitysdk/VLB/MinMaxRangeFloat.h"
+#include "unitysdk/VLB/NoiseMode.h"
+#include "unitysdk/VLB/VolumetricLightBeamAbstractBase.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+
+namespace UnityEngine { class Gradient; }
+namespace VLB { class BeamGeometryAbstractBase; }
+namespace VLB { class BeamGeometryHD; }
+namespace VLB { class VolumetricCookieHD; }
+namespace VLB { class VolumetricShadowHD; }
+
+#define VLB_VOLUMETRICLIGHTBEAMHD_ASSIGNPROPERTIESFROMATTACHEDSPOTLIGHT_OFFSET UNITYSDK_OFFSET(0x153598F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_CLAMPPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1536BE00)
+#define VLB_VOLUMETRICLIGHTBEAMHD_DOESSUPPORTSORTING2D_OFFSET UNITYSDK_OFFSET(0x1536A950)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GENERATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0x1536C4F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETADDITIONALCOMPONENTCOOKIE_OFFSET UNITYSDK_OFFSET(0x1534DC40)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETADDITIONALCOMPONENTSHADOW_OFFSET UNITYSDK_OFFSET(0x1534DBE0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETBEAMGEOMETRY_OFFSET UNITYSDK_OFFSET(0x1536A7F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETCONEAPEXOFFSETZ_OFFSET UNITYSDK_OFFSET(0x1534A480)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETDIMENSIONS_OFFSET UNITYSDK_OFFSET(0x15369DA0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETINSIDEBEAMFACTORFROMOBJECTSPACEPOS_OFFSET UNITYSDK_OFFSET(0x1536B4B0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETINSIDEBEAMFACTOR_OFFSET UNITYSDK_OFFSET(0x1536B440)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETLOSSYSCALE_OFFSET UNITYSDK_OFFSET(0x1536BB00)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETSORTINGLAYERID_OFFSET UNITYSDK_OFFSET(0x1536CF20)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GETSORTINGORDER_OFFSET UNITYSDK_OFFSET(0x1536A5C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_ATTENUATIONEQUATION_OFFSET UNITYSDK_OFFSET(0x1536CDA0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMGLOBALFORWARD_OFFSET UNITYSDK_OFFSET(0x1536CD00)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMINTERNALLOCALROTATION_OFFSET UNITYSDK_OFFSET(0x1534A5F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMLOCALFORWARD_OFFSET UNITYSDK_OFFSET(0x1534A590)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_BLENDINGMODEASINT_OFFSET UNITYSDK_OFFSET(0x1536B020)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_BLENDINGMODE_OFFSET UNITYSDK_OFFSET(0x1536CA70)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORFLAT_OFFSET UNITYSDK_OFFSET(0x1536A7E0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORFROMLIGHT_OFFSET UNITYSDK_OFFSET(0x1536C9B0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORGRADIENT_OFFSET UNITYSDK_OFFSET(0x1536B850)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORMODE_OFFSET UNITYSDK_OFFSET(0x1534DB40)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_CONEANGLE_OFFSET UNITYSDK_OFFSET(0x1535D800)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_CONERADIUSEND_OFFSET UNITYSDK_OFFSET(0x1534A550)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_CONERADIUSSTART_OFFSET UNITYSDK_OFFSET(0x1536B870)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_CONEVOLUME_OFFSET UNITYSDK_OFFSET(0x1536ABE0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFENDMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1536A670)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFEND_OFFSET UNITYSDK_OFFSET(0x1536B010)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFSTART_OFFSET UNITYSDK_OFFSET(0x1536B840)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_HDRPEXPOSUREWEIGHT_OFFSET UNITYSDK_OFFSET(0x1536C0D0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_INTENSITYMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x15369D90)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_INTENSITY_OFFSET UNITYSDK_OFFSET(0x15369AC0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_ISNOISEENABLED_OFFSET UNITYSDK_OFFSET(0x1534DB80)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGFACTOR_OFFSET UNITYSDK_OFFSET(0x1536B860)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGFRAMERATE_OFFSET UNITYSDK_OFFSET(0x1536C4D0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGLERPRANGE_OFFSET UNITYSDK_OFFSET(0x1536CDC0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_MAXGEOMETRYDISTANCE_OFFSET UNITYSDK_OFFSET(0x1534A540)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEINTENSITY_OFFSET UNITYSDK_OFFSET(0x1536C0C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEMODE_OFFSET UNITYSDK_OFFSET(0x1536C4E0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISESCALELOCAL_OFFSET UNITYSDK_OFFSET(0x1536C4C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISESCALEUSEGLOBAL_OFFSET UNITYSDK_OFFSET(0x1536CA30)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEVELOCITYLOCAL_OFFSET UNITYSDK_OFFSET(0x1536A7C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEVELOCITYUSEGLOBAL_OFFSET UNITYSDK_OFFSET(0x1536A2B0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_RAYMARCHINGQUALITYID_OFFSET UNITYSDK_OFFSET(0x1536B9B0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_RAYMARCHINGQUALITYINDEX_OFFSET UNITYSDK_OFFSET(0x1535E2E0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_SCALABLE_OFFSET UNITYSDK_OFFSET(0x1536A660)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_SIDESOFTNESS_OFFSET UNITYSDK_OFFSET(0x1536A960)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_SPOTANGLEMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1536C0E0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_SPOTANGLE_OFFSET UNITYSDK_OFFSET(0x1536B190)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_USECOLORFROMATTACHEDLIGHTSPOT_OFFSET UNITYSDK_OFFSET(0x15369920)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_USECOLORTEMPERATUREFROMATTACHEDLIGHTSPOT_OFFSET UNITYSDK_OFFSET(0x15369870)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_USEFALLOFFENDFROMATTACHEDLIGHTSPOT_OFFSET UNITYSDK_OFFSET(0x1536A550)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_USEINTENSITYFROMATTACHEDLIGHTSPOT_OFFSET UNITYSDK_OFFSET(0x1536BF10)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET_USESPOTANGLEFROMATTACHEDLIGHTSPOT_OFFSET UNITYSDK_OFFSET(0x1536C9C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_GET__INTERNAL_INSTANCEDMATERIALGROUPID_OFFSET UNITYSDK_OFFSET(0x1536BC40)
+#define VLB_VOLUMETRICLIGHTBEAMHD_HANDLEBACKWARDCOMPATIBILITY_OFFSET UNITYSDK_OFFSET(0x1536B6A0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_ISSCALABLE_OFFSET UNITYSDK_OFFSET(0x1536B2E0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1536CA40)
+#define VLB_VOLUMETRICLIGHTBEAMHD_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1536ADA0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1536C230)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SETBEAMGEOMETRYNULL_OFFSET UNITYSDK_OFFSET(0x1536CDB0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SETPROPERTYDIRTY_OFFSET UNITYSDK_OFFSET(0x1534AE60)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_ATTENUATIONEQUATION_OFFSET UNITYSDK_OFFSET(0x1536CA80)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_BLENDINGMODE_OFFSET UNITYSDK_OFFSET(0x1536AC60)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORFLAT_OFFSET UNITYSDK_OFFSET(0x1536BC50)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORFROMLIGHT_OFFSET UNITYSDK_OFFSET(0x1536AAB0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORGRADIENT_OFFSET UNITYSDK_OFFSET(0x1536B1A0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORMODE_OFFSET UNITYSDK_OFFSET(0x1536BF80)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_CONERADIUSEND_OFFSET UNITYSDK_OFFSET(0x15369AD0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_CONERADIUSSTART_OFFSET UNITYSDK_OFFSET(0x1536B9C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFENDMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1536A970)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFEND_OFFSET UNITYSDK_OFFSET(0x15369DB0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFSTART_OFFSET UNITYSDK_OFFSET(0x1536CDD0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_HDRPEXPOSUREWEIGHT_OFFSET UNITYSDK_OFFSET(0x1536C0F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_INTENSITYMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1536A2C0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_INTENSITY_OFFSET UNITYSDK_OFFSET(0x15369610)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGFACTOR_OFFSET UNITYSDK_OFFSET(0x1536A400)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGFRAMERATE_OFFSET UNITYSDK_OFFSET(0x1536A170)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGLERPRANGE_OFFSET UNITYSDK_OFFSET(0x1536C350)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEINTENSITY_OFFSET UNITYSDK_OFFSET(0x1536AEC0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEMODE_OFFSET UNITYSDK_OFFSET(0x1536CBC0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISESCALELOCAL_OFFSET UNITYSDK_OFFSET(0x1536A800)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISESCALEUSEGLOBAL_OFFSET UNITYSDK_OFFSET(0x1536A030)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEVELOCITYLOCAL_OFFSET UNITYSDK_OFFSET(0x1536B6B0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEVELOCITYUSEGLOBAL_OFFSET UNITYSDK_OFFSET(0x15369C50)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_RAYMARCHINGQUALITYID_OFFSET UNITYSDK_OFFSET(0x15369980)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_RAYMARCHINGQUALITYINDEX_OFFSET UNITYSDK_OFFSET(0x1536A5D0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_SCALABLE_OFFSET UNITYSDK_OFFSET(0x1536BDE0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_SIDESOFTNESS_OFFSET UNITYSDK_OFFSET(0x1536B2F0)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_SPOTANGLEMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1536A680)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET_SPOTANGLE_OFFSET UNITYSDK_OFFSET(0x15369B10)
+#define VLB_VOLUMETRICLIGHTBEAMHD_SET__INTERNAL_INSTANCEDMATERIALGROUPID_OFFSET UNITYSDK_OFFSET(0x1536CF10)
+#define VLB_VOLUMETRICLIGHTBEAMHD_START_OFFSET UNITYSDK_OFFSET(0x1536CF30)
+#define VLB_VOLUMETRICLIGHTBEAMHD_UPDATEAFTERMANUALPROPERTYCHANGE_OFFSET UNITYSDK_OFFSET(0x1536B880)
+#define VLB_VOLUMETRICLIGHTBEAMHD_VALIDATEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x15369750)
+#define VLB_VOLUMETRICLIGHTBEAMHD__CTOR_OFFSET UNITYSDK_OFFSET(0x15369EF0)
+
+namespace VLB
+{
+	inline static constexpr unsigned int VolumetricLightBeamHD_TypeDefinitionIndex = 59096;
+
+	class VolumetricLightBeamHD : public ::VLB::VolumetricLightBeamAbstractBase
+	{
+	public:
+		// static const ::System::String* ClassName; // 0x0
+		::System::Boolean m_ColorFromLight; // 0x30
+		::System::Byte _padding0[0x3];
+		::VLB::ColorMode m_ColorMode; // 0x34
+		::UnityEngine::Color m_ColorFlat; // 0x38
+		::UnityEngine::Gradient* m_ColorGradient; // 0x48
+		::VLB::BlendingMode m_BlendingMode; // 0x50
+		::System::Single m_Intensity; // 0x54
+		::System::Single m_IntensityMultiplier; // 0x58
+		::System::Single m_HDRPExposureWeight; // 0x5C
+		::System::Single m_SpotAngle; // 0x60
+		::System::Single m_SpotAngleMultiplier; // 0x64
+		::System::Single m_ConeRadiusStart; // 0x68
+		::System::Boolean m_Scalable; // 0x6C
+		::System::Byte _padding1[0x3];
+		::System::Single m_FallOffStart; // 0x70
+		::System::Single m_FallOffEnd; // 0x74
+		::System::Single m_FallOffEndMultiplier; // 0x78
+		::VLB::AttenuationEquationHD m_AttenuationEquation; // 0x7C
+		::System::Single m_SideSoftness; // 0x80
+		::System::Int32 m_RaymarchingQualityID; // 0x84
+		::System::Single m_JitteringFactor; // 0x88
+		::System::Int32 m_JitteringFrameRate; // 0x8C
+		::VLB::MinMaxRangeFloat m_JitteringLerpRange; // 0x90
+		::VLB::NoiseMode m_NoiseMode; // 0x98
+		::System::Single m_NoiseIntensity; // 0x9C
+		::System::Boolean m_NoiseScaleUseGlobal; // 0xA0
+		::System::Byte _padding2[0x3];
+		::System::Single m_NoiseScaleLocal; // 0xA4
+		::System::Boolean m_NoiseVelocityUseGlobal; // 0xA8
+		::System::Byte _padding3[0x3];
+		::UnityEngine::Vector3 m_NoiseVelocityLocal; // 0xAC
+		::System::UInt32 __INTERNAL_InstancedMaterialGroupID_k__BackingField; // 0xB8
+		::System::Byte _padding4[0x4];
+		::VLB::BeamGeometryHD* m_BeamGeom; // 0xC0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_isNoiseEnabled()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_ISNOISEENABLED_OFFSET))(this);
+		}
+
+		::System::Void set_intensity(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_INTENSITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single GetConeApexOffsetZ(::System::Boolean F66B9958A9BEBD48)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETCONEAPEXOFFSETZ_OFFSET))(this, F66B9958A9BEBD48);
+		}
+
+		::System::Boolean get_useColorTemperatureFromAttachedLightSpot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_USECOLORTEMPERATUREFROMATTACHEDLIGHTSPOT_OFFSET))(this);
+		}
+
+		::System::Void set_raymarchingQualityID(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_RAYMARCHINGQUALITYID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_intensity()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_INTENSITY_OFFSET))(this);
+		}
+
+		::System::Void set_coneRadiusEnd(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_CONERADIUSEND_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_noiseVelocityUseGlobal(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEVELOCITYUSEGLOBAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_intensityMultiplier()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_INTENSITYMULTIPLIER_OFFSET))(this);
+		}
+
+		::VLB::Dimensions GetDimensions()
+		{
+			return ((::VLB::Dimensions(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETDIMENSIONS_OFFSET))(this);
+		}
+
+		::System::Void set_fallOffEnd(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFEND_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_noiseScaleUseGlobal(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISESCALEUSEGLOBAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_jitteringFrameRate(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGFRAMERATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::VLB::VolumetricShadowHD* GetAdditionalComponentShadow()
+		{
+			return ((::VLB::VolumetricShadowHD*(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETADDITIONALCOMPONENTSHADOW_OFFSET))(this);
+		}
+
+		::System::Boolean get_noiseVelocityUseGlobal()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEVELOCITYUSEGLOBAL_OFFSET))(this);
+		}
+
+		::System::Void set_intensityMultiplier(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_INTENSITYMULTIPLIER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetPropertyDirty(::VLB::DirtyProps A7D557BFE69CBB13)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::DirtyProps))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SETPROPERTYDIRTY_OFFSET))(this, A7D557BFE69CBB13);
+		}
+
+		::System::Void set_jitteringFactor(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGFACTOR_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_useFallOffEndFromAttachedLightSpot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_USEFALLOFFENDFROMATTACHEDLIGHTSPOT_OFFSET))(this);
+		}
+
+		::System::Int32 GetSortingOrder()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETSORTINGORDER_OFFSET))(this);
+		}
+
+		::System::Void set_raymarchingQualityIndex(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_RAYMARCHINGQUALITYINDEX_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_scalable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_SCALABLE_OFFSET))(this);
+		}
+
+		::System::Single get_coneRadiusEnd()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_CONERADIUSEND_OFFSET))(this);
+		}
+
+		::System::Single get_fallOffEndMultiplier()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFENDMULTIPLIER_OFFSET))(this);
+		}
+
+		::System::Void set_spotAngleMultiplier(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_SPOTANGLEMULTIPLIER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 get_noiseVelocityLocal()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEVELOCITYLOCAL_OFFSET))(this);
+		}
+
+		::UnityEngine::Color get_colorFlat()
+		{
+			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORFLAT_OFFSET))(this);
+		}
+
+		::VLB::BeamGeometryAbstractBase* GetBeamGeometry()
+		{
+			return ((::VLB::BeamGeometryAbstractBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETBEAMGEOMETRY_OFFSET))(this);
+		}
+
+		::System::Void set_spotAngle(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_SPOTANGLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_noiseScaleLocal(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISESCALELOCAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean DoesSupportSorting2D()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_DOESSUPPORTSORTING2D_OFFSET))(this);
+		}
+
+		::System::Single get_sideSoftness()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_SIDESOFTNESS_OFFSET))(this);
+		}
+
+		::System::Void set_fallOffEndMultiplier(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFENDMULTIPLIER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_colorFromLight(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORFROMLIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_coneVolume()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_CONEVOLUME_OFFSET))(this);
+		}
+
+		::System::Void set_blendingMode(::VLB::BlendingMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::BlendingMode))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_BLENDINGMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_ONDISABLE_OFFSET))(this);
+		}
+
+		::System::Void set_noiseIntensity(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEINTENSITY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_fallOffEnd()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFEND_OFFSET))(this);
+		}
+
+		::System::Int32 get_blendingModeAsInt()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_BLENDINGMODEASINT_OFFSET))(this);
+		}
+
+		::System::Single get_spotAngle()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_SPOTANGLE_OFFSET))(this);
+		}
+
+		::System::Void set_colorGradient(::UnityEngine::Gradient* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Gradient*))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORGRADIENT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsScalable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_ISSCALABLE_OFFSET))(this);
+		}
+
+		::System::Void set_sideSoftness(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_SIDESOFTNESS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 get_beamLocalForward()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMLOCALFORWARD_OFFSET))(this);
+		}
+
+		::System::Single GetInsideBeamFactor(::UnityEngine::Vector3 F62984D434134295)
+		{
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETINSIDEBEAMFACTOR_OFFSET))(this, F62984D434134295);
+		}
+
+		::System::Int32 get_raymarchingQualityIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_RAYMARCHINGQUALITYINDEX_OFFSET))(this);
+		}
+
+		::System::Void HandleBackwardCompatibility(::System::Int32 BE2D94424A9990CC, ::System::Int32 E574D3FDDDDCAB2E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_HANDLEBACKWARDCOMPATIBILITY_OFFSET))(this, BE2D94424A9990CC, E574D3FDDDDCAB2E);
+		}
+
+		::System::Void set_noiseVelocityLocal(::UnityEngine::Vector3 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEVELOCITYLOCAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_fallOffStart()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_FALLOFFSTART_OFFSET))(this);
+		}
+
+		::UnityEngine::Gradient* get_colorGradient()
+		{
+			return ((::UnityEngine::Gradient*(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORGRADIENT_OFFSET))(this);
+		}
+
+		::System::Single GetInsideBeamFactorFromObjectSpacePos(::UnityEngine::Vector3 AB7A77927BB790B9)
+		{
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETINSIDEBEAMFACTORFROMOBJECTSPACEPOS_OFFSET))(this, AB7A77927BB790B9);
+		}
+
+		::System::Single get_jitteringFactor()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGFACTOR_OFFSET))(this);
+		}
+
+		::System::Single get_coneRadiusStart()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_CONERADIUSSTART_OFFSET))(this);
+		}
+
+		::System::Void UpdateAfterManualPropertyChange()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_UPDATEAFTERMANUALPROPERTYCHANGE_OFFSET))(this);
+		}
+
+		::System::Int32 get_raymarchingQualityID()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_RAYMARCHINGQUALITYID_OFFSET))(this);
+		}
+
+		::System::Void set_coneRadiusStart(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_CONERADIUSSTART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::Vector3 GetLossyScale()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETLOSSYSCALE_OFFSET))(this);
+		}
+
+		::System::Boolean get_useColorFromAttachedLightSpot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_USECOLORFROMATTACHEDLIGHTSPOT_OFFSET))(this);
+		}
+
+		::System::UInt32 get__INTERNAL_InstancedMaterialGroupID()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET__INTERNAL_INSTANCEDMATERIALGROUPID_OFFSET))(this);
+		}
+
+		::System::Single get_coneAngle()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_CONEANGLE_OFFSET))(this);
+		}
+
+		::System::Void set_colorFlat(::UnityEngine::Color E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORFLAT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_maxGeometryDistance()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_MAXGEOMETRYDISTANCE_OFFSET))(this);
+		}
+
+		::System::Void set_scalable(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_SCALABLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ValidateProperties()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_VALIDATEPROPERTIES_OFFSET))(this);
+		}
+
+		::System::Boolean get_useIntensityFromAttachedLightSpot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_USEINTENSITYFROMATTACHEDLIGHTSPOT_OFFSET))(this);
+		}
+
+		::System::Void set_colorMode(::VLB::ColorMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::ColorMode))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_COLORMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_noiseIntensity()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEINTENSITY_OFFSET))(this);
+		}
+
+		::VLB::ColorMode get_colorMode()
+		{
+			return ((::VLB::ColorMode(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORMODE_OFFSET))(this);
+		}
+
+		::VLB::VolumetricCookieHD* GetAdditionalComponentCookie()
+		{
+			return ((::VLB::VolumetricCookieHD*(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETADDITIONALCOMPONENTCOOKIE_OFFSET))(this);
+		}
+
+		::System::Single get_hdrpExposureWeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_HDRPEXPOSUREWEIGHT_OFFSET))(this);
+		}
+
+		::System::Single get_spotAngleMultiplier()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_SPOTANGLEMULTIPLIER_OFFSET))(this);
+		}
+
+		::System::Void set_hdrpExposureWeight(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_HDRPEXPOSUREWEIGHT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void ClampProperties()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_CLAMPPROPERTIES_OFFSET))(this);
+		}
+
+		::System::Void set_jitteringLerpRange(::VLB::MinMaxRangeFloat E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::MinMaxRangeFloat))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_JITTERINGLERPRANGE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_noiseScaleLocal()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISESCALELOCAL_OFFSET))(this);
+		}
+
+		::System::Int32 get_jitteringFrameRate()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGFRAMERATE_OFFSET))(this);
+		}
+
+		::VLB::NoiseMode get_noiseMode()
+		{
+			return ((::VLB::NoiseMode(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISEMODE_OFFSET))(this);
+		}
+
+		::System::Void GenerateGeometry()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GENERATEGEOMETRY_OFFSET))(this);
+		}
+
+		::System::Boolean get_colorFromLight()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_COLORFROMLIGHT_OFFSET))(this);
+		}
+
+		::System::Void AssignPropertiesFromAttachedSpotLight()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_ASSIGNPROPERTIESFROMATTACHEDSPOTLIGHT_OFFSET))(this);
+		}
+
+		::System::Boolean get_noiseScaleUseGlobal()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_NOISESCALEUSEGLOBAL_OFFSET))(this);
+		}
+
+		::System::Void OnDidApplyAnimationProperties()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET))(this);
+		}
+
+		::VLB::BlendingMode get_blendingMode()
+		{
+			return ((::VLB::BlendingMode(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_BLENDINGMODE_OFFSET))(this);
+		}
+
+		::System::Void set_attenuationEquation(::VLB::AttenuationEquationHD E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::AttenuationEquationHD))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_ATTENUATIONEQUATION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_noiseMode(::VLB::NoiseMode E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::VLB::NoiseMode))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_NOISEMODE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_useSpotAngleFromAttachedLightSpot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_USESPOTANGLEFROMATTACHEDLIGHTSPOT_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 get_beamGlobalForward()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMGLOBALFORWARD_OFFSET))(this);
+		}
+
+		::VLB::AttenuationEquationHD get_attenuationEquation()
+		{
+			return ((::VLB::AttenuationEquationHD(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_ATTENUATIONEQUATION_OFFSET))(this);
+		}
+
+		::System::Void SetBeamGeometryNull()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SETBEAMGEOMETRYNULL_OFFSET))(this);
+		}
+
+		::UnityEngine::Quaternion get_beamInternalLocalRotation()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_BEAMINTERNALLOCALROTATION_OFFSET))(this);
+		}
+
+		::VLB::MinMaxRangeFloat get_jitteringLerpRange()
+		{
+			return ((::VLB::MinMaxRangeFloat(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GET_JITTERINGLERPRANGE_OFFSET))(this);
+		}
+
+		::System::Void set_fallOffStart(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET_FALLOFFSTART_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set__INTERNAL_InstancedMaterialGroupID(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_SET__INTERNAL_INSTANCEDMATERIALGROUPID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 GetSortingLayerID()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_GETSORTINGLAYERID_OFFSET))(this);
+		}
+
+		::System::Void Start()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + VLB_VOLUMETRICLIGHTBEAMHD_START_OFFSET))(this);
+		}
+	};
+}

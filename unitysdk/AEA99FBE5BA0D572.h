@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F7FEA8843AB81404.h"
+
+#define AEA99FBE5BA0D572_EFA921E9C477BF0A_OFFSET UNITYSDK_OFFSET(0xADA71D0)
+#define AEA99FBE5BA0D572_F39771AF7AA2AF12_OFFSET UNITYSDK_OFFSET(0xADA72A0)
+#define AEA99FBE5BA0D572_F6D5ED6500866975_OFFSET UNITYSDK_OFFSET(0xADA71C0)
+#define AEA99FBE5BA0D572__CTOR_OFFSET UNITYSDK_OFFSET(0xADA7130)
+
+inline static constexpr unsigned int AEA99FBE5BA0D572_TypeDefinitionIndex = 5170;
+
+class AEA99FBE5BA0D572 : public ::F7FEA8843AB81404
+{
+public:
+	::System::UInt32 A6528CBBAC2290C8; // 0x68
+
+	::System::Void _ctor(::System::UInt32 E850A11299C541F5)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AEA99FBE5BA0D572__CTOR_OFFSET))(this, E850A11299C541F5);
+	}
+
+	::System::UInt32 F6D5ED6500866975()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + AEA99FBE5BA0D572_F6D5ED6500866975_OFFSET))(this);
+	}
+
+	::System::Void EFA921E9C477BF0A()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AEA99FBE5BA0D572_EFA921E9C477BF0A_OFFSET))(this);
+	}
+
+	::System::Void F39771AF7AA2AF12()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AEA99FBE5BA0D572_F39771AF7AA2AF12_OFFSET))(this);
+	}
+};

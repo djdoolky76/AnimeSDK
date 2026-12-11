@@ -1,0 +1,149 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace Proto { class ThemeSeasonInfoNotify; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+
+#define FFE835FB2F4EAEB4_A4EF594CFD52059F_OFFSET UNITYSDK_OFFSET(0x8954080)
+#define FFE835FB2F4EAEB4_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0x8954B30)
+#define FFE835FB2F4EAEB4_BA65B1D1D8B7F13C_OFFSET UNITYSDK_OFFSET(0x89549C0)
+#define FFE835FB2F4EAEB4_BC952E73840312CE_OFFSET UNITYSDK_OFFSET(0x8954CD0)
+#define FFE835FB2F4EAEB4_E0090BF0B927781B_OFFSET UNITYSDK_OFFSET(0x8953C60)
+#define FFE835FB2F4EAEB4_E16F599B0C2D38F6_OFFSET UNITYSDK_OFFSET(0x8953360)
+#define FFE835FB2F4EAEB4_E5B94ECB5514AA47_OFFSET UNITYSDK_OFFSET(0x8954400)
+#define FFE835FB2F4EAEB4_E6FB36C2A5E27530_OFFSET UNITYSDK_OFFSET(0x8953420)
+#define FFE835FB2F4EAEB4_E840BCC4F5B771CE_OFFSET UNITYSDK_OFFSET(0x8954610)
+#define FFE835FB2F4EAEB4_E9C6073A698CA843_OFFSET UNITYSDK_OFFSET(0x8954C10)
+#define FFE835FB2F4EAEB4_EE43136214A4A96B_OFFSET UNITYSDK_OFFSET(0x8954BF0)
+#define FFE835FB2F4EAEB4_EF797FACE009FB9C_OFFSET UNITYSDK_OFFSET(0x8953EE0)
+#define FFE835FB2F4EAEB4_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0x8954B40)
+#define FFE835FB2F4EAEB4_F0E5EC324C5583D4_OFFSET UNITYSDK_OFFSET(0x8954D80)
+#define FFE835FB2F4EAEB4_F0F87D6872F231F8_OFFSET UNITYSDK_OFFSET(0x8954C00)
+#define FFE835FB2F4EAEB4_F2102259FD04C1F2_OFFSET UNITYSDK_OFFSET(0x8953BA0)
+#define FFE835FB2F4EAEB4_F4A8E14353BCAA90_OFFSET UNITYSDK_OFFSET(0x8953B90)
+#define FFE835FB2F4EAEB4_F50EDD9632C8A4FA_OFFSET UNITYSDK_OFFSET(0x8954620)
+#define FFE835FB2F4EAEB4_F9CD802E69AC12AC_OFFSET UNITYSDK_OFFSET(0x89546D0)
+#define FFE835FB2F4EAEB4_FC939606801D4C04_OFFSET UNITYSDK_OFFSET(0x8954A70)
+#define FFE835FB2F4EAEB4__CTOR_OFFSET UNITYSDK_OFFSET(0x89542A0)
+
+inline static constexpr unsigned int FFE835FB2F4EAEB4_TypeDefinitionIndex = 19864;
+
+class FFE835FB2F4EAEB4
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::GameObject*>* F85F744DE1560559; // 0x20
+	::System::Collections::Generic::HashSet_1<::System::UInt32>* B6DAC77392D045FB; // 0x28
+	::System::Collections::Generic::List_1<::System::UInt32>* B489FA622D9483D6; // 0x30
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* F7276F653522DBF5; // 0x38
+	::System::Boolean B194E0D18C34E2B5; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4__CTOR_OFFSET))(this);
+	}
+
+	::System::Void E16F599B0C2D38F6(::Proto::ThemeSeasonInfoNotify* FFBE49A82BA1ACC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::ThemeSeasonInfoNotify*))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E16F599B0C2D38F6_OFFSET))(this, FFBE49A82BA1ACC4);
+	}
+
+	::System::Void F4A8E14353BCAA90()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F4A8E14353BCAA90_OFFSET))(this);
+	}
+
+	::System::Void F2102259FD04C1F2(::System::Object* FFBE49A82BA1ACC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F2102259FD04C1F2_OFFSET))(this, FFBE49A82BA1ACC4);
+	}
+
+	::System::Void E6FB36C2A5E27530()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E6FB36C2A5E27530_OFFSET))(this);
+	}
+
+	::System::Void A4EF594CFD52059F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_A4EF594CFD52059F_OFFSET))(this);
+	}
+
+	::System::Void E0090BF0B927781B(::System::UInt32 EF961574D7E50379)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E0090BF0B927781B_OFFSET))(this, EF961574D7E50379);
+	}
+
+	::System::Void E5B94ECB5514AA47()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E5B94ECB5514AA47_OFFSET))(this);
+	}
+
+	::System::Void E840BCC4F5B771CE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E840BCC4F5B771CE_OFFSET))(this);
+	}
+
+	::System::Void F50EDD9632C8A4FA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F50EDD9632C8A4FA_OFFSET))(this);
+	}
+
+	::System::Void BA65B1D1D8B7F13C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_BA65B1D1D8B7F13C_OFFSET))(this);
+	}
+
+	::System::Void FC939606801D4C04(::System::UInt32 FFBE49A82BA1ACC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_FC939606801D4C04_OFFSET))(this, FFBE49A82BA1ACC4);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void F9CD802E69AC12AC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F9CD802E69AC12AC_OFFSET))(this);
+	}
+
+	::System::Void EE43136214A4A96B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_EE43136214A4A96B_OFFSET))(this);
+	}
+
+	::System::Void F0F87D6872F231F8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F0F87D6872F231F8_OFFSET))(this);
+	}
+
+	::System::Void E9C6073A698CA843(::System::Object* FFBE49A82BA1ACC4)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_E9C6073A698CA843_OFFSET))(this, FFBE49A82BA1ACC4);
+	}
+
+	::System::Void BC952E73840312CE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_BC952E73840312CE_OFFSET))(this);
+	}
+
+	::System::Void F0E5EC324C5583D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_F0E5EC324C5583D4_OFFSET))(this);
+	}
+
+	::System::Void EF797FACE009FB9C(::System::UInt32 EF961574D7E50379, ::System::String* FDA7FFE350B67959)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::String*))((::PBYTE)hIl2Cpp + FFE835FB2F4EAEB4_EF797FACE009FB9C_OFFSET))(this, EF961574D7E50379, FDA7FFE350B67959);
+	}
+};

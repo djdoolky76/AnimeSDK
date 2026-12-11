@@ -1,0 +1,167 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconRendererBase.h"
+#include "unitysdk/System/Nullable_1.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconHandle.h"
+
+namespace System { class String; }
+namespace UnityEngine { class GameObject; }
+namespace miHoYo::HYG { class PositionInfo; }
+namespace miHoYo::HYG::Entities { class SeasonStoryTeleportEntry; }
+
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_CREATE2DICON_OFFSET UNITYSDK_OFFSET(0xC956BC0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_CREATE3DMARKER_OFFSET UNITYSDK_OFFSET(0xC9572D0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_DESTROY_OFFSET UNITYSDK_OFFSET(0xC956D20)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETBUBBLEANCHORSCREENPOS_OFFSET UNITYSDK_OFFSET(0xC957AD0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETFOCUSWORLDPOS_OFFSET UNITYSDK_OFFSET(0xC957810)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITIONX_OFFSET UNITYSDK_OFFSET(0xC957760)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITIONY_OFFSET UNITYSDK_OFFSET(0xC9576B0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITION_OFFSET UNITYSDK_OFFSET(0xC9574F0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETTELEPORTPOSITIONINFO_OFFSET UNITYSDK_OFFSET(0xC956E80)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_CONFIGID_OFFSET UNITYSDK_OFFSET(0xC957800)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_ENTITYGUID_OFFSET UNITYSDK_OFFSET(0xC957AC0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_TELEPORTDESCRIPTION_OFFSET UNITYSDK_OFFSET(0xC957DB0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_TELEPORTNAME_OFFSET UNITYSDK_OFFSET(0xC957090)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALHIDE_OFFSET UNITYSDK_OFFSET(0xC9571B0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALSETHIGHLIGHTED_OFFSET UNITYSDK_OFFSET(0xC957D10)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALSHOW_OFFSET UNITYSDK_OFFSET(0xC957F20)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_ISUNLOCK_OFFSET UNITYSDK_OFFSET(0xC9570A0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_UPDATEPOSITION_OFFSET UNITYSDK_OFFSET(0xC956F30)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_UPDATEROTATION_OFFSET UNITYSDK_OFFSET(0xC957DD0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0xC957930)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALHIDE_OFFSET UNITYSDK_OFFSET(0xC9574E0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALSETHIGHLIGHTED_OFFSET UNITYSDK_OFFSET(0xC9574D0)
+#define MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALSHOW_OFFSET UNITYSDK_OFFSET(0xC957FD0)
+
+namespace miHoYo::HYG::Map::Icon
+{
+	inline static constexpr unsigned int TeleportMapIconRenderer_TypeDefinitionIndex = 14982;
+
+	class TeleportMapIconRenderer : public ::miHoYo::HYG::Map::Icon::MapIconRendererBase
+	{
+	public:
+		::miHoYo::HYG::Entities::SeasonStoryTeleportEntry* _teleportCfg; // 0x20
+		::UnityEngine::GameObject* _marker; // 0x28
+		::System::String* _teleportName; // 0x30
+		::System::UInt64 _entityGuid; // 0x38
+		::System::UInt32 _configId; // 0x40
+
+		::System::Void _ctor(::miHoYo::HYG::Map::Icon::MapIconHandle E60C781D5FF2FD9B, ::System::UInt64 FFD02C3754DD2B09, ::System::UInt32 A798D77589A1327C, ::miHoYo::HYG::Entities::SeasonStoryTeleportEntry* FE998B7B674EBD5C)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Map::Icon::MapIconHandle, ::System::UInt64, ::System::UInt32, ::miHoYo::HYG::Entities::SeasonStoryTeleportEntry*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER__CTOR_OFFSET))(this, E60C781D5FF2FD9B, FFD02C3754DD2B09, A798D77589A1327C, FE998B7B674EBD5C);
+		}
+
+		::System::Void Create2DIcon()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_CREATE2DICON_OFFSET))(this);
+		}
+
+		::System::Void Destroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_DESTROY_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::PositionInfo* GetTeleportPositionInfo()
+		{
+			return ((::miHoYo::HYG::PositionInfo*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETTELEPORTPOSITIONINFO_OFFSET))(this);
+		}
+
+		::System::Void UpdatePosition(::UnityEngine::Vector3 AEC8D42E59162A9C)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_UPDATEPOSITION_OFFSET))(this, AEC8D42E59162A9C);
+		}
+
+		::System::String* get_TeleportName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_TELEPORTNAME_OFFSET))(this);
+		}
+
+		::System::Boolean IsUnlock()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_ISUNLOCK_OFFSET))(this);
+		}
+
+		::System::Boolean InternalHide()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALHIDE_OFFSET))(this);
+		}
+
+		::System::Void Create3DMarker()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_CREATE3DMARKER_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_InternalSetHighlighted(::System::Boolean BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALSETHIGHLIGHTED_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Boolean __iFixBaseProxy_InternalHide()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALHIDE_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 GetScreenPosition()
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITION_OFFSET))(this);
+		}
+
+		::System::Single GetScreenPositionY()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITIONY_OFFSET))(this);
+		}
+
+		::System::Single GetScreenPositionX()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETSCREENPOSITIONX_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ConfigId()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_CONFIGID_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::UnityEngine::Vector3> GetFocusWorldPos()
+		{
+			return ((::System::Nullable_1<::UnityEngine::Vector3>(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETFOCUSWORLDPOS_OFFSET))(this);
+		}
+
+		::System::UInt64 get_EntityGuid()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_ENTITYGUID_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::UnityEngine::Vector2> GetBubbleAnchorScreenPos()
+		{
+			return ((::System::Nullable_1<::UnityEngine::Vector2>(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GETBUBBLEANCHORSCREENPOS_OFFSET))(this);
+		}
+
+		::System::Void InternalSetHighlighted(::System::Boolean F62F4083DC67612F)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALSETHIGHLIGHTED_OFFSET))(this, F62F4083DC67612F);
+		}
+
+		::System::String* get_TeleportDescription()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_GET_TELEPORTDESCRIPTION_OFFSET))(this);
+		}
+
+		::System::Void UpdateRotation(::UnityEngine::Quaternion E18335CD8BAB3166)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_UPDATEROTATION_OFFSET))(this, E18335CD8BAB3166);
+		}
+
+		::System::Boolean InternalShow()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER_INTERNALSHOW_OFFSET))(this);
+		}
+
+		::System::Boolean __iFixBaseProxy_InternalShow()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_MAP_ICON_TELEPORTMAPICONRENDERER___IFIXBASEPROXY_INTERNALSHOW_OFFSET))(this);
+		}
+	};
+}

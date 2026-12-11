@@ -1,0 +1,130 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/WorldOccupyType.h"
+#include "unitysdk/miHoYo/HYG/Priority/PriorityInfoBase.h"
+
+class LockAvatarData;
+class LockDataBase;
+class LockNpcData;
+class LockPosInfo;
+class LockSharedInfo;
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo { template <typename T> class JsonPicker_1; }
+namespace miHoYo::HYG::AI { class NpcAffairLockData; }
+namespace miHoYo::HYG::AI { class UtilityAIConfig; }
+
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETDEBUGMSG_OFFSET UNITYSDK_OFFSET(0xC7623D0)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKAVATARDATABYEDITORGUID_OFFSET UNITYSDK_OFFSET(0xC7619D0)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKDATABYNPCID_OFFSET UNITYSDK_OFFSET(0xC762A70)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKDATA_OFFSET UNITYSDK_OFFSET(0xC762580)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKPOSINFOBYEDITORGUID_OFFSET UNITYSDK_OFFSET(0xC761540)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETNPCGOALLIST_OFFSET UNITYSDK_OFFSET(0xC761700)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETNPCINITIALPOSINFO_OFFSET UNITYSDK_OFFSET(0xC762200)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0xC761B90)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETREGINFOBYNPCID_OFFSET UNITYSDK_OFFSET(0xC761E50)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETREGINFOSBYEDITORGUID_OFFSET UNITYSDK_OFFSET(0xC7629A0)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETSHAREDINFOBYNPCID_OFFSET UNITYSDK_OFFSET(0xC762710)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETSTARTTIME_OFFSET UNITYSDK_OFFSET(0xC762C30)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_LOCKDATA_OFFSET UNITYSDK_OFFSET(0xC762A60)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_LOCKGUID_OFFSET UNITYSDK_OFFSET(0xC7623C0)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_STEPGUID_OFFSET UNITYSDK_OFFSET(0xC761E40)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_TRYGETLOCKDATA_OFFSET UNITYSDK_OFFSET(0xC761480)
+#define MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xC761430)
+
+namespace miHoYo::HYG::Priority
+{
+	inline static constexpr unsigned int NpcEventPriorityInfo_TypeDefinitionIndex = 14076;
+
+	class NpcEventPriorityInfo : public ::miHoYo::HYG::Priority::PriorityInfoBase
+	{
+	public:
+		::miHoYo::HYG::AI::NpcAffairLockData* _lockData; // 0x38
+
+		::System::Void _ctor(::System::UInt64 AEC32F366E95B7E7, ::System::UInt32 E2ADF5ADAAC3F68B, ::miHoYo::HYG::AI::NpcAffairLockData* F139C8FEB1A5FF23, ::Proto::WorldOccupyType F45E3E3D120FAB34)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt32, ::miHoYo::HYG::AI::NpcAffairLockData*, ::Proto::WorldOccupyType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO__CTOR_OFFSET))(this, AEC32F366E95B7E7, E2ADF5ADAAC3F68B, F139C8FEB1A5FF23, F45E3E3D120FAB34);
+		}
+
+		::System::Boolean TryGetLockData(::miHoYo::HYG::AI::NpcAffairLockData*& AB86B43DFE29D347)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::AI::NpcAffairLockData*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_TRYGETLOCKDATA_OFFSET))(this, AB86B43DFE29D347);
+		}
+
+		::LockPosInfo* GetLockPosInfoByEditorGuid(::System::UInt64 FA95480DE35F02CF, ::System::Boolean& B94375310B116AD3)
+		{
+			return ((::LockPosInfo*(*)(::PVOID, ::System::UInt64, ::System::Boolean&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKPOSINFOBYEDITORGUID_OFFSET))(this, FA95480DE35F02CF, B94375310B116AD3);
+		}
+
+		::System::Collections::Generic::List_1<::miHoYo::JsonPicker_1<::miHoYo::HYG::AI::UtilityAIConfig*>*>* GetNpcGoalList(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Collections::Generic::List_1<::miHoYo::JsonPicker_1<::miHoYo::HYG::AI::UtilityAIConfig*>*>*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETNPCGOALLIST_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::LockAvatarData* GetLockAvatarDataByEditorGuid(::System::UInt64 FA95480DE35F02CF)
+		{
+			return ((::LockAvatarData*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKAVATARDATABYEDITORGUID_OFFSET))(this, FA95480DE35F02CF);
+		}
+
+		::System::Int32 GetPriority()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETPRIORITY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_StepGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_STEPGUID_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::System::Object*>* GetRegInfoByNpcId(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETREGINFOBYNPCID_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::LockPosInfo* GetNpcInitialPosInfo(::System::UInt32 B5E838D11F7E6DA5, ::System::Boolean& B94375310B116AD3)
+		{
+			return ((::LockPosInfo*(*)(::PVOID, ::System::UInt32, ::System::Boolean&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETNPCINITIALPOSINFO_OFFSET))(this, B5E838D11F7E6DA5, B94375310B116AD3);
+		}
+
+		::System::UInt32 get_LockGuid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_LOCKGUID_OFFSET))(this);
+		}
+
+		::System::String* GetDebugMsg()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETDEBUGMSG_OFFSET))(this);
+		}
+
+		::LockDataBase* GetLockData()
+		{
+			return ((::LockDataBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKDATA_OFFSET))(this);
+		}
+
+		::LockSharedInfo* GetSharedInfoByNpcId(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::LockSharedInfo*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETSHAREDINFOBYNPCID_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::System::Collections::Generic::List_1<::System::Object*>* GetRegInfosByEditorGuid(::System::UInt64 FA95480DE35F02CF)
+		{
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETREGINFOSBYEDITORGUID_OFFSET))(this, FA95480DE35F02CF);
+		}
+
+		::miHoYo::HYG::AI::NpcAffairLockData* get_LockData()
+		{
+			return ((::miHoYo::HYG::AI::NpcAffairLockData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GET_LOCKDATA_OFFSET))(this);
+		}
+
+		::LockNpcData* GetLockDataByNpcId(::System::UInt32 B5E838D11F7E6DA5)
+		{
+			return ((::LockNpcData*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETLOCKDATABYNPCID_OFFSET))(this, B5E838D11F7E6DA5);
+		}
+
+		::System::Int64 GetStartTime()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIORITY_NPCEVENTPRIORITYINFO_GETSTARTTIME_OFFSET))(this);
+		}
+	};
+}

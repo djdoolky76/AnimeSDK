@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AF11B0BAD486C234.h"
+#include "unitysdk/HYGProtoTool/FriendlyActConditionType.h"
+#include "unitysdk/miHoYo/HYG/Entities/LogicComponent.h"
+#include "unitysdk/A091B45BF8150456.h"
+#include "unitysdk/Unity/Collections/NativeList_1.h"
+
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+
+#define A6BDB63355958301_A09790F96974B530_OFFSET UNITYSDK_OFFSET(0x9EBC1F0)
+#define A6BDB63355958301_A27B4288015A37D4_OFFSET UNITYSDK_OFFSET(0x9EBD120)
+#define A6BDB63355958301_B733EEAA29E5306F_OFFSET UNITYSDK_OFFSET(0x9EBD110)
+#define A6BDB63355958301_E27592916EB68E49_OFFSET UNITYSDK_OFFSET(0x9EBC250)
+#define A6BDB63355958301_F00CF66FC58DE2E8_OFFSET UNITYSDK_OFFSET(0x9EBCD20)
+#define A6BDB63355958301_F4608D03050EAF7A_OFFSET UNITYSDK_OFFSET(0x9EBCAB0)
+#define A6BDB63355958301_FA2D59EEBF9B84D4_OFFSET UNITYSDK_OFFSET(0x9EBCF10)
+#define A6BDB63355958301_FB20E25AECFE12F7_OFFSET UNITYSDK_OFFSET(0x9EBC6E0)
+#define A6BDB63355958301__CTOR_OFFSET UNITYSDK_OFFSET(0x9EBD100)
+
+inline static constexpr unsigned int A6BDB63355958301_TypeDefinitionIndex = 23291;
+
+class A6BDB63355958301 : public ::miHoYo::HYG::Entities::LogicComponent
+{
+public:
+	::System::Action_1<::AF11B0BAD486C234>* A2EBDF67BFA56190; // 0x58
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301__CTOR_OFFSET))(this);
+	}
+
+	::System::Action_1<::AF11B0BAD486C234>* A09790F96974B530()
+	{
+		return ((::System::Action_1<::AF11B0BAD486C234>*(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_A09790F96974B530_OFFSET))(this);
+	}
+
+	::System::Void E27592916EB68E49(::AF11B0BAD486C234 EF3CEE56F4147F7A)
+	{
+		return ((::System::Void(*)(::PVOID, ::AF11B0BAD486C234))((::PBYTE)hIl2Cpp + A6BDB63355958301_E27592916EB68E49_OFFSET))(this, EF3CEE56F4147F7A);
+	}
+
+	::System::Void F4608D03050EAF7A(::System::Object*& A214B41BC2CF0CE0, ::Unity::Collections::NativeList_1<::A091B45BF8150456>& F9467451947BF3AA, ::HYGProtoTool::FriendlyActConditionType A1596572BC3F3534, ::AF11B0BAD486C234 EF3CEE56F4147F7A)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Object*&, ::Unity::Collections::NativeList_1<::A091B45BF8150456>&, ::HYGProtoTool::FriendlyActConditionType, ::AF11B0BAD486C234))((::PBYTE)hIl2Cpp + A6BDB63355958301_F4608D03050EAF7A_OFFSET))(this, A214B41BC2CF0CE0, F9467451947BF3AA, A1596572BC3F3534, EF3CEE56F4147F7A);
+	}
+
+	::System::Void F00CF66FC58DE2E8()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_F00CF66FC58DE2E8_OFFSET))(this);
+	}
+
+	::System::Void FA2D59EEBF9B84D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_FA2D59EEBF9B84D4_OFFSET))(this);
+	}
+
+	::System::Object* FB20E25AECFE12F7()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_FB20E25AECFE12F7_OFFSET))(this);
+	}
+
+	::System::Void B733EEAA29E5306F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_B733EEAA29E5306F_OFFSET))(this);
+	}
+
+	::System::Void A27B4288015A37D4()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A6BDB63355958301_A27B4288015A37D4_OFFSET))(this);
+	}
+};

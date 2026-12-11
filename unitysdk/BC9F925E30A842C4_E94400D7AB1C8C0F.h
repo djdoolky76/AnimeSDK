@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/E269F90A2D4A6B96.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { template <typename T> class Comparison_1; }
+
+#define BC9F925E30A842C4_E94400D7AB1C8C0F_AE058222340902E7_OFFSET UNITYSDK_OFFSET(0xA57D2D0)
+#define BC9F925E30A842C4_E94400D7AB1C8C0F__CCTOR_OFFSET UNITYSDK_OFFSET(0xA57D280)
+#define BC9F925E30A842C4_E94400D7AB1C8C0F__CTOR_OFFSET UNITYSDK_OFFSET(0xA57D2C0)
+
+inline static constexpr unsigned int BC9F925E30A842C4_E94400D7AB1C8C0F_TypeDefinitionIndex = 25374;
+
+class BC9F925E30A842C4_E94400D7AB1C8C0F : public ::System::Object
+{
+public:
+	static ::BC9F925E30A842C4_E94400D7AB1C8C0F** StaticGet_BDC1C0C0552D757D()
+	{
+		return (::BC9F925E30A842C4_E94400D7AB1C8C0F**)Il2CppClass::FromTypeDefinitionIndex(BC9F925E30A842C4_E94400D7AB1C8C0F_TypeDefinitionIndex)->GetStaticField(0xA530, 2);
+	}
+	static ::System::Comparison_1<::E269F90A2D4A6B96>** StaticGet_FB6934DF2BB3750F()
+	{
+		return (::System::Comparison_1<::E269F90A2D4A6B96>**)Il2CppClass::FromTypeDefinitionIndex(BC9F925E30A842C4_E94400D7AB1C8C0F_TypeDefinitionIndex)->GetStaticField(0xA538, 2);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + BC9F925E30A842C4_E94400D7AB1C8C0F__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BC9F925E30A842C4_E94400D7AB1C8C0F__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 AE058222340902E7(::E269F90A2D4A6B96 BF834F5665C88EA2, ::E269F90A2D4A6B96 E127E220E7FA5ED0)
+	{
+		return ((::System::Int32(*)(::PVOID, ::E269F90A2D4A6B96, ::E269F90A2D4A6B96))((::PBYTE)hIl2Cpp + BC9F925E30A842C4_E94400D7AB1C8C0F_AE058222340902E7_OFFSET))(this, BF834F5665C88EA2, E127E220E7FA5ED0);
+	}
+};

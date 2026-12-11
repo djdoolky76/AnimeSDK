@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class F14153724FBB4353;
+namespace System { template <typename T> class Action_1; }
+
+#define BC5A0AE02C8DA75C_E94400D7AB1C8C0F_B1E6033C308CB62C_OFFSET UNITYSDK_OFFSET(0x8753E50)
+#define BC5A0AE02C8DA75C_E94400D7AB1C8C0F_F3BA4198E0E8F348_OFFSET UNITYSDK_OFFSET(0x8753E70)
+#define BC5A0AE02C8DA75C_E94400D7AB1C8C0F__CCTOR_OFFSET UNITYSDK_OFFSET(0x8753E20)
+#define BC5A0AE02C8DA75C_E94400D7AB1C8C0F__CTOR_OFFSET UNITYSDK_OFFSET(0x8753E40)
+
+inline static constexpr unsigned int BC5A0AE02C8DA75C_E94400D7AB1C8C0F_TypeDefinitionIndex = 19177;
+
+class BC5A0AE02C8DA75C_E94400D7AB1C8C0F : public ::System::Object
+{
+public:
+	static ::BC5A0AE02C8DA75C_E94400D7AB1C8C0F** StaticGet_BDC1C0C0552D757D()
+	{
+		return (::BC5A0AE02C8DA75C_E94400D7AB1C8C0F**)Il2CppClass::FromTypeDefinitionIndex(BC5A0AE02C8DA75C_E94400D7AB1C8C0F_TypeDefinitionIndex)->GetStaticField(0x6518, 2);
+	}
+	static ::System::Action_1<::F14153724FBB4353*>** StaticGet_F1636CD06B82CE0B()
+	{
+		return (::System::Action_1<::F14153724FBB4353*>**)Il2CppClass::FromTypeDefinitionIndex(BC5A0AE02C8DA75C_E94400D7AB1C8C0F_TypeDefinitionIndex)->GetStaticField(0x6520, 2);
+	}
+	static ::System::Action_1<::F14153724FBB4353*>** StaticGet_B55C0EA9CB2C6EB0()
+	{
+		return (::System::Action_1<::F14153724FBB4353*>**)Il2CppClass::FromTypeDefinitionIndex(BC5A0AE02C8DA75C_E94400D7AB1C8C0F_TypeDefinitionIndex)->GetStaticField(0x6528, 2);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + BC5A0AE02C8DA75C_E94400D7AB1C8C0F__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BC5A0AE02C8DA75C_E94400D7AB1C8C0F__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B1E6033C308CB62C(::F14153724FBB4353* E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::F14153724FBB4353*))((::PBYTE)hIl2Cpp + BC5A0AE02C8DA75C_E94400D7AB1C8C0F_B1E6033C308CB62C_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+
+	::System::Void F3BA4198E0E8F348(::F14153724FBB4353* E60C781D5FF2FD9B)
+	{
+		return ((::System::Void(*)(::PVOID, ::F14153724FBB4353*))((::PBYTE)hIl2Cpp + BC5A0AE02C8DA75C_E94400D7AB1C8C0F_F3BA4198E0E8F348_OFFSET))(this, E60C781D5FF2FD9B);
+	}
+};

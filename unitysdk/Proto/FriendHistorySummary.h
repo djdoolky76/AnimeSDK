@@ -1,0 +1,387 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_FRIENDHISTORYSUMMARY_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x74333F0)
+#define PROTO_FRIENDHISTORYSUMMARY_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x7432810)
+#define PROTO_FRIENDHISTORYSUMMARY_CLEAR_OFFSET UNITYSDK_OFFSET(0x7433C00)
+#define PROTO_FRIENDHISTORYSUMMARY_CLONE_OFFSET UNITYSDK_OFFSET(0x7433DD0)
+#define PROTO_FRIENDHISTORYSUMMARY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x7433CF0)
+#define PROTO_FRIENDHISTORYSUMMARY_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x7433A70)
+#define PROTO_FRIENDHISTORYSUMMARY_EQUALS_OFFSET UNITYSDK_OFFSET(0x7433600)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x7431AE0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_EARLIESTVISITTIMEINDAY_OFFSET UNITYSDK_OFFSET(0x7433F10)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_EARLIESTVISITUID_OFFSET UNITYSDK_OFFSET(0x74334A0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LASTACTTIME_OFFSET UNITYSDK_OFFSET(0x7433580)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LATESTVISITTIMEINDAY_OFFSET UNITYSDK_OFFSET(0x74335A0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LATESTVISITUID_OFFSET UNITYSDK_OFFSET(0x7433EE0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTNOTACTSEC_OFFSET UNITYSDK_OFFSET(0x74318A0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMESEC_OFFSET UNITYSDK_OFFSET(0x7433440)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMESTARTTIME_OFFSET UNITYSDK_OFFSET(0x74333E0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMEUID_OFFSET UNITYSDK_OFFSET(0x74335E0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYFISHSTARTTIME_OFFSET UNITYSDK_OFFSET(0x74335F0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYFISH_OFFSET UNITYSDK_OFFSET(0x7433D70)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYINSECTSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433590)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYINSECT_OFFSET UNITYSDK_OFFSET(0x7433450)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOPPINGSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433EF0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOPPING_OFFSET UNITYSDK_OFFSET(0x7433DC0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOREDWELLERSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433480)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOREDWELLER_OFFSET UNITYSDK_OFFSET(0x7433BC0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x7433BD0)
+#define PROTO_FRIENDHISTORYSUMMARY_GET_TOTALACTTIMES_OFFSET UNITYSDK_OFFSET(0x7433F00)
+#define PROTO_FRIENDHISTORYSUMMARY_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x7433F30)
+#define PROTO_FRIENDHISTORYSUMMARY_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x74319C0)
+#define PROTO_FRIENDHISTORYSUMMARY_ONCLONE_OFFSET UNITYSDK_OFFSET(0x74338E0)
+#define PROTO_FRIENDHISTORYSUMMARY_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x74338A0)
+#define PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x7433610)
+#define PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x7431C00)
+#define PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x74334B0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_EARLIESTVISITTIMEINDAY_OFFSET UNITYSDK_OFFSET(0x7433DA0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_EARLIESTVISITUID_OFFSET UNITYSDK_OFFSET(0x7433CC0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LASTACTTIME_OFFSET UNITYSDK_OFFSET(0x7433D80)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LATESTVISITTIMEINDAY_OFFSET UNITYSDK_OFFSET(0x7431AC0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LATESTVISITUID_OFFSET UNITYSDK_OFFSET(0x7433D90)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTNOTACTSEC_OFFSET UNITYSDK_OFFSET(0x7433D60)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMESEC_OFFSET UNITYSDK_OFFSET(0x7433470)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMESTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433460)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMEUID_OFFSET UNITYSDK_OFFSET(0x7433CE0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYFISHSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7431AD0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYFISH_OFFSET UNITYSDK_OFFSET(0x74318B0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYINSECTSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433400)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYINSECT_OFFSET UNITYSDK_OFFSET(0x7432800)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOPPINGSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433CD0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOPPING_OFFSET UNITYSDK_OFFSET(0x7433F20)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOREDWELLERSTARTTIME_OFFSET UNITYSDK_OFFSET(0x7433490)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOREDWELLER_OFFSET UNITYSDK_OFFSET(0x7433DB0)
+#define PROTO_FRIENDHISTORYSUMMARY_SET_TOTALACTTIMES_OFFSET UNITYSDK_OFFSET(0x7433CB0)
+#define PROTO_FRIENDHISTORYSUMMARY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x74335B0)
+#define PROTO_FRIENDHISTORYSUMMARY_WRITETO_OFFSET UNITYSDK_OFFSET(0x7433410)
+#define PROTO_FRIENDHISTORYSUMMARY__CCTOR_OFFSET UNITYSDK_OFFSET(0x74334E0)
+#define PROTO_FRIENDHISTORYSUMMARY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x74319A0)
+#define PROTO_FRIENDHISTORYSUMMARY__CTOR_OFFSET UNITYSDK_OFFSET(0x74318C0)
+
+namespace Proto
+{
+	inline static constexpr unsigned int FriendHistorySummary_TypeDefinitionIndex = 37413;
+
+	class FriendHistorySummary : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(FriendHistorySummary_TypeDefinitionIndex)->GetStaticField(0x1E1F8, 2);
+		}
+		::System::UInt64 lastActTime_; // 0x20
+		::System::UInt64 latestVisitUid_; // 0x28
+		::System::UInt64 longestStayHomeStartTime_; // 0x30
+		::System::UInt32 longestStayHomeUid_; // 0x38
+		::System::Byte _padding0[0x4];
+		::System::UInt64 maxDailyShoreDwellerStartTime_; // 0x40
+		::System::UInt64 maxDailyFishStartTime_; // 0x48
+		::System::UInt32 longestStayHomeSec_; // 0x50
+		::System::UInt32 maxDailyInsect_; // 0x54
+		::System::UInt64 longestNotActSec_; // 0x58
+		::System::UInt32 maxDailyShoreDweller_; // 0x60
+		::System::UInt32 latestVisitTimeInDay_; // 0x64
+		::System::UInt64 earliestVisitUid_; // 0x68
+		::System::UInt64 maxDailyShoppingStartTime_; // 0x70
+		::System::UInt64 maxDailyInsectStartTime_; // 0x78
+		::System::UInt32 maxDailyShopping_; // 0x80
+		::System::UInt32 totalActTimes_; // 0x84
+		::System::UInt32 earliestVisitTimeInDay_; // 0x88
+		::System::UInt32 maxDailyFish_; // 0x8C
+
+		::System::Void _ctor(::Proto::FriendHistorySummary* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FriendHistorySummary*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY__CTOR_1_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY__CCTOR_OFFSET))();
+		}
+
+		::System::UInt64 get_LongestNotActSec()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTNOTACTSEC_OFFSET))(this);
+		}
+
+		::System::Void set_MaxDailyFish(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYFISH_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom(::Proto::FriendHistorySummary* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FriendHistorySummary*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_LatestVisitTimeInDay(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LATESTVISITTIMEINDAY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxDailyFishStartTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYFISHSTARTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_MaxDailyInsect(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYINSECT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::UInt64 get_LongestStayHomeStartTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMESTARTTIME_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_MaxDailyInsectStartTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYINSECTSTARTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::UInt32 get_LongestStayHomeSec()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMESEC_OFFSET))(this);
+		}
+
+		::System::UInt32 get_MaxDailyInsect()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYINSECT_OFFSET))(this);
+		}
+
+		::System::Void set_LongestStayHomeStartTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMESTARTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LongestStayHomeSec(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMESEC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt64 get_MaxDailyShoreDwellerStartTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOREDWELLERSTARTTIME_OFFSET))(this);
+		}
+
+		::System::Void set_MaxDailyShoreDwellerStartTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOREDWELLERSTARTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt64 get_EarliestVisitUid()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_EARLIESTVISITUID_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		::System::UInt64 get_LastActTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LASTACTTIME_OFFSET))(this);
+		}
+
+		::System::UInt64 get_MaxDailyInsectStartTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYINSECTSTARTTIME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LatestVisitTimeInDay()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LATESTVISITTIMEINDAY_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::UInt32 get_LongestStayHomeUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LONGESTSTAYHOMEUID_OFFSET))(this);
+		}
+
+		::System::UInt64 get_MaxDailyFishStartTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYFISHSTARTTIME_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::Proto::FriendHistorySummary* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::FriendHistorySummary*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::FriendHistorySummary*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::FriendHistorySummary*&))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		::System::Void OnClone(::Proto::FriendHistorySummary*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FriendHistorySummary*&))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::UInt32 get_MaxDailyShoreDweller()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOREDWELLER_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_PARSER_OFFSET))();
+		}
+
+		::System::Void DeepCopyfrom(::Proto::FriendHistorySummary* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::FriendHistorySummary*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::Void set_TotalActTimes(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_TOTALACTTIMES_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_EarliestVisitUid(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_EARLIESTVISITUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxDailyShoppingStartTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOPPINGSTARTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LongestStayHomeUid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTSTAYHOMEUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		static ::Proto::FriendHistorySummary* CreateInstance()
+		{
+			return ((::Proto::FriendHistorySummary*(*)())((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_CREATEINSTANCE_OFFSET))();
+		}
+
+		::System::Void set_LongestNotActSec(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LONGESTNOTACTSEC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_MaxDailyFish()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYFISH_OFFSET))(this);
+		}
+
+		::System::Void set_LastActTime(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LASTACTTIME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LatestVisitUid(::System::UInt64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_LATESTVISITUID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_EarliestVisitTimeInDay(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_EARLIESTVISITTIMEINDAY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_MaxDailyShoreDweller(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOREDWELLER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::UInt32 get_MaxDailyShopping()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOPPING_OFFSET))(this);
+		}
+
+		::Proto::FriendHistorySummary* Clone()
+		{
+			return ((::Proto::FriendHistorySummary*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::UInt64 get_LatestVisitUid()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_LATESTVISITUID_OFFSET))(this);
+		}
+
+		::System::UInt64 get_MaxDailyShoppingStartTime()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_MAXDAILYSHOPPINGSTARTTIME_OFFSET))(this);
+		}
+
+		::System::UInt32 get_TotalActTimes()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_TOTALACTTIMES_OFFSET))(this);
+		}
+
+		::System::UInt32 get_EarliestVisitTimeInDay()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_GET_EARLIESTVISITTIMEINDAY_OFFSET))(this);
+		}
+
+		::System::Void set_MaxDailyShopping(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_SET_MAXDAILYSHOPPING_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_FRIENDHISTORYSUMMARY_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+	};
+}

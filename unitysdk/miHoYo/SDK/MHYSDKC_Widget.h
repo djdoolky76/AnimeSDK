@@ -1,0 +1,14 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int MHYSDKC_Widget_TypeDefinitionIndex = 46094;
+
+	class MHYSDKC_Widget : public ::System::Object
+	{
+	public:
+		// static const ::System::String* REFRESH_WIDGET; // 0x0
+	};
+}

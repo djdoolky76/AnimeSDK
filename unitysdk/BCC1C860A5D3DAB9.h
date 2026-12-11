@@ -1,0 +1,129 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/A259B0F787577772.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Plane.h"
+#include "unitysdk/UnityEngine/Ray.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class BEC65A116239830E;
+namespace UnityEngine { class Camera; }
+namespace miHoYo::HYG { class EnvironmentSystemManager_DefaultEnvProfileHolder; }
+namespace miHoYo::HYG::HYGCamera { class HYGCameraMapControl; }
+
+#define BCC1C860A5D3DAB9_A1C79D9C38E7CE60_OFFSET UNITYSDK_OFFSET(0xCB546C0)
+#define BCC1C860A5D3DAB9_A45F4F7A6B9D9299_OFFSET UNITYSDK_OFFSET(0xCB54460)
+#define BCC1C860A5D3DAB9_A4DC256F14183CE5_OFFSET UNITYSDK_OFFSET(0xCB540D0)
+#define BCC1C860A5D3DAB9_ABBC79A406E46C0D_OFFSET UNITYSDK_OFFSET(0xCB547F0)
+#define BCC1C860A5D3DAB9_B1B74C507E83980F_OFFSET UNITYSDK_OFFSET(0xCB540C0)
+#define BCC1C860A5D3DAB9_B2013608EEE6849F_OFFSET UNITYSDK_OFFSET(0xCB54950)
+#define BCC1C860A5D3DAB9_B27E5584F70424A2_OFFSET UNITYSDK_OFFSET(0xCB53C50)
+#define BCC1C860A5D3DAB9_B388B3E1CFC2D438_OFFSET UNITYSDK_OFFSET(0xCB540B0)
+#define BCC1C860A5D3DAB9_BB1182A88A1D7D1D_OFFSET UNITYSDK_OFFSET(0xCB54510)
+#define BCC1C860A5D3DAB9_E7927A2A57AF1804_OFFSET UNITYSDK_OFFSET(0xCB54520)
+#define BCC1C860A5D3DAB9_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xCB54AA0)
+#define BCC1C860A5D3DAB9_EB7169301B3BDEA1_OFFSET UNITYSDK_OFFSET(0xCB54270)
+#define BCC1C860A5D3DAB9_FA6AC363FB058DA0_OFFSET UNITYSDK_OFFSET(0xCB54A80)
+#define BCC1C860A5D3DAB9_FCFD7BEAAD371812_OFFSET UNITYSDK_OFFSET(0xCB54010)
+#define BCC1C860A5D3DAB9_FD73AE60639DD519_OFFSET UNITYSDK_OFFSET(0xCB54000)
+#define BCC1C860A5D3DAB9_FE940EDA78A25290_OFFSET UNITYSDK_OFFSET(0xCB54A90)
+#define BCC1C860A5D3DAB9__CTOR_OFFSET UNITYSDK_OFFSET(0xCB53EC0)
+
+inline static constexpr unsigned int BCC1C860A5D3DAB9_TypeDefinitionIndex = 15477;
+
+class BCC1C860A5D3DAB9 : public ::System::Object
+{
+public:
+	::UnityEngine::Camera* FE568594E2B9A68B; // 0x10
+	::miHoYo::HYG::HYGCamera::HYGCameraMapControl* E65C51A74E0E7379; // 0x18
+	::miHoYo::HYG::EnvironmentSystemManager_DefaultEnvProfileHolder* BA21100EBEA46FC7; // 0x20
+	::BEC65A116239830E* ED68A360C1883881; // 0x28
+	::System::Single AB9CC9478457DE51; // 0x30
+	::A259B0F787577772 B7C6CE51846B95A6; // 0x34
+	::UnityEngine::Plane E61C08F68AD12DBE; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9__CTOR_OFFSET))(this);
+	}
+
+	::System::Void B27E5584F70424A2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_B27E5584F70424A2_OFFSET))(this);
+	}
+
+	::System::Void FD73AE60639DD519(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_FD73AE60639DD519_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void FCFD7BEAAD371812()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_FCFD7BEAAD371812_OFFSET))(this);
+	}
+
+	::miHoYo::HYG::EnvironmentSystemManager_DefaultEnvProfileHolder* B388B3E1CFC2D438()
+	{
+		return ((::miHoYo::HYG::EnvironmentSystemManager_DefaultEnvProfileHolder*(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_B388B3E1CFC2D438_OFFSET))(this);
+	}
+
+	::UnityEngine::Camera* B1B74C507E83980F()
+	{
+		return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_B1B74C507E83980F_OFFSET))(this);
+	}
+
+	::System::Boolean A4DC256F14183CE5(::UnityEngine::Ray A7F141E2602B4000, ::System::Single& F4DAD64CB388AF7E)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Ray, ::System::Single&))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_A4DC256F14183CE5_OFFSET))(this, A7F141E2602B4000, F4DAD64CB388AF7E);
+	}
+
+	::System::Void EB7169301B3BDEA1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_EB7169301B3BDEA1_OFFSET))(this);
+	}
+
+	::System::Void A45F4F7A6B9D9299()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_A45F4F7A6B9D9299_OFFSET))(this);
+	}
+
+	::System::Void BB1182A88A1D7D1D(::UnityEngine::Camera* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_BB1182A88A1D7D1D_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void E7927A2A57AF1804(::UnityEngine::Vector3 AB9AA53A8B23EBEB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_E7927A2A57AF1804_OFFSET))(this, AB9AA53A8B23EBEB);
+	}
+
+	::miHoYo::HYG::HYGCamera::HYGCameraMapControl* A1C79D9C38E7CE60()
+	{
+		return ((::miHoYo::HYG::HYGCamera::HYGCameraMapControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_A1C79D9C38E7CE60_OFFSET))(this);
+	}
+
+	::System::Void ABBC79A406E46C0D()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_ABBC79A406E46C0D_OFFSET))(this);
+	}
+
+	::System::Void B2013608EEE6849F()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_B2013608EEE6849F_OFFSET))(this);
+	}
+
+	::System::Void FA6AC363FB058DA0(::miHoYo::HYG::EnvironmentSystemManager_DefaultEnvProfileHolder* E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::EnvironmentSystemManager_DefaultEnvProfileHolder*))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_FA6AC363FB058DA0_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single FE940EDA78A25290()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_FE940EDA78A25290_OFFSET))(this);
+	}
+
+	::System::Void E84542482F940AEF(::BEC65A116239830E* B57A48BA7F25F541)
+	{
+		return ((::System::Void(*)(::PVOID, ::BEC65A116239830E*))((::PBYTE)hIl2Cpp + BCC1C860A5D3DAB9_E84542482F940AEF_OFFSET))(this, B57A48BA7F25F541);
+	}
+};

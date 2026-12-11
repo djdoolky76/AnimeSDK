@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/miHoYo/HYG/Tile/InvariantMissPolicy.h"
+
+namespace System { class String; }
+
+#define F2D9444B7B84545B_A3B2AC290CF6DAFE_OFFSET UNITYSDK_OFFSET(0xAE3DE80)
+#define F2D9444B7B84545B_A6B072BBFD09E1BF_OFFSET UNITYSDK_OFFSET(0xAE3DC70)
+#define F2D9444B7B84545B_ADED86E8121898D5_OFFSET UNITYSDK_OFFSET(0xAE3DE70)
+#define F2D9444B7B84545B_B01F19D786674215_OFFSET UNITYSDK_OFFSET(0xAE3DD40)
+#define F2D9444B7B84545B_F50FA0F78711FA2F_OFFSET UNITYSDK_OFFSET(0xAE3DE00)
+#define F2D9444B7B84545B__CTOR_OFFSET UNITYSDK_OFFSET(0xAE3DD30)
+
+inline static constexpr unsigned int F2D9444B7B84545B_TypeDefinitionIndex = 5411;
+
+struct alignas(4) F2D9444B7B84545B
+{
+	::miHoYo::HYG::Tile::InvariantMissPolicy AA0E69707DEAF812; // 0x10
+	::System::Boolean B693834923E56F4D; // 0x14
+
+	::System::Void _ctor(::miHoYo::HYG::Tile::InvariantMissPolicy AA0E69707DEAF812, ::System::Boolean B693834923E56F4D)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Tile::InvariantMissPolicy, ::System::Boolean))((::PBYTE)hIl2Cpp + F2D9444B7B84545B__CTOR_OFFSET))(this, AA0E69707DEAF812, B693834923E56F4D);
+	}
+
+	/*
+	static ::F2D9444B7B84545B A6B072BBFD09E1BF(::System::Boolean B693834923E56F4D)
+	{
+		return ((::F2D9444B7B84545B(*)(::System::Boolean))((::PBYTE)hIl2Cpp + F2D9444B7B84545B_A6B072BBFD09E1BF_OFFSET))(B693834923E56F4D);
+	}
+	*/
+
+	/*
+	static ::F2D9444B7B84545B B01F19D786674215(::System::Boolean B693834923E56F4D)
+	{
+		return ((::F2D9444B7B84545B(*)(::System::Boolean))((::PBYTE)hIl2Cpp + F2D9444B7B84545B_B01F19D786674215_OFFSET))(B693834923E56F4D);
+	}
+	*/
+
+	::System::String* F50FA0F78711FA2F()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + F2D9444B7B84545B_F50FA0F78711FA2F_OFFSET))(this);
+	}
+
+	::System::Boolean ADED86E8121898D5()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + F2D9444B7B84545B_ADED86E8121898D5_OFFSET))(this);
+	}
+
+	::System::String* A3B2AC290CF6DAFE()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + F2D9444B7B84545B_A3B2AC290CF6DAFE_OFFSET))(this);
+	}
+};

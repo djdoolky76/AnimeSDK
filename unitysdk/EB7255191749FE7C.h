@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FEA496B0CE9A1169.h"
+
+class BBF2011B6F3F80AB;
+namespace System { class String; }
+
+#define EB7255191749FE7C_A7534EF53CEEEB06_OFFSET UNITYSDK_OFFSET(0x1455A1C0)
+#define EB7255191749FE7C_B0E40682D40B51C8_OFFSET UNITYSDK_OFFSET(0x1455A190)
+#define EB7255191749FE7C_FC2951E6A8FCCF08_OFFSET UNITYSDK_OFFSET(0x1455A1D0)
+#define EB7255191749FE7C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1455A140)
+#define EB7255191749FE7C__CTOR_OFFSET UNITYSDK_OFFSET(0x1455A180)
+
+inline static constexpr unsigned int EB7255191749FE7C_TypeDefinitionIndex = 54677;
+
+class EB7255191749FE7C : public ::FEA496B0CE9A1169
+{
+public:
+	static ::EB7255191749FE7C** StaticGet_F8D7A7D9B4CE8287()
+	{
+		return (::EB7255191749FE7C**)Il2CppClass::FromTypeDefinitionIndex(EB7255191749FE7C_TypeDefinitionIndex)->GetStaticField(0x254A8, 2);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + EB7255191749FE7C__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EB7255191749FE7C__CTOR_OFFSET))(this);
+	}
+
+	::System::String* B0E40682D40B51C8()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + EB7255191749FE7C_B0E40682D40B51C8_OFFSET))(this);
+	}
+
+	::System::Int32 A7534EF53CEEEB06(::BBF2011B6F3F80AB* F5DF2CCC7A82976F)
+	{
+		return ((::System::Int32(*)(::PVOID, ::BBF2011B6F3F80AB*))((::PBYTE)hIl2Cpp + EB7255191749FE7C_A7534EF53CEEEB06_OFFSET))(this, F5DF2CCC7A82976F);
+	}
+
+	::System::Int32 FC2951E6A8FCCF08()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EB7255191749FE7C_FC2951E6A8FCCF08_OFFSET))(this);
+	}
+};

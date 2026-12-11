@@ -1,0 +1,423 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/CreatureMoveOrientationMode.h"
+#include "unitysdk/miHoYo/HYG/Entities/CreaturePointIndex.h"
+#include "unitysdk/miHoYo/HYG/Entities/CreaturePointSelectionPolicy.h"
+#include "unitysdk/miHoYo/HYG/Entities/CreaturePointType.h"
+#include "unitysdk/miHoYo/HYG/Network/NetHandleExtension_Attack_Type.h"
+#include "unitysdk/miHoYo/HYG/BlockTerrainTag.h"
+#include "unitysdk/miHoYo/HYG/MapCellType.h"
+#include "unitysdk/F8D355BD9DC788D1.h"
+#include "unitysdk/Unity/Mathematics/quaternion.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+#include "unitysdk/miHoYo/HYG/Entities/WallCrawlerState.h"
+#include "unitysdk/miHoYo/HYG/GameplayTags/GameplayTag.h"
+#include "unitysdk/miHoYo/HYG/GameSceneAccessor.h"
+#include "unitysdk/miHoYo/HYG/HTransform.h"
+
+class EC2E6EC39B726FAD;
+class GalleryCreatureTank;
+namespace Proto { class EntityData; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class MiHoYoLodLoader; }
+namespace miHoYo::HYG { class PlaneManager_PlaneValidateDelegate; }
+namespace miHoYo::HYG::Entities { class EntityManager; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ATTACHTOWALL_OFFSET UNITYSDK_OFFSET(0x99782F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_BREAKWALLCRAWLERSTATE_OFFSET UNITYSDK_OFFSET(0x9978570)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CANSTARTFIGUREEIGHTMOVE_OFFSET UNITYSDK_OFFSET(0x997AC50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CELLTYPECONTAINS_OFFSET UNITYSDK_OFFSET(0x997A5E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORX_OFFSET UNITYSDK_OFFSET(0x9972990)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORY_OFFSET UNITYSDK_OFFSET(0x9972A70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORZ_OFFSET UNITYSDK_OFFSET(0x9972B50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHECKPATHCELLTYPEVALID_OFFSET UNITYSDK_OFFSET(0x9972490)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHECKPATHREACHABLEFORCREATURE_OFFSET UNITYSDK_OFFSET(0x9979D50)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CREATELOCALCREATUREBYDISPLAYCONFIGONENTITYSOCKET_OFFSET UNITYSDK_OFFSET(0x99752C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CREATUREGETVALIDPOINT_OFFSET UNITYSDK_OFFSET(0x99757D0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_FINDCREATUREPOINT_OFFSET UNITYSDK_OFFSET(0x9979080)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_FREEOCCUPIEDCREATUREPOINT_OFFSET UNITYSDK_OFFSET(0x997A9E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCMFORMNORMALIZESIZE_OFFSET UNITYSDK_OFFSET(0x99742A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURECOLORVARIANTID_OFFSET UNITYSDK_OFFSET(0x99755A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREMOVEORIENTATIONMODE_OFFSET UNITYSDK_OFFSET(0x9976D20)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTOCCUPIEDBY_OFFSET UNITYSDK_OFFSET(0x997A800)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTPOSITION_OFFSET UNITYSDK_OFFSET(0x9978630)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTROTATION_OFFSET UNITYSDK_OFFSET(0x99787E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x9978980)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURERANDOMPOINTINBLOCKTAG_OFFSET UNITYSDK_OFFSET(0x9976170)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURERANDOMVALIDPOINT_OFFSET UNITYSDK_OFFSET(0x9975B60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALEFLOAT_1_OFFSET UNITYSDK_OFFSET(0x9974040)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALEFLOAT_OFFSET UNITYSDK_OFFSET(0x9973DE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALE_1_OFFSET UNITYSDK_OFFSET(0x9973F40)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALE_OFFSET UNITYSDK_OFFSET(0x9973CB0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESPAWNLOCATION_OFFSET UNITYSDK_OFFSET(0x9976BE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURETANK_OFFSET UNITYSDK_OFFSET(0x9978B60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCURRENTCALENDARSEASONID_OFFSET UNITYSDK_OFFSET(0x997AAC0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETENTITYDATA_OFFSET UNITYSDK_OFFSET(0x9974470)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNEARESTTILEORSELF_OFFSET UNITYSDK_OFFSET(0x9976910)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNEWENTITYMANAGER_OFFSET UNITYSDK_OFFSET(0x9974940)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNORMALIZESIZEBYCONFIGIDANDSCALESIZE_OFFSET UNITYSDK_OFFSET(0x99739E0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETRANDOMBIOBEACH_OFFSET UNITYSDK_OFFSET(0x9976FE0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSAFELOOKROTATION_1_OFFSET UNITYSDK_OFFSET(0x9974710)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSAFELOOKROTATION_OFFSET UNITYSDK_OFFSET(0x99745A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALEDSIZEBYIDANDSIZE_OFFSET UNITYSDK_OFFSET(0x9973280)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALINGBYCONFIGIDANDSCALESIZE_OFFSET UNITYSDK_OFFSET(0x9973360)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALING_OFFSET UNITYSDK_OFFSET(0x9972C30)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETTERRAINORWATERSURFACEHEIGHT_OFFSET UNITYSDK_OFFSET(0x9976040)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETWALLCRAWLERSTATE_OFFSET UNITYSDK_OFFSET(0x9978450)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETWALLTRANSFORMFROMWALLCRAWLERSTATE_OFFSET UNITYSDK_OFFSET(0x9978610)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISBEACHCREATUREHABITAT_OFFSET UNITYSDK_OFFSET(0x9972070)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISBIOBEACHCATCHABLE_OFFSET UNITYSDK_OFFSET(0x99774B0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISCREATUREPOINTUSABLEBY_OFFSET UNITYSDK_OFFSET(0x9978EF0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISCREATUREPOINTVALID_OFFSET UNITYSDK_OFFSET(0x997A670)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISINOMNIGALLERY_OFFSET UNITYSDK_OFFSET(0x9974820)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISINZONE_OFFSET UNITYSDK_OFFSET(0x9972360)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_KNOCKDOWNTARGET_OFFSET UNITYSDK_OFFSET(0x99779F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_OCCUPYCREATUREPOINT_OFFSET UNITYSDK_OFFSET(0x997A8F0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_PLAYANIMATIONWITHWINGCONTROL_OFFSET UNITYSDK_OFFSET(0x9976F10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REFRESHCREATURELODDISTANCE_OFFSET UNITYSDK_OFFSET(0x9977F20)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REFRESHLODDISTANCE_OFFSET UNITYSDK_OFFSET(0x9977B90)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REMOVECREATUREACTION_OFFSET UNITYSDK_OFFSET(0x9974A10)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REPORTBIOBEACHBECOMEALERTED_OFFSET UNITYSDK_OFFSET(0x9977880)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SENDCREATUREESCAPEREQUEST_OFFSET UNITYSDK_OFFSET(0x9974D60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SENDENTITYESCAPEREQUEST_OFFSET UNITYSDK_OFFSET(0x9975010)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETBIOBEACHCATCHABLE_OFFSET UNITYSDK_OFFSET(0x99775C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETCREATUREALLOWEDMAPCELLTYPES_OFFSET UNITYSDK_OFFSET(0x99777A0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETCREATUREORIENTATIONMODE_OFFSET UNITYSDK_OFFSET(0x9976E40)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x997B310)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Creature_TypeDefinitionIndex = 22128;
+
+	class GameplayUtilities_Creature : public ::System::Object
+	{
+	public:
+		static ::Il2CppArray<::UnityEngine::MiHoYoLodLoader*>** StaticGet__lodLoaders()
+		{
+			return (::Il2CppArray<::UnityEngine::MiHoYoLodLoader*>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Creature_TypeDefinitionIndex)->GetStaticField(0x85A8, 2);
+		}
+		static ::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>** StaticGet__tempCellTypes()
+		{
+			return (::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Creature_TypeDefinitionIndex)->GetStaticField(0x85B0, 2);
+		}
+		static ::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::CreaturePointIndex>** StaticGet_CreaturePointIndexQueryBuffer()
+		{
+			return (::System::Collections::Generic::List_1<::miHoYo::HYG::Entities::CreaturePointIndex>**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Creature_TypeDefinitionIndex)->GetStaticField(0x85B8, 2);
+		}
+		static ::miHoYo::HYG::PlaneManager_PlaneValidateDelegate** StaticGet_BeachCreatureHabitatPlaneValidation()
+		{
+			return (::miHoYo::HYG::PlaneManager_PlaneValidateDelegate**)Il2CppClass::FromTypeDefinitionIndex(GameplayUtilities_Creature_TypeDefinitionIndex)->GetStaticField(0x85C0, 2);
+		}
+		// static const ::System::Int32 FIGURE_EIGHT_SAMPLE_COUNT = 0xC; // 0x0
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean IsBeachCreatureHabitat(::UnityEngine::Vector3 B0245D0B3C71F0A1)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISBEACHCREATUREHABITAT_OFFSET))(B0245D0B3C71F0A1);
+		}
+
+		static ::System::Boolean IsInZone(::UnityEngine::Vector3 AF78CCBDE604A425, ::System::Int32 E18C7E0CCDF91FB1)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISINZONE_OFFSET))(AF78CCBDE604A425, E18C7E0CCDF91FB1);
+		}
+
+		static ::System::Boolean CheckPathCellTypeValid(::UnityEngine::Vector3 EB7B39A5DE229C69, ::UnityEngine::Vector3 F3E6E94BC8818AC9, ::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>* EA7A1E5C7743BF0E)
+		{
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHECKPATHCELLTYPEVALID_OFFSET))(EB7B39A5DE229C69, F3E6E94BC8818AC9, EA7A1E5C7743BF0E);
+		}
+
+		static ::UnityEngine::Vector3 ChangeVectorX(::UnityEngine::Vector3 BF1C6858B478F541, ::System::Single AE6377B1D320B16C)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORX_OFFSET))(BF1C6858B478F541, AE6377B1D320B16C);
+		}
+
+		static ::UnityEngine::Vector3 ChangeVectorY(::UnityEngine::Vector3 BF1C6858B478F541, ::System::Single EEEB6CC5ED455F73)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORY_OFFSET))(BF1C6858B478F541, EEEB6CC5ED455F73);
+		}
+
+		static ::UnityEngine::Vector3 ChangeVectorZ(::UnityEngine::Vector3 BF1C6858B478F541, ::System::Single EB1060E530A94AB8)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHANGEVECTORZ_OFFSET))(BF1C6858B478F541, EB1060E530A94AB8);
+		}
+
+		static ::System::Single GetScaling(::System::UInt32 F91819856C862CCF, ::System::Single F0C4195D45FF4AC5)
+		{
+			return ((::System::Single(*)(::System::UInt32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALING_OFFSET))(F91819856C862CCF, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Single GetScaledSizeByIdAndSize(::System::UInt32 F91819856C862CCF, ::System::Single F0C4195D45FF4AC5)
+		{
+			return ((::System::Single(*)(::System::UInt32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALEDSIZEBYIDANDSIZE_OFFSET))(F91819856C862CCF, F0C4195D45FF4AC5);
+		}
+
+		static ::System::Single GetScalingByConfigIdAndScaleSize(::System::UInt32 A798D77589A1327C, ::System::Single E5C0919C99DEB26F)
+		{
+			return ((::System::Single(*)(::System::UInt32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSCALINGBYCONFIGIDANDSCALESIZE_OFFSET))(A798D77589A1327C, E5C0919C99DEB26F);
+		}
+
+		static ::System::Single GetNormalizeSizeByConfigIdAndScaleSize(::System::UInt32 A798D77589A1327C, ::System::Single E5C0919C99DEB26F)
+		{
+			return ((::System::Single(*)(::System::UInt32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNORMALIZESIZEBYCONFIGIDANDSCALESIZE_OFFSET))(A798D77589A1327C, E5C0919C99DEB26F);
+		}
+
+		static ::UnityEngine::Vector3 GetCreatureScale(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALE_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::UnityEngine::Vector3 GetCreatureScale_1(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::UnityEngine::Vector3(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALE_1_OFFSET))(FACD45542242DFC4);
+		}
+
+		static ::System::Single GetCMFormNormalizeSize(::System::Single A05F010C58F06D12, ::System::UInt32 A798D77589A1327C)
+		{
+			return ((::System::Single(*)(::System::Single, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCMFORMNORMALIZESIZE_OFFSET))(A05F010C58F06D12, A798D77589A1327C);
+		}
+
+		static ::System::Single GetCreatureScaleFloat(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Single(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALEFLOAT_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::Proto::EntityData* GetEntityData(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::Proto::EntityData*(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETENTITYDATA_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Single GetCreatureScaleFloat_1(::System::UInt64 FACD45542242DFC4)
+		{
+			return ((::System::Single(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESCALEFLOAT_1_OFFSET))(FACD45542242DFC4);
+		}
+
+		static ::UnityEngine::Quaternion GetSafeLookRotation(::UnityEngine::Vector3 F73FAE8127CAD413, ::UnityEngine::Vector3 BDB3D854A5FFD6D7)
+		{
+			return ((::UnityEngine::Quaternion(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSAFELOOKROTATION_OFFSET))(F73FAE8127CAD413, BDB3D854A5FFD6D7);
+		}
+
+		static ::UnityEngine::Quaternion GetSafeLookRotation_1(::UnityEngine::Vector3 F73FAE8127CAD413)
+		{
+			return ((::UnityEngine::Quaternion(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETSAFELOOKROTATION_1_OFFSET))(F73FAE8127CAD413);
+		}
+
+		static ::System::Boolean IsInOmniGallery()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISINOMNIGALLERY_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::Entities::EntityManager* GetNewEntityManager()
+		{
+			return ((::miHoYo::HYG::Entities::EntityManager*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNEWENTITYMANAGER_OFFSET))();
+		}
+
+		static ::System::Void RemoveCreatureAction(::miHoYo::HYG::Entities::Entity B1D466AD5064DE9D, ::miHoYo::HYG::Entities::Entity A729875DF9D84702, ::miHoYo::HYG::Network::NetHandleExtension_Attack_Type E7576751B1055FDA, ::System::UInt64 AE86B18EC549443B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Network::NetHandleExtension_Attack_Type, ::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REMOVECREATUREACTION_OFFSET))(B1D466AD5064DE9D, A729875DF9D84702, E7576751B1055FDA, AE86B18EC549443B);
+		}
+
+		static ::System::Void SendCreatureEscapeRequest(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SENDCREATUREESCAPEREQUEST_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Void SendEntityEscapeRequest(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SENDENTITYESCAPEREQUEST_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity CreateLocalCreatureByDisplayConfigOnEntitySocket(::miHoYo::HYG::Entities::Entity A9EB0E1F6B0613AC, ::System::UInt32 A798D77589A1327C, ::System::String* EEA3E2B889B6419D, ::System::UInt32 BE9DCBDC2AB27370)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::miHoYo::HYG::Entities::Entity, ::System::UInt32, ::System::String*, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CREATELOCALCREATUREBYDISPLAYCONFIGONENTITYSOCKET_OFFSET))(A9EB0E1F6B0613AC, A798D77589A1327C, EEA3E2B889B6419D, BE9DCBDC2AB27370);
+		}
+
+		static ::System::UInt32 GetCreatureColorVariantId(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::System::UInt32(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURECOLORVARIANTID_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::UnityEngine::Vector3 CreatureGetValidPoint(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::UnityEngine::Vector3 E9F1E303B887EF46, ::System::Single B6930AF1BD0F5F86, ::System::Single F3B0923B63EC741F, ::System::Int32 A22308B3F5B35CD9, ::System::Boolean E78E2352B088E819, ::F8D355BD9DC788D1 B9267D0B5149D6EC)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::System::Int32, ::System::Boolean, ::F8D355BD9DC788D1))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CREATUREGETVALIDPOINT_OFFSET))(A4AF200095CA1F8E, E9F1E303B887EF46, B6930AF1BD0F5F86, F3B0923B63EC741F, A22308B3F5B35CD9, E78E2352B088E819, B9267D0B5149D6EC);
+		}
+
+		static ::UnityEngine::Vector3 GetCreatureRandomValidPoint(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::UnityEngine::Vector3 E9F1E303B887EF46, ::System::Single AD4685B9D31C01D3, ::System::Boolean B574D27435511DC6)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURERANDOMVALIDPOINT_OFFSET))(A4AF200095CA1F8E, E9F1E303B887EF46, AD4685B9D31C01D3, B574D27435511DC6);
+		}
+
+		static ::UnityEngine::Vector3 GetCreatureRandomPointInBlockTag(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30, ::System::Single AD4685B9D31C01D3)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::BlockTerrainTag, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURERANDOMPOINTINBLOCKTAG_OFFSET))(A4AF200095CA1F8E, AF861BD530DB4C30, AD4685B9D31C01D3);
+		}
+
+		static ::UnityEngine::Vector3 GetNearestTileOrSelf(::UnityEngine::Vector3 B7EBD267F19A51EB, ::miHoYo::HYG::BlockTerrainTag AF861BD530DB4C30)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Vector3, ::miHoYo::HYG::BlockTerrainTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETNEARESTTILEORSELF_OFFSET))(B7EBD267F19A51EB, AF861BD530DB4C30);
+		}
+
+		static ::System::Single GetTerrainOrWaterSurfaceHeight(::UnityEngine::Vector3 E9B0D312D0999C8E)
+		{
+			return ((::System::Single(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETTERRAINORWATERSURFACEHEIGHT_OFFSET))(E9B0D312D0999C8E);
+		}
+
+		static ::UnityEngine::Vector3 GetCreatureSpawnLocation(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURESPAWNLOCATION_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::miHoYo::HYG::Entities::CreatureMoveOrientationMode GetCreatureMoveOrientationMode(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::miHoYo::HYG::Entities::CreatureMoveOrientationMode(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREMOVEORIENTATIONMODE_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Void SetCreatureOrientationMode(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::CreatureMoveOrientationMode F91EC0442CDC026E)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::CreatureMoveOrientationMode))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETCREATUREORIENTATIONMODE_OFFSET))(A4AF200095CA1F8E, F91EC0442CDC026E);
+		}
+
+		static ::System::Void PlayAnimationWithWingControl(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::GameplayTags::GameplayTag A347ACE44B95EAEE)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::GameplayTags::GameplayTag))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_PLAYANIMATIONWITHWINGCONTROL_OFFSET))(A4AF200095CA1F8E, A347ACE44B95EAEE);
+		}
+
+		static ::miHoYo::HYG::Entities::Entity GetRandomBioBeach(::miHoYo::HYG::Entities::Entity FA65AA8D5FEB0B69, ::System::Boolean B5E08120B2E9CB83)
+		{
+			return ((::miHoYo::HYG::Entities::Entity(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETRANDOMBIOBEACH_OFFSET))(FA65AA8D5FEB0B69, B5E08120B2E9CB83);
+		}
+
+		static ::System::Boolean IsBioBeachCatchable(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISBIOBEACHCATCHABLE_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Void SetBioBeachCatchable(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::System::Boolean B7BF209804F86E00)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETBIOBEACHCATCHABLE_OFFSET))(A4AF200095CA1F8E, B7BF209804F86E00);
+		}
+
+		static ::System::Void SetCreatureAllowedMapCellTypes(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>* E58251980D0BEE5E)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_SETCREATUREALLOWEDMAPCELLTYPES_OFFSET))(A4AF200095CA1F8E, E58251980D0BEE5E);
+		}
+
+		static ::System::Void ReportBiobeachBecomeAlerted(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::Entity A89CA72C870E3783)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REPORTBIOBEACHBECOMEALERTED_OFFSET))(A4AF200095CA1F8E, A89CA72C870E3783);
+		}
+
+		static ::System::Void KnockDownTarget(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::Entity A729875DF9D84702)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_KNOCKDOWNTARGET_OFFSET))(A4AF200095CA1F8E, A729875DF9D84702);
+		}
+
+		static ::System::Void RefreshLodDistance(::UnityEngine::GameObject* E6305A864FEE47A4, ::System::Single E1575B81742BD142)
+		{
+			return ((::System::Void(*)(::UnityEngine::GameObject*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REFRESHLODDISTANCE_OFFSET))(E6305A864FEE47A4, E1575B81742BD142);
+		}
+
+		static ::System::Void RefreshCreatureLodDistance(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_REFRESHCREATURELODDISTANCE_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Boolean AttachToWall(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Vector3 BA90EC72177292EF, ::UnityEngine::Vector3 F2844AFB4B35366C, ::System::Single F7C0B59174E95AC1)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ATTACHTOWALL_OFFSET))(EE32B1CCBFAD5A5B, BA90EC72177292EF, F2844AFB4B35366C, F7C0B59174E95AC1);
+		}
+
+		static ::miHoYo::HYG::Entities::WallCrawlerState GetWallCrawlerState(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B)
+		{
+			return ((::miHoYo::HYG::Entities::WallCrawlerState(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETWALLCRAWLERSTATE_OFFSET))(EE32B1CCBFAD5A5B);
+		}
+
+		static ::System::Void BreakWallCrawlerState(::miHoYo::HYG::Entities::WallCrawlerState E195662459BB85EA, ::System::Boolean& A5B5D07A2F033AB9, ::UnityEngine::Vector3& BA660324B03263C1, ::UnityEngine::Vector3& BBCBEBD114AEF6B4, ::UnityEngine::Vector3& E9B0D312D0999C8E, ::Unity::Mathematics::quaternion& B2FCE2F5AE4B192B)
+		{
+			return ((::System::Void(*)(::miHoYo::HYG::Entities::WallCrawlerState, ::System::Boolean&, ::UnityEngine::Vector3&, ::UnityEngine::Vector3&, ::UnityEngine::Vector3&, ::Unity::Mathematics::quaternion&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_BREAKWALLCRAWLERSTATE_OFFSET))(E195662459BB85EA, A5B5D07A2F033AB9, BA660324B03263C1, BBCBEBD114AEF6B4, E9B0D312D0999C8E, B2FCE2F5AE4B192B);
+		}
+
+		static ::miHoYo::HYG::HTransform GetWallTransformFromWallCrawlerState(::miHoYo::HYG::Entities::WallCrawlerState E4A1E691C4AF0F81)
+		{
+			return ((::miHoYo::HYG::HTransform(*)(::miHoYo::HYG::Entities::WallCrawlerState))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETWALLTRANSFORMFROMWALLCRAWLERSTATE_OFFSET))(E4A1E691C4AF0F81);
+		}
+
+		static ::UnityEngine::Vector3 GetCreaturePointPosition(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::UnityEngine::Vector3(*)(::miHoYo::HYG::GameSceneAccessor, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTPOSITION_OFFSET))(E15E6FFE3340D730, BCB26BA6196CD121);
+		}
+
+		static ::UnityEngine::Quaternion GetCreaturePointRotation(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::UnityEngine::Quaternion(*)(::miHoYo::HYG::GameSceneAccessor, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTROTATION_OFFSET))(E15E6FFE3340D730, BCB26BA6196CD121);
+		}
+
+		static ::miHoYo::HYG::HTransform GetCreaturePointTransform(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::miHoYo::HYG::HTransform(*)(::miHoYo::HYG::GameSceneAccessor, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTTRANSFORM_OFFSET))(E15E6FFE3340D730, BCB26BA6196CD121);
+		}
+
+		static ::GalleryCreatureTank* GetCreatureTank(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::GalleryCreatureTank*(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATURETANK_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Boolean IsCreaturePointUsableBy(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISCREATUREPOINTUSABLEBY_OFFSET))(A4AF200095CA1F8E, BCB26BA6196CD121);
+		}
+
+		static ::System::Boolean FindCreaturePoint(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::UnityEngine::Vector3 FDA3051A4860F5DD, ::System::Single FCBB1ECC59701F0E, ::System::Single F4166908BE084656, ::miHoYo::HYG::Entities::CreaturePointType A613FAB461601C67, ::System::Int32 E12D3BE1F3934A36, ::miHoYo::HYG::GameplayTags::GameplayTag EA870525378619EC, ::System::Boolean E69C263D880630F3, ::miHoYo::HYG::Entities::CreaturePointSelectionPolicy F7A4E54A38449F04, ::System::Boolean B89C313BBBEE5FEA, ::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::CreaturePointIndex& BCB26BA6196CD121)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::GameSceneAccessor, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::miHoYo::HYG::Entities::CreaturePointType, ::System::Int32, ::miHoYo::HYG::GameplayTags::GameplayTag, ::System::Boolean, ::miHoYo::HYG::Entities::CreaturePointSelectionPolicy, ::System::Boolean, ::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::CreaturePointIndex&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_FINDCREATUREPOINT_OFFSET))(E15E6FFE3340D730, FDA3051A4860F5DD, FCBB1ECC59701F0E, F4166908BE084656, A613FAB461601C67, E12D3BE1F3934A36, EA870525378619EC, E69C263D880630F3, F7A4E54A38449F04, B89C313BBBEE5FEA, A4AF200095CA1F8E, BCB26BA6196CD121);
+		}
+
+		static ::System::Boolean CheckPathReachableForCreature(::EC2E6EC39B726FAD* A4AF200095CA1F8E, ::UnityEngine::Vector3 FF234AD3F764F6AB, ::UnityEngine::Vector3 A729875DF9D84702)
+		{
+			return ((::System::Boolean(*)(::EC2E6EC39B726FAD*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CHECKPATHREACHABLEFORCREATURE_OFFSET))(A4AF200095CA1F8E, FF234AD3F764F6AB, A729875DF9D84702);
+		}
+
+		static ::System::Boolean CellTypeContains(::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>* BBA1BE812A0BBC71, ::miHoYo::HYG::MapCellType E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::miHoYo::HYG::MapCellType>*, ::miHoYo::HYG::MapCellType))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CELLTYPECONTAINS_OFFSET))(BBA1BE812A0BBC71, E195662459BB85EA);
+		}
+
+		static ::System::Boolean IsCreaturePointValid(::miHoYo::HYG::GameSceneAccessor E15E6FFE3340D730, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::GameSceneAccessor, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_ISCREATUREPOINTVALID_OFFSET))(E15E6FFE3340D730, BCB26BA6196CD121);
+		}
+
+		static ::miHoYo::HYG::Entities::CreaturePointIndex GetCreaturePointOccupiedBy(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::miHoYo::HYG::Entities::CreaturePointIndex(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCREATUREPOINTOCCUPIEDBY_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::Boolean OccupyCreaturePoint(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E, ::miHoYo::HYG::Entities::CreaturePointIndex BCB26BA6196CD121)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::miHoYo::HYG::Entities::CreaturePointIndex))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_OCCUPYCREATUREPOINT_OFFSET))(A4AF200095CA1F8E, BCB26BA6196CD121);
+		}
+
+		static ::System::Boolean FreeOccupiedCreaturePoint(::miHoYo::HYG::Entities::Entity A4AF200095CA1F8E)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_FREEOCCUPIEDCREATUREPOINT_OFFSET))(A4AF200095CA1F8E);
+		}
+
+		static ::System::UInt32 GetCurrentCalendarSeasonId()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_GETCURRENTCALENDARSEASONID_OFFSET))();
+		}
+
+		static ::System::Boolean CanStartFigureEightMove(::miHoYo::HYG::Entities::Entity EE32B1CCBFAD5A5B, ::UnityEngine::Vector3 FDA3051A4860F5DD, ::System::Single AD4685B9D31C01D3)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::Entities::Entity, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_CREATURE_CANSTARTFIGUREEIGHTMOVE_OFFSET))(EE32B1CCBFAD5A5B, FDA3051A4860F5DD, AD4685B9D31C01D3);
+		}
+	};
+}

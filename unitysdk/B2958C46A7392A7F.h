@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconControllerBase.h"
+#include "unitysdk/miHoYo/HYG/Map/Icon/MapIconHandle.h"
+#include "unitysdk/miHoYo/HYG/MapIconsConfig_MiniPointerModelConfig.h"
+
+class AF1DE6E34681321D;
+class F402AB78FD3E08C1;
+namespace miHoYo::HYG { class MapIconConfig; }
+namespace miHoYo::HYG::Map::Icon { class MapIconRendererBase; }
+
+#define B2958C46A7392A7F_A5F419119566C0A2_OFFSET UNITYSDK_OFFSET(0xC2C2F70)
+#define B2958C46A7392A7F_AAA6F25A08E6965E_OFFSET UNITYSDK_OFFSET(0xC2C3640)
+#define B2958C46A7392A7F_AD90928A91D2215C_OFFSET UNITYSDK_OFFSET(0xC2C2EC0)
+#define B2958C46A7392A7F_B3F5649F905807A0_OFFSET UNITYSDK_OFFSET(0xC2C30E0)
+#define B2958C46A7392A7F_BB9EF5A0364409CB_OFFSET UNITYSDK_OFFSET(0xC2C2F60)
+#define B2958C46A7392A7F_E01ABC239F0E88C1_OFFSET UNITYSDK_OFFSET(0xC2C3490)
+#define B2958C46A7392A7F_E1E4E99ACB651082_OFFSET UNITYSDK_OFFSET(0xC2C3580)
+#define B2958C46A7392A7F_E554460E65037434_OFFSET UNITYSDK_OFFSET(0xC2C3860)
+#define B2958C46A7392A7F_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0xC2C30F0)
+#define B2958C46A7392A7F_F7F8C05BA7C5A704_OFFSET UNITYSDK_OFFSET(0xC2C31E0)
+#define B2958C46A7392A7F__CTOR_OFFSET UNITYSDK_OFFSET(0xC2C3650)
+
+inline static constexpr unsigned int B2958C46A7392A7F_TypeDefinitionIndex = 12177;
+
+class B2958C46A7392A7F : public ::miHoYo::HYG::Map::Icon::MapIconControllerBase
+{
+public:
+	::F402AB78FD3E08C1* F0A1E4BE9DBC1F8A; // 0x30
+	::AF1DE6E34681321D* F26691687C13D378; // 0x38
+
+	::System::Void _ctor(::miHoYo::HYG::Map::Icon::MapIconHandle E60C781D5FF2FD9B, ::F402AB78FD3E08C1* EACB144FB69A1BB1, ::miHoYo::HYG::MapIconConfig* F060E33C3417F783, ::miHoYo::HYG::MapIconsConfig_MiniPointerModelConfig A19008EE190ED3F3)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Map::Icon::MapIconHandle, ::F402AB78FD3E08C1*, ::miHoYo::HYG::MapIconConfig*, ::miHoYo::HYG::MapIconsConfig_MiniPointerModelConfig))((::PBYTE)hIl2Cpp + B2958C46A7392A7F__CTOR_OFFSET))(this, E60C781D5FF2FD9B, EACB144FB69A1BB1, F060E33C3417F783, A19008EE190ED3F3);
+	}
+
+	::miHoYo::HYG::Map::Icon::MapIconRendererBase* AD90928A91D2215C()
+	{
+		return ((::miHoYo::HYG::Map::Icon::MapIconRendererBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_AD90928A91D2215C_OFFSET))(this);
+	}
+
+	::System::Void BB9EF5A0364409CB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_BB9EF5A0364409CB_OFFSET))(this);
+	}
+
+	::System::Void A5F419119566C0A2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_A5F419119566C0A2_OFFSET))(this);
+	}
+
+	::System::Void B3F5649F905807A0()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_B3F5649F905807A0_OFFSET))(this);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void E01ABC239F0E88C1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_E01ABC239F0E88C1_OFFSET))(this);
+	}
+
+	::System::Void E1E4E99ACB651082()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_E1E4E99ACB651082_OFFSET))(this);
+	}
+
+	::System::Void AAA6F25A08E6965E()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_AAA6F25A08E6965E_OFFSET))(this);
+	}
+
+	::System::Void F7F8C05BA7C5A704()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_F7F8C05BA7C5A704_OFFSET))(this);
+	}
+
+	::System::Void E554460E65037434()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + B2958C46A7392A7F_E554460E65037434_OFFSET))(this);
+	}
+};

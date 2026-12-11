@@ -1,0 +1,157 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Security/Cryptography/PaddingMode.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Security::Cryptography { class RandomNumberGenerator; }
+namespace System::Security::Cryptography { class SymmetricAlgorithm; }
+
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CBC_OFFSET UNITYSDK_OFFSET(0x14325600)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CFB_OFFSET UNITYSDK_OFFSET(0x14325290)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CHECKINPUT_OFFSET UNITYSDK_OFFSET(0x14324390)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CTS_OFFSET UNITYSDK_OFFSET(0x14324BB0)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14324500)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALDECRYPT_OFFSET UNITYSDK_OFFSET(0x14324E80)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALENCRYPT_OFFSET UNITYSDK_OFFSET(0x14324560)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALIZE_OFFSET UNITYSDK_OFFSET(0x14325790)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_CANTRANSFORMMULTIPLEBLOCKS_OFFSET UNITYSDK_OFFSET(0x14325860)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_INPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x14324550)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_KEEPLASTBLOCK_OFFSET UNITYSDK_OFFSET(0x14324E60)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_OUTPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x143244F0)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_INTERNALTRANSFORMBLOCK_OFFSET UNITYSDK_OFFSET(0x143248B0)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_OFB_OFFSET UNITYSDK_OFFSET(0x14325800)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_RANDOM_OFFSET UNITYSDK_OFFSET(0x14324A20)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x143244C0)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_THROWBADPADDINGEXCEPTION_OFFSET UNITYSDK_OFFSET(0x14325110)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORMBLOCK_OFFSET UNITYSDK_OFFSET(0x14324C10)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORMFINALBLOCK_OFFSET UNITYSDK_OFFSET(0x14324300)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x14324AB0)
+#define MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x142FA2D0)
+
+namespace Mono::Security::Cryptography
+{
+	inline static constexpr unsigned int SymmetricTransform_TypeDefinitionIndex = 43012;
+
+	class SymmetricTransform : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Byte>* temp2; // 0x10
+		::Il2CppArray<::System::Byte>* temp; // 0x18
+		::Il2CppArray<::System::Byte>* workout; // 0x20
+		::System::Security::Cryptography::RandomNumberGenerator* _rng; // 0x28
+		::Il2CppArray<::System::Byte>* workBuff; // 0x30
+		::System::Security::Cryptography::SymmetricAlgorithm* algo; // 0x38
+		::System::Boolean m_disposed; // 0x40
+		::System::Boolean lastBlock; // 0x41
+		::System::Boolean encrypt; // 0x42
+		::System::Byte _padding0[0x1];
+		::System::Security::Cryptography::PaddingMode padmode; // 0x44
+		::System::Int32 FeedBackByte; // 0x48
+		::System::Int32 BlockSizeByte; // 0x4C
+
+		::System::Void _ctor(::System::Security::Cryptography::SymmetricAlgorithm* E158A8C3F1F00C76, ::System::Boolean B3AB2337F60647CC, ::Il2CppArray<::System::Byte>* EBBD6894A8DA1CA9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Security::Cryptography::SymmetricAlgorithm*, ::System::Boolean, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM__CTOR_OFFSET))(this, E158A8C3F1F00C76, B3AB2337F60647CC, EBBD6894A8DA1CA9);
+		}
+
+		::Il2CppArray<::System::Byte>* TransformFinalBlock(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORMFINALBLOCK_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Int32 get_OutputBlockSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_OUTPUTBLOCKSIZE_OFFSET))(this);
+		}
+
+		::System::Void Dispose(::System::Boolean F11C664A89D48698)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_DISPOSE_OFFSET))(this, F11C664A89D48698);
+		}
+
+		::System::Int32 get_InputBlockSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_INPUTBLOCKSIZE_OFFSET))(this);
+		}
+
+		::Il2CppArray<::System::Byte>* FinalEncrypt(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALENCRYPT_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715);
+		}
+
+		::System::Void Transform(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::Il2CppArray<::System::Byte>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORM_OFFSET))(this, ED98CF975E7FF3B0, F846B53F2831829D);
+		}
+
+		::System::Void CTS(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::Il2CppArray<::System::Byte>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CTS_OFFSET))(this, ED98CF975E7FF3B0, F846B53F2831829D);
+		}
+
+		::System::Int32 TransformBlock(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715, ::Il2CppArray<::System::Byte>* E7DEF5779C2433BD, ::System::Int32 B6C92B636F2F7080)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_TRANSFORMBLOCK_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715, E7DEF5779C2433BD, B6C92B636F2F7080);
+		}
+
+		::Il2CppArray<::System::Byte>* FinalDecrypt(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALDECRYPT_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715);
+		}
+
+		::System::Int32 InternalTransformBlock(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715, ::Il2CppArray<::System::Byte>* E7DEF5779C2433BD, ::System::Int32 B6C92B636F2F7080)
+		{
+			return ((::System::Int32(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32, ::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_INTERNALTRANSFORMBLOCK_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715, E7DEF5779C2433BD, B6C92B636F2F7080);
+		}
+
+		::System::Void CheckInput(::Il2CppArray<::System::Byte>* BE14585661050AAB, ::System::Int32 B0A38F75116AAAF9, ::System::Int32 F1078C9CB3C33715)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CHECKINPUT_OFFSET))(this, BE14585661050AAB, B0A38F75116AAAF9, F1078C9CB3C33715);
+		}
+
+		::System::Void CFB(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::Il2CppArray<::System::Byte>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CFB_OFFSET))(this, ED98CF975E7FF3B0, F846B53F2831829D);
+		}
+
+		::System::Void Random(::Il2CppArray<::System::Byte>* BB05D173188559F3, ::System::Int32 BE821AEA28752116, ::System::Int32 A766843D968F3F74)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_RANDOM_OFFSET))(this, BB05D173188559F3, BE821AEA28752116, A766843D968F3F74);
+		}
+
+		::System::Void CBC(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::Il2CppArray<::System::Byte>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_CBC_OFFSET))(this, ED98CF975E7FF3B0, F846B53F2831829D);
+		}
+
+		::System::Void ThrowBadPaddingException(::System::Security::Cryptography::PaddingMode FE4BFAE9C9B75F03, ::System::Int32 A766843D968F3F74, ::System::Int32 E9B0D312D0999C8E)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Security::Cryptography::PaddingMode, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_THROWBADPADDINGEXCEPTION_OFFSET))(this, FE4BFAE9C9B75F03, A766843D968F3F74, E9B0D312D0999C8E);
+		}
+
+		::System::Boolean get_KeepLastBlock()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_KEEPLASTBLOCK_OFFSET))(this);
+		}
+
+		::System::Void Finalize()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_FINALIZE_OFFSET))(this);
+		}
+
+		::System::Void OFB(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::Il2CppArray<::System::Byte>* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_OFB_OFFSET))(this, ED98CF975E7FF3B0, F846B53F2831829D);
+		}
+
+		::System::Boolean get_CanTransformMultipleBlocks()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MONO_SECURITY_CRYPTOGRAPHY_SYMMETRICTRANSFORM_GET_CANTRANSFORMMULTIPLEBLOCKS_OFFSET))(this);
+		}
+	};
+}

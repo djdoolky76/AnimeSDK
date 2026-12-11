@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace UnityEngine { class Transform; }
+
+#define A335FD1335B70FE2_F744FA5FDECFE0F2_AF6A3C0781301168_OFFSET UNITYSDK_OFFSET(0xAAE6C20)
+#define A335FD1335B70FE2_F744FA5FDECFE0F2_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0xAAF4120)
+#define A335FD1335B70FE2_F744FA5FDECFE0F2_E84542482F940AEF_OFFSET UNITYSDK_OFFSET(0xAAE6850)
+
+inline static constexpr unsigned int A335FD1335B70FE2_F744FA5FDECFE0F2_TypeDefinitionIndex = 4069;
+
+struct alignas(8) A335FD1335B70FE2_F744FA5FDECFE0F2
+{
+	::System::Int32 B1166F114F68C435; // 0x10
+	::System::Boolean A28AE8E25EF04884; // 0x14
+	::System::Boolean BF9F6014CB6B2245; // 0x15
+	::System::Boolean B1DD4B0FDE60590A; // 0x16
+	::System::Byte _padding0[0x1];
+	::UnityEngine::Transform* F491103992A57CAF; // 0x18
+	::UnityEngine::Vector3 B054E8E6430BB0A7; // 0x20
+	::UnityEngine::Quaternion B23575F9F099912A; // 0x2C
+	::System::Single A8DFBAAB385E7AE5; // 0x3C
+	::System::Single AD702A3AD4C5A02F; // 0x40
+	::System::Boolean B52820C17EA85550; // 0x44
+	::System::Byte _padding1[0x3];
+	::UnityEngine::Vector3 F095DE4DC7DDBA77; // 0x48
+	::UnityEngine::Quaternion EB2B3824C8E72D12; // 0x54
+
+	/*
+	static ::A335FD1335B70FE2_F744FA5FDECFE0F2 E84542482F940AEF()
+	{
+		return ((::A335FD1335B70FE2_F744FA5FDECFE0F2(*)())((::PBYTE)hIl2Cpp + A335FD1335B70FE2_F744FA5FDECFE0F2_E84542482F940AEF_OFFSET))();
+	}
+	*/
+
+	/*
+	static ::A335FD1335B70FE2_F744FA5FDECFE0F2 AF6A3C0781301168(::System::Int32 B1166F114F68C435, ::UnityEngine::Transform* F491103992A57CAF, ::UnityEngine::Vector3 B054E8E6430BB0A7, ::UnityEngine::Quaternion B23575F9F099912A, ::System::Single A8DFBAAB385E7AE5, ::System::Single AD702A3AD4C5A02F, ::System::Boolean B52820C17EA85550)
+	{
+		return ((::A335FD1335B70FE2_F744FA5FDECFE0F2(*)(::System::Int32, ::UnityEngine::Transform*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + A335FD1335B70FE2_F744FA5FDECFE0F2_AF6A3C0781301168_OFFSET))(B1166F114F68C435, F491103992A57CAF, B054E8E6430BB0A7, B23575F9F099912A, A8DFBAAB385E7AE5, AD702A3AD4C5A02F, B52820C17EA85550);
+	}
+	*/
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + A335FD1335B70FE2_F744FA5FDECFE0F2_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+};

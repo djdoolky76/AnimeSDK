@@ -1,0 +1,445 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/UnityEngine/Rect.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/miHoYo/HYG/UI/GridScrollerVerticalSpecial_DynamicAdjustment.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace DG::Tweening { class Tweener; }
+namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class Stack_1; }
+namespace UnityEngine { class RectOffset; }
+namespace UnityEngine { class RectTransform; }
+namespace UnityEngine { class Transform; }
+namespace UnityEngine::UI { class ScrollRect; }
+namespace miHoYo::HYG::Input { class UINavigation; }
+namespace miHoYo::HYG::UI { class GridScrollerVerticalSpecial_FD49C8A9F7371634; }
+
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ADDITEMCHANGEEVENT_OFFSET UNITYSDK_OFFSET(0x9E94EB0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ADJUSTVIEWPORT_OFFSET UNITYSDK_OFFSET(0x9E98BD0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_BINARYSEARCHFIRSTVISIBLE_OFFSET UNITYSDK_OFFSET(0x9E99920)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_BINARYSEARCHLASTVISIBLE_OFFSET UNITYSDK_OFFSET(0x9E972C0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CALCULATECONTENTHEIGHT_OFFSET UNITYSDK_OFFSET(0x9E96750)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CALCULATEREQUIREDTRANSFORMCOUNT_OFFSET UNITYSDK_OFFSET(0x9E96EF0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CHANGETOINDEX_OFFSET UNITYSDK_OFFSET(0x9E97BA0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CLEAR_OFFSET UNITYSDK_OFFSET(0x9E982B0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CLOSE_OFFSET UNITYSDK_OFFSET(0x9E9B580)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CREATEANDTRACKITEM_OFFSET UNITYSDK_OFFSET(0x9E96B10)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_DOSCROLL_OFFSET UNITYSDK_OFFSET(0x9E991F0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ENSUREPREFIXHEIGHTS_OFFSET UNITYSDK_OFFSET(0x9E97E30)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ENSUREVISIBLETRANSFORMCAPACITY_OFFSET UNITYSDK_OFFSET(0x9E96E20)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_EXECUTEINCREMENTALUPDATE_OFFSET UNITYSDK_OFFSET(0x9E95500)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_FLUSHPENDINGINCREMENTALUPDATE_OFFSET UNITYSDK_OFFSET(0x9E9AA70)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_FORCEINCREMENTALUPDATE_OFFSET UNITYSDK_OFFSET(0x9E9B920)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETANCHORPOINTFROMCONTENTTOP_OFFSET UNITYSDK_OFFSET(0x9E9B440)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETCURRENTENDINDEX_OFFSET UNITYSDK_OFFSET(0x9E99A60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETCURRENTSTARTINDEX_OFFSET UNITYSDK_OFFSET(0x9E99BB0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETEFFECTIVEVIEWPORTHEIGHT_OFFSET UNITYSDK_OFFSET(0x9E970F0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETITEMTRANSFORM_OFFSET UNITYSDK_OFFSET(0x9E99E50)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETNAVINODE_1_OFFSET UNITYSDK_OFFSET(0x9E99D90)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETNAVINODE_OFFSET UNITYSDK_OFFSET(0x9E99450)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETPREFIXHEIGHTWITHSPACING_OFFSET UNITYSDK_OFFSET(0x9E9AC10)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGBOTTOM_OFFSET UNITYSDK_OFFSET(0x9E99D60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGLEFT_OFFSET UNITYSDK_OFFSET(0x9E99770)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGTOP_OFFSET UNITYSDK_OFFSET(0x9E98020)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_HASMOREITEMSBELOW_OFFSET UNITYSDK_OFFSET(0x9E9B6D0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INDEXTOPOSITION_OFFSET UNITYSDK_OFFSET(0x9E968C0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITCHILDREN_OFFSET UNITYSDK_OFFSET(0x9E986A0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITCHILD_OFFSET UNITYSDK_OFFSET(0x9E997A0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITSCROLLER_OFFSET UNITYSDK_OFFSET(0x9E98580)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITTRANSFORM_OFFSET UNITYSDK_OFFSET(0x9E98950)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INIT_OFFSET UNITYSDK_OFFSET(0x9E98050)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ISENDINVIEW_OFFSET UNITYSDK_OFFSET(0x9E9A200)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ISITEMEXIST_OFFSET UNITYSDK_OFFSET(0x9E9B620)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_MOVETOEND_OFFSET UNITYSDK_OFFSET(0x9E9A3C0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_MOVETO_OFFSET UNITYSDK_OFFSET(0x9E94C60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ONSCROLLERCHANGE_OFFSET UNITYSDK_OFFSET(0x9E953A0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ONVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x9E95150)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHCURRENT_OFFSET UNITYSDK_OFFSET(0x9E94F60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHITEM_OFFSET UNITYSDK_OFFSET(0x9E9BA00)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHLAYOUTMETRICS_OFFSET UNITYSDK_OFFSET(0x9E98D10)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REGISTERVALUECHANGEACTION_OFFSET UNITYSDK_OFFSET(0x9E99CB0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RELOADCELLSIZESPRESERVEVIEW_OFFSET UNITYSDK_OFFSET(0x9E9AD60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RELOAD_OFFSET UNITYSDK_OFFSET(0x9E9A6C0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RUNMOVETOENDAFTERPENDINGUPDATE_OFFSET UNITYSDK_OFFSET(0x9E96A40)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTONEXTPAGE_OFFSET UNITYSDK_OFFSET(0x9E996C0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTOPREVPAGE_OFFSET UNITYSDK_OFFSET(0x9E99140)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTO_1_OFFSET UNITYSDK_OFFSET(0x9E97D80)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTO_OFFSET UNITYSDK_OFFSET(0x9E94BB0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SETSCROLLEVENTID_OFFSET UNITYSDK_OFFSET(0x9E9A9B0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SETSCROLLPROGRESS_OFFSET UNITYSDK_OFFSET(0x9E9A7D0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SWAPINDEX_OFFSET UNITYSDK_OFFSET(0x9E973F0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UNREGISTERVALUECHANGEACTION_OFFSET UNITYSDK_OFFSET(0x9E9A160)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UPDATEITEMCOUNTINCREMENTAL_OFFSET UNITYSDK_OFFSET(0x9E99F80)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UPDATE_OFFSET UNITYSDK_OFFSET(0x9E99070)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x9E9BBA0)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETOEND_B__38_0_OFFSET UNITYSDK_OFFSET(0x9E9AC00)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETOEND_B__38_1_OFFSET UNITYSDK_OFFSET(0x9E9B570)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETO_B__37_0_OFFSET UNITYSDK_OFFSET(0x9E9AA60)
+#define MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETO_B__37_1_OFFSET UNITYSDK_OFFSET(0x9E97E20)
+
+namespace miHoYo::HYG::UI
+{
+	inline static constexpr unsigned int GridScrollerVerticalSpecial_TypeDefinitionIndex = 23236;
+
+	class GridScrollerVerticalSpecial : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		// static const ::System::Single INCREMENTAL_UPDATE_MIN_INTERVAL; // 0x0
+		::UnityEngine::Transform* _itemPrefab; // 0x20
+		::UnityEngine::RectTransform* _grid; // 0x28
+		::UnityEngine::UI::ScrollRect* _scroller; // 0x30
+		::System::Collections::Generic::HashSet_1<::System::Int32>* _transIndexSet; // 0x38
+		::System::Collections::Generic::HashSet_1<::System::Int32>* _showIndexSet; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::RectTransform*>* _transDict; // 0x48
+		::System::Collections::Generic::Stack_1<::UnityEngine::RectTransform*>* _transCacheStack; // 0x50
+		::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634* _onChange; // 0x58
+		::System::Int32 _itemCount; // 0x60
+		::System::Int32 _transCount; // 0x64
+		::UnityEngine::Rect _scrollerRect; // 0x68
+		::System::Boolean _hasChanged; // 0x78
+		::System::Byte _padding0[0x7];
+		::Il2CppArray<::UnityEngine::Vector2>* _cellSizes; // 0x80
+		::System::Action_1<::System::Single>* _onValueChanged; // 0x88
+		::UnityEngine::Vector2 _spacing; // 0x90
+		::System::Boolean _incrementalUpdatePending; // 0x98
+		::System::Byte _padding1[0x3];
+		::System::Int32 _pendingItemCount; // 0x9C
+		::System::Int32 _pendingRemovedFromHead; // 0xA0
+		::System::Byte _padding2[0x4];
+		::Il2CppArray<::UnityEngine::Vector2>* _pendingCellSizes; // 0xA8
+		::System::Single _lastIncrementalUpdateTime; // 0xB0
+		::System::Boolean _moveToEndAfterPendingUpdate; // 0xB4
+		::System::Byte _padding3[0x3];
+		::System::Single _moveToEndAfterPendingUpdateAnimTime; // 0xB8
+		::System::Byte _padding4[0x4];
+		::DG::Tweening::Tweener* _moveToEndTween; // 0xC0
+		::Il2CppArray<::System::Single>* _prefixHeights; // 0xC8
+		::System::Boolean _prefixHeightsDirty; // 0xD0
+		::System::Byte _padding5[0x3];
+		::System::Int32 _scrollEventId; // 0xD4
+		::miHoYo::HYG::UI::GridScrollerVerticalSpecial_DynamicAdjustment _dynamicAdjustViewport; // 0xD8
+		::System::Byte _padding6[0x4];
+		::UnityEngine::RectOffset* _padding; // 0xE8
+		::System::Single _moveDis; // 0xF0
+		::System::Single _lastMoveValue; // 0xF4
+		::System::Boolean _searchNaviInChildren; // 0xF8
+		::System::Byte _padding7[0x7];
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::miHoYo::HYG::Input::UINavigation*>* _naviCache; // 0x100
+		::System::Action_2<::System::Int32, ::miHoYo::HYG::Input::UINavigation*>* _onItemChange; // 0x108
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ScrollTo(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTO_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void AddItemChangeEvent(::System::Action_2<::System::Int32, ::miHoYo::HYG::Input::UINavigation*>* B571B746895CD031)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_2<::System::Int32, ::miHoYo::HYG::Input::UINavigation*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ADDITEMCHANGEEVENT_OFFSET))(this, B571B746895CD031);
+		}
+
+		::System::Void RefreshCurrent()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHCURRENT_OFFSET))(this);
+		}
+
+		::System::Void ExecuteIncrementalUpdate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_EXECUTEINCREMENTALUPDATE_OFFSET))(this);
+		}
+
+		::System::Void CreateAndTrackItem(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CREATEANDTRACKITEM_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void EnsureVisibleTransformCapacity()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ENSUREVISIBLETRANSFORMCAPACITY_OFFSET))(this);
+		}
+
+		::System::Single GetEffectiveViewportHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETEFFECTIVEVIEWPORTHEIGHT_OFFSET))(this);
+		}
+
+		::System::Int32 BinarySearchLastVisible(::System::Single F2A962B209B5DAA9)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_BINARYSEARCHLASTVISIBLE_OFFSET))(this, F2A962B209B5DAA9);
+		}
+
+		::System::Void SwapIndex(::System::Int32 B767C25FFE5994C1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SWAPINDEX_OFFSET))(this, B767C25FFE5994C1);
+		}
+
+		::System::Void ScrollTo_1(::UnityEngine::RectTransform* BFADF3D8BE4A3DE6)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTO_1_OFFSET))(this, BFADF3D8BE4A3DE6);
+		}
+
+		::System::Void _MoveTo_b__37_1(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETO_B__37_1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void EnsurePrefixHeights()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ENSUREPREFIXHEIGHTS_OFFSET))(this);
+		}
+
+		::System::Void Init(::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634* A150981F2E0B5536, ::System::Int32 A0045F647370C560, ::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Nullable_1<::UnityEngine::Vector2> BEBF51E3908005D4)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634*, ::System::Int32, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Nullable_1<::UnityEngine::Vector2>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INIT_OFFSET))(this, A150981F2E0B5536, A0045F647370C560, E4AE692EF41BD313, BEBF51E3908005D4);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UPDATE_OFFSET))(this);
+		}
+
+		::System::Void AdjustViewport()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ADJUSTVIEWPORT_OFFSET))(this);
+		}
+
+		::System::Void ScrollToPrevPage()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTOPREVPAGE_OFFSET))(this);
+		}
+
+		::System::Void InitTransform(::System::Nullable_1<::UnityEngine::Vector2> BEBF51E3908005D4)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Nullable_1<::UnityEngine::Vector2>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITTRANSFORM_OFFSET))(this, BEBF51E3908005D4);
+		}
+
+		::System::Void RefreshLayoutMetrics()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHLAYOUTMETRICS_OFFSET))(this);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* GetNaviNode(::UnityEngine::Transform* A10143C709BB3C3D)
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETNAVINODE_OFFSET))(this, A10143C709BB3C3D);
+		}
+
+		::System::Void OnScrollerChange(::UnityEngine::Transform* A10143C709BB3C3D, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ONSCROLLERCHANGE_OFFSET))(this, A10143C709BB3C3D, A49D34EC4D431153);
+		}
+
+		::System::Void ScrollToNextPage()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SCROLLTONEXTPAGE_OFFSET))(this);
+		}
+
+		::System::Single get_PaddingLeft()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGLEFT_OFFSET))(this);
+		}
+
+		::System::Void InitChild(::UnityEngine::RectTransform* A053F688F823B7D2, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITCHILD_OFFSET))(this, A053F688F823B7D2, A49D34EC4D431153);
+		}
+
+		::System::Int32 BinarySearchFirstVisible(::System::Single F05846444B62CA14)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_BINARYSEARCHFIRSTVISIBLE_OFFSET))(this, F05846444B62CA14);
+		}
+
+		::System::Int32 GetCurrentEndIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETCURRENTENDINDEX_OFFSET))(this);
+		}
+
+		::System::Int32 GetCurrentStartIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETCURRENTSTARTINDEX_OFFSET))(this);
+		}
+
+		::System::Void RegisterValueChangeAction(::System::Action_1<::System::Single>* B5B5A2B4D64BE39B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REGISTERVALUECHANGEACTION_OFFSET))(this, B5B5A2B4D64BE39B);
+		}
+
+		::System::Int32 CalculateRequiredTransformCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CALCULATEREQUIREDTRANSFORMCOUNT_OFFSET))(this);
+		}
+
+		::System::Single get_PaddingBottom()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGBOTTOM_OFFSET))(this);
+		}
+
+		::System::Void MoveTo(::System::Int32 A49D34EC4D431153, ::System::Single E36BE63D3DD0AF57)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_MOVETO_OFFSET))(this, A49D34EC4D431153, E36BE63D3DD0AF57);
+		}
+
+		::miHoYo::HYG::Input::UINavigation* GetNaviNode_1(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::miHoYo::HYG::Input::UINavigation*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETNAVINODE_1_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void UpdateItemCountIncremental(::System::Int32 A2B10B38C50A93CD, ::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Int32 B31CF174A93D240D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UPDATEITEMCOUNTINCREMENTAL_OFFSET))(this, A2B10B38C50A93CD, E4AE692EF41BD313, B31CF174A93D240D);
+		}
+
+		::System::Void UnregisterValueChangeAction()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_UNREGISTERVALUECHANGEACTION_OFFSET))(this);
+		}
+
+		::System::Boolean IsEndInView()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ISENDINVIEW_OFFSET))(this);
+		}
+
+		::System::Void MoveToEnd(::System::Single E36BE63D3DD0AF57)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_MOVETOEND_OFFSET))(this, E36BE63D3DD0AF57);
+		}
+
+		::System::Void Clear()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CLEAR_OFFSET))(this);
+		}
+
+		::System::Void ReLoad(::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634* A150981F2E0B5536, ::System::Int32 A0045F647370C560, ::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634*, ::System::Int32, ::Il2CppArray<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RELOAD_OFFSET))(this, A150981F2E0B5536, A0045F647370C560, E4AE692EF41BD313);
+		}
+
+		::System::Single CalculateContentHeight()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CALCULATECONTENTHEIGHT_OFFSET))(this);
+		}
+
+		::System::Void SetScrollProgress(::System::Single EF9E7E51737F43B9)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SETSCROLLPROGRESS_OFFSET))(this, EF9E7E51737F43B9);
+		}
+
+		::System::Void SetScrollEventId(::System::Int32 F587995595C81441)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_SETSCROLLEVENTID_OFFSET))(this, F587995595C81441);
+		}
+
+		::System::Single _MoveTo_b__37_0()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETO_B__37_0_OFFSET))(this);
+		}
+
+		::System::Void InitChildren(::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634* A150981F2E0B5536, ::System::Int32 A0045F647370C560)
+		{
+			return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::UI::GridScrollerVerticalSpecial_FD49C8A9F7371634*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITCHILDREN_OFFSET))(this, A150981F2E0B5536, A0045F647370C560);
+		}
+
+		::System::Single get_PaddingTop()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GET_PADDINGTOP_OFFSET))(this);
+		}
+
+		::System::Void FlushPendingIncrementalUpdate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_FLUSHPENDINGINCREMENTALUPDATE_OFFSET))(this);
+		}
+
+		::System::Single _MoveToEnd_b__38_0()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETOEND_B__38_0_OFFSET))(this);
+		}
+
+		::System::Single GetPrefixHeightWithSpacing(::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Single(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETPREFIXHEIGHTWITHSPACING_OFFSET))(this, E4AE692EF41BD313, A49D34EC4D431153);
+		}
+
+		::System::Void ReloadCellSizesPreserveView(::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Int32 F8669A2F9F61DD00, ::System::Boolean B1123A6D8AF5D952)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RELOADCELLSIZESPRESERVEVIEW_OFFSET))(this, E4AE692EF41BD313, F8669A2F9F61DD00, B1123A6D8AF5D952);
+		}
+
+		::System::Void ChangeToIndex(::System::Int32 F4191CE07968336A, ::System::Int32 F057CEE851D2D769)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CHANGETOINDEX_OFFSET))(this, F4191CE07968336A, F057CEE851D2D769);
+		}
+
+		::System::Void _MoveToEnd_b__38_1(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL__MOVETOEND_B__38_1_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void OnValueChanged(::UnityEngine::Vector2 BEBF51E3908005D4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ONVALUECHANGED_OFFSET))(this, BEBF51E3908005D4);
+		}
+
+		::System::Void Close()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_CLOSE_OFFSET))(this);
+		}
+
+		::System::Boolean IsItemExist(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_ISITEMEXIST_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void RunMoveToEndAfterPendingUpdate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_RUNMOVETOENDAFTERPENDINGUPDATE_OFFSET))(this);
+		}
+
+		::System::Void InitScroller()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INITSCROLLER_OFFSET))(this);
+		}
+
+		::System::Boolean HasMoreItemsBelow()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_HASMOREITEMSBELOW_OFFSET))(this);
+		}
+
+		::UnityEngine::Transform* GetItemTransform(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETITEMTRANSFORM_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Void DoScroll(::System::Single E31D7B77C2E4D63C)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_DOSCROLL_OFFSET))(this, E31D7B77C2E4D63C);
+		}
+
+		::System::Void ForceIncrementalUpdate(::System::Int32 A2B10B38C50A93CD, ::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Int32 B31CF174A93D240D)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_FORCEINCREMENTALUPDATE_OFFSET))(this, A2B10B38C50A93CD, E4AE692EF41BD313, B31CF174A93D240D);
+		}
+
+		::System::Void RefreshItem(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_REFRESHITEM_OFFSET))(this, A49D34EC4D431153);
+		}
+
+		::System::Single GetAnchorPointFromContentTop(::Il2CppArray<::UnityEngine::Vector2>* E4AE692EF41BD313, ::System::Int32 F8669A2F9F61DD00, ::System::Boolean B1123A6D8AF5D952)
+		{
+			return ((::System::Single(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector2>*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_GETANCHORPOINTFROMCONTENTTOP_OFFSET))(this, E4AE692EF41BD313, F8669A2F9F61DD00, B1123A6D8AF5D952);
+		}
+
+		::UnityEngine::Vector2 IndexToPosition(::System::Int32 A49D34EC4D431153)
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_GRIDSCROLLERVERTICALSPECIAL_INDEXTOPOSITION_OFFSET))(this, A49D34EC4D431153);
+		}
+	};
+}

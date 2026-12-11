@@ -1,0 +1,147 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int ShaderKeywordStrings_TypeDefinitionIndex = 48439;
+
+	class ShaderKeywordStrings : public ::System::Object
+	{
+	public:
+		// static const ::System::String* HYG_RP_SIMULATE_MOBILE; // 0x0
+		// static const ::System::String* RP_PCCONSOLE; // 0x0
+		// static const ::System::String* RP_MOBILE; // 0x0
+		// static const ::System::String* EnablePerCharacterLighting; // 0x0
+		// static const ::System::String* MainLightShadows; // 0x0
+		// static const ::System::String* MainLightShadowCascades; // 0x0
+		// static const ::System::String* MainLightShadowScreen; // 0x0
+		// static const ::System::String* CastingPunctualLightShadow; // 0x0
+		// static const ::System::String* AdditionalLightsVertex; // 0x0
+		// static const ::System::String* AdditionalLightsPixel; // 0x0
+		// static const ::System::String* ForwardPlus; // 0x0
+		// static const ::System::String* AdditionalLightShadows; // 0x0
+		// static const ::System::String* ReflectionProbeBoxProjection; // 0x0
+		// static const ::System::String* ReflectionProbeBlending; // 0x0
+		// static const ::System::String* SoftShadows; // 0x0
+		// static const ::System::String* SoftShadowsLow; // 0x0
+		// static const ::System::String* SoftShadowsMedium; // 0x0
+		// static const ::System::String* SoftShadowsHigh; // 0x0
+		// static const ::System::String* PcssShadowsFilter; // 0x0
+		// static const ::System::String* ShadowQualityLow; // 0x0
+		// static const ::System::String* ShadowQualityMed; // 0x0
+		// static const ::System::String* ShadowQualityHigh; // 0x0
+		// static const ::System::String* ShadowQualityUltra; // 0x0
+		// static const ::System::String* MobileShadowQualityMedium; // 0x0
+		// static const ::System::String* MobileShadowQualityHigh; // 0x0
+		// static const ::System::String* QuarterRes; // 0x0
+		// static const ::System::String* MixedLightingSubtractive; // 0x0
+		// static const ::System::String* LightmapShadowMixing; // 0x0
+		// static const ::System::String* ShadowsShadowMask; // 0x0
+		// static const ::System::String* LightLayers; // 0x0
+		// static const ::System::String* RenderPassEnabled; // 0x0
+		// static const ::System::String* BillboardFaceCameraPos; // 0x0
+		// static const ::System::String* LightCookies; // 0x0
+		// static const ::System::String* DepthMsaa2; // 0x0
+		// static const ::System::String* DepthMsaa4; // 0x0
+		// static const ::System::String* DepthMsaa8; // 0x0
+		// static const ::System::String* LinearToSRGBConversion; // 0x0
+		// static const ::System::String* UseFastSRGBLinearConversion; // 0x0
+		// static const ::System::String* DBufferMRT1; // 0x0
+		// static const ::System::String* DBufferMRT2; // 0x0
+		// static const ::System::String* DBufferMRT3; // 0x0
+		// static const ::System::String* DecalNormalBlendLow; // 0x0
+		// static const ::System::String* DecalNormalBlendMedium; // 0x0
+		// static const ::System::String* DecalNormalBlendHigh; // 0x0
+		// static const ::System::String* DecalLayers; // 0x0
+		// static const ::System::String* WriteRenderingLayers; // 0x0
+		// static const ::System::String* SmaaLow; // 0x0
+		// static const ::System::String* SmaaMedium; // 0x0
+		// static const ::System::String* SmaaHigh; // 0x0
+		// static const ::System::String* PaniniGeneric; // 0x0
+		// static const ::System::String* PaniniUnitDistance; // 0x0
+		// static const ::System::String* BloomLQ; // 0x0
+		// static const ::System::String* BloomHQ; // 0x0
+		// static const ::System::String* BloomLQDirt; // 0x0
+		// static const ::System::String* BloomHQDirt; // 0x0
+		// static const ::System::String* UseRGBM; // 0x0
+		// static const ::System::String* Distortion; // 0x0
+		// static const ::System::String* ChromaticAberration; // 0x0
+		// static const ::System::String* HDRGrading; // 0x0
+		// static const ::System::String* TonemapACES; // 0x0
+		// static const ::System::String* TonemapNeutral; // 0x0
+		// static const ::System::String* FilmGrain; // 0x0
+		// static const ::System::String* Fxaa; // 0x0
+		// static const ::System::String* Dithering; // 0x0
+		// static const ::System::String* ScreenSpaceOcclusion; // 0x0
+		// static const ::System::String* PointSampling; // 0x0
+		// static const ::System::String* Rcas; // 0x0
+		// static const ::System::String* EasuRcasAndHDRInput; // 0x0
+		// static const ::System::String* Gamma20; // 0x0
+		// static const ::System::String* Gamma20AndHDRInput; // 0x0
+		// static const ::System::String* HighQualitySampling; // 0x0
+		// static const ::System::String* _SPOT; // 0x0
+		// static const ::System::String* _DIRECTIONAL; // 0x0
+		// static const ::System::String* _POINT; // 0x0
+		// static const ::System::String* _DEFERRED_STENCIL; // 0x0
+		// static const ::System::String* _DEFERRED_FIRST_LIGHT; // 0x0
+		// static const ::System::String* _DEFERRED_MAIN_LIGHT; // 0x0
+		// static const ::System::String* _GBUFFER_NORMALS_OCT; // 0x0
+		// static const ::System::String* _DEFERRED_MIXED_LIGHTING; // 0x0
+		// static const ::System::String* LIGHTMAP_ON; // 0x0
+		// static const ::System::String* DYNAMICLIGHTMAP_ON; // 0x0
+		// static const ::System::String* _ALPHATEST_ON; // 0x0
+		// static const ::System::String* DIRLIGHTMAP_COMBINED; // 0x0
+		// static const ::System::String* _DETAIL_MULX2; // 0x0
+		// static const ::System::String* _DETAIL_SCALED; // 0x0
+		// static const ::System::String* _CLEARCOAT; // 0x0
+		// static const ::System::String* _CLEARCOATMAP; // 0x0
+		// static const ::System::String* DEBUG_DISPLAY; // 0x0
+		// static const ::System::String* LOD_FADE_CROSSFADE; // 0x0
+		// static const ::System::String* USE_UNITY_CROSSFADE; // 0x0
+		// static const ::System::String* _EMISSION; // 0x0
+		// static const ::System::String* _RECEIVE_SHADOWS_OFF; // 0x0
+		// static const ::System::String* _SURFACE_TYPE_TRANSPARENT; // 0x0
+		// static const ::System::String* _ALPHAPREMULTIPLY_ON; // 0x0
+		// static const ::System::String* _ALPHAMODULATE_ON; // 0x0
+		// static const ::System::String* _NORMALMAP; // 0x0
+		// static const ::System::String* EDITOR_VISUALIZATION; // 0x0
+		// static const ::System::String* BlitSingleSlice; // 0x0
+		// static const ::System::String* XROcclusionMeshCombined; // 0x0
+		// static const ::System::String* SCREEN_COORD_OVERRIDE; // 0x0
+		// static const ::System::String* DOWNSAMPLING_SIZE_2; // 0x0
+		// static const ::System::String* DOWNSAMPLING_SIZE_4; // 0x0
+		// static const ::System::String* DOWNSAMPLING_SIZE_8; // 0x0
+		// static const ::System::String* DOWNSAMPLING_SIZE_16; // 0x0
+		// static const ::System::String* FoveatedRenderingNonUniformRaster; // 0x0
+		// static const ::System::String* EVALUATE_SH_MIXED; // 0x0
+		// static const ::System::String* EVALUATE_SH_VERTEX; // 0x0
+		// static const ::System::String* UseDrawProcedural; // 0x0
+		// static const ::System::String* PREVIEW; // 0x0
+		// static const ::System::String* DRAW_PER_SHADING_MODEL; // 0x0
+		// static const ::System::String* _IsReflectionCamera; // 0x0
+		// static const ::System::String* _EnableRPColorGrading; // 0x0
+		// static const ::System::String* _VolumetricFogIsEnabled; // 0x0
+		// static const ::System::String* _VolumetricFogVolume; // 0x0
+		// static const ::System::String* _FogOn; // 0x0
+		// static const ::System::String* _SCREEN_SPACE_OCCLUSION; // 0x0
+		// static const ::System::String* _USE_ANGLE_BIAS; // 0x0
+		// static const ::System::String* _VAR_WATER_SSR; // 0x0
+		// static const ::System::String* _SSRTex; // 0x0
+		// static const ::System::String* _SSRMaskTex; // 0x0
+		// static const ::System::String* STEREO_INSTANCING_ON; // 0x0
+		// static const ::System::String* UNITY_DEBUG_VIEW_ON; // 0x0
+		// static const ::System::String* EDITOR_ONLY; // 0x0
+		// static const ::System::String* _VERTEX_HEATMAP_ON; // 0x0
+		// static const ::System::String* _DEBUG_ENVIRONMENTREFLECTIONS_OFF; // 0x0
+		// static const ::System::String* _MHY_BLOOM; // 0x0
+		// static const ::System::String* _OUTPUT_DEPTH; // 0x0
+		// static const ::System::String* _USE_LIGHTING_PREPASS; // 0x0
+		// static const ::System::String* _LIGHTING_PREPASS_DIRECTION_MODE; // 0x0
+		// static const ::System::String* _SSS_UPSAMPLE_IN_DEFERRED; // 0x0
+		// static const ::System::String* _PEROBJECT_LIGHT_PASS; // 0x0
+		// static const ::System::String* _CHARACTER_OUTPUT_SELECTION; // 0x0
+		// static const ::System::String* _CHARACTER_OUTPUT_LIGHTSHADOW; // 0x0
+		// static const ::System::String* _CHARACTER_OUTPUT_ALBEDO; // 0x0
+	};
+}

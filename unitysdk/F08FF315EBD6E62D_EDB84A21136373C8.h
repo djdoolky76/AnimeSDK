@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/F08FF315EBD6E62D_B7140546F3D013B7.h"
+#include "unitysdk/System/Object.h"
+
+class F08FF315EBD6E62D;
+namespace Proto { class TrainGameStartRsp; }
+
+#define F08FF315EBD6E62D_EDB84A21136373C8_A0A0F49C73C0EB5E_OFFSET UNITYSDK_OFFSET(0xAC0F8D0)
+#define F08FF315EBD6E62D_EDB84A21136373C8__CTOR_OFFSET UNITYSDK_OFFSET(0xAC0F8C0)
+
+inline static constexpr unsigned int F08FF315EBD6E62D_EDB84A21136373C8_TypeDefinitionIndex = 4506;
+
+class F08FF315EBD6E62D_EDB84A21136373C8 : public ::System::Object
+{
+public:
+	::F08FF315EBD6E62D* BC616BB28EA26010; // 0x10
+	::F08FF315EBD6E62D_B7140546F3D013B7 BFCCF207E9D678FD; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F08FF315EBD6E62D_EDB84A21136373C8__CTOR_OFFSET))(this);
+	}
+
+	::System::Void A0A0F49C73C0EB5E(::Proto::TrainGameStartRsp* B211F7802949BF11)
+	{
+		return ((::System::Void(*)(::PVOID, ::Proto::TrainGameStartRsp*))((::PBYTE)hIl2Cpp + F08FF315EBD6E62D_EDB84A21136373C8_A0A0F49C73C0EB5E_OFFSET))(this, B211F7802949BF11);
+	}
+};

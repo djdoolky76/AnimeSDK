@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BF48C9451FC12620;
+namespace CriWare { class CriManaMovieController; }
+namespace System { class String; }
+namespace UnityEngine { class GameObject; }
+
+#define BF48C9451FC12620_F66B44E5EFE2D4C3_A367A99377DE29F6_OFFSET UNITYSDK_OFFSET(0xCD2E290)
+#define BF48C9451FC12620_F66B44E5EFE2D4C3_B4C26E2F1A0B0D4E_OFFSET UNITYSDK_OFFSET(0xCD2E320)
+#define BF48C9451FC12620_F66B44E5EFE2D4C3_EDF3F97C3E5BBE53_OFFSET UNITYSDK_OFFSET(0xCD2E380)
+#define BF48C9451FC12620_F66B44E5EFE2D4C3_FF20564A8378A874_OFFSET UNITYSDK_OFFSET(0xCD2E270)
+#define BF48C9451FC12620_F66B44E5EFE2D4C3__CTOR_OFFSET UNITYSDK_OFFSET(0xCD2E260)
+
+inline static constexpr unsigned int BF48C9451FC12620_F66B44E5EFE2D4C3_TypeDefinitionIndex = 16114;
+
+class BF48C9451FC12620_F66B44E5EFE2D4C3 : public ::System::Object
+{
+public:
+	::System::String* BC2772C6F4507DEE; // 0x10
+	::CriWare::CriManaMovieController* ED4E809822FDAED2; // 0x18
+	::UnityEngine::GameObject* A729875DF9D84702; // 0x20
+	::BF48C9451FC12620* BC616BB28EA26010; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BF48C9451FC12620_F66B44E5EFE2D4C3__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean FF20564A8378A874()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BF48C9451FC12620_F66B44E5EFE2D4C3_FF20564A8378A874_OFFSET))(this);
+	}
+
+	::System::Boolean A367A99377DE29F6()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BF48C9451FC12620_F66B44E5EFE2D4C3_A367A99377DE29F6_OFFSET))(this);
+	}
+
+	::System::Boolean B4C26E2F1A0B0D4E()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BF48C9451FC12620_F66B44E5EFE2D4C3_B4C26E2F1A0B0D4E_OFFSET))(this);
+	}
+
+	::System::Boolean EDF3F97C3E5BBE53()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BF48C9451FC12620_F66B44E5EFE2D4C3_EDF3F97C3E5BBE53_OFFSET))(this);
+	}
+};

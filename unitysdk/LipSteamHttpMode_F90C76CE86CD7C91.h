@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class LipSteamHttpMode;
+namespace System { class String; }
+namespace UnityEngine::Networking { class UnityWebRequest; }
+
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xC4000A0)
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xC400090)
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xC401230)
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xC401200)
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91_EEB88BFC87B3797A_OFFSET UNITYSDK_OFFSET(0xC4011F0)
+#define LIPSTEAMHTTPMODE_F90C76CE86CD7C91__CTOR_OFFSET UNITYSDK_OFFSET(0xC3FEE30)
+
+inline static constexpr unsigned int LipSteamHttpMode_F90C76CE86CD7C91_TypeDefinitionIndex = 12781;
+
+class LipSteamHttpMode_F90C76CE86CD7C91 : public ::System::Object
+{
+public:
+	::System::String* A35494E605378C00; // 0x10
+	::LipSteamHttpMode* BC616BB28EA26010; // 0x18
+	::UnityEngine::Networking::UnityWebRequest* E881580DC08A7832; // 0x20
+	::System::Object* AC3EC705822FB9AD; // 0x28
+	::System::String* A2844BA7B3ADC246; // 0x30
+	::System::Int32 E4D79C9F8DCE8F33; // 0x38
+
+	::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+	}
+
+	::System::Void AB9F6505FD7CB752()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91_AB9F6505FD7CB752_OFFSET))(this);
+	}
+
+	::System::Boolean A5513C38E79C17FF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91_A5513C38E79C17FF_OFFSET))(this);
+	}
+
+	::System::Object* EEB88BFC87B3797A()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91_EEB88BFC87B3797A_OFFSET))(this);
+	}
+
+	::System::Void BD5CD81D1E33F13B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91_BD5CD81D1E33F13B_OFFSET))(this);
+	}
+
+	::System::Object* B7756E220A545CE7()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + LIPSTEAMHTTPMODE_F90C76CE86CD7C91_B7756E220A545CE7_OFFSET))(this);
+	}
+};

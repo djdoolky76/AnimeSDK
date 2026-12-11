@@ -1,0 +1,410 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ACTIONTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x669DC30)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ACTIONTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669FFB0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_CREATURERESTOCKINTERVALCOUNT_EQUALS_OFFSET UNITYSDK_OFFSET(0x669F3A0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_CREATURERESTOCKINTERVALCOUNT_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669FD30)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x669E620)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669D800)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ENTITYTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x669E890)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ENTITYTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669DB70)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x669FA40)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EXOPENCHECKPARAM_EQUALS_OFFSET UNITYSDK_OFFSET(0x66A0080)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EXOPENCHECKPARAM_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669DE60)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x669F1A0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x669E370)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ACTIONTYPE_OFFSET UNITYSDK_OFFSET(0x669EB90)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURELIMITDAILY_OFFSET UNITYSDK_OFFSET(0x66A0360)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURELIMIT_OFFSET UNITYSDK_OFFSET(0x669E9C0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURERESTOCKINTERVALCOUNT_OFFSET UNITYSDK_OFFSET(0x669DF60)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_DAILYEFFICIENTPOOLINITCOUNT_OFFSET UNITYSDK_OFFSET(0x669FF10)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EFFICIENTPOOLCOUNTLIMIT_OFFSET UNITYSDK_OFFSET(0x669E170)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_OFFSET UNITYSDK_OFFSET(0x669E320)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ENTITYTYPE_OFFSET UNITYSDK_OFFSET(0x669E2E0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXOPENCHECKPARAM_OFFSET UNITYSDK_OFFSET(0x669DF20)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXOPENCHECKTYPE_OFFSET UNITYSDK_OFFSET(0x66A0610)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXPECTEDDENSITY_OFFSET UNITYSDK_OFFSET(0x669EC70)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x669E4C0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INCREMENTALFACTOR_OFFSET UNITYSDK_OFFSET(0x66A0570)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INITAPPENDJSONLIST_OFFSET UNITYSDK_OFFSET(0x669E750)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INITCOUNT_OFFSET UNITYSDK_OFFSET(0x669FE70)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_NEEDREBORNINSCENEUGC_OFFSET UNITYSDK_OFFSET(0x669FB10)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_PROPPITRANDOMPOOLID_OFFSET UNITYSDK_OFFSET(0x669F160)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REGIONLD_OFFSET UNITYSDK_OFFSET(0x669DFA0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REQUIREDOPENSTATE_OFFSET UNITYSDK_OFFSET(0x669DE20)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REQUIREDTRACKERGOAL_OFFSET UNITYSDK_OFFSET(0x669FE30)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_RESTOCKCOUNTPCTBAR_OFFSET UNITYSDK_OFFSET(0x669EBD0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SCENEID_OFFSET UNITYSDK_OFFSET(0x669F9A0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SEASONMODECHECK_OFFSET UNITYSDK_OFFSET(0x66A0320)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SOURCETYPE_OFFSET UNITYSDK_OFFSET(0x669E850)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_WEATHERMODECHECK_OFFSET UNITYSDK_OFFSET(0x669FDF0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x66A0070)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x66A06B0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x669F600)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x669E360)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_INITAPPENDJSONLIST_EQUALS_OFFSET UNITYSDK_OFFSET(0x669EA60)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_INITAPPENDJSONLIST_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669DAB0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x66A0400)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x669E210)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x66A01B0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x669D730)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_PROPPITRANDOMPOOLID_EQUALS_OFFSET UNITYSDK_OFFSET(0x669F680)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_PROPPITRANDOMPOOLID_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669E790)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDOPENSTATE_EQUALS_OFFSET UNITYSDK_OFFSET(0x669E040)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDOPENSTATE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669FC70)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDTRACKERGOAL_EQUALS_OFFSET UNITYSDK_OFFSET(0x669F270)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDTRACKERGOAL_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669DD60)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SEASONMODECHECK_EQUALS_OFFSET UNITYSDK_OFFSET(0x669F4D0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SEASONMODECHECK_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669FBB0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SOURCETYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x669F870)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SOURCETYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669E560)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_WEATHERMODECHECK_EQUALS_OFFSET UNITYSDK_OFFSET(0x669D980)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_WEATHERMODECHECK_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x669F7B0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x669EFD0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___INIT_OFFSET UNITYSDK_OFFSET(0x669D8C0)
+#define MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x669ED10)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BEcologyCfg_TypeDefinitionIndex = 30973;
+
+	struct alignas(4) BEcologyCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BEcologyCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BEcologyCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BEcologyCfg, ::miHoYo::HYG::ExcelData::BEcologyCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean efficientpoolrestockinvervalcountlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean weathermodecheck_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_WEATHERMODECHECK_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean initappendjsonlist_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_INITAPPENDJSONLIST_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean entitytype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ENTITYTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean actiontype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ACTIONTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean requiredtrackergoal_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDTRACKERGOAL_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_requiredopenstate()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REQUIREDOPENSTATE_OFFSET))(this);
+		}
+
+		::System::Boolean exopencheckparam_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EXOPENCHECKPARAM_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_exopencheckparam()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXOPENCHECKPARAM_OFFSET))(this);
+		}
+
+		::System::String* get_creaturerestockintervalcount()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURERESTOCKINTERVALCOUNT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_regionld()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REGIONLD_OFFSET))(this);
+		}
+
+		::System::Boolean requiredopenstate_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDOPENSTATE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_efficientpoolcountlimit()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EFFICIENTPOOLCOUNTLIMIT_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BEcologyCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BEcologyCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BEcologyCfg, ::miHoYo::HYG::ExcelData::BEcologyCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_entitytype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ENTITYTYPE_OFFSET))(this);
+		}
+
+		::System::String* get_efficientpoolrestockinvervalcountlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_OFFSET))(this);
+		}
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean sourcetype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SOURCETYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean efficientpoolrestockinvervalcountlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EFFICIENTPOOLRESTOCKINVERVALCOUNTLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_initappendjsonlist()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INITAPPENDJSONLIST_OFFSET))(this);
+		}
+
+		::System::Boolean proppitrandompoolid_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_PROPPITRANDOMPOOLID_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_sourcetype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SOURCETYPE_OFFSET))(this);
+		}
+
+		::System::Boolean entitytype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ENTITYTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_creaturelimit()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURELIMIT_OFFSET))(this);
+		}
+
+		::System::Boolean initappendjsonlist_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_INITAPPENDJSONLIST_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_actiontype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_ACTIONTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_restockcountpctbar()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_RESTOCKCOUNTPCTBAR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_expecteddensity()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXPECTEDDENSITY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BEcologyCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BEcologyCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::String* get_proppitrandompoolid()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_PROPPITRANDOMPOOLID_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean requiredtrackergoal_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDTRACKERGOAL_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean creaturerestockintervalcount_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_CREATURERESTOCKINTERVALCOUNT_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean seasonmodecheck_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SEASONMODECHECK_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::System::Boolean proppitrandompoolid_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_PROPPITRANDOMPOOLID_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean weathermodecheck_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_WEATHERMODECHECK_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean sourcetype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SOURCETYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_sceneid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SCENEID_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::Boolean get_needreborninsceneugc()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_NEEDREBORNINSCENEUGC_OFFSET))(this);
+		}
+
+		::System::Boolean seasonmodecheck_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_SEASONMODECHECK_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean requiredopenstate_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_REQUIREDOPENSTATE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean creaturerestockintervalcount_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_CREATURERESTOCKINTERVALCOUNT_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_weathermodecheck()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_WEATHERMODECHECK_OFFSET))(this);
+		}
+
+		::System::String* get_requiredtrackergoal()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_REQUIREDTRACKERGOAL_OFFSET))(this);
+		}
+
+		::System::UInt32 get_initcount()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INITCOUNT_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BEcologyCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BEcologyCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::UInt32 get_dailyefficientpoolinitcount()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_DAILYEFFICIENTPOOLINITCOUNT_OFFSET))(this);
+		}
+
+		::System::Boolean actiontype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_ACTIONTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean exopencheckparam_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_EXOPENCHECKPARAM_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BEcologyCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BEcologyCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BEcologyCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BEcologyCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_seasonmodecheck()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_SEASONMODECHECK_OFFSET))(this);
+		}
+
+		::System::UInt32 get_creaturelimitdaily()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_CREATURELIMITDAILY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BEcologyCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BEcologyCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BEcologyCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BEcologyCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Single get_incrementalfactor()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_INCREMENTALFACTOR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_exopenchecktype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET_EXOPENCHECKTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BECOLOGYCFG_GET___EMPTY_OFFSET))(this);
+		}
+	};
+}

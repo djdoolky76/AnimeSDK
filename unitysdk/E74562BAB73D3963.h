@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+#define E74562BAB73D3963_AA9505684008E94C_OFFSET UNITYSDK_OFFSET(0x13D17EA0)
+#define E74562BAB73D3963_E41BD235576658D4_OFFSET UNITYSDK_OFFSET(0x13D17EB0)
+#define E74562BAB73D3963_EE8D1705594FD497_OFFSET UNITYSDK_OFFSET(0x13D17EE0)
+#define E74562BAB73D3963_FEBC8E85A6E76344_OFFSET UNITYSDK_OFFSET(0x13D17ED0)
+#define E74562BAB73D3963__CTOR_OFFSET UNITYSDK_OFFSET(0x13D17EC0)
+
+inline static constexpr unsigned int E74562BAB73D3963_TypeDefinitionIndex = 59992;
+
+class E74562BAB73D3963 : public ::System::Attribute
+{
+public:
+	::System::Boolean BF8F18B16D39EF75; // 0x10
+	::System::Boolean BA5CEDFB165C8F15; // 0x11
+	::System::Boolean A3B107794F55AE25; // 0x12
+	::System::Boolean A4ACA615B6716DEB; // 0x13
+	::System::Int32 A7321314080910FB; // 0x14
+	::System::Int32 E4648F0126582843; // 0x18
+	::System::Int32 B026F15B41BA70E9; // 0x1C
+	::System::Int32 F731CEA7129253A5; // 0x20
+	::System::Int32 F906C68832A4C6A4; // 0x24
+	::System::Int32 A6D3E93ABF3E8BC7; // 0x28
+	::System::Boolean B15D713FE78EAD24; // 0x2C
+	::System::Boolean EF20F9916463A2EA; // 0x2D
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E74562BAB73D3963__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 AA9505684008E94C()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + E74562BAB73D3963_AA9505684008E94C_OFFSET))(this);
+	}
+
+	::System::Void E41BD235576658D4(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + E74562BAB73D3963_E41BD235576658D4_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void FEBC8E85A6E76344(::System::Int32 E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + E74562BAB73D3963_FEBC8E85A6E76344_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean EE8D1705594FD497()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + E74562BAB73D3963_EE8D1705594FD497_OFFSET))(this);
+	}
+};

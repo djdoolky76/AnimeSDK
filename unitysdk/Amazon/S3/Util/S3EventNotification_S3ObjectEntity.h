@@ -1,0 +1,87 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_ETAG_OFFSET UNITYSDK_OFFSET(0xD6EC3D0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_KEY_OFFSET UNITYSDK_OFFSET(0xD6EC390)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_SEQUENCER_OFFSET UNITYSDK_OFFSET(0xD6EC410)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_SIZE_OFFSET UNITYSDK_OFFSET(0xD6EC3B0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD6EC3F0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_ETAG_OFFSET UNITYSDK_OFFSET(0xD6EC3E0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_KEY_OFFSET UNITYSDK_OFFSET(0xD6EC3A0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_SEQUENCER_OFFSET UNITYSDK_OFFSET(0xD6EC420)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_SIZE_OFFSET UNITYSDK_OFFSET(0xD6EC3C0)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD6EC400)
+#define AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0xD6EC260)
+
+namespace Amazon::S3::Util
+{
+	inline static constexpr unsigned int S3EventNotification_S3ObjectEntity_TypeDefinitionIndex = 53314;
+
+	class S3EventNotification_S3ObjectEntity : public ::System::Object
+	{
+	public:
+		::System::String* _Key_k__BackingField; // 0x10
+		::System::String* _ETag_k__BackingField; // 0x18
+		::System::String* _VersionId_k__BackingField; // 0x20
+		::System::String* _Sequencer_k__BackingField; // 0x28
+		::System::Int64 _Size_k__BackingField; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY__CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_Key()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_KEY_OFFSET))(this);
+		}
+
+		::System::Void set_Key(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_KEY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Int64 get_Size()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_SIZE_OFFSET))(this);
+		}
+
+		::System::Void set_Size(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_SIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_ETag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_ETAG_OFFSET))(this);
+		}
+
+		::System::Void set_ETag(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_ETAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::String* get_Sequencer()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_GET_SEQUENCER_OFFSET))(this);
+		}
+
+		::System::Void set_Sequencer(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_UTIL_S3EVENTNOTIFICATION_S3OBJECTENTITY_SET_SEQUENCER_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

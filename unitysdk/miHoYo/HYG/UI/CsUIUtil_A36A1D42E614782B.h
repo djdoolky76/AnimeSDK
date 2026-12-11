@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace UnityEngine { class RectTransform; }
+namespace UnityEngine { class Texture2D; }
+namespace XLua { class LuaFunction; }
+
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_A5513C38E79C17FF_OFFSET UNITYSDK_OFFSET(0xC313C90)
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_AB9F6505FD7CB752_OFFSET UNITYSDK_OFFSET(0xC313C80)
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_B7756E220A545CE7_OFFSET UNITYSDK_OFFSET(0xC3144D0)
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_BD5CD81D1E33F13B_OFFSET UNITYSDK_OFFSET(0xC3144A0)
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_EEB88BFC87B3797A_OFFSET UNITYSDK_OFFSET(0xC314490)
+#define MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B__CTOR_OFFSET UNITYSDK_OFFSET(0xC2F06C0)
+
+namespace miHoYo::HYG::UI
+{
+	inline static constexpr unsigned int CsUIUtil_A36A1D42E614782B_TypeDefinitionIndex = 12258;
+
+	class CsUIUtil_A36A1D42E614782B : public ::System::Object
+	{
+	public:
+		::XLua::LuaFunction* F062AEE4686C5E39; // 0x10
+		::UnityEngine::Texture2D* F051543839469DAE; // 0x18
+		::System::Object* AC3EC705822FB9AD; // 0x20
+		::UnityEngine::RectTransform* BA9352B13B97C512; // 0x28
+		::System::Int32 E4D79C9F8DCE8F33; // 0x30
+
+		::System::Void _ctor(::System::Int32 E4D79C9F8DCE8F33)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B__CTOR_OFFSET))(this, E4D79C9F8DCE8F33);
+		}
+
+		::System::Void AB9F6505FD7CB752()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_AB9F6505FD7CB752_OFFSET))(this);
+		}
+
+		::System::Boolean A5513C38E79C17FF()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_A5513C38E79C17FF_OFFSET))(this);
+		}
+
+		::System::Object* EEB88BFC87B3797A()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_EEB88BFC87B3797A_OFFSET))(this);
+		}
+
+		::System::Void BD5CD81D1E33F13B()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_BD5CD81D1E33F13B_OFFSET))(this);
+		}
+
+		::System::Object* B7756E220A545CE7()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_UI_CSUIUTIL_A36A1D42E614782B_B7756E220A545CE7_OFFSET))(this);
+		}
+	};
+}

@@ -1,0 +1,218 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Proto/EnumBeatGrade.h"
+#include "unitysdk/Proto/ProtoMessageBase.h"
+#include "unitysdk/Google/Protobuf/ParseContext.h"
+#include "unitysdk/Google/Protobuf/WriteContext.h"
+
+namespace Google::Protobuf { class CodedInputStream; }
+namespace Google::Protobuf { class CodedOutputStream; }
+namespace Google::Protobuf { class MessageParser; }
+namespace Google::Protobuf::Reflection { class MessageDescriptor; }
+namespace System { class String; }
+
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_BEFOREWRITETO_OFFSET UNITYSDK_OFFSET(0x66083B0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x6608560)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CLEAR_OFFSET UNITYSDK_OFFSET(0x66084B0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CLONE_OFFSET UNITYSDK_OFFSET(0x66091B0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x6608830)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_DEEPCOPYFROM_OFFSET UNITYSDK_OFFSET(0x6608D00)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_EQUALS_OFFSET UNITYSDK_OFFSET(0x6608540)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_ACTIONDIRECTION_OFFSET UNITYSDK_OFFSET(0x6609160)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_BEATGRADE_OFFSET UNITYSDK_OFFSET(0x6609150)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_COMBOCOUNT_OFFSET UNITYSDK_OFFSET(0x6608550)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x6608900)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_ISTUTORIAL_OFFSET UNITYSDK_OFFSET(0x6608BD0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x6608B90)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_PLAYERUID_OFFSET UNITYSDK_OFFSET(0x66087D0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x6609250)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x6609170)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_ONCLONE_OFFSET UNITYSDK_OFFSET(0x6608BE0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_ONCREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x66087E0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET UNITYSDK_OFFSET(0x66083D0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET UNITYSDK_OFFSET(0x6608DD0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x6608A80)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_ACTIONDIRECTION_OFFSET UNITYSDK_OFFSET(0x66083C0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_BEATGRADE_OFFSET UNITYSDK_OFFSET(0x66084A0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_COMBOCOUNT_OFFSET UNITYSDK_OFFSET(0x6608DC0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_ISTUTORIAL_OFFSET UNITYSDK_OFFSET(0x6609380)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_PLAYERUID_OFFSET UNITYSDK_OFFSET(0x6609390)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x66087A0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_WRITETO_OFFSET UNITYSDK_OFFSET(0x6608380)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CCTOR_OFFSET UNITYSDK_OFFSET(0x6608AC0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x66088E0)
+#define PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x6608A20)
+
+namespace Proto
+{
+	inline static constexpr unsigned int SceneActivityDanceCompetitionActionNotify_TypeDefinitionIndex = 30664;
+
+	class SceneActivityDanceCompetitionActionNotify : public ::Proto::ProtoMessageBase
+	{
+	public:
+		static ::Google::Protobuf::MessageParser** StaticGet__parser()
+		{
+			return (::Google::Protobuf::MessageParser**)Il2CppClass::FromTypeDefinitionIndex(SceneActivityDanceCompetitionActionNotify_TypeDefinitionIndex)->GetStaticField(0x15D00, 2);
+		}
+		::Proto::EnumBeatGrade beatGrade_; // 0x20
+		::System::UInt32 actionDirection_; // 0x24
+		::System::UInt32 comboCount_; // 0x28
+		::System::UInt32 playerUid_; // 0x2C
+		::System::Boolean isTutorial_; // 0x30
+
+		::System::Void _ctor(::Proto::SceneActivityDanceCompetitionActionNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneActivityDanceCompetitionActionNotify*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CTOR_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CCTOR_OFFSET))();
+		}
+
+		::System::Void _ctor_1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY__CTOR_1_OFFSET))(this);
+		}
+
+		::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_WRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void set_ActionDirection(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_ACTIONDIRECTION_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalMergeFrom(::Google::Protobuf::ParseContext& ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::ParseContext&))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALMERGEFROM_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_BeatGrade(::Proto::EnumBeatGrade E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::EnumBeatGrade))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_BEATGRADE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void Clear(::System::Int32 A2BB293D2B0EDC91)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CLEAR_OFFSET))(this, A2BB293D2B0EDC91);
+		}
+
+		::System::Boolean Equals(::Proto::SceneActivityDanceCompetitionActionNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::Proto::SceneActivityDanceCompetitionActionNotify*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::System::UInt32 get_ComboCount()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_COMBOCOUNT_OFFSET))(this);
+		}
+
+		::System::Int32 CalculateSize()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CALCULATESIZE_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_TOSTRING_OFFSET))(this);
+		}
+
+		::System::UInt32 get_PlayerUid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_PLAYERUID_OFFSET))(this);
+		}
+
+		static ::System::Void OnCreateInstance(::Proto::SceneActivityDanceCompetitionActionNotify*& F8485DE5DDA91C0A)
+		{
+			return ((::System::Void(*)(::Proto::SceneActivityDanceCompetitionActionNotify*&))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_ONCREATEINSTANCE_OFFSET))(F8485DE5DDA91C0A);
+		}
+
+		static ::Proto::SceneActivityDanceCompetitionActionNotify* CreateInstance()
+		{
+			return ((::Proto::SceneActivityDanceCompetitionActionNotify*(*)())((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CREATEINSTANCE_OFFSET))();
+		}
+
+		static ::Google::Protobuf::Reflection::MessageDescriptor* get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)())((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_DESCRIPTOR_OFFSET))();
+		}
+
+		::Google::Protobuf::Reflection::MessageDescriptor* pb__Google_Protobuf_IMessage_get_Descriptor()
+		{
+			return ((::Google::Protobuf::Reflection::MessageDescriptor*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET))(this);
+		}
+
+		static ::Google::Protobuf::MessageParser* get_Parser()
+		{
+			return ((::Google::Protobuf::MessageParser*(*)())((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_PARSER_OFFSET))();
+		}
+
+		::System::Boolean get_IsTutorial()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_ISTUTORIAL_OFFSET))(this);
+		}
+
+		::System::Void OnClone(::Proto::SceneActivityDanceCompetitionActionNotify*& A6F8EE5307F4E857)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneActivityDanceCompetitionActionNotify*&))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_ONCLONE_OFFSET))(this, A6F8EE5307F4E857);
+		}
+
+		::System::Void set_ComboCount(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_COMBOCOUNT_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void pb__Google_Protobuf_IBufferMessage_InternalWriteTo(::Google::Protobuf::WriteContext& F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::WriteContext&))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_PB__GOOGLE_PROTOBUF_IBUFFERMESSAGE_INTERNALWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void DeepCopyfrom(::Proto::SceneActivityDanceCompetitionActionNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneActivityDanceCompetitionActionNotify*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_DEEPCOPYFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Proto::EnumBeatGrade get_BeatGrade()
+		{
+			return ((::Proto::EnumBeatGrade(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_BEATGRADE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_ActionDirection()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_GET_ACTIONDIRECTION_OFFSET))(this);
+		}
+
+		::System::Void MergeFrom(::Proto::SceneActivityDanceCompetitionActionNotify* EA7DFFDE8620248D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Proto::SceneActivityDanceCompetitionActionNotify*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_MERGEFROM_OFFSET))(this, EA7DFFDE8620248D);
+		}
+
+		::Proto::SceneActivityDanceCompetitionActionNotify* Clone()
+		{
+			return ((::Proto::SceneActivityDanceCompetitionActionNotify*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_CLONE_OFFSET))(this);
+		}
+
+		::System::Void BeforeWriteTo(::Google::Protobuf::CodedOutputStream* F846B53F2831829D)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedOutputStream*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_BEFOREWRITETO_OFFSET))(this, F846B53F2831829D);
+		}
+
+		::System::Void MergeFrom_1(::Google::Protobuf::CodedInputStream* ED98CF975E7FF3B0)
+		{
+			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::CodedInputStream*))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_MERGEFROM_1_OFFSET))(this, ED98CF975E7FF3B0);
+		}
+
+		::System::Void set_IsTutorial(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_ISTUTORIAL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_PlayerUid(::System::UInt32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_SCENEACTIVITYDANCECOMPETITIONACTIONNOTIFY_SET_PLAYERUID_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

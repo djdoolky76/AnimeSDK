@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class E020C4EB8D4CF6D1;
+
+#define E020C4EB8D4CF6D1_AFE2A87D00BB4F31_F6D2339EA3564B54_OFFSET UNITYSDK_OFFSET(0x9BE4F60)
+#define E020C4EB8D4CF6D1_AFE2A87D00BB4F31__CTOR_OFFSET UNITYSDK_OFFSET(0x9BE2EE0)
+
+inline static constexpr unsigned int E020C4EB8D4CF6D1_AFE2A87D00BB4F31_TypeDefinitionIndex = 22399;
+
+class E020C4EB8D4CF6D1_AFE2A87D00BB4F31 : public ::System::Object
+{
+public:
+	::E020C4EB8D4CF6D1* BC616BB28EA26010; // 0x10
+	::System::Boolean EEA9DBB75C6D2106; // 0x18
+	::System::Boolean B0F197FAC60D84FD; // 0x19
+	::System::Byte _padding0[0x2];
+	::System::Int32 EEB0D5DE051FF2E4; // 0x1C
+	::System::Int32 AB3E70FEE653BD09; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E020C4EB8D4CF6D1_AFE2A87D00BB4F31__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 F6D2339EA3564B54(::System::UInt32 BD0D4300F9999B1F, ::System::UInt32 B08A9A645D8377D2)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + E020C4EB8D4CF6D1_AFE2A87D00BB4F31_F6D2339EA3564B54_OFFSET))(this, BD0D4300F9999B1F, B08A9A645D8377D2);
+	}
+};

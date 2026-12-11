@@ -1,0 +1,273 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/EEF2130EE90ED77F.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_CLOCKBACKGROUND_EQUALS_OFFSET UNITYSDK_OFFSET(0x6759900)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_CLOCKBACKGROUND_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6759840)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x675A040)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x67589B0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x675A120)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_CLOCKBACKGROUND_OFFSET UNITYSDK_OFFSET(0x6759E30)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DELTAWINDDIR_OFFSET UNITYSDK_OFFSET(0x6759540)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DELTAWINDFORCE_OFFSET UNITYSDK_OFFSET(0x6759FA0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DESCRIPTIONPRIORITY_OFFSET UNITYSDK_OFFSET(0x6758DE0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0x6759D70)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONBIGNIGHT_OFFSET UNITYSDK_OFFSET(0x675A0E0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONBIG_OFFSET UNITYSDK_OFFSET(0x6759500)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONNIGHT_OFFSET UNITYSDK_OFFSET(0x67595F0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICON_OFFSET UNITYSDK_OFFSET(0x6759740)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x67592D0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_TEXTID_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0x6759BC0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_TEXTID_WEATHERSTATEDES_OFFSET UNITYSDK_OFFSET(0x6758730)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_WEATHERSTATEDES_OFFSET UNITYSDK_OFFSET(0x6758670)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_WEATHERSTATE_OFFSET UNITYSDK_OFFSET(0x6759700)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x6759AF0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x67595E0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6758920)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x67589A0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIGNIGHT_EQUALS_OFFSET UNITYSDK_OFFSET(0x6758BF0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIGNIGHT_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6759440)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6758540)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIG_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6759A30)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONNIGHT_EQUALS_OFFSET UNITYSDK_OFFSET(0x6759E70)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONNIGHT_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x675A270)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICON_EQUALS_OFFSET UNITYSDK_OFFSET(0x6759C40)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICON_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6758D20)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6759370)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x67587B0)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6759630)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6758A80)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_WEATHERSTATE_EQUALS_OFFSET UNITYSDK_OFFSET(0x675A330)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_WEATHERSTATE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6759B00)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6759140)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___INIT_OFFSET UNITYSDK_OFFSET(0x6759780)
+#define MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x6758E80)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BWeatherStateCfg_TypeDefinitionIndex = 31434;
+
+	struct alignas(4) BWeatherStateCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean iconbig_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIG_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_weatherstatedes()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_WEATHERSTATEDES_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BWeatherStateCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BWeatherStateCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BWeatherStateCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BWeatherStateCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BWeatherStateCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BWeatherStateCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BWeatherStateCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BWeatherStateCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean iconbignight_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIGNIGHT_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean icon_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICON_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_descriptionpriority()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DESCRIPTIONPRIORITY_OFFSET))(this);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BWeatherStateCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BWeatherStateCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::EEF2130EE90ED77F get_textid_weatherstatedes()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_TEXTID_WEATHERSTATEDES_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BWeatherStateCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BWeatherStateCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BWeatherStateCfg, ::miHoYo::HYG::ExcelData::BWeatherStateCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean iconbignight_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIGNIGHT_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_iconbig()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONBIG_OFFSET))(this);
+		}
+
+		::System::Int32 get_deltawinddir()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DELTAWINDDIR_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_iconnight()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONNIGHT_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BWeatherStateCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BWeatherStateCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BWeatherStateCfg, ::miHoYo::HYG::ExcelData::BWeatherStateCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_weatherstate()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_WEATHERSTATE_OFFSET))(this);
+		}
+
+		::System::String* get_icon()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICON_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		::System::Boolean clockbackground_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_CLOCKBACKGROUND_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean clockbackground_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_CLOCKBACKGROUND_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean iconbig_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONBIG_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ID_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean weatherstate_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_WEATHERSTATE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::EEF2130EE90ED77F get_textid_description()
+		{
+			return ((::EEF2130EE90ED77F(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_TEXTID_DESCRIPTION_OFFSET))(this);
+		}
+
+		::System::Boolean icon_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICON_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::String* get_description()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DESCRIPTION_OFFSET))(this);
+		}
+
+		::System::String* get_clockbackground()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_CLOCKBACKGROUND_OFFSET))(this);
+		}
+
+		::System::Boolean iconnight_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONNIGHT_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Int32 get_deltawindforce()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_DELTAWINDFORCE_OFFSET))(this);
+		}
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::String* get_iconbignight()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET_ICONBIGNIGHT_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BWeatherStateCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BWeatherStateCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::Boolean iconnight_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_ICONNIGHT_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean weatherstate_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BWEATHERSTATECFG_WEATHERSTATE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+	};
+}

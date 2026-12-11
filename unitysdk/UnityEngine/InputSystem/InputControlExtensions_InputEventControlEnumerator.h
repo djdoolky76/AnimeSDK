@@ -1,0 +1,85 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/InputEventPtr.h"
+#include "unitysdk/UnityEngine/InputSystem/InputControlExtensions_Enumerate.h"
+
+namespace System { class Object; }
+namespace UnityEngine::InputSystem { class InputControl; }
+namespace UnityEngine::InputSystem { class InputDevice; }
+
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_CHECKCURRENT_OFFSET UNITYSDK_OFFSET(0x14C49570)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_CHECKDEFAULT_OFFSET UNITYSDK_OFFSET(0x14C49540)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14C499E0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14C499F0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x14C495A0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x14C491B0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14C49A00)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x14C48F20)
+
+namespace UnityEngine::InputSystem
+{
+	inline static constexpr unsigned int InputControlExtensions_InputEventControlEnumerator_TypeDefinitionIndex = 51881;
+
+	struct alignas(8) InputControlExtensions_InputEventControlEnumerator
+	{
+		::UnityEngine::InputSystem::InputControlExtensions_Enumerate m_Flags; // 0x10
+		::System::Byte _padding0[0x4];
+		::UnityEngine::InputSystem::InputDevice* m_Device; // 0x18
+		::Il2CppArray<::System::UInt32>* m_StateOffsetToControlIndex; // 0x20
+		::System::Int32 m_StateOffsetToControlIndexLength; // 0x28
+		::System::Byte _padding1[0x4];
+		::Il2CppArray<::UnityEngine::InputSystem::InputControl*>* m_AllControls; // 0x30
+		::PVOID m_DefaultState; // 0x38
+		::PVOID m_CurrentState; // 0x40
+		::PVOID m_NoiseMask; // 0x48
+		::UnityEngine::InputSystem::LowLevel::InputEventPtr m_EventPtr; // 0x50
+		::UnityEngine::InputSystem::InputControl* m_CurrentControl; // 0x58
+		::System::Int32 m_CurrentIndexInStateOffsetToControlIndexMap; // 0x60
+		::System::UInt32 m_CurrentControlStateBitOffset; // 0x64
+		::PVOID m_EventState; // 0x68
+		::System::UInt32 m_CurrentBitOffset; // 0x70
+		::System::UInt32 m_EndBitOffset; // 0x74
+		::System::Single m_MagnitudeThreshold; // 0x78
+
+		::System::Void _ctor(::UnityEngine::InputSystem::LowLevel::InputEventPtr FA2EF625CA1F37A4, ::UnityEngine::InputSystem::InputDevice* EB64A76F246F8DD5, ::UnityEngine::InputSystem::InputControlExtensions_Enumerate A7D557BFE69CBB13, ::System::Single E222D9813C616D92)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, ::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::InputControlExtensions_Enumerate, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR__CTOR_OFFSET))(this, FA2EF625CA1F37A4, EB64A76F246F8DD5, A7D557BFE69CBB13, E222D9813C616D92);
+		}
+
+		::System::Boolean CheckDefault(::System::UInt32 E7A0A51E9BEC75ED)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_CHECKDEFAULT_OFFSET))(this, E7A0A51E9BEC75ED);
+		}
+
+		::System::Boolean CheckCurrent(::System::UInt32 E7A0A51E9BEC75ED)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_CHECKCURRENT_OFFSET))(this, E7A0A51E9BEC75ED);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Void Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_DISPOSE_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::InputControl* get_Current()
+		{
+			return ((::UnityEngine::InputSystem::InputControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROLEXTENSIONS_INPUTEVENTCONTROLENUMERATOR_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

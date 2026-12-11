@@ -1,0 +1,122 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Scripting/ActionNode.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+#include "unitysdk/System/Span_1.h"
+
+class AC21C7896C12C352;
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace miHoYo::HYG::Scripting { class InDataVector3Port; }
+namespace miHoYo::HYG::Scripting { template <typename T> class InDataPortWithField_1; }
+
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_CLONE_OFFSET UNITYSDK_OFFSET(0xA2DE170)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xA2DE250)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xA2DE510)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xA2DE6E0)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xA2DEE90)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTS_OFFSET UNITYSDK_OFFSET(0xA2DEC80)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA2DDF80)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_SETOUTPUTS_OFFSET UNITYSDK_OFFSET(0xA2DE420)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0xA2DEE70)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_CLONE_OFFSET UNITYSDK_OFFSET(0xA2DEFD0)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_COPYPORTS_OFFSET UNITYSDK_OFFSET(0xA2DE4C0)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET UNITYSDK_OFFSET(0xA2DEE80)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET UNITYSDK_OFFSET(0xA2DE4F0)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTS_OFFSET UNITYSDK_OFFSET(0xA2DE4D0)
+#define MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xA2DE4E0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int ShovelSendRequestAboutShovelActionNode_TypeDefinitionIndex = 24480;
+
+	class ShovelSendRequestAboutShovelActionNode : public ::miHoYo::HYG::Scripting::ActionNode
+	{
+	public:
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt64>* makeGuid; // 0x38
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt64>* itemGuid; // 0x40
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::Int32>* iActionType; // 0x48
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt32>* digTargetPlaneId; // 0x50
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt32>* itemCount; // 0x58
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt64>* callerGuid; // 0x60
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt32>* itemCfgId; // 0x68
+		::miHoYo::HYG::Scripting::InDataVector3Port* targetCellCenterPos; // 0x70
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt64>* digTargetPlaneEntityGuid; // 0x78
+		::miHoYo::HYG::Scripting::InDataPortWithField_1<::System::UInt64>* targetGuid; // 0x80
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Object* Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_CLONE_OFFSET))(this);
+		}
+
+		::System::Void CopyPorts(::System::Object* ECE6D5F0B189DD1A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_COPYPORTS_OFFSET))(this, ECE6D5F0B189DD1A);
+		}
+
+		::System::Void SetOutputs()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_SETOUTPUTS_OFFSET))(this);
+		}
+
+		::System::Void __iFixBaseProxy_CopyPorts(::System::Object* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_COPYPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_GetPorts(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTS_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void __iFixBaseProxy_HYGPackRead(::MemoryPack::MemoryPackReader& BB578268137759BE)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_HYGPACKREAD_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPorts_1(::System::Span_1<::System::UInt32> BB578268137759BE, ::System::Int32 E69A57FE9294A46A)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTS_1_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void ExecuteImpl()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_EXECUTEIMPL_OFFSET))(this);
+		}
+
+		::System::Int32 GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Int32 GetPorts(::System::Span_1<::System::UInt32> BA51FE6B5520EDA9, ::System::Int32 BD97C0C885FFF891)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Span_1<::System::UInt32>, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTS_OFFSET))(this, BA51FE6B5520EDA9, BD97C0C885FFF891);
+		}
+
+		::System::Int32 __iFixBaseProxy_GetPortCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_GETPORTCOUNT_OFFSET))(this);
+		}
+
+		::System::Void GetPorts_1(::System::Collections::Generic::List_1<::AC21C7896C12C352*>* AD9081CEA015AF42)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AC21C7896C12C352*>*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE_GETPORTS_1_OFFSET))(this, AD9081CEA015AF42);
+		}
+
+		::System::Object* __iFixBaseProxy_Clone()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_SHOVELSENDREQUESTABOUTSHOVELACTIONNODE___IFIXBASEPROXY_CLONE_OFFSET))(this);
+		}
+	};
+}

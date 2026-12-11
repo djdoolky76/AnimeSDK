@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/Entities/Entity.h"
+
+class E492CE09E23B19C8;
+namespace miHoYo::HYG::Entities { class BestFriendBoatSpectatorBoostConfig; }
+
+#define E5399B2AE0A06353_A41AB9787C4D60EC_OFFSET UNITYSDK_OFFSET(0x9EBB020)
+#define E5399B2AE0A06353_BCDFC59ACF570A8C_OFFSET UNITYSDK_OFFSET(0x9EBB500)
+#define E5399B2AE0A06353_E5A53368D52C7D25_OFFSET UNITYSDK_OFFSET(0x9EBB100)
+#define E5399B2AE0A06353_EFE35E7679563AE8_OFFSET UNITYSDK_OFFSET(0x9EBADD0)
+#define E5399B2AE0A06353_F01D05CB9885E9F2_OFFSET UNITYSDK_OFFSET(0x9EBB410)
+#define E5399B2AE0A06353_F2C50CDCC4F7DA5B_OFFSET UNITYSDK_OFFSET(0x9EBA820)
+#define E5399B2AE0A06353_FD7236299B937CA3_OFFSET UNITYSDK_OFFSET(0x9EBA200)
+#define E5399B2AE0A06353__CTOR_OFFSET UNITYSDK_OFFSET(0x9EBB4F0)
+
+inline static constexpr unsigned int E5399B2AE0A06353_TypeDefinitionIndex = 23285;
+
+class E5399B2AE0A06353 : public ::System::Object
+{
+public:
+	::E492CE09E23B19C8* ED68A360C1883881; // 0x10
+	::System::Boolean A92E255C9D18FF81; // 0x18
+
+	::System::Void _ctor(::E492CE09E23B19C8* B57A48BA7F25F541)
+	{
+		return ((::System::Void(*)(::PVOID, ::E492CE09E23B19C8*))((::PBYTE)hIl2Cpp + E5399B2AE0A06353__CTOR_OFFSET))(this, B57A48BA7F25F541);
+	}
+
+	::System::Boolean FD7236299B937CA3(::System::Single BC6B775F2890B2C8)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_FD7236299B937CA3_OFFSET))(this, BC6B775F2890B2C8);
+	}
+
+	::System::Void F2C50CDCC4F7DA5B()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_F2C50CDCC4F7DA5B_OFFSET))(this);
+	}
+
+	::System::Void A41AB9787C4D60EC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_A41AB9787C4D60EC_OFFSET))(this);
+	}
+
+	::System::Void BCDFC59ACF570A8C()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_BCDFC59ACF570A8C_OFFSET))(this);
+	}
+
+	::System::Void F01D05CB9885E9F2()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_F01D05CB9885E9F2_OFFSET))(this);
+	}
+
+	static ::miHoYo::HYG::Entities::BestFriendBoatSpectatorBoostConfig* EFE35E7679563AE8()
+	{
+		return ((::miHoYo::HYG::Entities::BestFriendBoatSpectatorBoostConfig*(*)())((::PBYTE)hIl2Cpp + E5399B2AE0A06353_EFE35E7679563AE8_OFFSET))();
+	}
+
+	::System::Boolean E5A53368D52C7D25(::miHoYo::HYG::Entities::Entity E1F1C0878AF1DC31)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::miHoYo::HYG::Entities::Entity))((::PBYTE)hIl2Cpp + E5399B2AE0A06353_E5A53368D52C7D25_OFFSET))(this, E1F1C0878AF1DC31);
+	}
+};

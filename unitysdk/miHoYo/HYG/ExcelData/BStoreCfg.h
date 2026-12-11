@@ -1,0 +1,350 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Google/FlatBuffers/Table.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Google::FlatBuffers { class IByteBuffer; }
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C94590)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6C93400)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GETMAINKEY_OFFSET UNITYSDK_OFFSET(0x6C93F70)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_AVAILCOUNT_OFFSET UNITYSDK_OFFSET(0x6C94840)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_GROUPID_OFFSET UNITYSDK_OFFSET(0x6C947A0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_HOSTONLY_OFFSET UNITYSDK_OFFSET(0x6C95520)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ID_OFFSET UNITYSDK_OFFSET(0x6C940C0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x6C934D0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISFAVORSHOW_OFFSET UNITYSDK_OFFSET(0x6C94300)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISIGNOREDAILYLIMIT_OFFSET UNITYSDK_OFFSET(0x6C95480)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISLIMITSHOW_OFFSET UNITYSDK_OFFSET(0x6C93ED0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISNEGATESALECONDITION_OFFSET UNITYSDK_OFFSET(0x6C938F0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMDETAILTEXT_OFFSET UNITYSDK_OFFSET(0x6C950B0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMID_OFFSET UNITYSDK_OFFSET(0x6C93A90)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMTYPE_OFFSET UNITYSDK_OFFSET(0x6C94F30)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_LIMITPERPURCHASE_OFFSET UNITYSDK_OFFSET(0x6C93850)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_LIMITTYPE_OFFSET UNITYSDK_OFFSET(0x6C953C0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_MONEYID_OFFSET UNITYSDK_OFFSET(0x6C94260)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_MONEYTYPE_OFFSET UNITYSDK_OFFSET(0x6C93570)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ORIGINALPRICE_OFFSET UNITYSDK_OFFSET(0x6C94700)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_P1_OFFSET UNITYSDK_OFFSET(0x6C93E30)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_PARAMSTR_OFFSET UNITYSDK_OFFSET(0x6C93810)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_PRICE_OFFSET UNITYSDK_OFFSET(0x6C93B30)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REFRESHPOLICYID_OFFSET UNITYSDK_OFFSET(0x6C94FD0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REMOVECONDITIONPARAMS_OFFSET UNITYSDK_OFFSET(0x6C94160)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REMOVECONDITIONTYPE_OFFSET UNITYSDK_OFFSET(0x6C95690)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_SALECONDITIONPARAMS_OFFSET UNITYSDK_OFFSET(0x6C95070)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_SALECONDITIONTYPE_OFFSET UNITYSDK_OFFSET(0x6C93A50)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_TYPEPAGE_OFFSET UNITYSDK_OFFSET(0x6C94E90)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_WEIGHT_OFFSET UNITYSDK_OFFSET(0x6C94660)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___BB_OFFSET UNITYSDK_OFFSET(0x6C95460)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___EMPTY_OFFSET UNITYSDK_OFFSET(0x6C95470)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___INVALID_OFFSET UNITYSDK_OFFSET(0x6C94510)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___POS_OFFSET UNITYSDK_OFFSET(0x6C953B0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_ITEMDETAILTEXT_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C93210)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_ITEMDETAILTEXT_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C956D0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_EQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6C955C0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x6C943A0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_INEQUALITY_1_OFFSET UNITYSDK_OFFSET(0x6C94D20)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x6C93740)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_PARAMSTR_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C95790)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_PARAMSTR_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C93150)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONPARAMS_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C94BF0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONPARAMS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C948E0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C93610)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C93990)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONPARAMS_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C93BD0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONPARAMS_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C941A0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONTYPE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6C93D00)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONTYPE_IS_EMPTY_OFFSET UNITYSDK_OFFSET(0x6C93340)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG___ASSIGN_OFFSET UNITYSDK_OFFSET(0x6C949A0)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG___INIT_OFFSET UNITYSDK_OFFSET(0x6C94B30)
+#define MIHOYO_HYG_EXCELDATA_BSTORECFG___LOOKUP_BY_KEY_OFFSET UNITYSDK_OFFSET(0x6C950F0)
+
+namespace miHoYo::HYG::ExcelData
+{
+	inline static constexpr unsigned int BStoreCfg_TypeDefinitionIndex = 34076;
+
+	struct alignas(4) BStoreCfg
+	{
+		::Google::FlatBuffers::Table __p; // 0x10
+
+		::System::Boolean paramstr_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_PARAMSTR_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean itemdetailtext_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_ITEMDETAILTEXT_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean saleconditiontype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_index()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_INDEX_OFFSET))(this);
+		}
+
+		::System::UInt32 get_moneytype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_MONEYTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean removeconditiontype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality(::miHoYo::HYG::ExcelData::BStoreCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BStoreCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStoreCfg, ::miHoYo::HYG::ExcelData::BStoreCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_INEQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_paramstr()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_PARAMSTR_OFFSET))(this);
+		}
+
+		::System::UInt32 get_limitperpurchase()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_LIMITPERPURCHASE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_isnegatesalecondition()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISNEGATESALECONDITION_OFFSET))(this);
+		}
+
+		::System::Boolean removeconditiontype_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONTYPE_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::String* get_saleconditiontype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_SALECONDITIONTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_price()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_PRICE_OFFSET))(this);
+		}
+
+		::System::Boolean saleconditionparams_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONPARAMS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::Boolean saleconditiontype_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONTYPE_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		::System::UInt32 get_p1()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_P1_OFFSET))(this);
+		}
+
+		::System::UInt32 get_islimitshow()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISLIMITSHOW_OFFSET))(this);
+		}
+
+		::System::UInt32 GetMainKey()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GETMAINKEY_OFFSET))(this);
+		}
+
+		::System::String* get_removeconditionparams()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REMOVECONDITIONPARAMS_OFFSET))(this);
+		}
+
+		::System::Boolean saleconditionparams_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_SALECONDITIONPARAMS_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_moneyid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_MONEYID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_isfavorshow()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISFAVORSHOW_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality(::miHoYo::HYG::ExcelData::BStoreCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStoreCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStoreCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStoreCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_EQUALITY_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_EQUALS_OFFSET))(this, E6305A864FEE47A4);
+		}
+
+		::System::UInt32 get_weight()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_WEIGHT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_originalprice()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ORIGINALPRICE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_groupid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_GROUPID_OFFSET))(this);
+		}
+
+		::System::UInt32 get_availcount()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_AVAILCOUNT_OFFSET))(this);
+		}
+
+		::System::Boolean removeconditionparams_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONPARAMS_IS_EMPTY_OFFSET))(this);
+		}
+
+		/*
+		::miHoYo::HYG::ExcelData::BStoreCfg __assign(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BStoreCfg(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG___ASSIGN_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+		*/
+
+		::System::Boolean removeconditionparams_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_REMOVECONDITIONPARAMS_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+
+		/*
+		static ::System::Boolean op_Inequality_1(::miHoYo::HYG::ExcelData::BStoreCfg EFF1A49B2A0B062F, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStoreCfg> B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStoreCfg, ::System::Nullable_1<::miHoYo::HYG::ExcelData::BStoreCfg>))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_INEQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::UInt32 get_typepage()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_TYPEPAGE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_itemtype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_refreshpolicyid()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REFRESHPOLICYID_OFFSET))(this);
+		}
+
+		::System::String* get_saleconditionparams()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_SALECONDITIONPARAMS_OFFSET))(this);
+		}
+
+		::System::String* get_itemdetailtext()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ITEMDETAILTEXT_OFFSET))(this);
+		}
+
+		::System::Void __init(::System::Int32 A00F3027A500B7CD, ::Google::FlatBuffers::IByteBuffer* F9C734D0396EE55A)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG___INIT_OFFSET))(this, A00F3027A500B7CD, F9C734D0396EE55A);
+		}
+
+		/*
+		static ::miHoYo::HYG::ExcelData::BStoreCfg __lookup_by_key(::System::Int32 BD5AC100B1713EE2, ::System::UInt32 F91819856C862CCF, ::Google::FlatBuffers::IByteBuffer* FA2DC7BEF762974A)
+		{
+			return ((::miHoYo::HYG::ExcelData::BStoreCfg(*)(::System::Int32, ::System::UInt32, ::Google::FlatBuffers::IByteBuffer*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG___LOOKUP_BY_KEY_OFFSET))(BD5AC100B1713EE2, F91819856C862CCF, FA2DC7BEF762974A);
+		}
+		*/
+
+		::System::Int32 get___pos()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___POS_OFFSET))(this);
+		}
+
+		::System::UInt32 get_limittype()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_LIMITTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean get___invalid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___INVALID_OFFSET))(this);
+		}
+
+		::Google::FlatBuffers::IByteBuffer* get___bb()
+		{
+			return ((::Google::FlatBuffers::IByteBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___BB_OFFSET))(this);
+		}
+
+		::System::Boolean get___empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET___EMPTY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_isignoredailylimit()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ISIGNOREDAILYLIMIT_OFFSET))(this);
+		}
+
+		::System::UInt32 get_hostonly()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_HOSTONLY_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean op_Equality_1(::miHoYo::HYG::ExcelData::BStoreCfg EFF1A49B2A0B062F, ::miHoYo::HYG::ExcelData::BStoreCfg B2FA2A8D8BA6CCE4)
+		{
+			return ((::System::Boolean(*)(::miHoYo::HYG::ExcelData::BStoreCfg, ::miHoYo::HYG::ExcelData::BStoreCfg))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_OP_EQUALITY_1_OFFSET))(EFF1A49B2A0B062F, B2FA2A8D8BA6CCE4);
+		}
+		*/
+
+		::System::String* get_removeconditiontype()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_REMOVECONDITIONTYPE_OFFSET))(this);
+		}
+
+		::System::UInt32 get_id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_GET_ID_OFFSET))(this);
+		}
+
+		::System::Boolean itemdetailtext_is_empty()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_ITEMDETAILTEXT_IS_EMPTY_OFFSET))(this);
+		}
+
+		::System::Boolean paramstr_equals(::System::String* F26414C46C419C55)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_HYG_EXCELDATA_BSTORECFG_PARAMSTR_EQUALS_OFFSET))(this, F26414C46C419C55);
+		}
+	};
+}

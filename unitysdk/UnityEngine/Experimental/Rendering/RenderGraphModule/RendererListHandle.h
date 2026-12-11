@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Rendering/RendererList.h"
+
+namespace System { class Object; }
+
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x14D07B60)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x14D07B30)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x14D07B50)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0x14D07A50)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_ISVALID_OFFSET UNITYSDK_OFFSET(0x14D07A60)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_OP_IMPLICIT_1_OFFSET UNITYSDK_OFFSET(0x14D07A70)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x14CE85F0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_SET_HANDLE_OFFSET UNITYSDK_OFFSET(0x14D07B20)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x14CE6B20)
+
+namespace UnityEngine::Experimental::Rendering::RenderGraphModule
+{
+	inline static constexpr unsigned int RendererListHandle_TypeDefinitionIndex = 54549;
+
+	struct alignas(4) RendererListHandle
+	{
+		::System::Boolean m_IsValid; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 _handle_k__BackingField; // 0x14
+
+		::System::Void _ctor(::System::Int32 E60C781D5FF2FD9B)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE__CTOR_OFFSET))(this, E60C781D5FF2FD9B);
+		}
+
+		::System::Int32 get_handle()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_GET_HANDLE_OFFSET))(this);
+		}
+
+		::System::Boolean IsValid()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_ISVALID_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Int32 op_Implicit(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle E60C781D5FF2FD9B)
+		{
+			return ((::System::Int32(*)(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_OP_IMPLICIT_OFFSET))(E60C781D5FF2FD9B);
+		}
+		*/
+
+		/*
+		static ::UnityEngine::Rendering::RendererList op_Implicit_1(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle EFB1B5DD79E9245A)
+		{
+			return ((::UnityEngine::Rendering::RendererList(*)(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_OP_IMPLICIT_1_OFFSET))(EFB1B5DD79E9245A);
+		}
+		*/
+
+		::System::Void set_handle(::System::Int32 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_SET_HANDLE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		/*
+		::System::Boolean Equals(::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle EA7DFFDE8620248D)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Experimental::Rendering::RenderGraphModule::RendererListHandle))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_EQUALS_OFFSET))(this, EA7DFFDE8620248D);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_GETHASHCODE_OFFSET))(this);
+		}
+
+		::System::Boolean Equals_1(::System::Object* E6305A864FEE47A4)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_EXPERIMENTAL_RENDERING_RENDERGRAPHMODULE_RENDERERLISTHANDLE_EQUALS_1_OFFSET))(this, E6305A864FEE47A4);
+		}
+	};
+}

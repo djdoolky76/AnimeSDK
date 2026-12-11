@@ -1,0 +1,88 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/miHoYo/HYG/ESecretSantaStarState.h"
+
+namespace System { class Action; }
+namespace System { class String; }
+namespace miHoYo::HYG { class TrackingData; }
+
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_BUILDSECRETSANTAPLANETTRACKDATA_OFFSET UNITYSDK_OFFSET(0x99D11C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_CLEARSECRETSANTAPLANETTRACKDATA_OFFSET UNITYSDK_OFFSET(0x99D1B70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETCONFIGIDBYSANTASTARSTATE_OFFSET UNITYSDK_OFFSET(0x99D0B70)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETSECRETSANTASUBMITREMAINTEXT_OFFSET UNITYSDK_OFFSET(0x99D0A80)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETSECRETSANTASUBMITREMAINTIME_OFFSET UNITYSDK_OFFSET(0x99D08C0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GOTOMAINLEVELTHEN_OFFSET UNITYSDK_OFFSET(0x99D1CD0)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_HASINTERACTEDWITHSECRETSANTAPLANET_OFFSET UNITYSDK_OFFSET(0x99D0680)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_HASSECRETSANTAPLANETINSCENE_OFFSET UNITYSDK_OFFSET(0x99D0E40)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_ISINMAINLEVEL_OFFSET UNITYSDK_OFFSET(0x99D0D60)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_ISTRACKINGSECRETSANTAPLANET_OFFSET UNITYSDK_OFFSET(0x99D1760)
+#define MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_SETUPSECRETSANTAPLANETTRACKDATA_OFFSET UNITYSDK_OFFSET(0x99D18E0)
+
+namespace miHoYo::HYG::Entities
+{
+	inline static constexpr unsigned int GameplayUtilities_Activity_TypeDefinitionIndex = 22173;
+
+	class GameplayUtilities_Activity : public ::System::Object
+	{
+	public:
+		// static const ::System::UInt32 SecretSantaPlanetInteractedRedPointId = 0x41; // 0x0
+		// static const ::System::UInt32 SecretSantaPlanetConfigId = 0x276F; // 0x0
+		// static const ::Proto::TrackingDataSourceType SecretSantaPlanetTrackSourceType = 0x2; // 0x0
+
+		static ::System::Boolean HasInteractedWithSecretSantaPlanet()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_HASINTERACTEDWITHSECRETSANTAPLANET_OFFSET))();
+		}
+
+		static ::System::String* GetSecretSantaSubmitRemainTime()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETSECRETSANTASUBMITREMAINTIME_OFFSET))();
+		}
+
+		static ::System::String* GetSecretSantaSubmitRemainText()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETSECRETSANTASUBMITREMAINTEXT_OFFSET))();
+		}
+
+		static ::System::UInt32 GetConfigIdBySantaStarState(::miHoYo::HYG::ESecretSantaStarState E4A1E691C4AF0F81)
+		{
+			return ((::System::UInt32(*)(::miHoYo::HYG::ESecretSantaStarState))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GETCONFIGIDBYSANTASTARSTATE_OFFSET))(E4A1E691C4AF0F81);
+		}
+
+		static ::System::Boolean IsInMainLevel()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_ISINMAINLEVEL_OFFSET))();
+		}
+
+		static ::System::Boolean HasSecretSantaPlanetInScene()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_HASSECRETSANTAPLANETINSCENE_OFFSET))();
+		}
+
+		static ::miHoYo::HYG::TrackingData* BuildSecretSantaPlanetTrackData()
+		{
+			return ((::miHoYo::HYG::TrackingData*(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_BUILDSECRETSANTAPLANETTRACKDATA_OFFSET))();
+		}
+
+		static ::System::Boolean IsTrackingSecretSantaPlanet()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_ISTRACKINGSECRETSANTAPLANET_OFFSET))();
+		}
+
+		static ::System::Boolean SetupSecretSantaPlanetTrackData()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_SETUPSECRETSANTAPLANETTRACKDATA_OFFSET))();
+		}
+
+		static ::System::Boolean ClearSecretSantaPlanetTrackData()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_CLEARSECRETSANTAPLANETTRACKDATA_OFFSET))();
+		}
+
+		static ::System::Void GoToMainLevelThen(::System::Action* FFDB1AA5158D074E, ::System::Action* B75562BF2CD29EF7, ::System::Single B193174D73110F65)
+		{
+			return ((::System::Void(*)(::System::Action*, ::System::Action*, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_ENTITIES_GAMEPLAYUTILITIES_ACTIVITY_GOTOMAINLEVELTHEN_OFFSET))(FFDB1AA5158D074E, B75562BF2CD29EF7, B193174D73110F65);
+		}
+	};
+}

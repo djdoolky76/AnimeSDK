@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Collections/ReadOnlyCollectionBase.h"
+
+namespace System::Security::Authentication::ExtendedProtection
+{
+	inline static constexpr unsigned int ServiceNameCollection_TypeDefinitionIndex = 50581;
+
+	class ServiceNameCollection : public ::System::Collections::ReadOnlyCollectionBase
+	{
+	public:
+	};
+}

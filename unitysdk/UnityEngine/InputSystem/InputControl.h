@@ -1,0 +1,421 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/InputSystem/LowLevel/InputStateBlock.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/InternedString.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/PrimitiveValue.h"
+#include "unitysdk/UnityEngine/InputSystem/InputControl_ControlFlags.h"
+#include "unitysdk/UnityEngine/InputSystem/Utilities/ReadOnlyArray_1.h"
+
+namespace System { class String; }
+namespace UnityEngine::InputSystem { class InputDevice; }
+
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ADDPROCESSOR_OFFSET UNITYSDK_OFFSET(0x14C35500)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_APPLYPARAMETERCHANGES_OFFSET UNITYSDK_OFFSET(0x14C34F30)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_BAKEOFFSETINTOSTATEBLOCKRECURSIVE_OFFSET UNITYSDK_OFFSET(0x14C22680)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_CALCULATEOPTIMIZEDCONTROLDATATYPE_OFFSET UNITYSDK_OFFSET(0x14C34F90)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_CALLFINISHSETUPRECURSIVE_OFFSET UNITYSDK_OFFSET(0x14C34FC0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_DEBUGGERDISPLAY_OFFSET UNITYSDK_OFFSET(0x14C34D80)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ENSUREOPTIMIZATIONTYPEHASNOTCHANGED_OFFSET UNITYSDK_OFFSET(0x14C35770)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_EVALUATEMAGNITUDE_1_OFFSET UNITYSDK_OFFSET(0x14C35050)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_EVALUATEMAGNITUDE_OFFSET UNITYSDK_OFFSET(0x14C34CE0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x14BF5810)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GETCHILDCONTROL_1_OFFSET UNITYSDK_OFFSET(0x14C35AC0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GETDEVICEINDEX_OFFSET UNITYSDK_OFFSET(0x14C35540)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ALIASES_OFFSET UNITYSDK_OFFSET(0x14C34CB0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0x14C23130)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_CURRENTSTATEPTR_OFFSET UNITYSDK_OFFSET(0x14C05320)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DEFAULTSTATEPTR_OFFSET UNITYSDK_OFFSET(0x14C34D00)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DEVICE_OFFSET UNITYSDK_OFFSET(0x14C34D50)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x14C35420)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DONTRESET_OFFSET UNITYSDK_OFFSET(0x14C26E40)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_HASDEFAULTSTATE_OFFSET UNITYSDK_OFFSET(0x14C1E0E0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISBUTTON_OFFSET UNITYSDK_OFFSET(0x14C04150)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISCONFIGUPTODATE_OFFSET UNITYSDK_OFFSET(0x14C34D40)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISSETUPFINISHED_OFFSET UNITYSDK_OFFSET(0x14C34CF0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x14C35350)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_LAYOUT_OFFSET UNITYSDK_OFFSET(0x14C23AF0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_MAGNITUDE_OFFSET UNITYSDK_OFFSET(0x14C07930)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NAME_OFFSET UNITYSDK_OFFSET(0x14C25690)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NOISEMASKPTR_OFFSET UNITYSDK_OFFSET(0x14C35080)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NOISY_OFFSET UNITYSDK_OFFSET(0x14C21B00)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_OPTIMIZEDCONTROLDATATYPE_OFFSET UNITYSDK_OFFSET(0x14C356C0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PARENT_OFFSET UNITYSDK_OFFSET(0x14C356B0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PATH_OFFSET UNITYSDK_OFFSET(0x14BFF6D0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PREVIOUSFRAMESTATEPTR_OFFSET UNITYSDK_OFFSET(0x14C35510)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_SHORTDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x14C354A0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_STATEBLOCK_OFFSET UNITYSDK_OFFSET(0x14C35410)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_STATEOFFSETRELATIVETODEVICEROOT_OFFSET UNITYSDK_OFFSET(0x14C356D0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_SYNTHETIC_OFFSET UNITYSDK_OFFSET(0x14C35A40)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_USAGES_OFFSET UNITYSDK_OFFSET(0x14C1E830)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_USESSTATEFROMOTHERCONTROL_OFFSET UNITYSDK_OFFSET(0x14C26E30)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_VARIANTS_OFFSET UNITYSDK_OFFSET(0x14C34FA0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ISVALUECONSIDEREDPRESSED_OFFSET UNITYSDK_OFFSET(0x14C10260)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MAKECHILDPATH_OFFSET UNITYSDK_OFFSET(0x14C34C00)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MARKASSTALERECURSIVELY_OFFSET UNITYSDK_OFFSET(0x14C24E40)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MARKASSTALE_OFFSET UNITYSDK_OFFSET(0x14C34610)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_REFRESHCONFIGURATIONIFNEEDED_OFFSET UNITYSDK_OFFSET(0x14C34D10)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_REFRESHCONFIGURATION_OFFSET UNITYSDK_OFFSET(0x14C35400)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SETOPTIMIZEDCONTROLDATATYPERECURSIVELY_OFFSET UNITYSDK_OFFSET(0x14C35100)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SETOPTIMIZEDCONTROLDATATYPE_OFFSET UNITYSDK_OFFSET(0x14C35730)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x14C35720)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_DONTRESET_OFFSET UNITYSDK_OFFSET(0x14C354E0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISBUTTON_OFFSET UNITYSDK_OFFSET(0x14C35480)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISCONFIGUPTODATE_OFFSET UNITYSDK_OFFSET(0x14C33500)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISSETUPFINISHED_OFFSET UNITYSDK_OFFSET(0x14C35BE0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_NOISY_OFFSET UNITYSDK_OFFSET(0x14C35210)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_SHORTDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x14C34F80)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_SYNTHETIC_OFFSET UNITYSDK_OFFSET(0x14C34F10)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_USESSTATEFROMOTHERCONTROL_OFFSET UNITYSDK_OFFSET(0x14C34D60)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x14C35650)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_TRYGETCHILDCONTROL_1_OFFSET UNITYSDK_OFFSET(0x14C352C0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_WRITEVALUEFROMBUFFERINTOSTATE_OFFSET UNITYSDK_OFFSET(0x14C35A50)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_WRITEVALUEFROMOBJECTINTOSTATE_OFFSET UNITYSDK_OFFSET(0x14C35090)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x14C33D40)
+
+namespace UnityEngine::InputSystem
+{
+	inline static constexpr unsigned int InputControl_TypeDefinitionIndex = 51768;
+
+	class InputControl : public ::System::Object
+	{
+	public:
+		::System::String* m_DisplayName; // 0x10
+		::System::String* m_ShortDisplayNameFromLayout; // 0x18
+		::UnityEngine::InputSystem::Utilities::InternedString m_Variants; // 0x20
+		::UnityEngine::InputSystem::Utilities::InternedString m_Name; // 0x30
+		::UnityEngine::InputSystem::Utilities::InternedString m_Layout; // 0x40
+		::UnityEngine::InputSystem::InputDevice* m_Device; // 0x50
+		::UnityEngine::InputSystem::InputControl* m_Parent; // 0x58
+		::System::String* m_ShortDisplayName; // 0x60
+		::System::String* m_Path; // 0x68
+		::System::String* m_DisplayNameFromLayout; // 0x70
+		::System::Int32 m_ChildCount; // 0x78
+		::UnityEngine::InputSystem::LowLevel::InputStateBlock m_StateBlock; // 0x7C
+		::System::Int32 m_AliasStartIndex; // 0x8C
+		::System::Int32 m_AliasCount; // 0x90
+		::System::Int32 m_ChildStartIndex; // 0x94
+		::System::Int32 m_UsageCount; // 0x98
+		::System::Byte _padding0[0x4];
+		::UnityEngine::InputSystem::Utilities::PrimitiveValue m_MaxValue; // 0xA0
+		::UnityEngine::InputSystem::Utilities::PrimitiveValue m_DefaultState; // 0xB0
+		::UnityEngine::InputSystem::InputControl_ControlFlags m_ControlFlags; // 0xC0
+		::System::Int32 m_UsageStartIndex; // 0xC4
+		::UnityEngine::InputSystem::Utilities::PrimitiveValue m_MinValue; // 0xC8
+		::System::Boolean m_UnprocessedCachedValueIsStale; // 0xD8
+		::System::Boolean m_CachedValueIsStale; // 0xD9
+		::System::Byte _padding1[0x2];
+		::UnityEngine::InputSystem::Utilities::FourCC m_OptimizedControlDataType; // 0xDC
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL__CTOR_OFFSET))(this);
+		}
+
+		::System::String* MakeChildPath(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MAKECHILDPATH_OFFSET))(this, F3750C4E81B54C2E);
+		}
+
+		::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString> get_aliases()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ALIASES_OFFSET))(this);
+		}
+
+		::System::Boolean IsValueConsideredPressed(::System::Single E195662459BB85EA)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ISVALUECONSIDEREDPRESSED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void FinishSetup()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_FINISHSETUP_OFFSET))(this);
+		}
+
+		::System::Single EvaluateMagnitude(::PVOID F3AD57F5C8ED3311)
+		{
+			return ((::System::Single(*)(::PVOID, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_EVALUATEMAGNITUDE_OFFSET))(this, F3AD57F5C8ED3311);
+		}
+
+		::System::Boolean get_isSetupFinished()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISSETUPFINISHED_OFFSET))(this);
+		}
+
+		::PVOID get_defaultStatePtr()
+		{
+			return ((::PVOID(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DEFAULTSTATEPTR_OFFSET))(this);
+		}
+
+		::System::Void RefreshConfigurationIfNeeded()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_REFRESHCONFIGURATIONIFNEEDED_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::InputDevice* get_device()
+		{
+			return ((::UnityEngine::InputSystem::InputDevice*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DEVICE_OFFSET))(this);
+		}
+
+		::System::Void set_usesStateFromOtherControl(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_USESSTATEFROMOTHERCONTROL_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void MarkAsStale()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MARKASSTALE_OFFSET))(this);
+		}
+
+		::System::String* DebuggerDisplay()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_DEBUGGERDISPLAY_OFFSET))(this);
+		}
+
+		::System::Void set_synthetic(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_SYNTHETIC_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void ApplyParameterChanges()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_APPLYPARAMETERCHANGES_OFFSET))(this);
+		}
+
+		::System::Void set_shortDisplayName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_SHORTDISPLAYNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_isButton()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISBUTTON_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::FourCC CalculateOptimizedControlDataType()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::FourCC(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_CALCULATEOPTIMIZEDCONTROLDATATYPE_OFFSET))(this);
+		}
+
+		::System::Boolean get_usesStateFromOtherControl()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_USESSTATEFROMOTHERCONTROL_OFFSET))(this);
+		}
+
+		::System::Boolean get_noisy()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NOISY_OFFSET))(this);
+		}
+
+		::System::String* get_variants()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_VARIANTS_OFFSET))(this);
+		}
+
+		::System::String* get_path()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PATH_OFFSET))(this);
+		}
+
+		::System::Void CallFinishSetupRecursive()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_CALLFINISHSETUPRECURSIVE_OFFSET))(this);
+		}
+
+		::System::Single EvaluateMagnitude_1()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_EVALUATEMAGNITUDE_1_OFFSET))(this);
+		}
+
+		::PVOID get_noiseMaskPtr()
+		{
+			return ((::PVOID(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NOISEMASKPTR_OFFSET))(this);
+		}
+
+		::System::Void WriteValueFromObjectIntoState(::System::Object* E195662459BB85EA, ::PVOID F3AD57F5C8ED3311)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_WRITEVALUEFROMOBJECTINTOSTATE_OFFSET))(this, E195662459BB85EA, F3AD57F5C8ED3311);
+		}
+
+		::System::Void SetOptimizedControlDataTypeRecursively()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SETOPTIMIZEDCONTROLDATATYPERECURSIVELY_OFFSET))(this);
+		}
+
+		::System::Void set_isConfigUpToDate(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISCONFIGUPTODATE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_noisy(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_NOISY_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::UnityEngine::InputSystem::InputControl* TryGetChildControl_1(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::UnityEngine::InputSystem::InputControl*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_TRYGETCHILDCONTROL_1_OFFSET))(this, F3750C4E81B54C2E);
+		}
+
+		::System::String* get_layout()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_LAYOUT_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputControl*> get_children()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputControl*>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_CHILDREN_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString> get_usages()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString>(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_USAGES_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::InputControl* get_Item(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::UnityEngine::InputSystem::InputControl*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ITEM_OFFSET))(this, F3750C4E81B54C2E);
+		}
+
+		::System::Void RefreshConfiguration()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_REFRESHCONFIGURATION_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::LowLevel::InputStateBlock get_stateBlock()
+		{
+			return ((::UnityEngine::InputSystem::LowLevel::InputStateBlock(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_STATEBLOCK_OFFSET))(this);
+		}
+
+		::System::String* get_displayName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DISPLAYNAME_OFFSET))(this);
+		}
+
+		::System::Void set_isButton(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISBUTTON_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Single get_magnitude()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_MAGNITUDE_OFFSET))(this);
+		}
+
+		::System::String* get_shortDisplayName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_SHORTDISPLAYNAME_OFFSET))(this);
+		}
+
+		::System::Void set_dontReset(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_DONTRESET_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void AddProcessor(::System::Object* B2F74ABFCB1811C7)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ADDPROCESSOR_OFFSET))(this, B2F74ABFCB1811C7);
+		}
+
+		::System::Boolean get_dontReset()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_DONTRESET_OFFSET))(this);
+		}
+
+		::PVOID get_previousFrameStatePtr()
+		{
+			return ((::PVOID(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PREVIOUSFRAMESTATEPTR_OFFSET))(this);
+		}
+
+		::PVOID get_currentStatePtr()
+		{
+			return ((::PVOID(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_CURRENTSTATEPTR_OFFSET))(this);
+		}
+
+		::System::Boolean get_hasDefaultState()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_HASDEFAULTSTATE_OFFSET))(this);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_TOSTRING_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::InputControl* get_parent()
+		{
+			return ((::UnityEngine::InputSystem::InputControl*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_PARENT_OFFSET))(this);
+		}
+
+		::System::Int32 GetDeviceIndex()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GETDEVICEINDEX_OFFSET))(this);
+		}
+
+		::UnityEngine::InputSystem::Utilities::FourCC get_optimizedControlDataType()
+		{
+			return ((::UnityEngine::InputSystem::Utilities::FourCC(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_OPTIMIZEDCONTROLDATATYPE_OFFSET))(this);
+		}
+
+		::System::Void MarkAsStaleRecursively()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_MARKASSTALERECURSIVELY_OFFSET))(this);
+		}
+
+		::System::UInt32 get_stateOffsetRelativeToDeviceRoot()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_STATEOFFSETRELATIVETODEVICEROOT_OFFSET))(this);
+		}
+
+		::System::Boolean get_isConfigUpToDate()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_ISCONFIGUPTODATE_OFFSET))(this);
+		}
+
+		::System::Void set_displayName(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_DISPLAYNAME_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void SetOptimizedControlDataType()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SETOPTIMIZEDCONTROLDATATYPE_OFFSET))(this);
+		}
+
+		::System::Void EnsureOptimizationTypeHasNotChanged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_ENSUREOPTIMIZATIONTYPEHASNOTCHANGED_OFFSET))(this);
+		}
+
+		::System::Boolean get_synthetic()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_SYNTHETIC_OFFSET))(this);
+		}
+
+		::System::Void WriteValueFromBufferIntoState(::PVOID BD492C7B4847A597, ::System::Int32 E24CCF5EA8CFE8C7, ::PVOID F3AD57F5C8ED3311)
+		{
+			return ((::System::Void(*)(::PVOID, ::PVOID, ::System::Int32, ::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_WRITEVALUEFROMBUFFERINTOSTATE_OFFSET))(this, BD492C7B4847A597, E24CCF5EA8CFE8C7, F3AD57F5C8ED3311);
+		}
+
+		::UnityEngine::InputSystem::InputControl* GetChildControl_1(::System::String* F3750C4E81B54C2E)
+		{
+			return ((::UnityEngine::InputSystem::InputControl*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GETCHILDCONTROL_1_OFFSET))(this, F3750C4E81B54C2E);
+		}
+
+		::System::String* get_name()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_GET_NAME_OFFSET))(this);
+		}
+
+		::System::Void BakeOffsetIntoStateBlockRecursive(::System::UInt32 A9B543FB0CE9D405)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_BAKEOFFSETINTOSTATEBLOCKRECURSIVE_OFFSET))(this, A9B543FB0CE9D405);
+		}
+
+		::System::Void set_isSetupFinished(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_INPUTSYSTEM_INPUTCONTROL_SET_ISSETUPFINISHED_OFFSET))(this, E195662459BB85EA);
+		}
+	};
+}

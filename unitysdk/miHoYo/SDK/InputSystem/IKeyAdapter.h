@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace MiHoYo::SDK::InputSystem
+{
+	inline static constexpr unsigned int IKeyAdapter_TypeDefinitionIndex = 61600;
+
+	class IKeyAdapter
+	{
+	public:
+	};
+}

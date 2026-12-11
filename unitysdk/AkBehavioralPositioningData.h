@@ -1,0 +1,154 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Ak3DSpatializationMode.h"
+#include "unitysdk/AkSpeakerPanningType.h"
+#include "unitysdk/System/Object.h"
+
+#define AKBEHAVIORALPOSITIONINGDATA_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x6161C50)
+#define AKBEHAVIORALPOSITIONINGDATA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x61617D0)
+#define AKBEHAVIORALPOSITIONINGDATA_FINALIZE_OFFSET UNITYSDK_OFFSET(0x6161ED0)
+#define AKBEHAVIORALPOSITIONINGDATA_GETCPTR_OFFSET UNITYSDK_OFFSET(0x60F9D30)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_CENTER_OFFSET UNITYSDK_OFFSET(0x6161FB0)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_ENABLEHEIGHTSPREAD_OFFSET UNITYSDK_OFFSET(0x6161AA0)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_PANBF_OFFSET UNITYSDK_OFFSET(0x6161B20)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_PANDU_OFFSET UNITYSDK_OFFSET(0x6161DE0)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_PANLR_OFFSET UNITYSDK_OFFSET(0x6161760)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_PANSPATMIX_OFFSET UNITYSDK_OFFSET(0x6161C80)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_PANTYPE_OFFSET UNITYSDK_OFFSET(0x6161F40)
+#define AKBEHAVIORALPOSITIONINGDATA_GET_SPATMODE_OFFSET UNITYSDK_OFFSET(0x6161D70)
+#define AKBEHAVIORALPOSITIONINGDATA_SETCPTR_OFFSET UNITYSDK_OFFSET(0x6161C10)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_CENTER_OFFSET UNITYSDK_OFFSET(0x6161E50)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_ENABLEHEIGHTSPREAD_OFFSET UNITYSDK_OFFSET(0x61616E0)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_PANBF_OFFSET UNITYSDK_OFFSET(0x6162020)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_PANDU_OFFSET UNITYSDK_OFFSET(0x6161CF0)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_PANLR_OFFSET UNITYSDK_OFFSET(0x6161B90)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_PANSPATMIX_OFFSET UNITYSDK_OFFSET(0x6161660)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_PANTYPE_OFFSET UNITYSDK_OFFSET(0x61619A0)
+#define AKBEHAVIORALPOSITIONINGDATA_SET_SPATMODE_OFFSET UNITYSDK_OFFSET(0x6161A20)
+#define AKBEHAVIORALPOSITIONINGDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x60F9F10)
+#define AKBEHAVIORALPOSITIONINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x6161920)
+
+inline static constexpr unsigned int AkBehavioralPositioningData_TypeDefinitionIndex = 55923;
+
+class AkBehavioralPositioningData : public ::System::Object
+{
+public:
+	::System::Boolean swigCMemOwn; // 0x10
+	::System::Byte _padding0[0x7];
+	::System::IntPtr swigCPtr; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void _ctor_1(::System::IntPtr F338652CF3F6C758, ::System::Boolean BEB4C4BE4F0045D6)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::Boolean))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA__CTOR_1_OFFSET))(this, F338652CF3F6C758, BEB4C4BE4F0045D6);
+	}
+
+	::System::Void set_panSpatMix(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_PANSPATMIX_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_enableHeightSpread(::System::Boolean E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_ENABLEHEIGHTSPREAD_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Single get_panLR()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_PANLR_OFFSET))(this);
+	}
+
+	::System::Void Dispose(::System::Boolean F11C664A89D48698)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_DISPOSE_OFFSET))(this, F11C664A89D48698);
+	}
+
+	::System::Void set_panType(::AkSpeakerPanningType E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AkSpeakerPanningType))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_PANTYPE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void set_spatMode(::Ak3DSpatializationMode E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::Ak3DSpatializationMode))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_SPATMODE_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Boolean get_enableHeightSpread()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_ENABLEHEIGHTSPREAD_OFFSET))(this);
+	}
+
+	::System::Single get_panBF()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_PANBF_OFFSET))(this);
+	}
+
+	::System::Void set_panLR(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_PANLR_OFFSET))(this, E195662459BB85EA);
+	}
+
+	static ::System::IntPtr getCPtr(::AkBehavioralPositioningData* E6305A864FEE47A4)
+	{
+		return ((::System::IntPtr(*)(::AkBehavioralPositioningData*))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GETCPTR_OFFSET))(E6305A864FEE47A4);
+	}
+
+	::System::Void setCPtr(::System::IntPtr F338652CF3F6C758)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::IntPtr))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SETCPTR_OFFSET))(this, F338652CF3F6C758);
+	}
+
+	::System::Single get_panSpatMix()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_PANSPATMIX_OFFSET))(this);
+	}
+
+	::System::Void set_panDU(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_PANDU_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::Ak3DSpatializationMode get_spatMode()
+	{
+		return ((::Ak3DSpatializationMode(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_SPATMODE_OFFSET))(this);
+	}
+
+	::System::Void Dispose_1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_DISPOSE_1_OFFSET))(this);
+	}
+
+	::System::Single get_panDU()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_PANDU_OFFSET))(this);
+	}
+
+	::System::Void set_center(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_CENTER_OFFSET))(this, E195662459BB85EA);
+	}
+
+	::System::Void Finalize()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_FINALIZE_OFFSET))(this);
+	}
+
+	::AkSpeakerPanningType get_panType()
+	{
+		return ((::AkSpeakerPanningType(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_PANTYPE_OFFSET))(this);
+	}
+
+	::System::Single get_center()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_GET_CENTER_OFFSET))(this);
+	}
+
+	::System::Void set_panBF(::System::Single E195662459BB85EA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AKBEHAVIORALPOSITIONINGDATA_SET_PANBF_OFFSET))(this, E195662459BB85EA);
+	}
+};

@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/Entities/EICStaticGridEntity.h"
+
+class B5BC5960FD0E048B;
+namespace miHoYo::HYG::Entities { class EntityAuthoring; }
+
+#define F86217E00EC2B06B_A5F9892FC1EA66A3_OFFSET UNITYSDK_OFFSET(0xB0AC700)
+#define F86217E00EC2B06B_E8AE2F612AE01891_OFFSET UNITYSDK_OFFSET(0xB0AC3D0)
+#define F86217E00EC2B06B_F0BA495FF61FF3DD_OFFSET UNITYSDK_OFFSET(0xB0AC550)
+#define F86217E00EC2B06B_F13C87DC79F22852_OFFSET UNITYSDK_OFFSET(0xB0AC7A0)
+#define F86217E00EC2B06B_F739C6FC143EEA0E_OFFSET UNITYSDK_OFFSET(0xB0AC870)
+#define F86217E00EC2B06B__CTOR_OFFSET UNITYSDK_OFFSET(0xB0AC6F0)
+
+inline static constexpr unsigned int F86217E00EC2B06B_TypeDefinitionIndex = 6154;
+
+class F86217E00EC2B06B : public ::miHoYo::HYG::Entities::EICStaticGridEntity
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F86217E00EC2B06B__CTOR_OFFSET))(this);
+	}
+
+	::System::Void E8AE2F612AE01891()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + F86217E00EC2B06B_E8AE2F612AE01891_OFFSET))(this);
+	}
+
+	::System::Void F0BA495FF61FF3DD(::miHoYo::HYG::Entities::EntityAuthoring* BA09019C228BCFC9)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + F86217E00EC2B06B_F0BA495FF61FF3DD_OFFSET))(this, BA09019C228BCFC9);
+	}
+
+	::System::Void A5F9892FC1EA66A3(::B5BC5960FD0E048B* F6F32CF7A4B970B5)
+	{
+		return ((::System::Void(*)(::PVOID, ::B5BC5960FD0E048B*))((::PBYTE)hIl2Cpp + F86217E00EC2B06B_A5F9892FC1EA66A3_OFFSET))(this, F6F32CF7A4B970B5);
+	}
+
+	::System::Void F13C87DC79F22852(::miHoYo::HYG::Entities::EntityAuthoring* BB578268137759BE)
+	{
+		return ((::System::Void(*)(::PVOID, ::miHoYo::HYG::Entities::EntityAuthoring*))((::PBYTE)hIl2Cpp + F86217E00EC2B06B_F13C87DC79F22852_OFFSET))(this, BB578268137759BE);
+	}
+
+	::System::Void F739C6FC143EEA0E(::B5BC5960FD0E048B* F6F32CF7A4B970B5)
+	{
+		return ((::System::Void(*)(::PVOID, ::B5BC5960FD0E048B*))((::PBYTE)hIl2Cpp + F86217E00EC2B06B_F739C6FC143EEA0E_OFFSET))(this, F6F32CF7A4B970B5);
+	}
+};

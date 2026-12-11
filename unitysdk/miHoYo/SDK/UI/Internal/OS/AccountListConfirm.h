@@ -1,0 +1,91 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MiHoYo/SDK/UIElement.h"
+
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine::UI { class Button; }
+namespace UnityEngine::UI { class Text; }
+namespace UnityEngine::UI { class Toggle; }
+
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1407A090)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_CANCEL_OFFSET UNITYSDK_OFFSET(0x14079D10)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_CONFIRM_OFFSET UNITYSDK_OFFSET(0x14079D30)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x14079CA0)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x14079F70)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_UPDATETEXT_OFFSET UNITYSDK_OFFSET(0x14079D80)
+#define MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM__CTOR_OFFSET UNITYSDK_OFFSET(0x14079D00)
+
+namespace MiHoYo::SDK::UI::Internal::OS
+{
+	inline static constexpr unsigned int AccountListConfirm_TypeDefinitionIndex = 45219;
+
+	class AccountListConfirm : public ::MiHoYo::SDK::UIElement
+	{
+	public:
+		static ::MiHoYo::SDK::UI::Internal::OS::AccountListConfirm** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::UI::Internal::OS::AccountListConfirm**)Il2CppClass::FromTypeDefinitionIndex(AccountListConfirm_TypeDefinitionIndex)->GetStaticField(0x245E8, 2);
+		}
+		// static const ::System::String* PrefabName; // 0x0
+		// static const ::System::String* titlePath; // 0x0
+		// static const ::System::String* deleteAccountTogglePath; // 0x0
+		// static const ::System::String* deleteAccountHintTitlePath; // 0x0
+		// static const ::System::String* deleteAccountHintContentPath; // 0x0
+		// static const ::System::String* saveAccountTogglePath; // 0x0
+		// static const ::System::String* saveAccountHintTitlePath; // 0x0
+		// static const ::System::String* saveAccountHintContentPath; // 0x0
+		// static const ::System::String* cancelButtonPath; // 0x0
+		// static const ::System::String* cancelButtonTextPath; // 0x0
+		// static const ::System::String* confirmButtonPath; // 0x0
+		// static const ::System::String* confirmButtonTextPath; // 0x0
+		::UnityEngine::UI::Text* title; // 0x60
+		::UnityEngine::UI::Text* saveAccountHintTitle; // 0x68
+		::UnityEngine::UI::Text* saveAccountHintContent; // 0x70
+		::UnityEngine::UI::Text* deleteAccountHintTitle; // 0x78
+		::UnityEngine::UI::Text* deleteAccountHintContent; // 0x80
+		::UnityEngine::UI::Toggle* saveAccountToggle; // 0x88
+		::UnityEngine::UI::Toggle* deleteAccountToggle; // 0x90
+		::UnityEngine::UI::Button* cancelButton; // 0x98
+		::UnityEngine::UI::Text* cancelButtonText; // 0xA0
+		::UnityEngine::UI::Button* confirmButton; // 0xA8
+		::UnityEngine::UI::Text* confirmButtonText; // 0xB0
+		::System::Action* OnCancel; // 0xB8
+		::System::Action_1<::System::Boolean>* OnConfirm; // 0xC0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void Hide()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_HIDE_OFFSET))();
+		}
+
+		::System::Void Cancel()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_CANCEL_OFFSET))(this);
+		}
+
+		::System::Void Confirm()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_CONFIRM_OFFSET))(this);
+		}
+
+		::System::Void UpdateText()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_UPDATETEXT_OFFSET))(this);
+		}
+
+		static ::System::Void Show()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_SHOW_OFFSET))();
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UI_INTERNAL_OS_ACCOUNTLISTCONFIRM_AWAKE_OFFSET))(this);
+		}
+	};
+}

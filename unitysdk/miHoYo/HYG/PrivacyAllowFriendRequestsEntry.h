@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/miHoYo/HYG/BaseSettingEntry.h"
+#include "unitysdk/MemoryPack/MemoryPackReader.h"
+
+namespace System { class Object; }
+namespace System { class String; }
+
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_CANSWITCHTO_OFFSET UNITYSDK_OFFSET(0xD5051F0)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_CLAMPDISPLAYSWITCH_OFFSET UNITYSDK_OFFSET(0xD505640)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_HYGPACKREAD_OFFSET UNITYSDK_OFFSET(0xD504FD0)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ISPARENTALCOMMUNITYALLOWED_OFFSET UNITYSDK_OFFSET(0xD505300)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD504F30)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ONAPPLY_OFFSET UNITYSDK_OFFSET(0xD5054B0)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xD505160)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_CANSWITCHTO_OFFSET UNITYSDK_OFFSET(0xD505480)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_CLAMPDISPLAYSWITCH_OFFSET UNITYSDK_OFFSET(0xD5054A0)
+#define MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET UNITYSDK_OFFSET(0xD505490)
+
+namespace miHoYo::HYG
+{
+	inline static constexpr unsigned int PrivacyAllowFriendRequestsEntry_TypeDefinitionIndex = 18935;
+
+	class PrivacyAllowFriendRequestsEntry : public ::miHoYo::HYG::BaseSettingEntry
+	{
+	public:
+		// static const ::System::String* BlockedByParentalAuthTipTextId; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		::System::Void HYGPackRead(::MemoryPack::MemoryPackReader& AE218F7B6DB3A24C)
+		{
+			return ((::System::Void(*)(::PVOID, ::MemoryPack::MemoryPackReader&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_HYGPACKREAD_OFFSET))(this, AE218F7B6DB3A24C);
+		}
+
+		::System::Boolean CanSwitchTo(::System::Boolean E0A452F8CC55D449, ::System::String*& A3D572EB5D27C5B9)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_CANSWITCHTO_OFFSET))(this, E0A452F8CC55D449, A3D572EB5D27C5B9);
+		}
+
+		::System::Boolean __iFixBaseProxy_CanSwitchTo(::System::Boolean BB578268137759BE, ::System::String*& E69A57FE9294A46A)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::System::String*&))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_CANSWITCHTO_OFFSET))(this, BB578268137759BE, E69A57FE9294A46A);
+		}
+
+		::System::Void __iFixBaseProxy_OnApplyDefault()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_ONAPPLYDEFAULT_OFFSET))(this);
+		}
+
+		static ::System::Boolean IsParentalCommunityAllowed()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ISPARENTALCOMMUNITYALLOWED_OFFSET))();
+		}
+
+		::System::Boolean __iFixBaseProxy_ClampDisplaySwitch(::System::Boolean BB578268137759BE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY___IFIXBASEPROXY_CLAMPDISPLAYSWITCH_OFFSET))(this, BB578268137759BE);
+		}
+
+		::System::Void OnApply(::System::Object* B4CF108738ECB5B7, ::System::Boolean E8AB97AF3D37CA79)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_ONAPPLY_OFFSET))(this, B4CF108738ECB5B7, E8AB97AF3D37CA79);
+		}
+
+		::System::Boolean ClampDisplaySwitch(::System::Boolean E0A452F8CC55D449)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_PRIVACYALLOWFRIENDREQUESTSENTRY_CLAMPDISPLAYSWITCH_OFFSET))(this, E0A452F8CC55D449);
+		}
+	};
+}

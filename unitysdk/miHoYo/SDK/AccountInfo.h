@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_SDK_ACCOUNTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13E45B10)
+
+namespace MiHoYo::SDK
+{
+	inline static constexpr unsigned int AccountInfo_TypeDefinitionIndex = 43964;
+
+	class AccountInfo : public ::System::Object
+	{
+	public:
+		// static const ::System::String* UID; // 0x0
+		// static const ::System::String* TOKEN; // 0x0
+		// static const ::System::String* ACCOUNT; // 0x0
+		// static const ::System::String* PASSWORD; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_ACCOUNTINFO__CTOR_OFFSET))(this);
+		}
+	};
+}

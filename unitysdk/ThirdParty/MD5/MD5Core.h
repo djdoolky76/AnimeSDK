@@ -1,0 +1,107 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/ThirdParty/MD5/ABCDStruct.h"
+
+namespace System { class String; }
+namespace System::Text { class Encoding; }
+
+#define THIRDPARTY_MD5_MD5CORE_CONVERTER_OFFSET UNITYSDK_OFFSET(0xD62C4B0)
+#define THIRDPARTY_MD5_MD5CORE_GETHASHBLOCK_OFFSET UNITYSDK_OFFSET(0xD62B830)
+#define THIRDPARTY_MD5_MD5CORE_GETHASHFINALBLOCK_OFFSET UNITYSDK_OFFSET(0xD62B580)
+#define THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_1_OFFSET UNITYSDK_OFFSET(0xD62C370)
+#define THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_2_OFFSET UNITYSDK_OFFSET(0xD62C3C0)
+#define THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_OFFSET UNITYSDK_OFFSET(0xD62B360)
+#define THIRDPARTY_MD5_MD5CORE_GETHASH_1_OFFSET UNITYSDK_OFFSET(0xD62C740)
+#define THIRDPARTY_MD5_MD5CORE_GETHASH_2_OFFSET UNITYSDK_OFFSET(0xD62B4A0)
+#define THIRDPARTY_MD5_MD5CORE_GETHASH_OFFSET UNITYSDK_OFFSET(0xD62C6F0)
+#define THIRDPARTY_MD5_MD5CORE_LSR_OFFSET UNITYSDK_OFFSET(0xD62B350)
+#define THIRDPARTY_MD5_MD5CORE_R1_OFFSET UNITYSDK_OFFSET(0xD62C830)
+#define THIRDPARTY_MD5_MD5CORE_R2_OFFSET UNITYSDK_OFFSET(0xD62C340)
+#define THIRDPARTY_MD5_MD5CORE_R3_OFFSET UNITYSDK_OFFSET(0xD62C860)
+#define THIRDPARTY_MD5_MD5CORE_R4_OFFSET UNITYSDK_OFFSET(0xD62C6C0)
+#define THIRDPARTY_MD5_MD5CORE__CTOR_OFFSET UNITYSDK_OFFSET(0xD62C6B0)
+
+namespace ThirdParty::MD5
+{
+	inline static constexpr unsigned int MD5Core_TypeDefinitionIndex = 41476;
+
+	class MD5Core : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE__CTOR_OFFSET))(this);
+		}
+
+		static ::System::UInt32 LSR(::System::UInt32 A9C7618D29BF4DC0, ::System::Int32 F26414C46C419C55)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_LSR_OFFSET))(A9C7618D29BF4DC0, F26414C46C419C55);
+		}
+
+		static ::System::String* GetHashString(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0)
+		{
+			return ((::System::String*(*)(::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		static ::Il2CppArray<::System::Byte>* GetHashFinalBlock(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::System::Int32 E31C8D347BB6D1F9, ::System::Int32 B157AAF9456BB4B9, ::ThirdParty::MD5::ABCDStruct E1076FDB52674D3E, ::System::Int64 E79DE4D13BA0C0E0)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::Il2CppArray<::System::Byte>*, ::System::Int32, ::System::Int32, ::ThirdParty::MD5::ABCDStruct, ::System::Int64))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASHFINALBLOCK_OFFSET))(ED98CF975E7FF3B0, E31C8D347BB6D1F9, B157AAF9456BB4B9, E1076FDB52674D3E, E79DE4D13BA0C0E0);
+		}
+
+		static ::System::UInt32 r2(::System::UInt32 BF834F5665C88EA2, ::System::UInt32 E127E220E7FA5ED0, ::System::UInt32 A9CF98C4ADA39894, ::System::UInt32 AA42009FA25CF70C, ::System::UInt32 EFF1A49B2A0B062F, ::System::Int32 F26414C46C419C55, ::System::UInt32 E3528DD04464D710)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_R2_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894, AA42009FA25CF70C, EFF1A49B2A0B062F, F26414C46C419C55, E3528DD04464D710);
+		}
+
+		static ::System::String* GetHashString_1(::System::String* ED98CF975E7FF3B0)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_1_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		static ::Il2CppArray<::System::UInt32>* Converter(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::System::Int32 E31C8D347BB6D1F9)
+		{
+			return ((::Il2CppArray<::System::UInt32>*(*)(::Il2CppArray<::System::Byte>*, ::System::Int32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_CONVERTER_OFFSET))(ED98CF975E7FF3B0, E31C8D347BB6D1F9);
+		}
+
+		static ::System::UInt32 r4(::System::UInt32 BF834F5665C88EA2, ::System::UInt32 E127E220E7FA5ED0, ::System::UInt32 A9CF98C4ADA39894, ::System::UInt32 AA42009FA25CF70C, ::System::UInt32 EFF1A49B2A0B062F, ::System::Int32 F26414C46C419C55, ::System::UInt32 E3528DD04464D710)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_R4_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894, AA42009FA25CF70C, EFF1A49B2A0B062F, F26414C46C419C55, E3528DD04464D710);
+		}
+
+		static ::Il2CppArray<::System::Byte>* GetHash(::System::String* ED98CF975E7FF3B0)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::System::String*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASH_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		static ::System::Void GetHashBlock(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0, ::ThirdParty::MD5::ABCDStruct& BC1133A00FF9B32B, ::System::Int32 E31C8D347BB6D1F9)
+		{
+			return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::ThirdParty::MD5::ABCDStruct&, ::System::Int32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASHBLOCK_OFFSET))(ED98CF975E7FF3B0, BC1133A00FF9B32B, E31C8D347BB6D1F9);
+		}
+
+		static ::Il2CppArray<::System::Byte>* GetHash_1(::System::String* ED98CF975E7FF3B0, ::System::Text::Encoding* AAB44AA58E7E984B)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::System::String*, ::System::Text::Encoding*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASH_1_OFFSET))(ED98CF975E7FF3B0, AAB44AA58E7E984B);
+		}
+
+		static ::System::String* GetHashString_2(::System::String* ED98CF975E7FF3B0, ::System::Text::Encoding* AAB44AA58E7E984B)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::Text::Encoding*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASHSTRING_2_OFFSET))(ED98CF975E7FF3B0, AAB44AA58E7E984B);
+		}
+
+		static ::System::UInt32 r3(::System::UInt32 BF834F5665C88EA2, ::System::UInt32 E127E220E7FA5ED0, ::System::UInt32 A9CF98C4ADA39894, ::System::UInt32 AA42009FA25CF70C, ::System::UInt32 EFF1A49B2A0B062F, ::System::Int32 F26414C46C419C55, ::System::UInt32 E3528DD04464D710)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_R3_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894, AA42009FA25CF70C, EFF1A49B2A0B062F, F26414C46C419C55, E3528DD04464D710);
+		}
+
+		static ::Il2CppArray<::System::Byte>* GetHash_2(::Il2CppArray<::System::Byte>* ED98CF975E7FF3B0)
+		{
+			return ((::Il2CppArray<::System::Byte>*(*)(::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_GETHASH_2_OFFSET))(ED98CF975E7FF3B0);
+		}
+
+		static ::System::UInt32 r1(::System::UInt32 BF834F5665C88EA2, ::System::UInt32 E127E220E7FA5ED0, ::System::UInt32 A9CF98C4ADA39894, ::System::UInt32 AA42009FA25CF70C, ::System::UInt32 EFF1A49B2A0B062F, ::System::Int32 F26414C46C419C55, ::System::UInt32 E3528DD04464D710)
+		{
+			return ((::System::UInt32(*)(::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::UInt32, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + THIRDPARTY_MD5_MD5CORE_R1_OFFSET))(BF834F5665C88EA2, E127E220E7FA5ED0, A9CF98C4ADA39894, AA42009FA25CF70C, EFF1A49B2A0B062F, F26414C46C419C55, E3528DD04464D710);
+		}
+	};
+}

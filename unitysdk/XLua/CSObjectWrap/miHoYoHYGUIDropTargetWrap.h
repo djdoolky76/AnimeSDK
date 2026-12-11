@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xB15A410)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__G_GET_ONDROP_OFFSET UNITYSDK_OFFSET(0xB15A070)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__M_ONDROP_OFFSET UNITYSDK_OFFSET(0xB159BD0)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__S_SET_ONDROP_OFFSET UNITYSDK_OFFSET(0xB159980)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xB159DD0)
+#define XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xB15A220)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int miHoYoHYGUIDropTargetWrap_TypeDefinitionIndex = 6495;
+
+	class miHoYoHYGUIDropTargetWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _s_set_onDrop(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__S_SET_ONDROP_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_OnDrop(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__M_ONDROP_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _g_get_onDrop(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_MIHOYOHYGUIDROPTARGETWRAP__G_GET_ONDROP_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

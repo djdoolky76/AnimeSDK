@@ -1,0 +1,96 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/System/ReadOnlySpan_1.h"
+
+namespace System { class String; }
+namespace System::Net { class IPAddress; }
+namespace System::Text { class StringBuilder; }
+
+#define SYSTEM_NET_IPADDRESSPARSER_APPENDHEX_OFFSET UNITYSDK_OFFSET(0x14A5FDE0)
+#define SYSTEM_NET_IPADDRESSPARSER_APPENDSECTIONS_OFFSET UNITYSDK_OFFSET(0x14A60000)
+#define SYSTEM_NET_IPADDRESSPARSER_EXTRACTIPV4ADDRESS_OFFSET UNITYSDK_OFFSET(0x14A5FBD0)
+#define SYSTEM_NET_IPADDRESSPARSER_FORMATIPV4ADDRESSNUMBER_OFFSET UNITYSDK_OFFSET(0x14A607B0)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRINGHELPER_OFFSET UNITYSDK_OFFSET(0x14A5FC50)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRING_1_OFFSET UNITYSDK_OFFSET(0x14A60370)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRING_OFFSET UNITYSDK_OFFSET(0x14A5FC20)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV4STRINGTOADDRESS_OFFSET UNITYSDK_OFFSET(0x14A5FE50)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV6ADDRESSTOSTRINGHELPER_OFFSET UNITYSDK_OFFSET(0x14A5FEA0)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV6ADDRESSTOSTRING_OFFSET UNITYSDK_OFFSET(0x14A60810)
+#define SYSTEM_NET_IPADDRESSPARSER_IPV6STRINGTOADDRESS_OFFSET UNITYSDK_OFFSET(0x14A60660)
+#define SYSTEM_NET_IPADDRESSPARSER_PARSE_OFFSET UNITYSDK_OFFSET(0x14A603B0)
+#define SYSTEM_NET_IPADDRESSPARSER_REVERSE_OFFSET UNITYSDK_OFFSET(0x14A5FC10)
+
+namespace System::Net
+{
+	inline static constexpr unsigned int IPAddressParser_TypeDefinitionIndex = 50162;
+
+	class IPAddressParser : public ::System::Object
+	{
+	public:
+		static ::System::UInt32 ExtractIPv4Address(::Il2CppArray<::System::UInt16>* EB1C54802FD3D52D)
+		{
+			return ((::System::UInt32(*)(::Il2CppArray<::System::UInt16>*))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_EXTRACTIPV4ADDRESS_OFFSET))(EB1C54802FD3D52D);
+		}
+
+		static ::System::String* IPv4AddressToString(::System::UInt32 EB1C54802FD3D52D)
+		{
+			return ((::System::String*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRING_OFFSET))(EB1C54802FD3D52D);
+		}
+
+		static ::System::Void AppendHex(::System::UInt16 E195662459BB85EA, ::System::Text::StringBuilder* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::System::UInt16, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_APPENDHEX_OFFSET))(E195662459BB85EA, BB05D173188559F3);
+		}
+
+		static ::System::Boolean Ipv4StringToAddress(::System::ReadOnlySpan_1<::System::Char> B7202414D7D41057, ::System::Int64& EB1C54802FD3D52D)
+		{
+			return ((::System::Boolean(*)(::System::ReadOnlySpan_1<::System::Char>, ::System::Int64&))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV4STRINGTOADDRESS_OFFSET))(B7202414D7D41057, EB1C54802FD3D52D);
+		}
+
+		static ::System::Text::StringBuilder* IPv6AddressToStringHelper(::Il2CppArray<::System::UInt16>* EB1C54802FD3D52D, ::System::UInt32 B135B9FEB9B96992)
+		{
+			return ((::System::Text::StringBuilder*(*)(::Il2CppArray<::System::UInt16>*, ::System::UInt32))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV6ADDRESSTOSTRINGHELPER_OFFSET))(EB1C54802FD3D52D, B135B9FEB9B96992);
+		}
+
+		static ::System::UInt16 Reverse(::System::UInt16 AE15C5AA9A92795E)
+		{
+			return ((::System::UInt16(*)(::System::UInt16))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_REVERSE_OFFSET))(AE15C5AA9A92795E);
+		}
+
+		static ::System::Net::IPAddress* Parse(::System::ReadOnlySpan_1<::System::Char> B7202414D7D41057, ::System::Boolean B6EBE8162108A6F8)
+		{
+			return ((::System::Net::IPAddress*(*)(::System::ReadOnlySpan_1<::System::Char>, ::System::Boolean))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_PARSE_OFFSET))(B7202414D7D41057, B6EBE8162108A6F8);
+		}
+
+		static ::System::Int32 IPv4AddressToStringHelper(::System::UInt32 EB1C54802FD3D52D, ::PVOID B83B28DD173CCE7C)
+		{
+			return ((::System::Int32(*)(::System::UInt32, ::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRINGHELPER_OFFSET))(EB1C54802FD3D52D, B83B28DD173CCE7C);
+		}
+
+		static ::System::Void FormatIPv4AddressNumber(::System::Int32 AE15C5AA9A92795E, ::PVOID B83B28DD173CCE7C, ::System::Int32& A9B543FB0CE9D405)
+		{
+			return ((::System::Void(*)(::System::Int32, ::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_FORMATIPV4ADDRESSNUMBER_OFFSET))(AE15C5AA9A92795E, B83B28DD173CCE7C, A9B543FB0CE9D405);
+		}
+
+		static ::System::Void IPv4AddressToString_1(::System::UInt32 EB1C54802FD3D52D, ::System::Text::StringBuilder* A5EC181AC2EC5E6E)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV4ADDRESSTOSTRING_1_OFFSET))(EB1C54802FD3D52D, A5EC181AC2EC5E6E);
+		}
+
+		static ::System::Boolean Ipv6StringToAddress(::System::ReadOnlySpan_1<::System::Char> B7202414D7D41057, ::PVOID A1D6E01218C18D44, ::System::Int32 BFA06611291E5FD1, ::System::UInt32& FD659D32BFBF0722)
+		{
+			return ((::System::Boolean(*)(::System::ReadOnlySpan_1<::System::Char>, ::PVOID, ::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV6STRINGTOADDRESS_OFFSET))(B7202414D7D41057, A1D6E01218C18D44, BFA06611291E5FD1, FD659D32BFBF0722);
+		}
+
+		static ::System::Void AppendSections(::Il2CppArray<::System::UInt16>* EB1C54802FD3D52D, ::System::Int32 B636D223EF3F23FB, ::System::Int32 E9A9BF9A2BA71BCC, ::System::Text::StringBuilder* BB05D173188559F3)
+		{
+			return ((::System::Void(*)(::Il2CppArray<::System::UInt16>*, ::System::Int32, ::System::Int32, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_APPENDSECTIONS_OFFSET))(EB1C54802FD3D52D, B636D223EF3F23FB, E9A9BF9A2BA71BCC, BB05D173188559F3);
+		}
+
+		static ::System::String* IPv6AddressToString(::Il2CppArray<::System::UInt16>* EB1C54802FD3D52D, ::System::UInt32 B135B9FEB9B96992)
+		{
+			return ((::System::String*(*)(::Il2CppArray<::System::UInt16>*, ::System::UInt32))((::PBYTE)hIl2Cpp + SYSTEM_NET_IPADDRESSPARSER_IPV6ADDRESSTOSTRING_OFFSET))(EB1C54802FD3D52D, B135B9FEB9B96992);
+		}
+	};
+}

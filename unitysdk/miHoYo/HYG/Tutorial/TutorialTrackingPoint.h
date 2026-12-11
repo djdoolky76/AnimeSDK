@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace miHoYo::HYG::Tutorial
+{
+	inline static constexpr unsigned int TutorialTrackingPoint_TypeDefinitionIndex = 19872;
+
+	enum class TutorialTrackingPoint : ::System::UInt32
+	{
+		Stamina_Empty = 2598439174,
+		ExpansionBoard_Placement = 1175560992,
+		CompanionStar_OnGrowthLevelUpEnd = 4066263586,
+		MiYouZhu_AfterAccept = 4029271120,
+		Crop_HitLimit = 447660979,
+		Online_DialogAddFriends = 2544202556,
+		Online_DialogYohuUnlock = 2816759769,
+		Online_DialogXiweiIntro = 2908867464,
+		Online_FriendsScanCode = 1681406427,
+		Online_FriendsSendFlw = 241602406,
+		Online_FriendsReceiveCode = 2198953337,
+		Online_FriendsReceiveFlw = 1581473779,
+		Online_BestFriendsSendHug = 2703027153,
+		Online_BestFriendsBeHugged = 466776202,
+		Online_MetropolisLineChange = 121220794,
+		Online_TutuCardMyTurn = 3860256613,
+		PageOpen_AllPageOpen = 3179300268,
+		PageOpen_UIKeyActive = 3591059349,
+		PageOpen_PanelShow = 2929958397,
+		PerformanceFinish_AllPerformanceFinish = 3192155788,
+		WorldEditor_WorldLoadLimit = 1609827913,
+		GelianMarket_GelianMoneyEarn = 12038297,
+		CommonSystem_CodexTicketGet = 836425822,
+		CommonSystem_TutorialComplete = 463022362,
+		CommonSystem_ToolSwitchEnd = 1835033174,
+		CommonSystem_InteractionUIShow = 3765075162,
+		CommonSystem_ItemAdd = 4057937937,
+		CommonSystem_ItemAddByTag = 1430825258,
+		CommonSystem_ToolSwitchEndByTag = 366628051,
+		CommonSystem_RealMainPage = 4020877235,
+		Blueprint_YunguoLevelUp = 1408934446,
+		Blueprint_HabitatCommonSite = 1347388597,
+		Blueprint_HabitatRiverSite = 3752391758,
+		Blueprint_HabitatBeachSite = 694545121,
+		Creature_LobsterAlarm = 973195584,
+		Creature_DragonflyAlarm = 1578757385,
+		Creature_FlowerHybrid = 461709305,
+		Starsea_SeasonDoor = 1569430301,
+		PlanetTree_TreeUpDialogOff = 2731311771,
+		NPC_FuncNPCClothChange = 3037414043,
+	};
+}

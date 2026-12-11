@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace UnityEngine::Timeline
+{
+	inline static constexpr unsigned int ITimelineClipAsset_TypeDefinitionIndex = 59161;
+
+	class ITimelineClipAsset
+	{
+	public:
+	};
+}

@@ -1,0 +1,200 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Amazon/Runtime/AmazonWebServiceResponse.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Nullable_1.h"
+
+namespace Amazon::S3 { class RequestCharged; }
+namespace Amazon::S3 { class S3StorageClass; }
+namespace Amazon::S3::Model { class Checksum; }
+namespace Amazon::S3::Model { class GetObjectAttributesParts; }
+namespace System { class String; }
+
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_CHECKSUM_OFFSET UNITYSDK_OFFSET(0xD78F330)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_DELETEMARKER_OFFSET UNITYSDK_OFFSET(0xD78F390)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_ETAG_OFFSET UNITYSDK_OFFSET(0xD78F1C0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_LASTMODIFIED_OFFSET UNITYSDK_OFFSET(0xD78F1F0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_OBJECTPARTS_OFFSET UNITYSDK_OFFSET(0xD78F320)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_OBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD78F460)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD78F2F0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_STORAGECLASS_OFFSET UNITYSDK_OFFSET(0xD78F470)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD78F450)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETCHECKSUM_OFFSET UNITYSDK_OFFSET(0xD78F350)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETDELETEMARKER_OFFSET UNITYSDK_OFFSET(0xD78F1E0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETETAG_OFFSET UNITYSDK_OFFSET(0xD78F1A0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETLASTMODIFIED_OFFSET UNITYSDK_OFFSET(0xD78F1D0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETOBJECTPARTS_OFFSET UNITYSDK_OFFSET(0xD78F340)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETOBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD78F310)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETREQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD78F3A0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETSTORAGECLASS_OFFSET UNITYSDK_OFFSET(0xD78F240)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETVERSIONID_OFFSET UNITYSDK_OFFSET(0xD78F1B0)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_CHECKSUM_OFFSET UNITYSDK_OFFSET(0xD78F210)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_DELETEMARKER_OFFSET UNITYSDK_OFFSET(0xD78F170)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_ETAG_OFFSET UNITYSDK_OFFSET(0xD78F190)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_LASTMODIFIED_OFFSET UNITYSDK_OFFSET(0xD78F220)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_OBJECTPARTS_OFFSET UNITYSDK_OFFSET(0xD78F180)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_OBJECTSIZE_OFFSET UNITYSDK_OFFSET(0xD78F370)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_REQUESTCHARGED_OFFSET UNITYSDK_OFFSET(0xD78F200)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_STORAGECLASS_OFFSET UNITYSDK_OFFSET(0xD78F360)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_VERSIONID_OFFSET UNITYSDK_OFFSET(0xD78F160)
+#define AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0xD78F300)
+
+namespace Amazon::S3::Model
+{
+	inline static constexpr unsigned int GetObjectAttributesResponse_TypeDefinitionIndex = 53702;
+
+	class GetObjectAttributesResponse : public ::Amazon::Runtime::AmazonWebServiceResponse
+	{
+	public:
+		::System::String* _eTag; // 0x28
+		::Amazon::S3::Model::GetObjectAttributesParts* _objectParts; // 0x30
+		::Amazon::S3::Model::Checksum* _checksum; // 0x38
+		::Amazon::S3::S3StorageClass* _storageClass; // 0x40
+		::System::String* _versionId; // 0x48
+		::Amazon::S3::RequestCharged* _requestCharged; // 0x50
+		::System::Nullable_1<::System::DateTime> _lastModified; // 0x58
+		::System::Byte _padding0[0x8];
+		::System::Nullable_1<::System::Boolean> _deleteMarker; // 0x68
+		::System::Nullable_1<::System::Int64> _objectSize; // 0x70
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void set_VersionId(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_VERSIONID_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_DeleteMarker(::System::Boolean E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_DELETEMARKER_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ObjectParts(::Amazon::S3::Model::GetObjectAttributesParts* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::GetObjectAttributesParts*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_OBJECTPARTS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ETag(::System::String* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_ETAG_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetETag()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETETAG_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetVersionId()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETVERSIONID_OFFSET))(this);
+		}
+
+		::System::String* get_ETag()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_ETAG_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetLastModified()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETLASTMODIFIED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetDeleteMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETDELETEMARKER_OFFSET))(this);
+		}
+
+		::System::DateTime get_LastModified()
+		{
+			return ((::System::DateTime(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_LASTMODIFIED_OFFSET))(this);
+		}
+
+		::System::Void set_RequestCharged(::Amazon::S3::RequestCharged* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::RequestCharged*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_REQUESTCHARGED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_Checksum(::Amazon::S3::Model::Checksum* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::Model::Checksum*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_CHECKSUM_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_LastModified(::System::DateTime E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::DateTime))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_LASTMODIFIED_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean IsSetStorageClass()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETSTORAGECLASS_OFFSET))(this);
+		}
+
+		::Amazon::S3::RequestCharged* get_RequestCharged()
+		{
+			return ((::Amazon::S3::RequestCharged*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_REQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetObjectSize()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETOBJECTSIZE_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::GetObjectAttributesParts* get_ObjectParts()
+		{
+			return ((::Amazon::S3::Model::GetObjectAttributesParts*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_OBJECTPARTS_OFFSET))(this);
+		}
+
+		::Amazon::S3::Model::Checksum* get_Checksum()
+		{
+			return ((::Amazon::S3::Model::Checksum*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_CHECKSUM_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetObjectParts()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETOBJECTPARTS_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetChecksum()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETCHECKSUM_OFFSET))(this);
+		}
+
+		::System::Void set_StorageClass(::Amazon::S3::S3StorageClass* E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::Amazon::S3::S3StorageClass*))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_STORAGECLASS_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Void set_ObjectSize(::System::Int64 E195662459BB85EA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_SET_OBJECTSIZE_OFFSET))(this, E195662459BB85EA);
+		}
+
+		::System::Boolean get_DeleteMarker()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_DELETEMARKER_OFFSET))(this);
+		}
+
+		::System::Boolean IsSetRequestCharged()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_ISSETREQUESTCHARGED_OFFSET))(this);
+		}
+
+		::System::String* get_VersionId()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_VERSIONID_OFFSET))(this);
+		}
+
+		::System::Int64 get_ObjectSize()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_OBJECTSIZE_OFFSET))(this);
+		}
+
+		::Amazon::S3::S3StorageClass* get_StorageClass()
+		{
+			return ((::Amazon::S3::S3StorageClass*(*)(::PVOID))((::PBYTE)hIl2Cpp + AMAZON_S3_MODEL_GETOBJECTATTRIBUTESRESPONSE_GET_STORAGECLASS_OFFSET))(this);
+		}
+	};
+}

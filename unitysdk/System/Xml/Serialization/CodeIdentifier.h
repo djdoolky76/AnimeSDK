@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace Microsoft::CSharp { class CodeDomProvider; }
+namespace System { class String; }
+
+#define SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_ISVALIDSTART_OFFSET UNITYSDK_OFFSET(0x1490EB60)
+#define SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_ISVALID_OFFSET UNITYSDK_OFFSET(0x1490EB80)
+#define SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_MAKEPASCAL_OFFSET UNITYSDK_OFFSET(0x1490ED50)
+#define SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_MAKEVALID_OFFSET UNITYSDK_OFFSET(0x1490EBF0)
+#define SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1490EBB0)
+
+namespace System::Xml::Serialization
+{
+	inline static constexpr unsigned int CodeIdentifier_TypeDefinitionIndex = 51051;
+
+	class CodeIdentifier : public ::System::Object
+	{
+	public:
+		static ::Microsoft::CSharp::CodeDomProvider** StaticGet_csharp()
+		{
+			return (::Microsoft::CSharp::CodeDomProvider**)Il2CppClass::FromTypeDefinitionIndex(CodeIdentifier_TypeDefinitionIndex)->GetStaticField(0x268C0, 2);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER__CCTOR_OFFSET))();
+		}
+
+		static ::System::Boolean IsValidStart(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_ISVALIDSTART_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::Boolean IsValid(::System::Char A9CF98C4ADA39894)
+		{
+			return ((::System::Boolean(*)(::System::Char))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_ISVALID_OFFSET))(A9CF98C4ADA39894);
+		}
+
+		static ::System::String* MakeValid(::System::String* F5A86CA5337A4E0C)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_MAKEVALID_OFFSET))(F5A86CA5337A4E0C);
+		}
+
+		static ::System::String* MakePascal(::System::String* F5A86CA5337A4E0C)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_CODEIDENTIFIER_MAKEPASCAL_OFFSET))(F5A86CA5337A4E0C);
+		}
+	};
+}

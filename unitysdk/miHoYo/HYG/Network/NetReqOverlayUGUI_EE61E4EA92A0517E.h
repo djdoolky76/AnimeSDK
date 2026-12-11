@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class FE041AD92262E4CB_FA8EF854AD50F081;
+
+#define MIHOYO_HYG_NETWORK_NETREQOVERLAYUGUI_EE61E4EA92A0517E_F5D5FC76D15B4004_OFFSET UNITYSDK_OFFSET(0x9AB8E50)
+#define MIHOYO_HYG_NETWORK_NETREQOVERLAYUGUI_EE61E4EA92A0517E__CTOR_OFFSET UNITYSDK_OFFSET(0x9AB8C60)
+
+namespace miHoYo::HYG::Network
+{
+	inline static constexpr unsigned int NetReqOverlayUGUI_EE61E4EA92A0517E_TypeDefinitionIndex = 2281;
+
+	class NetReqOverlayUGUI_EE61E4EA92A0517E : public ::System::Object
+	{
+	public:
+		::FE041AD92262E4CB_FA8EF854AD50F081* AF6C613368DD3B15; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NETWORK_NETREQOVERLAYUGUI_EE61E4EA92A0517E__CTOR_OFFSET))(this);
+		}
+
+		::System::Void F5D5FC76D15B4004(::System::Boolean EA22924C70403BEB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_HYG_NETWORK_NETREQOVERLAYUGUI_EE61E4EA92A0517E_F5D5FC76D15B4004_OFFSET))(this, EA22924C70403BEB);
+		}
+	};
+}

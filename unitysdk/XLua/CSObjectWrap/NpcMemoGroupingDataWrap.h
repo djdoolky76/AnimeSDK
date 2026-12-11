@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xC4B58E0)
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_NPCFAVORCOMPARATOR_OFFSET UNITYSDK_OFFSET(0xC4B4E30)
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_NPCNODECOMPARATOR_OFFSET UNITYSDK_OFFSET(0xC4B4B00)
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_SORT_OFFSET UNITYSDK_OFFSET(0xC4B5160)
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP___CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0xC4B5310)
+#define XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP___REGISTER_OFFSET UNITYSDK_OFFSET(0xC4B56C0)
+
+namespace XLua::CSObjectWrap
+{
+	inline static constexpr unsigned int NpcMemoGroupingDataWrap_TypeDefinitionIndex = 13090;
+
+	class NpcMemoGroupingDataWrap : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Int32 _m_NpcNodeComparator(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_NPCNODECOMPARATOR_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_NpcFavorComparator(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_NPCFAVORCOMPARATOR_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Void __Register(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Void(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP___REGISTER_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 _m_Sort(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP__M_SORT_OFFSET))(BD49DF749F26F80C);
+		}
+
+		static ::System::Int32 __CreateInstance(::System::IntPtr BD49DF749F26F80C)
+		{
+			return ((::System::Int32(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + XLUA_CSOBJECTWRAP_NPCMEMOGROUPINGDATAWRAP___CREATEINSTANCE_OFFSET))(BD49DF749F26F80C);
+		}
+	};
+}

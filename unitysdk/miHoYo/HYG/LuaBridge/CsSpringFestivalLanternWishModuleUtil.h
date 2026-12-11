@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_GETLASTPUBLISHRETCODE_OFFSET UNITYSDK_OFFSET(0xCF10B60)
+#define MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_ISNULL_OFFSET UNITYSDK_OFFSET(0xCF10CC0)
+#define MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_REQUESTPUBLISHWISH_OFFSET UNITYSDK_OFFSET(0xCF109C0)
+#define MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xCF109B0)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsSpringFestivalLanternWishModuleUtil_TypeDefinitionIndex = 16794;
+
+	class CsSpringFestivalLanternWishModuleUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void RequestPublishWish(::System::UInt32 AADD0D3A1538740E, ::System::String* E4F2DCCA5EBA2BCF, ::System::Boolean FB5E64C48ACC54FE, ::System::UInt32 B4F0200FD8A3AA10)
+		{
+			return ((::System::Void(*)(::System::UInt32, ::System::String*, ::System::Boolean, ::System::UInt32))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_REQUESTPUBLISHWISH_OFFSET))(AADD0D3A1538740E, E4F2DCCA5EBA2BCF, FB5E64C48ACC54FE, B4F0200FD8A3AA10);
+		}
+
+		static ::System::Int32 GetLastPublishRetcode()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_GETLASTPUBLISHRETCODE_OFFSET))();
+		}
+
+		static ::System::Boolean IsNull()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSSPRINGFESTIVALLANTERNWISHMODULEUTIL_ISNULL_OFFSET))();
+		}
+	};
+}

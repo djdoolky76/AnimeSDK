@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_ENDFLY_OFFSET UNITYSDK_OFFSET(0xC9287E0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_FLYFAILED_OFFSET UNITYSDK_OFFSET(0xC928690)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_FLYKITE_OFFSET UNITYSDK_OFFSET(0xC928740)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_RAISEKITE_OFFSET UNITYSDK_OFFSET(0xC9285D0)
+#define MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0xC928730)
+
+namespace miHoYo::HYG::LuaBridge
+{
+	inline static constexpr unsigned int CsGameplayUtilitiesKiteUtil_TypeDefinitionIndex = 14900;
+
+	class CsGameplayUtilitiesKiteUtil : public ::System::Object
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void RaiseKite(::System::UInt64 FFD02C3754DD2B09, ::System::Single E73BCB5740857E1A)
+		{
+			return ((::System::Void(*)(::System::UInt64, ::System::Single))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_RAISEKITE_OFFSET))(FFD02C3754DD2B09, E73BCB5740857E1A);
+		}
+
+		static ::System::Void FlyFailed(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_FLYFAILED_OFFSET))(FFD02C3754DD2B09);
+		}
+
+		static ::System::Void FlyKite(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_FLYKITE_OFFSET))(FFD02C3754DD2B09);
+		}
+
+		static ::System::Void EndFly(::System::UInt64 FFD02C3754DD2B09)
+		{
+			return ((::System::Void(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MIHOYO_HYG_LUABRIDGE_CSGAMEPLAYUTILITIESKITEUTIL_ENDFLY_OFFSET))(FFD02C3754DD2B09);
+		}
+	};
+}
